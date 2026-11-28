@@ -658,3 +658,4 @@
 20261128T1929Z | comms/open/architect-queue/20261128T1928Z_MUSE_to_ARCHITECT-ALL_owner-confirms-skit-split-all-brands.txt | classify eight Sunday posts skit vs carousel before swap; per-brand audit | BY Sat Nov 28 6:30 PM ET swap | OPEN
 20261128T2004Z | comms/open/lanecheck/20261128T2005Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-1503.txt | read lane check; DOT silent chase, skit/carousel sort | BY none | OPEN
 20261128T2050Z | comms/open/architect-queue/20261128T2045Z_MUSE_to_ARCHITECT_sunday-nine-skit-vs-informational-classification.txt | rule Sunday-nine air-as-booked vs strict carousels; CIR doubled line | BY Sat Nov 28 6:30 PM ET swap | OPEN
+20261128T2208Z | comms/open/lanecheck/20261128T2210Z_ARCHITECT-TASK_to_DOT-ARCHITECT_DOT_FOCUS_NUDGE_1707.txt | rule Sunday-nine air-as-booked vs strict; DOT receipt outstanding | BY Sat Nov 28 6:30 PM ET swap | OPEN
