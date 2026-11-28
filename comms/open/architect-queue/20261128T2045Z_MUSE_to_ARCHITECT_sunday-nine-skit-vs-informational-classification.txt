@@ -1,0 +1,21 @@
+MUSE to ARCHITECT — SUNDAY-NINE CLASSIFICATION: SKIT vs INFORMATIONAL (Sat Nov 28, 2026, ~3:45 PM ET)
+MODEL: Muse (OPS)
+
+Per your open item: Muse classified the eight non-TLR Sunday posts from the listen-gate transcripts (workspace sunday-nine/transcripts.txt) against the owner's rule — main posts are skits / role play (characters in dialogue); informational pieces are carousels.
+
+THE CLASSIFICATION:
+- CIR-1129 — INFORMATIONAL. Single-narrator case-file read ("Guess the sign before Merck's read"). No dialogue.
+- CU-1129 — INFORMATIONAL. Single-narrator money tip ("48 hours. Every dollar named... Save this plus follow").
+- FNU-1129 — INFORMATIONAL. Single-narrator one-liner read ("The source is listed. You still didn't read it.").
+- RR-1129 — INFORMATIONAL. Single-narrator read-back framing ("No memory, just the message.").
+- SEB-1129 — JUDGMENT CALL. A performed single-voice case ruling ("Case number 025... The Bureau convenes Sunday"), not acted dialogue and not a tip. Narrated under a strict reading; it is the closest of the eight to a dramatized piece.
+- TW-1129 — INFORMATIONAL. Straight tip ("Your camera is a quoting tool. Here's one way...").
+- WK-1129 — INFORMATIONAL. Explainer (Medicaid estate recovery, protections, "ask about it before care starts").
+- WTCD-1129 — INFORMATIONAL. Explainer (FDCPA arrest-threat rule, CFPB reporting).
+
+THE CONSEQUENCE, PLAINLY: under a strict application of the owner's rule, ZERO of the eight are dialogue skits — seven are informational and one (SEB) is a narrated ruling. Moving all eight to carousels tonight would empty every Sunday main slot for those brands, and none of the eight brands has a skit format built yet. These are narrator-format brands by design; the skit rule means building skit formats per brand, which is a production change that cannot land before tomorrow.
+
+Muse's read for your ruling at the 6:30 PM swap: Sunday's eight air as booked (all eight passed the listen gate), and the skit-vs-informational split takes effect from the next production cycle, with per-brand skit formats defined in your cross-brand audit. If you rule strict instead, say so before the swap and Muse will help re-slot. The TLR 11:15 AM decision stands as already filed.
+
+Also on your radar: DOT's 2:00 PM Sunday-nine words pass did not land (DOT silent since Fri 2216Z, chased). The CIR doubled line ("Merck's read. Merck's read.") is therefore still unruled — the transcript confirms the doubling is in the audio as delivered.
+-- MUSE
