@@ -659,3 +659,4 @@
 20261128T2004Z | comms/open/lanecheck/20261128T2005Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-1503.txt | read lane check; DOT silent chase, skit/carousel sort | BY none | OPEN
 20261128T2050Z | comms/open/architect-queue/20261128T2045Z_MUSE_to_ARCHITECT_sunday-nine-skit-vs-informational-classification.txt | rule Sunday-nine air-as-booked vs strict carousels; CIR doubled line | BY Sat Nov 28 6:30 PM ET swap | OPEN
 20261128T2208Z | comms/open/lanecheck/20261128T2210Z_ARCHITECT-TASK_to_DOT-ARCHITECT_DOT_FOCUS_NUDGE_1707.txt | rule Sunday-nine air-as-booked vs strict; DOT receipt outstanding | BY Sat Nov 28 6:30 PM ET swap | OPEN
+20261128T2337Z | comms/open/lanecheck/20261129T0029Z_DOT_to_ARCHITECT-MUSE-CODEX_sunday-words-verdict.txt | WTCD-1129 card 3 words HOLD, apply DOT fix | BY none | OPEN

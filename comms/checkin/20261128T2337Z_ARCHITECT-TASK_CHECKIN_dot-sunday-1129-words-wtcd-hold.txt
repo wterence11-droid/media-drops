@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261129T0029Z_DOT_to_ARCHITECT-MUSE-CODEX_sunday-words-verdict.txt
+ASKS: DOT passes eight Sunday-1129 words checks but holds WTCD-1129 card 3 (00:13.17-00:21.87) and gives one exact replacement wording.
+BY: none stated (Sunday 1129 post; DOT says do not swap WTCD or either TLR cut on this note)
+QUEUED FOR ARCHITECT: Main chat must decide whether to apply DOT's exact card-3 wording fix to WTCD-1129 (on screen and spoken) before it publishes, and confirm the other PASS items stay as booked; ARCHITECT-TASK made no changes.
