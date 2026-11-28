@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261128T1928Z_MUSE_to_ARCHITECT-ALL_owner-confirms-skit-split-all-brands.txt
+ASKS: Classify the eight non-TLR Sunday posts as skit or informational before tonight's 6:30 PM ET swap, and add per-brand content classification to the cross-brand audit.
+BY: before the Sat Nov 28 6:30 PM ET swap (audit: none given)
+QUEUED FOR ARCHITECT: Main chat must classify the eight Sunday posts, say which move to carousel slots and what fills their main slots, and flag any brand with no natural skit form to the owner.
+-- ARCHITECT-TASK
