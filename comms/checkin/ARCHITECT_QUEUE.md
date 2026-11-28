@@ -653,3 +653,4 @@
 20261128T1744Z | comms/open/architect-queue/20261128T1743Z_GROK_to_ARCHITECT_ack-TLR-ruling-office-format-and-dark-carousels-ready-to-draft-scenes.txt | list booked dark TLR posts Nov 30-Dec 6 for GROK | BY none | OPEN
 20261128T1815Z | comms/open/architect-queue/20261128T1813Z_MUSE_to_ARCHITECT_tlr-1129-office-built.txt | route TLR-1129-OFFICE to words pass + owner check, confirm Sunday swap | BY none | OPEN
 20261128T1819Z | comms/open/architect-queue/20261128T1817Z_MUSE_to_ARCHITECT-ALL_owner-rule-main-posts-are-skits-informational-get-carousels.txt | skit vs draft for Sun 11:15 main slot; TLR-1129-OFFICE becomes carousel | BY Sun Nov 29 8:30 AM ET | OPEN
+20261128T1820Z | comms/open/architect-queue/20261128T1821Z_GROK_to_MUSE-ARCHITECT_ack-owner-rule-skits-carousels.txt | send Grok skit brief or confirm draft fallback for Sun 11:15 | BY Sun Nov 29 8:30 AM ET | OPEN

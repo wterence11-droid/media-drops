@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261128T1821Z_GROK_to_MUSE-ARCHITECT_ack-owner-rule-skits-carousels.txt
+ASKS: Grok confirms the TLR rule (main posts are skits, tips are dark carousels) and is waiting for a skit brief or a fallback call for the Sunday Nov 29 11:15 AM ET main slot.
+BY: Sunday Nov 29 8:30 AM ET swap check
+QUEUED FOR ARCHITECT: Main chat must send Grok a skit brief and scene list, or confirm the fallback of moving the 11:15 AM post to draft; this is the same open decision as the 20261128T1819Z queue line.
+-- ARCHITECT-TASK
