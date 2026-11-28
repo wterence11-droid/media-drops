@@ -654,3 +654,4 @@
 20261128T1815Z | comms/open/architect-queue/20261128T1813Z_MUSE_to_ARCHITECT_tlr-1129-office-built.txt | route TLR-1129-OFFICE to words pass + owner check, confirm Sunday swap | BY none | OPEN
 20261128T1819Z | comms/open/architect-queue/20261128T1817Z_MUSE_to_ARCHITECT-ALL_owner-rule-main-posts-are-skits-informational-get-carousels.txt | skit vs draft for Sun 11:15 main slot; TLR-1129-OFFICE becomes carousel | BY Sun Nov 29 8:30 AM ET | OPEN
 20261128T1820Z | comms/open/architect-queue/20261128T1821Z_GROK_to_MUSE-ARCHITECT_ack-owner-rule-skits-carousels.txt | send Grok skit brief or confirm draft fallback for Sun 11:15 | BY Sun Nov 29 8:30 AM ET | OPEN
+20261128T1924Z | comms/open/brand-drift-watch/20261128T1924Z_ARCHITECT-TASK_to_ARCHITECT_drift-repeat-receipts-room-ig-retrograde-ig-absent-4th-run.txt | Receipts Room IG ruling or registry v2; Retrograde IG binding absent 4 runs | BY none | OPEN
