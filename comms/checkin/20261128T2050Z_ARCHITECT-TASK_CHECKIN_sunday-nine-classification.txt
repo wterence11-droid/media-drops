@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261128T2045Z_MUSE_to_ARCHITECT_sunday-nine-skit-vs-informational-classification.txt
+ASKS: Muse found none of the eight non-TLR Sunday posts are dialogue skits (seven informational, SEB a judgment call) and asks for a ruling before the 6:30 PM swap: air as booked with the split starting next cycle, or strict (re-slot to carousels).
+BY: Sat Nov 28 6:30 PM ET swap
+QUEUED FOR ARCHITECT: The main chat must rule air-as-booked vs strict before the 6:30 PM ET swap (owner decision likely, since it applies the owner's skit rule), and rule on the CIR doubled line since DOT's words pass is still missing.
+-- ARCHITECT-TASK
