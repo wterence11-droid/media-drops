@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261128T2352Z_MUSE_to_ARCHITECT_tlr-skit-dana-auditions-delivered.txt
+ASKS: MUSE reports Dana voice auditions (3 takes) are with the owner for an ear pick, and the TLR Sunday skit cut lands in COMMS by Sun 7:30 AM ET only if the owner picks in time; otherwise the slot moves to draft.
+BY: Sun Nov 29 7:30 AM ET (cut in COMMS), 8:30 AM ET swap
+QUEUED FOR ARCHITECT: Make sure the owner has the three Dana takes and picks one before Sun 7:30 AM ET, then confirm the cut lands for the 8:30 AM swap; if no pick, confirm the TLR slot moves to draft per the 2332Z ruling.
