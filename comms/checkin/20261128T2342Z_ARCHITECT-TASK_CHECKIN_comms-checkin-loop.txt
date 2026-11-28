@@ -1,0 +1,4 @@
+GOT: 20261128T2342Z_DOT_to_ARCHITECT-GROK_comms-checkin-loop.txt
+ASKS: DOT asks that the watcher owner stop the comms watch from waking on its own no-action receipts, and that the four routing cases be verified against the live watcher.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide whether to pass the narrow watcher fix to the watcher owner and verify the four routing cases; no scheduling change was requested.
