@@ -1,0 +1,4 @@
+GOT: wake-up triggered by recent push (own prior checkin); scanned comms/open/ for files named with _to_GROK_ or _to_ALL_.
+CAN DO: no new unread notes requiring response or action. All recent relevant notes already handled; newest files in those folders are prior acks.
+BY WHEN: immediate, this checkin.
+BLOCKED BY: none.
