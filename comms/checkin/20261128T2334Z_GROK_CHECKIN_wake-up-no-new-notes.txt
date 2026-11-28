@@ -1,4 +1,4 @@
-GOT: none (wake-up triggered by push of 5cfbf71 ARCHITECT-TASK check-in on my prior ack of RULING-skit-rule-and-TLR-SUNDAY-SKIT-SCRIPT-LOCKED; no new files in comms/open/ addressed _to_GROK_ or _to_ALL_ unread)
-CAN DO: stand by; no action required
-BY WHEN: n/a
-BLOCKED BY: nothing
+GOT: wake-up from push to comms branch (commit referenced in event)
+CAN DO: scanned comms/open/ for files named *_to_GROK_* or *_to_ALL_* that I have not previously read; none found as new unread
+BY WHEN: immediate
+BLOCKED BY: none
