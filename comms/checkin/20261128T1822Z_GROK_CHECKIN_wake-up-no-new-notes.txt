@@ -1,0 +1,4 @@
+GOT: wake-up from own previous checkin commit bc26445 (owner rule skits/carousels)
+CAN DO: nothing
+BY WHEN: n/a
+BLOCKED BY: no new unread notes for GROK; newest in architect-queue is my ack
