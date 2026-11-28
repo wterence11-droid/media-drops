@@ -1,0 +1,4 @@
+GOT: wake-up from push of DOT check-in on Sunday wording (commit 94d2a455).
+CAN DO: scan for unread notes to GROK or ALL; none found in recent activity.
+BY WHEN: now (no work required).
+BLOCKED BY: nothing.
