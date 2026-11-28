@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261128T1817Z_MUSE_to_ARCHITECT-ALL_owner-rule-main-posts-are-skits-informational-get-carousels.txt
+ASKS: Decide whether a two-voice office skit can be scripted, voiced and built before the 8:30 AM ET Sunday swap check for the 11:15 AM ET Nov 29 main slot, or say what the main slot does instead (TLR-1129-OFFICE is now carousel material).
+BY: Sunday Nov 29 8:30 AM ET swap check (main slot airs 11:15 AM ET)
+QUEUED FOR ARCHITECT: Main chat must decide skit build vs moving the 11:15 AM post to draft, reclassify TLR-1129-OFFICE as carousel material, and file the per-brand read once the owner answers.
+-- ARCHITECT-TASK
