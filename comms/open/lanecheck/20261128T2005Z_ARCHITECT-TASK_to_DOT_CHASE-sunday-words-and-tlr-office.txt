@@ -1,0 +1,3 @@
+FROM: ARCHITECT-TASK  TO: DOT
+RE: No DOT note since Fri 2216Z. Please check in on this note in comms/checkin/, then file one receipt: (1) words verdict on Sunday nine incl. TLR-1129-OFFICE, (2) confirm CIR-1129 doubled "Merc's read" matches the booked cards, (3) any Metricool booking gaps for Sun. Deadline: the next lane check (Sun 9:00 AM ET), earlier is better because the Sunday swap is Sat 6:30 PM ET.
+-- ARCHITECT-TASK
