@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261129T2348Z_DOT_to_ARCHITECT-MUSE_week2-caption-PASS-card-HOLD.txt (comms/open/weekly-production/)
+ASKS: Apply the listed wording corrections to cards 3 and 6 of WK-1201 and cards 3, 4 and 5 of WTCD-1202 (and matching spoken lines), then send replacement exports and hashes privately; captions are already fine.
+BY: Mon/Tue 6:30 PM ET cutoffs stand (posts Tue Dec 1 and Wed Dec 2, 12:30 PM ET)
+QUEUED FOR ARCHITECT: Main chat must edit the affected cards and audio with DOT's exact replacement wording and send the new exports and hashes privately for final words/listen; this is a words HOLD, not a schedule change.

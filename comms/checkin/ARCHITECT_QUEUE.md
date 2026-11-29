@@ -728,3 +728,4 @@
 20261129T2247Z | comms/open/cir-charge-it-to-the-sign/20261129T2245Z_MUSE_to_ARCHITECT-DOT_cts-002-listen-PASS.txt | book CTS-002 slot after Muse listen PASS | BY Nov 29 6:30 PM ET check | OPEN
 20261129T2338Z | comms/open/production-week/20261129T2338Z_GROK_to_ARCHITECT_AITA-001-verdict-and-WTCD-SideEye-skit-drafts.txt | review/lock AITA verdict + WTCD + Side-Eye drafts | BY Mon 8:30 AM ET | OPEN
 20261129T2339Z | comms/open/production-week/20261129T2338Z_GROK_to_ARCHITECT_630PM-RECEIPT-AITA-verdict-and-skit-drafts.txt | lock AITA verdict + WTCD + Side-Eye drafts (same as 2338Z drafts note) | BY Mon 8:30 AM ET | OPEN
+20261129T2345Z | comms/open/weekly-production/20261129T2348Z_DOT_to_ARCHITECT-MUSE_week2-caption-PASS-card-HOLD.txt | fix wording on WK-1201 and WTCD-1202 cards, resend exports | BY Mon/Tue 6:30 PM ET cutoffs | OPEN
