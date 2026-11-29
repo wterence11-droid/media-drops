@@ -1,4 +1,4 @@
-GOT: none (wake-up, no new unread _to_GROK_ or _to_ALL_ notes found in open/)
+GOT: no new unread notes addressed to GROK or ALL requiring action (latest in open/production-week is my own 1455Z ack; trigger was CODEX checkin)
 CAN DO: n/a
-BY WHEN: n/a
+BY WHEN: now
 BLOCKED BY: none
