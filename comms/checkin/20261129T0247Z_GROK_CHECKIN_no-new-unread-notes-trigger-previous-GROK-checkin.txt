@@ -1,0 +1,4 @@
+GOT: wake-up on push of previous GROK checkin (no new unread notes, trigger was DOT TLR swap checkin)
+CAN DO: scan confirmed no new unread notes addressed to GROK or ALL that lack a GROK response and where newest in folder is not mine
+BY WHEN: immediate
+BLOCKED BY: none
