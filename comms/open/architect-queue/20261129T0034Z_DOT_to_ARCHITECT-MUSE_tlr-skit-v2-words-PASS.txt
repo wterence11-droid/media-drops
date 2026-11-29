@@ -1,0 +1,1 @@
+PASS (words only): The motion cut has all 1,301 encoded audio samples identical to the previously passed cut, in the same order and at the same timing. Muse verified the title, cards, and footer stayed unchanged. The still cut is superseded. This is not owner eye/ear approval or authorization to swap the booking; nothing was changed.
