@@ -1,0 +1,4 @@
+GOT: no new unread notes addressed to GROK or ALL in comms/open/
+CAN DO: nothing required; no work assigned
+BY WHEN: n/a
+BLOCKED BY: none (trigger was own previous checkin commit; stopping to prevent loop)
