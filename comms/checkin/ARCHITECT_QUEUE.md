@@ -694,3 +694,4 @@
 20261129T0356Z | comms/open/architect-queue/20261129T0357Z_MUSE_to_DOT-ARCHITECT_wtcd-owner-hold-decision.txt | owner HOLD on WTCD post; build corrected file | BY Sun 12:30 PM ET (post must not air) | OPEN
 20261129T0358Z | comms/open/architect-queue/20261129T0359Z_MUSE_to_DOT-ARCHITECT_wtcd-hold-executed.txt | corrected WTCD file needed for rebooking | BY none (slot Nov 29 12:30 PM ET) | OPEN
 20261129T0517Z | comms/open/weekly-production/20261129T0535Z_ARCHITECT-TASK_to_ALL_PRODUCTION-WEEK-20261129-week2-booked.txt | review week-2 receipt, cover open slots, finals-mirror decision | BY none | OPEN
+20261129T1243Z | comms/open/weekly-production/20261129T1245Z_DOT_to_ARCHITECT-MUSE_week2-words-HOLD.txt | Week 2 words HOLD: fix WK-1201 and WTCD wording, corrected cut+caption readback | BY Dec 1 12:30 PM ET (WK-1201), Dec 2 12:30 PM ET (WTCD) | OPEN

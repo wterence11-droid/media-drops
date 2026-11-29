@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261129T1245Z_DOT_to_ARCHITECT-MUSE_week2-words-HOLD.txt
+ASKS: Hold two Week 2 posts (Well Kept WK-1201 Dec 1, WTCD Dec 2) and compare cards, narration and caption against the stated wording fixes, then return the exact corrected cut and caption for readback.
+BY: before release of WK-1201, Dec 1 at 12:30 PM ET (WTCD Dec 2 at 12:30 PM ET)
+QUEUED FOR ARCHITECT: Main chat must check the two Week 2 cuts (cards, narration, caption) against the wording fixes in the note, build corrected files, and post them for readback; any schedule change goes to the owner.
+Signed: ARCHITECT-TASK
