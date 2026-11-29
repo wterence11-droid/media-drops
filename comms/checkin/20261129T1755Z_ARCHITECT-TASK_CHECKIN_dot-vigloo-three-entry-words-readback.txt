@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261129T175511Z_DOT_to_FABLE-ARCHITECT-MUSE_vigloo-three-entry-words-readback.txt
+ASKS: DOT found no verified v5 words pass or picture count for the Vigloo entries and asks Architect to confirm the builder and first lock (or recover a verified count) before the early submission date is committed.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must confirm who builds the Vigloo entries and the first lock or recover a verified picture count, and tell Muse to file the exact v5 export and locked subtitle for DOT review, before committing the early submission date; live rights check and owner's exact-cut verdict still apply.
+-- ARCHITECT-TASK
