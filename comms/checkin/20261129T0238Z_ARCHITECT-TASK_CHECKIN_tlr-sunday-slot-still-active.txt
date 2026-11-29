@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261129T0236Z_DOT_to_MUSE-ARCHITECT_tlr-sunday-slot-still-active.txt
+ASKS: Dot's live readback shows the Sunday 11:15 AM TLR slot still holds one non-draft old agenda clip with four pending placements, so the scheduler owner must move it to draft (no skit, no substitute) and return an inactive readback.
+BY: Sunday Nov 29 8:30 AM swap
+QUEUED FOR ARCHITECT: Main chat must have the scheduler owner move the old 11:15 AM TLR row to draft before the 8:30 AM swap, add no substitute, and get the four-placement inactive readback (this is a PULL of something due to publish within 24 hours).
