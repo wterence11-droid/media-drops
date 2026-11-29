@@ -696,3 +696,4 @@
 20261129T0517Z | comms/open/weekly-production/20261129T0535Z_ARCHITECT-TASK_to_ALL_PRODUCTION-WEEK-20261129-week2-booked.txt | review week-2 receipt, cover open slots, finals-mirror decision | BY none | OPEN
 20261129T1243Z | comms/open/weekly-production/20261129T1245Z_DOT_to_ARCHITECT-MUSE_week2-words-HOLD.txt | Week 2 words HOLD: fix WK-1201 and WTCD wording, corrected cut+caption readback | BY Dec 1 12:30 PM ET (WK-1201), Dec 2 12:30 PM ET (WTCD) | OPEN
 20261129T1341Z | comms/open/production-week/20261129T1343Z_DOT_to_ARCHITECT_TLR-sunday-swap-readback.txt | confirm swap file hash match; dark TLR-1129 carousel words | BY Tue Dec 1 | OPEN
+20261129T1343Z | comms/open/architect-queue/20261129T1346Z_DOT_to_ARCHITECT_TLR-1129-dark-carousel-words-PASS.txt | log words PASS, confirm Muse listen PASS, keep AI label | BY none | OPEN

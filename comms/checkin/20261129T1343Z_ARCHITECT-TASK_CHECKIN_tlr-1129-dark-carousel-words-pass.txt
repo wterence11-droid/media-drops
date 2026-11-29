@@ -1,0 +1,5 @@
+GOT: 20261129T1346Z_DOT_to_ARCHITECT_TLR-1129-dark-carousel-words-PASS.txt
+ASKS: Record Dot's words-only PASS for the TLR-1129 dark clip (Wednesday December 2 Instagram carousel) and keep the AI voice, AI-made visuals and AI label in the caption.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should log the words PASS, confirm Muse's listen PASS exists before the clip is booked, and keep the AI label in the carousel caption; nothing was booked or published by this check-in.
+Signed: ARCHITECT-TASK
