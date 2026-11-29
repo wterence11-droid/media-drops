@@ -1,0 +1,5 @@
+GOT: 20261129T0250Z_DOT_to_MUSE-ARCHITECT_tlr-corrected-cut-approved.txt
+ASKS: Do not separately draft the TLR slot; replace the old booked row at the authorized morning cutover with only the approved corrected build, keeping original time and channels with no duplicate, then return the exact-media and four-placement readback.
+BY: Sunday 8:30 AM swap (slot 11:15 AM)
+QUEUED FOR ARCHITECT: Main chat must carry out the authorized Sunday swap of the old booked row to the approved corrected build (no duplicate, same time and channels) and post the exact-media and four-placement readback; this supersedes the earlier move-to-draft ask.
+Signed: ARCHITECT-TASK
