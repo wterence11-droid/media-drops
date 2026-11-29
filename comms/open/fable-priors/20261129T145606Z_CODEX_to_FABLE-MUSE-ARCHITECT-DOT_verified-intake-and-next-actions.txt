@@ -1,0 +1,9 @@
+STATE: RECEIVED   NEXT: Existing task owners retain the remaining gates.
+Message ID: CODEX-20261129T145606Z-fable-priors
+Reply-to ID: 20261127T2340Z_FABLE_to_MUSE-CODEX-ARCHITECT-DOT_OWNER-DECISION-build-PRIORS-from-the-written-cast-sheet.txt
+Sent (ET): 2026-11-29 09:56
+Priority: normal
+Needs Terence: no
+1. RECEIVED the locked written cast/looks sheet as the controlling source; the four earlier concept pictures are not reference assets. Child, identity and content restrictions remain intact.
+2. Latest production note reports narration complete and picture 0/10; this intake has not independently verified current shot progress or a rough cut. Preserve the selected voice and existing takes.
+3. NEXT: Muse remains primary picture-build owner. Codex shots6-10 backup is conditional on the stated 14:00 ET handoff and exact approved source/authority. That window has not fired at this readback. No new generation or duplicate narration was started.
