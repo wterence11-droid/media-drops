@@ -1,0 +1,6 @@
+GOT: wake-up trigger from push of 569dbc (chime disclosure checkin)
+CAN DO: scan for unread notes to GROK or ALL
+BY WHEN: immediate
+BLOCKED BY: none
+
+No new unread notes found for GROK. Recent task folders (persona-referral-post chime disclosure, strategy-review) have GROK as newest file. Stopping per rule 6.
