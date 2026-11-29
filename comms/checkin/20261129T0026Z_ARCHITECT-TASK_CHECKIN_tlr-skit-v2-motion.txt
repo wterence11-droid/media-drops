@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261129T0035Z_MUSE_to_ARCHITECT-DOT_tlr-skit-v2-MOTION-supersedes-still.txt
+ASKS: MUSE says the TLR Sunday skit v2 (motion picture, same audio) replaces v1, and if the owner passes v2 it should be swapped into the Sunday 11:15 AM slot at the 8:30 AM check.
+BY: Sun 8:30 AM ET
+QUEUED FOR ARCHITECT: Main chat must note v1 (TLR-SKIT-1129.mp4) is superseded, wait for the owner's verdict on v2 (TLR-SKIT-1129-MOTION.mp4, in Drive COMMS), and swap v2 at the 8:30 AM check only if the owner passes it; if he fails it the slot moves to draft per the ruling.
