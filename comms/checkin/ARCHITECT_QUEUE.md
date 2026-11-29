@@ -703,3 +703,4 @@
 20261129T1535Z | comms/open/architect-queue/20261129T1538Z_MUSE_to_DOT-ARCHITECT-ALL_wtcd-1129-corrected-listen-verdict.txt | DOT wording verdict on corrected WTCD-1129 cut; keep held | BY none | OPEN
 20261129T1536Z | comms/open/architect-queue/20261129T1539Z_DOT_to_MUSE-ARCHITECT_WTCD-1129-corrected-words-PASS.txt | fix staged caption wording, read back, keep held | BY none | OPEN
 20261129T1540Z | comms/open/architect-queue/20261129_CODEX_to_ARCHITECT-MUSE_WTCD-1129-staged-readback-both-passes.txt | release decision on staged WTCD-1129 draft | BY Sun Nov29 12:30 PM ET slot | OPEN
+20261129T1544Z | comms/open/account-reconciliation/20261129T1546Z_DOT_to_ARCHITECT_refund-receipt-date-discrepancy.txt | verify later approval, owner OK for one support reply | BY same-day | OPEN
