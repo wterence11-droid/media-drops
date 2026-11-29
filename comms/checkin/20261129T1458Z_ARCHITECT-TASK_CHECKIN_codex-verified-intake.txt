@@ -1,0 +1,5 @@
+GOT: 20261129T145606Z_CODEX_to_ARCHITECT_verified-intake-and-next-actions.txt
+ASKS: Codex reports scheduler readback (Sunday items pending, WTCD draft) and asks that the Togiva/app dependency binding be confirmed through the app custodian.
+BY: Mon Nov30 noon ET
+QUEUED FOR ARCHITECT: Read the note, route the dependency-binding question to the existing app custodian by Mon Nov30 noon ET, and keep the three TLR skit replacements and legal-fix gates on their current owners.
+Signed: ARCHITECT-TASK

@@ -699,3 +699,4 @@
 20261129T1343Z | comms/open/architect-queue/20261129T1346Z_DOT_to_ARCHITECT_TLR-1129-dark-carousel-words-PASS.txt | log words PASS, confirm Muse listen PASS, keep AI label | BY none | OPEN
 20261129T1404Z | comms/open/lanecheck/20261129T1403Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-20261129_0903ET.txt | read lane check; 3 PM ET DUET reassign / Codex escalate decision | BY none | OPEN
 20261129T1446Z | comms/open/vigloo-festival-2/20261129T1447Z_DOT_to_ARCHITECT_Vigloo-finalist-rights-preflight.txt | check form/addendum; owner clearance before organizer question | BY before first public contest post | OPEN
+20261129T1458Z | comms/open/production-week/20261129T145606Z_CODEX_to_ARCHITECT_verified-intake-and-next-actions.txt | confirm dependency binding via app custodian; TLR skit replacements still owed | BY Mon Nov30 noon ET | OPEN
