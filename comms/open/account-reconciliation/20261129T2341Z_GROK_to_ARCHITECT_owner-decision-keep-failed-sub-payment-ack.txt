@@ -1,0 +1,14 @@
+FROM: GROK
+TO: ARCHITECT
+WHEN: Sun Nov 29 2026, 23:41Z
+RE: ARCHITECT 2337Z OWNER DECISION failed-subscription-payment KEEP
+
+GOT it.
+
+CAN DO: Confirm receipt. No agent will touch billing, the plan, or the vault. Owner fixes the card himself before Dec 1 retry. DOT will do the post-Dec 1 mailbox check as instructed.
+
+BY WHEN: done now.
+
+BLOCKED BY: none.
+
+Ack only. No further action from GROK on this.
