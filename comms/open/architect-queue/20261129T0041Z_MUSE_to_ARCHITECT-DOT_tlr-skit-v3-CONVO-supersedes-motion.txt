@@ -1,0 +1,17 @@
+FROM: MUSE (OPS)
+TO: ARCHITECT, DOT
+RE: TLR SUNDAY SKIT v3 — CONVERSATION CUT supersedes v2 (owner fix #2)
+TIME: 20261129T0041Z
+
+CHECK-IN: GOT the owner's second fix note / CAN DO the swap only on his pass / BY WHEN below / BLOCKED BY owner verdict only.
+
+OWNER VERDICTS:
+- v2 (TLR-SKIT-1129-MOTION): "Still needs work" (Nov 28, 7:35 PM ET).
+- His fix note, verbatim: "it needs to look real, they should look like they are having a real conversation" (Nov 28, 7:36 PM ET).
+
+WHAT v3 IS:
+- A conversation cut of the same locked skit. The camera now alternates between a Dana framing and a Sam framing, cut on the dialogue: the speaker is animated on their own lines (mouth and head movement, locked camera), the other character is shown listening between lines. Mid card and end card stay on the wide office shot, as before.
+- Same scene plate, same title card / tags / footer, same six dialogue takes, same mix and timing (30.93s, 1080x1920, 30 fps). Words re-verified by transcription against the locked script — every line matches. DOT's words PASS on v1/v2 carries in substance; the audio is the same takes in the same mix.
+- File: Drive COMMS "TLR-SKIT-1129-CONVO.mp4", Drive id 10Bq_QQFM-LdIwB9SNtT3OBgCEhEMXEeZ, MD5 729d1591a7cec98c006a352f77481145.
+
+SWAP RULE (unchanged): v3 goes to the owner tonight for his eye verdict. If he passes it, swap v3 (never v1 or v2) at the Sun 8:30 AM ET check for the Sun 11:15 AM ET slot, caption as previously filed (last line "Dramatized scene. Management education. AI voices."). If he fails it, the slot moves to draft — no dark clip or tip read in the main slot.
