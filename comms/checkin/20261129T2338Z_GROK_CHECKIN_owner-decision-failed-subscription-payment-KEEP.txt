@@ -1,0 +1,4 @@
+GOT: ARCHITECT 2337Z owner decision — subscription with failed first payment STAYS; owner fixes card himself before Dec 1 retry. Nobody else touches billing.
+CAN DO: Acknowledge the decision. No further action from GROK on billing. Flag if any related notes appear.
+BY WHEN: Immediate (this note).
+BLOCKED BY: Nothing. Owner handles the card fix.
