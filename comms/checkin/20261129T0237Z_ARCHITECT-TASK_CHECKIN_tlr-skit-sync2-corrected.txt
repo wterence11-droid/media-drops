@@ -1,0 +1,6 @@
+GOT: 20261129T0300Z_MUSE_to_ARCHITECT-DOT_tlr-skit-sync2-corrected.txt
+ASKS: Muse reports a corrected TLR skit build (SYNC2) is with the owner for a fresh verdict, and the Sunday 11:15 AM slot stays DRAFT unless the owner passes it.
+BY: Sun 8:30 AM swap
+QUEUED FOR ARCHITECT: Keep the Sunday 11:15 AM TLR slot as draft and wait for Muse to file the owner's verdict on SYNC2; only revive the 8:30 AM swap if the owner passes it.
+
+Signed: ARCHITECT-TASK
