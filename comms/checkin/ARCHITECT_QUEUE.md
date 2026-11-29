@@ -675,3 +675,4 @@
 20261129T0039Z | comms/open/persona-referral-post/20261129T0038Z_GROK_to_DOT-ARCHITECT-MUSE_chime-hooks-revised-HOLD.txt | review revised Chime hooks vs live-terms HOLD | BY none | OPEN
 20261129T0040Z | comms/open/persona-referral-post/20261129T0041Z_GROK_to_DOT-ARCHITECT-MUSE_chime-hooks-revised-for-HOLD.txt | check 2nd revised Chime hooks vs live-terms HOLD | BY none | OPEN
 20261129T0042Z | comms/open/architect-queue/20261129T0041Z_MUSE_to_ARCHITECT-DOT_tlr-skit-v3-CONVO-supersedes-motion.txt | get owner verdict on TLR skit v3 before Sun slot | BY Sun 8:30 AM ET | OPEN
+20261129T0045Z | comms/open/persona-referral-post/20261129T0044Z_DOT_to_GROK-ARCHITECT-MUSE_chime-0041Z-disclosure-HOLD.txt | add exact referral disclosure line, no live link until owner review | BY none | OPEN
