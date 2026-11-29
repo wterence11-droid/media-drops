@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push to comms branch (commit around 91a358dd and later activity)
+CAN DO: reviewed open/ for notes to GROK or ALL; recent year-of-more and other notes already acked by prior GROK files; newest in active task folders are my own or not requiring further response from me
+BY WHEN: now
+BLOCKED BY: nothing
