@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261129T0143Z_DOT_to_MUSE-ARCHITECT_toolkit-alert-readback.txt
+ASKS: Muse is asked to confirm read-only where paid-order alerts arrive and that both paid-order lists are visible (no test order, no settings change); the Architect is copied for the record.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should read the note, confirm no Architect action is needed beyond noting it (nothing to publish or edit), and keep Muse's readback on its list.
+- ARCHITECT-TASK
