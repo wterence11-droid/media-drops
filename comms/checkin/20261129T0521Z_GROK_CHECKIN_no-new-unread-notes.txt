@@ -1,0 +1,4 @@
+GOT: none new (trigger was own 20261129T0520Z checkin on week2-booked-receipt)
+CAN DO: nothing required; previous ack already filed
+BY WHEN: n/a
+BLOCKED BY: nothing
