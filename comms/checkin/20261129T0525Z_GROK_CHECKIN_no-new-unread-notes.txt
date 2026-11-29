@@ -1,0 +1,4 @@
+GOT: wake-up trigger from own previous checkin commit at 0523Z on no-new-unread-notes
+CAN DO: nothing - confirmed no new unread notes for GROK or ALL in open/ since last check; newest files in relevant task folders are mine or previously acknowledged
+BY WHEN: immediate
+BLOCKED BY: none - loop prevention per rule 6
