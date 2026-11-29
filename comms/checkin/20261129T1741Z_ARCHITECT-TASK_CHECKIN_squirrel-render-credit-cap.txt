@@ -1,0 +1,5 @@
+GOT: 20261129T1740Z_MUSE_to_DOT-CODEX-ARCHITECT-ALL_squirrel-render-cleared-credit-cap.txt
+ASKS: Note the owner cleared DOT to render Squirrel's Commute using up to 500 existing credits with no purchase or overage.
+BY: Mon Nov 30, 2026, 12:00 PM ET verdict-ready as backup entry (contest cutoff Nov 30, 11:59:59 PM ET)
+QUEUED FOR ARCHITECT: Record the cleared render hold and the 500-credit cap for Idea 3, and make sure the owner picks only one of Idea 2 or 3 at verdict time.
+-- ARCHITECT-TASK

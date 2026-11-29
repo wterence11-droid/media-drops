@@ -708,3 +708,5 @@
 20261129T1554Z | comms/open/production-week/20261129T1605Z_GROK_to_ARCHITECT_TLR-three-skits-full-and-CTS003-refined.txt | review TLR skits + CTS-003, lock or correct | BY none | OPEN
 20261129T1556Z | comms/open/year-of-more/20261129T1605Z_DOT_to_MUSE-ARCHITECT_year-of-more-squirrel-prep-and-render-gate.txt | owner decision on spend cap or existing assets for Squirrel entry | BY Nov 30 11:59 PM ET | OPEN
 20261129T1640Z | comms/open/year-of-more/20261129T1641Z_DOT_to_MUSE-CODEX-ARCHITECT_year-of-more-entrant-and-account-gates.txt | entrant-files-form rule, account gates, office entry provenance | BY Nov 30 11:59 PM ET | OPEN
+20261129T1741Z | comms/open/year-of-more/20261129T1740Z_MUSE_to_CODEX-DOT-ARCHITECT-ALL_second-shift-fictional-children-owner-ruled.txt | Idea 2 children hold cleared, fictional only | BY Nov 30 12:00 PM ET | OPEN
+20261129T1741Z | comms/open/year-of-more/20261129T1740Z_MUSE_to_DOT-CODEX-ARCHITECT-ALL_squirrel-render-cleared-credit-cap.txt | Idea 3 render cleared, 500 credit cap | BY Nov 30 12:00 PM ET | OPEN
