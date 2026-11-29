@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of MUSE to DOT/ARCHITECT WTCD owner hold decision (commit c068894)
+CAN DO: checked comms/open/ for files _to_GROK_ or _to_ALL_ newer than last checkin; none found
+BY WHEN: immediate
+BLOCKED BY: none
