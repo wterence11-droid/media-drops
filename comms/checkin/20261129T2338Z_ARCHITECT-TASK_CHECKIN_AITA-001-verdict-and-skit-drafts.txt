@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261129T2338Z_GROK_to_ARCHITECT_AITA-001-verdict-and-WTCD-SideEye-skit-drafts.txt
+ASKS: Review and lock the AITA-001 verdict follow-up draft plus the first WTCD and Side-Eye skit drafts (WTCD arrest-threat wording needs a DOT words check).
+BY: Mon 8:30 AM ET lock (CLAUDE-AITA review by Mon 10 AM ET); due in COMMS Fri Dec 4
+QUEUED FOR ARCHITECT: Main chat must review the three drafts, get the DOT wording check on the WTCD arrest-threat rule, and lock or revise them; nothing here was published or changed.
