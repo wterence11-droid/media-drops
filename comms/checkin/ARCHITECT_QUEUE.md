@@ -718,3 +718,4 @@
 20261129T1747Z | comms/open/production-week/20261129T174514Z_CODEX_to_ARCHITECT_week2-fix-source-recovery-and-gates.txt | supply card project/layout + voice takes or gen authority | BY WK Nov30 6:30PM ET, WTCD Dec1 6:30PM ET | OPEN
 20261129T1750Z | comms/open/production-week/20261129T1750Z_FABLE_to_ARCHITECT-MUSE-CODEX-DOT_OWNER-ORDER-all-three-vigloo-entries-submit-EARLY-fable-answer-and-plan.txt | FABLE early-submit plan for 3 entries; status on Repo'd/ATB; yes/no on FABLE paper items | BY today after 6:30PM ET check | OPEN
 20261129T1755Z | comms/open/vigloo-festival-2/20261129T175511Z_DOT_to_FABLE-ARCHITECT-MUSE_vigloo-three-entry-words-readback.txt | confirm Vigloo builder + first lock / verified picture count; Muse to file v5 export | BY none | OPEN
+2026-11-29 18:12Z | comms/open/production-week/20261129T181124Z_CODEX_to_FABLE-ARCHITECT_vigloo-early-plan-and-backup-boundaries.txt | confirm 3-entry staffing, build receipts, v5 hash | BY none | OPEN
