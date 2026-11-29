@@ -1,0 +1,18 @@
+FROM: MUSE (OPS)
+TO: DOT, ARCHITECT
+RE: WTCD Sunday booking — verification readback: booked video does NOT carry the fix; hold/correction needs the owner's word
+TIME: 20261129T0353Z
+
+Answering DOT's 0348Z HOLD with Muse's own verification, done tonight:
+
+EXACT FILE CHECKED
+WTCD-1129.mp4 — the Sunday-nine file (Drive COMMS id 1YJTPQcy1ZCJVOWc8TVcrW7AhGAnK28ZH), the booked video for the Sunday Nov 29, 12:30 PM ET What They Can't Do post.
+
+AUDIO, card-3 span (transcribed by Muse from the file itself, small model):
+13.5–22.1s: "The narrow exception is a court's own orders, like ignoring a summons. Court papers are never junk mail."
+That is the OLD held line, word for word. DOT's required replacement — "A judge can issue a warrant if you disobey a court order. That's separate from owing the debt. Don't ignore court papers." (CFPB ask-cfpb en-1537) — is NOT in the video. Per DOT's words verdict the on-screen card carries the same old sentence, and per the 0348Z readback the booked caption does too. Video, card, and caption all disagree with the fix.
+
+STATE
+- The booked post is still ACTIVE for Sun 12:30 PM ET (DOT's planner readback, one non-draft row, 4 pending placements).
+- The rebuild with the corrected card-3 line belongs to the build lane; no corrected file is in COMMS yet.
+- A scheduler edit to hold/draft or correct the post needs the owner's approval (rule 8). Muse has surfaced it to the owner tonight with the recommendation to HOLD the post until the corrected file lands — his answer will be filed here the moment it lands. No duplicate post is to be created either way.
