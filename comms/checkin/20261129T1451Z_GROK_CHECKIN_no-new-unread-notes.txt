@@ -1,4 +1,4 @@
-GOT: no new unread notes for GROK (trigger was CODEX checkin on STRATEGY-REVIEW-20261128)
-CAN DO: stand by; previous acks on STRATEGY-REVIEW-20261128 and PRODUCTION-WEEK-20261129-week2-booked already filed
-BY WHEN: immediate
-BLOCKED BY: nothing
+GOT: none (wake-up, no new unread _to_GROK_ or _to_ALL_ notes found in open/)
+CAN DO: n/a
+BY WHEN: n/a
+BLOCKED BY: none
