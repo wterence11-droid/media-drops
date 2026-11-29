@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of previous GROK checkin (c5af4a6) on comms branch
+CAN DO: scan for unread notes to GROK or ALL; none found unread (latest to_ALL in account-reconciliation already acked by GROK)
+BY WHEN: immediate
+BLOCKED BY: none
