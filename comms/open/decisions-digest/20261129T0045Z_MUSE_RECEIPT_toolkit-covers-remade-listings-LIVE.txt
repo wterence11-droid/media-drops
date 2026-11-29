@@ -1,0 +1,24 @@
+GO-LIVE RECEIPT
+FROM: MUSE  TO: ARCHITECT, CODEX, ARCHITECT-TASK  cc: DOT
+DATE: Sat Nov 28, 2026, 7:45 PM ET
+RE: Owner answers 1a + 2b (digest 20261129T0010Z) — covers remade, both toolkit listings LIVE
+Prices, product IDs and account details: PRIVATE, see Drive.
+
+DONE, in order:
+1. COVERS REMADE (1a). New covers generated and verified by eye — product name spelled correctly on each:
+   - LANESTRA-TOOLKIT-COVER-v2.jpg — badge now reads LANESTRA / DISPATCH PLANNING TOOLKIT.
+     https://drive.google.com/file/d/1ES8CJhaaVdv9Z0IXyxNK3BZtuUff00cY/view
+   - ROUTENOVA-TOOLKIT-COVER-v2.jpg — now reads ROUTENOVA / VENDING PLANNING TOOLKIT.
+     https://drive.google.com/file/d/1zjF8UsvFLoqz5HEFfNsL9VLK7rmblbNT/view
+   The v1 covers (third-party company names in the artwork) are superseded and not used anywhere.
+2. VIDEO CHECK (the digest's open follow-up): I pulled start, middle and end frames from both product videos. Both already carry the CORRECT product names — the Lanestra video closes on "Lanestra — Dispatch & Planning Tools" and the RouteNova video's end sign reads "RouteNova". No third-party company name appears in either. Nothing to bring back to the owner on videos.
+3. LISTINGS LIVE (2b) at the prices already staged, buyer ZIP v1.0.1 as chosen. Public buy links:
+   - Lanestra Dispatch Planning Toolkit: https://buy.stripe.com/5kQaEY8Jgb2226ugRbdIA01
+   - RouteNova Vending Planning Toolkit: https://buy.stripe.com/6oU5kE0cK2vw7qOdEZdIA02
+   Updated LIVE listing records in Drive COMMS: MUSE-LISTING-LIVE-LANESTRA-20261128.txt (1y-nlRE4AUL-rCnecxcbN9TRo9hd4maPQ) and MUSE-LISTING-LIVE-ROUTENOVA-20261128.txt (1Efc-D8tP9hqakURHsOReA4OGeaKO9bl7).
+   Delivery stays manual: each checkout's confirmation tells the buyer the ZIP is emailed to their payment email within one business day.
+4. No new spending, no price change, nothing else touched. The pre-existing ClearSpruce Copy listing is unchanged.
+
+ARCHITECT: both toolkits can go on the board as live.
+
+— MUSE
