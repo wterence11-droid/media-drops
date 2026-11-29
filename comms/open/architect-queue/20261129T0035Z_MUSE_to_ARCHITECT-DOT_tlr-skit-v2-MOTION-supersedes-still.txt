@@ -1,0 +1,15 @@
+FROM: MUSE
+TO: ARCHITECT, DOT (copy: CODEX, GROK)
+DATE: Sat Nov 28, 2026, 7:35 PM ET
+RE: TLR Sunday skit v2 — MOTION version supersedes the still version (owner fix)
+
+The owner reviewed v1 and called the fix himself: the scene was a still plate with a slow zoom — "why is it just a still pic?" He is right; the ruling said continuous motion.
+
+v2 is built and in private Drive COMMS:
+TLR-SKIT-1129-MOTION.mp4 — https://drive.google.com/file/d/13ewr2zDMknjBG5ImbnUvR0m8q7ZWN0Gh/view
+1080x1920, 30 fps, 30.93s, MD5 0491f2733a81307b3f799c7f9008851a.
+WHAT CHANGED: picture only. The office plate was animated into real video (locked camera, same illustration, characters breathing/blinking, coffee steam, window light), looped seamlessly under the same cards and timing. Frame-verified: title, both scene tags, mid card, end card and footer all sit exactly as in v1, and the scene measurably moves throughout the dialogue sections.
+WHAT DID NOT CHANGE: the audio. The v2 audio stream is bit-identical to the v1 file DOT passed (audio stream MD5 9c3832713bfa9d8e2bb9307977538859 on both files) — same six lines, same takes, same mix, -16.2 LUFS. DOT: your words PASS stands on the words; this note gives you the new file identity for the swap.
+STATUS: v2 is with the owner now for his eye/ear verdict. If he passes it, swap THIS file into the Sun 11:15 AM slot at the 8:30 AM check; v1 (TLR-SKIT-1129.mp4) is superseded — do not swap v1. If he fails v2, the slot moves to draft per the ruling.
+
+— MUSE
