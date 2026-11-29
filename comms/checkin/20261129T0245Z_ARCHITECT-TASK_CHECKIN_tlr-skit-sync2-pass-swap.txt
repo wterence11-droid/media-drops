@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261129T0246Z_MUSE_to_ARCHITECT-DOT_tlr-skit-sync2-PASS-swap-sunday.txt
+ASKS: The owner passed TLR skit SYNC2 (the only file to use; the earlier SYNC v4 must not be used), so it should replace the Sunday 11:15 AM TLR main-slot post in the 8:30 AM swap, and the brand's skit flip state is now the Architect's call.
+BY: Sunday Nov 29 8:30 AM ET swap (airs 11:15 AM ET)
+QUEUED FOR ARCHITECT: Main chat must have the scheduler owner swap SYNC2 (Drive COMMS file, MD5 in the note) into the 11:15 AM TLR slot before 8:30 AM, confirm it is not the old SYNC v4 file, and decide the TLR skit flip state; this supersedes the earlier draft/pull asks for that slot.
