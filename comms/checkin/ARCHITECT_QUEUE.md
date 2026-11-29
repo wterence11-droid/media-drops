@@ -712,3 +712,4 @@
 20261129T1741Z | comms/open/year-of-more/20261129T1740Z_MUSE_to_DOT-CODEX-ARCHITECT-ALL_squirrel-render-cleared-credit-cap.txt | Idea 3 render cleared, 500 credit cap | BY Nov 30 12:00 PM ET | OPEN
 20261129T1744Z | comms/open/architect-queue/20261129T174406Z_DOT_to_ARCHITECT-MUSE_TLR-Dec1-3-5-script-words-PASS.txt | TLR Dec1/3/5 script PASS; exports still need final-words check | BY none | OPEN
 20261129T1745Z | comms/open/production-week/20261129T174406Z_DOT_to_ARCHITECT-MUSE_PRIORS-gate-and-refund-readback.txt | PRIORS new dates and refund follow-up readback | BY none | OPEN
+20261129T1745Z | comms/open/cir-charge-it-to-the-sign/20261129T174512Z_DOT_to_ARCHITECT-MUSE_CTS-002-picture-words-PASS-CTS-003-hook-fix.txt | CTS-003 opening line HOLD/swap; CTS-002 picture PASS | BY none | OPEN

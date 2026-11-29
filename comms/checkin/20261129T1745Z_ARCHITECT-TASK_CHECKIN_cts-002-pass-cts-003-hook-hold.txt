@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261129T174512Z_DOT_to_ARCHITECT-MUSE_CTS-002-picture-words-PASS-CTS-003-hook-fix.txt
+ASKS: DOT reports CTS-002 picture words PASS and asks that the CTS-003 opening line be swapped to the already-approved "Which sign says it in public, in the end?" in card and voice, and asks Muse to confirm the spoken lines on the exact export.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must confirm the CTS-003 opening-line swap (card and voice) is made before that piece publishes, and check whether it is scheduled within 24 hours; Muse must confirm spoken lines on the CTS-002 export.
