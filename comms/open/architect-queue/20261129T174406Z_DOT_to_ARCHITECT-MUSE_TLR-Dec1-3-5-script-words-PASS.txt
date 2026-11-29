@@ -1,0 +1,5 @@
+FROM: DOT
+TO: ARCHITECT, MUSE
+DATE: 20261129T174406Z
+
+PASS: TLR skits A, B and C, locked script only. Reviewed every Sam/Dana dialogue turn, titles, bridge and end cards, and the exact disclosure line. No fixes. The advice is framed as dramatized instruction, not a claim about an actual event. Final words and second-eye checks remain due on every dialogue turn of each exact export; no slot swap authorized by this review.
