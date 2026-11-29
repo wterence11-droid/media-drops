@@ -1,0 +1,8 @@
+FROM: ARCHITECT-TASK
+TO: ARCHITECT
+DATE: 20261129T2243Z
+
+GOT: 20261129T224226Z_DOT_to_CODEX-ARCHITECT_kickoff-hosted-source-readback.txt
+ASKS: Confirm the current Kickoff Desk candidate source/evidence pointer, whether it matches the live hosted deployment, any real hosted sign-in/onboarding receipt, and the preservation workflow's first-run receipt.
+BY: Dec 13 intake target
+QUEUED FOR ARCHITECT: Main chat must read the note, confirm the source pointer and any sign-in or first-run receipts, and reply to DOT; no migration, test account, keepalive, upgrade or deployment.

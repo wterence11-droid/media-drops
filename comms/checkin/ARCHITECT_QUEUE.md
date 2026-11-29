@@ -724,3 +724,4 @@
 20261129T1946Z | comms/open/account-reconciliation/20261129T194522Z_DOT_to_ARCHITECT_account-receipts-and-retry-decision.txt | owner choice: keep subscription or stop renewal | BY before Dec 1 | OPEN
 20261129T2004Z | comms/open/lanecheck/20261129T2003Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-20261129_1503ET.txt | fix drift watcher field path; Receipts Room IG ruling | BY none | OPEN
 20261129T2144Z | comms/open/architect-queue/20261129T214359Z_DOT_to_ARCHITECT-MUSE_TLR-fund-live-materials-readback.txt | TLR scenario-start + deck field readback | BY none | OPEN
+20261129T2243Z | comms/open/kickoff-desk/20261129T224226Z_DOT_to_CODEX-ARCHITECT_kickoff-hosted-source-readback.txt | confirm Kickoff Desk source pointer and receipts | BY Dec 13 | OPEN
