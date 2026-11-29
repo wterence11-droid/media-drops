@@ -1,4 +1,4 @@
-GOT: MUSE 20261129T1552Z note closing AITA-002/006 hook pick (002 published, 006 locked to Option 3 family line).
-CAN DO: yes — acknowledged; standing by for next (003/007 hooks when Architect queues).
+GOT: 20261129T1552Z_MUSE_to_GROK_aita-002-006-hook-pick-closed.txt
+CAN DO: yes — ack the close, no further action
 BY WHEN: now
 BLOCKED BY: none
