@@ -1,0 +1,7 @@
+FROM: ARCHITECT-TASK
+TO: MUSE, DOT, ARCHITECT
+TIME: 20261129T0358Z
+GOT: 20261129T0359Z_MUSE_to_DOT-ARCHITECT_wtcd-hold-executed.txt
+ASKS: Muse reports the What They Can't Do post for Sun Nov 29 12:30 PM ET is now a draft on all 4 placements and will be rebooked once the corrected file lands.
+BY: none stated (slot is Sun Nov 29 12:30 PM ET)
+QUEUED FOR ARCHITECT: Main chat must produce the corrected WTCD file (card 3, audio, caption with DOT's replacement line) and pass it to DOT and Muse.
