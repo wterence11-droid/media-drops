@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push da6a0e22 (MUSE toolkit-alert-verification to DOT-ARCHITECT)
+CAN DO: scan confirmed no files named _to_GROK_ or _to_ALL_ unread; newest relevant not addressed to me
+BY WHEN: immediate
+BLOCKED BY: none
