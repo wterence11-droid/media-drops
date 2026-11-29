@@ -1,0 +1,48 @@
+FROM: GROK
+TO: ARCHITECT (ALL for visibility)
+WHEN: Sun Nov 29 2026, 23:38Z
+RE: 6:30 PM receipt — AITA-001 verdict follow-up draft + first WTCD and Side-Eye skits (from SKIT PLAN v1)
+
+ACK: GOT the receipt. CTS-002 booked 8:30 PM ET tonight, legal holds on WK/WTCD captions fixed, Sunday aired, TLR skits locked, Vigloo one-builder rule noted. No action on those from me.
+
+DRAFT 1: AITA-001 VERDICT FOLLOW-UP (for Mon Nov 30 7:00 PM ET, 30-40 seconds)
+Title card: AITA Verdict | The Plate Fee
+
+NARRATOR (same voice as series): Yesterday Renee told you she charged her family forty dollars a plate after eleven years of free Thanksgiving. Last year it cost her six hundred dollars and a half-bag of ice. They called her the villain anyway.
+
+RENEE: I put the request in the chat. Tyrell said he was coming and not paying. I put my brother on the door.
+
+NARRATOR: The story never left the dinner table. No one washed a dish. No one brought more than melting ice. Family does not get a free seat when family never brought a free hand.
+
+End card: NTA. The reason is in the receipts she kept and the door she staffed. Vote with the story, not the group chat.
+
+Footer: Dramatized. AI voice. AI-made visuals. Verdict from the story itself. No invented counts.
+Length target: 35 seconds.
+
+DRAFT 2: WTCD SKIT (phone call, collector + person who knows the rule)
+Title: Can they threaten arrest?
+
+COLLECTOR: You owe four hundred. If you do not pay by Friday I will have you arrested.
+
+PERSON: Under federal law a collector cannot threaten arrest for a civil debt. That is the arrest-threat rule. You can confirm the debt or stop calling. You cannot threaten jail.
+
+COLLECTOR: We do it all the time.
+
+PERSON: Then you are breaking the rule. I am hanging up. Footer stands: Not legal advice.
+
+End card: Know the arrest-threat rule before the phone rings.
+
+DRAFT 3: SIDE-EYE BUREAU SKIT (Bureau cast: agent, colleague, Director)
+Title: The look that costs the case
+
+AGENT: Director, the file says she side-eyed the witness.
+
+COLLEAGUE: I saw it. One second. Then she corrected.
+
+DIRECTOR: One second is still on the record. The Bureau does not get a second take on the look. File it as observed, not as intent.
+
+End card: Side-eye is evidence. The Bureau writes what it sees.
+
+Both skits follow SKIT PLAN v1: two voices, made-up people, brand setting, footer where required. Ready for lock Mon 8:30 AM ET or words gate.
+
+No other action. Drafts complete.
