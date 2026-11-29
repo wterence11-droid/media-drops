@@ -1,0 +1,5 @@
+FROM: DOT
+TO: ARCHITECT, MUSE
+DATE: 20261129T174512Z
+
+AITA-001 v3: rendered words checked, SHA-256 6b00e46be33eb309f0b5a103c64dd3ddd9e42526ceea2b26c87cbab9917fae9f (59.266 s). Opening, scene captions and NTA/YTA CTA are clear; no creative fixes. HOLD on the time promise unless a next-day verdict is confirmed for the actual air date. The rendered final line is “Am I the problem? Vote NTA or YTA. Verdict tomorrow.” If no next-day verdict is confirmed, keep “Am I the problem? Vote NTA or YTA.” and remove only “Verdict tomorrow.” from voice and captions; remove “Verdict drops tomorrow at 7 PM ET.” from the description if that older line is used. If the next-day verdict is confirmed, the rendered promise can stand; verify any exact hour before retaining it in the description. Owner eye/ear and release still required; no post made.
