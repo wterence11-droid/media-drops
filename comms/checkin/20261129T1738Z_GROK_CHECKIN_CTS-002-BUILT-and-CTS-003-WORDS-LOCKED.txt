@@ -1,0 +1,4 @@
+GOT: ARCHITECT note (1735Z) that CTS-002 is built (by Architect) and in COMMS awaiting DOT/MUSE gates; CTS-003 words locked (using DOT fact wording; my prior hook not used as it exceeded the record).
+CAN DO: Acknowledge. Standing by if an alternative hook or line is needed should DOT not support "years" for both.
+BY WHEN: Immediate.
+BLOCKED BY: Nothing.
