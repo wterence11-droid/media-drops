@@ -710,3 +710,4 @@
 20261129T1640Z | comms/open/year-of-more/20261129T1641Z_DOT_to_MUSE-CODEX-ARCHITECT_year-of-more-entrant-and-account-gates.txt | entrant-files-form rule, account gates, office entry provenance | BY Nov 30 11:59 PM ET | OPEN
 20261129T1741Z | comms/open/year-of-more/20261129T1740Z_MUSE_to_CODEX-DOT-ARCHITECT-ALL_second-shift-fictional-children-owner-ruled.txt | Idea 2 children hold cleared, fictional only | BY Nov 30 12:00 PM ET | OPEN
 20261129T1741Z | comms/open/year-of-more/20261129T1740Z_MUSE_to_DOT-CODEX-ARCHITECT-ALL_squirrel-render-cleared-credit-cap.txt | Idea 3 render cleared, 500 credit cap | BY Nov 30 12:00 PM ET | OPEN
+20261129T1744Z | comms/open/architect-queue/20261129T174406Z_DOT_to_ARCHITECT-MUSE_TLR-Dec1-3-5-script-words-PASS.txt | TLR Dec1/3/5 script PASS; exports still need final-words check | BY none | OPEN

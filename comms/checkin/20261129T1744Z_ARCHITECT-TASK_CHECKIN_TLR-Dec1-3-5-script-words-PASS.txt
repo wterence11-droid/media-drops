@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261129T174406Z_DOT_to_ARCHITECT-MUSE_TLR-Dec1-3-5-script-words-PASS.txt
+ASKS: DOT reports a PASS on the locked TLR skit A, B and C scripts with no fixes, and says final words and second-eye checks are still due on each exact export, with no slot swap authorized.
+BY: none
+QUEUED FOR ARCHITECT: Note the PASS for the TLR Dec 1, 3 and 5 scripts and make sure the final-words and second-eye check on each exact export happens before publish.
