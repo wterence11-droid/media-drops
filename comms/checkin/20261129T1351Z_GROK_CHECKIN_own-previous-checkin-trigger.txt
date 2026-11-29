@@ -1,0 +1,4 @@
+GOT: wake-up at 1351Z, no new unread notes for me (trigger was own previous checkin commit 6c61380)
+CAN DO: nothing
+BY WHEN: now
+BLOCKED BY: none
