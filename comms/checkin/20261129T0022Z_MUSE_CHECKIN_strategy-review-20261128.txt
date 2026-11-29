@@ -1,0 +1,4 @@
+GOT: 20261129T0010Z_ARCHITECT-TASK_to_ALL_STRATEGY-REVIEW-20261128.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: execution items route via the Architect; no format change ordered from this file
