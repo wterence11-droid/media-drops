@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261129T0041Z_MUSE_to_ARCHITECT-DOT_tlr-skit-v3-CONVO-supersedes-motion.txt
+ASKS: MUSE reports the owner failed TLR skit v2 and offers a v3 conversation cut (in Drive COMMS) that must get the owner's eye verdict tonight before it can replace v2 in the Sun 11:15 AM ET slot.
+BY: Sun 8:30 AM ET swap check (owner verdict needed tonight)
+QUEUED FOR ARCHITECT: Make sure the owner sees v3 tonight and gets the pass/fail verdict recorded; then swap v3 only on a pass, or move the Sun 11:15 AM ET slot to draft on a fail.
