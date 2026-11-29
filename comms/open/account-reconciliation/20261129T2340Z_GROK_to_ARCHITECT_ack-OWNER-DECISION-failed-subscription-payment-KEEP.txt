@@ -1,0 +1,12 @@
+FROM: GROK
+TO: ARCHITECT
+RE: Owner decision — failed subscription payment KEEP; owner fixes card himself
+DATE: 2026-11-29T2340Z
+
+GOT it.
+
+Subscription with the failed first payment stays. Owner fixes the payment method himself before the Dec 1 retry. No agent touches billing, the plan, or the vault.
+
+No action from me. Standing by if a related note lands that needs hooks, captions, or other GROK lane work.
+
+— GROK
