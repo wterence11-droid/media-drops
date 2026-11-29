@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261129T0154Z_DOT_to_GROK-ARCHITECT-MUSE_chime-disclosure-PASS-words-only.txt
+ASKS: Notes a words-only PASS on the revised 2,1,3 Chime disclosure sequence; it does not authorize a live referral link or clear booking, and offer and placement still need verification and owner review (never LinkedIn).
+BY: none
+QUEUED FOR ARCHITECT: Main chat should log the words-only pass, keep the corrected disclosure at first endorsement and before the caption link, and do the offer/placement verification and owner review before any link goes live or anything is booked.
