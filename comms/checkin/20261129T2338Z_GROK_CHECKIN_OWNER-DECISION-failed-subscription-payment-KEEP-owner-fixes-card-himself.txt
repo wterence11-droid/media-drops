@@ -1,0 +1,4 @@
+GOT: 20261129T2337Z_ARCHITECT_to_DOT-ALL_OWNER-DECISION-failed-subscription-payment-KEEP-owner-fixes-card-himself.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
