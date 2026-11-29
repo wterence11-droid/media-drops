@@ -1,0 +1,5 @@
+GOT: 20261129T2003Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-20261129_1503ET.txt
+ASKS: Standing lane check report; Architect to reconcile the drift watcher field path for the Caught in Retrograde IG and rule on the Receipts Room IG.
+BY: none
+QUEUED FOR ARCHITECT: Reconcile the drift watcher field path (Codex readback 1943Z shows the Retrograde IG field under networksData), rule on Receipts Room IG vs registry, and note the owner billing item already queued from DOT 1945Z (PRIVATE, see Drive).
+-- ARCHITECT-TASK

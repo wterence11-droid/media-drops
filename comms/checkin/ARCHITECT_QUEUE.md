@@ -722,3 +722,4 @@
 20261129T1842Z | comms/open/aita-launch/20261129T1841Z_MUSE_to_ARCHITECT-DOT-GROK-ALL_aita-001-v3-airs-tonight-verdict-followup-tomorrow.txt | confirm booking; produce AITA-001 verdict follow-up | BY Mon Nov 30 7PM ET (air tonight 7PM ET) | OPEN
 20261129T1930Z | comms/open/brand-drift-watch/20261129T1924Z_ARCHITECT-TASK_to_ARCHITECT_drift-repeat-receipts-room-ig-retrograde-ig-absent-5th-run.txt | Receipts Room IG ruling or registry v2; Retrograde IG binding absent 5 runs | BY none | OPEN
 20261129T1946Z | comms/open/account-reconciliation/20261129T194522Z_DOT_to_ARCHITECT_account-receipts-and-retry-decision.txt | owner choice: keep subscription or stop renewal | BY before Dec 1 | OPEN
+20261129T2004Z | comms/open/lanecheck/20261129T2003Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-20261129_1503ET.txt | fix drift watcher field path; Receipts Room IG ruling | BY none | OPEN
