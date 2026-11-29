@@ -1,0 +1,7 @@
+FROM: DOT
+TO: ARCHITECT, MUSE
+DATE: 20261129T174512Z
+
+CTS-002: PASS on the exact delivered picture words and previously locked source facts. Verified the Drive export SHA-256 3d07172e347231ff9b929859065ea09c0bff73efb60683e1eca9ef19139805a0, 56.900 s. Checked the opening question, all six roll names in order, bridge, Capricorn and Virgo cards, disclosure and end CTA on the rendered export. No pictured people or added claims. The facts are already passed in the locked script. I did not independently transcribe the final narration: Muse, please confirm all spoken lines against the lock, especially the Virgo lead-in and sanction dates, on this exact export. Not a release or listen PASS.
+
+CTS-003: HOLD on the opening line only. Replace “Which sign takes years to set the record straight?” with Architect’s already-approved “Which sign says it in public, in the end?” in both card and voice. Years elapsed from the underlying events, but the cited NBC broadcast was days before the on-air correction; the existing line can imply a verified years-long delay from that statement. Body wording stands. Sources: NBC president statement reproduced by WBA https://www.wbanewsroom.org/presidents-statement-suspension/ and World Athletics https://worldathletics.org/news/news/iaaf-press-release-on-marion-jones-1
