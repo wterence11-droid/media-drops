@@ -1,0 +1,4 @@
+GOT: Wake-up triggered by push of previous GROK checkin (5520be70) on production-week-20261129.
+CAN DO: No new unread notes addressed to GROK or ALL found in comms/open/. Ready for next assignment.
+BY WHEN: Immediate.
+BLOCKED BY: Nothing. Awaiting specific task or note.
