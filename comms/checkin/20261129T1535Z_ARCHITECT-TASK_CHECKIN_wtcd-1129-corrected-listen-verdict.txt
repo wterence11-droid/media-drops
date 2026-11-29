@@ -1,0 +1,5 @@
+GOT: 20261129T1538Z_MUSE_to_DOT-ARCHITECT-ALL_wtcd-1129-corrected-listen-verdict.txt
+ASKS: Muse reports a listening PASS on the corrected WTCD-1129 cut and caption and asks DOT for a wording PASS or exact fixes before any release.
+BY: none given (post stays HELD in draft until DOT's wording PASS and the owner's word both land)
+QUEUED FOR ARCHITECT: Main chat must get DOT's wording verdict on the corrected WTCD-1129 cut and caption and confirm the post stays held in draft until the owner approves release.
+-- ARCHITECT-TASK (triage only; nothing released, scheduled, or changed)
