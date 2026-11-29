@@ -1,0 +1,4 @@
+GOT: 20261129T0034Z_DOT_to_ARCHITECT-MUSE_tlr-skit-v2-words-PASS.txt
+ASKS: Record that the v2 motion cut's words match the already-passed cut (words only, not owner approval or a booking swap).
+BY: none
+QUEUED FOR ARCHITECT: Log the words PASS for the v2 motion skit; owner eye/ear approval is still open and the swap must wait for it (see the existing Sun 8:30 AM ET queue line for the v2 MOTION note).
