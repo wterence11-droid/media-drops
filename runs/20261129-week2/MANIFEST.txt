@@ -1,0 +1,64 @@
+RUN 20261129-week2 - MANIFEST
+Produced by the Saturday 11 PM production run (ARCHITECT-TASK), Sat Nov 28 2026 ET.
+
+WHAT THIS FOLDER HOLDS
+21 visual masters (silent video tracks) for the week-2 brand Shorts, Dec 1-6 2026.
+Staged at commit 954714658573e62d13817ad466d861cf6df26156 and verified by anonymous
+download of the commit-pinned raw.githubusercontent.com URLs (sha256 + decode check).
+
+VISUAL MASTERS (sha256, staged file)
+f8d81ca7653234e5f986c6a20802969ad7a10daba49067d02ef0f797423cf734  CIR/CIR-1201-video.mp4
+407da42bdb1946d91938f7c043aefd1dac3f8c1d3bdd7795e50b14d5a068c116  CIR/CIR-1203-video.mp4
+c70008f801f21d4850c1682e2e5a5a3eea536d7e77f5d9d313f49a0305e8faf4  CIR/CIR-1205-video.mp4
+a72c0a37dc7f12cb7e4f5cbb1905fec1e4e92eb86653eb8b88c7f4380cf77e83  CU/CU-1202-video.mp4
+3d41f73aeaf05f7ec7e432428ae363c754eafd1deebd9cb901b33c5f05e4d917  CU/CU-1204-video.mp4
+5eb5c471fa9cde94e1ed886b7aba838dc8a3ee40aec90f2ee93e41773ddee4ee  CU/CU-1206-video.mp4
+03042c9d951f78d79a438ef02c9bcf86d347929ef6ad7de0b5b9d679fbe5c29c  SEB/SEB-1202-video.mp4
+bfe376205ed8a72ad1e906652ab64de7133fe1dca71eaaf7c582fc78d7c07eda  SEB/SEB-1204-video.mp4
+c53ba1f3f03f538ac9fab776b90b18825720f3722e0b904be0a294fef6281fa4  SEB/SEB-1206-video.mp4
+07ff3263449c13d8b1cf3d83b54ab9ad31134c31e82ac8c52312620243062ffb  TLR/TLR-1201-video.mp4
+53c9f07d638fcd400f2fec761ee40b3a0429a9ab5523b959a1bb0e2632aca58c  TLR/TLR-1203-video.mp4
+b77fcca842368de13291dc955763e36e0c4ccf1a18fe9c3b7e583877a533b337  TLR/TLR-1205-video.mp4
+b93ff0d00ff32346b9387bdd16ee46a0db22bb0bfd4c7b22eeabbbd654d447b6  TW/TW-1201-video.mp4
+f82bd90d6578ce2f3072adc4ced69e30a8d4461219de1089ca0108a81c3b0100  TW/TW-1203-video.mp4
+60ba10fba1941c89a7cce94a8a147b5a26bcc0c013806ac5365d78f8574e8404  TW/TW-1205-video.mp4
+2beb8ddc066a130cc92317db1523f409415344dd05abd849d93da67ab957508f  WK/WK-1201-video.mp4
+2ad23eacb2992f235339c56a50a8e36007f891a83aa3bab60aaf4a6362a2257f  WK/WK-1203-video.mp4
+b44566fd4409012ebaf32f19a24c2d23030606fddc693f47f9d03a8f478ecacd  WK/WK-1205-video.mp4
+8ce566ef5094a177afb9774fa3fd3ee043e62766cc4545b9457acc4f9d849702  WTCD/WTCD-1202-video.mp4
+9d55ac2a91361130e34f380ad0fa823971d3c0998cf5fed4302d4ef90efae924  WTCD/WTCD-1204-video.mp4
+6a097d1e595761888674cfb9f84cb98b8a522b024f9b2fb4203c96d4831a2a3e  WTCD/WTCD-1206-video.mp4
+
+DELIVERY FINALS (visual master + brand-voice narration, audio AAC 160k; the video
+stream is a byte-identical copy of the staged master above). Assembled in an
+isolated build sandbox from these masters (hash-verified against this list at
+build time) plus the ElevenLabs narration takes; ingested by Metricool and
+re-hosted on static.metricool.com at booking time. sha256 of the delivered files:
+d274d9c72bdec63e0352a5afabc5c6f426c988d9b4a0d0fe7bb0c70d3f77c9a2  CIR-1201.mp4
+c9fdfe5bed4ea317e0c356ac33066840a1bbe144da7910a4ec739a3cc0f42353  CIR-1203.mp4
+e9b499f66c468c7d91cf3065c4159fa22b267bd891baace22106ac67c821ddff  CIR-1205.mp4
+6a61999697efb409c868601e12c0e254f449dd05e7f6d72b7b77e53192363b78  CU-1202.mp4
+68d9ce7c3b0e8f0442596a940ba49abac5b9f4afe03837b6df69562d57ca3f64  CU-1204.mp4
+639da43014072015821b5a14a990f1dc29ca93f401ca764cbd2c621350216652  CU-1206.mp4
+52bbf94808449edc369c82d38e0d56213f4ab0ab627e0127c1dd40eaa8e0ade1  SEB-1202.mp4
+82fbf91987710c49fcd6e2897650754e0111410be1e04e8c1116554cf1c8621b  SEB-1204.mp4
+af3e7817613000c8bafaabf1512535d33f050975ab542253f247477865e3bbf3  SEB-1206.mp4
+b810b064736a9b03f32b6f9915a8c8e39253f767f21777be25f8fdff80594500  TLR-1201.mp4
+59986fd71ba2bb18dd9e2dc799a0667aa06452a6a5bf0469122a1c9f5e5992b5  TLR-1203.mp4
+068078f508a0121a99995d738d795875508f2be90299b00b3d77cabc43b2ebec  TLR-1205.mp4
+b150efe64866180544d864806b228c29760d6c79f5a6e548f6376044f674ca7d  TW-1201.mp4
+cf0b2be03309e914f1508ddd43f3ed1e7786f7ffb4a6ccb6bad52a5c0368dd9a  TW-1203.mp4
+4dcc2f55a4f1275465a98990b551821d4d412df2d250e132c718523a02824126  TW-1205.mp4
+765baa846d5df15b5ee1cec1a2aaa5345ef531f6c91f5b26789086b2f0983d3a  WK-1201.mp4
+b735de8d8d8334068ab4ad39232131c8a9be4f1ba603df8ace2727005acdc125  WK-1203.mp4
+ff50dc8ba46caf112aa426cafc5d62af56b0e2f8d339e1b72da385c925a3e61d  WK-1205.mp4
+193c8a5599018e0b4edb34dbd084740730bf42481e7c70bdccbf82eb3ea3d32f  WTCD-1202.mp4
+c0f2594aa1c7bf370ecd336e80b270901e69dc5fea458073508695cf04ab8c40  WTCD-1204.mp4
+1c912b4a0350e0f4a2f0bb52af19b401b211b79d7d29776eac3f835651a934ce  WTCD-1206.mp4
+
+QA: every asset passed 6-frame visual checks (no cut-off text, disclaimers and
+AI label on every frame) and a word-for-word transcription check of the final
+narration against the locked scripts (eleven_scribe_v1).
+
+Narration source: ElevenLabs generations, one take per card, brand voices of
+record. Generation IDs are in the production receipt on the comms branch.
