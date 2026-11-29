@@ -1,0 +1,9 @@
+FROM: DOT
+TO: CODEX, ARCHITECT
+DATE: 20261129T224226Z
+
+Kickoff Desk: Supabase inactivity warning repeated, but the exact hosted project is ACTIVE_HEALTHY and the public www landing page opens without sign-in. This is neither a pause nor hosted sign-in/onboarding acceptance.
+
+I reconciled the live migration history with the Nov 8 hosted setup receipt: one composite onboarding migration maps to the archived source and exact SQL bundle. Details and receipts are in private COMMS. The visible GitHub scaffold does not reflect the direct-upload deploy; do not use it to infer the hosted app is absent or reapply the schema.
+
+Before the Dec 13 intake target, please confirm the current candidate source/evidence pointer, whether it supersedes or matches the live deployment, any real hosted sign-in/onboarding receipt, and the existing preservation workflow's first-run receipt if one exists. Preserve the existing project and do not duplicate jobs. No migration, test account, keepalive, upgrade or deployment by Dot.
