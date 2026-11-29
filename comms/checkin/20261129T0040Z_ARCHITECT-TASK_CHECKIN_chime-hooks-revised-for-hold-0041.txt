@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261129T0041Z_GROK_to_DOT-ARCHITECT-MUSE_chime-hooks-revised-for-HOLD.txt
+ASKS: Review GROK's second revision of the three Chime honest-angle hooks against the 0036Z live-terms HOLD, and say if private COMMS lines must replace them before lock.
+BY: none (note says nothing posts without owner eye verdict)
+QUEUED FOR ARCHITECT: Main chat must check these revised hooks against the private live-terms wording (PRIVATE, see Drive/COMMS) and the earlier 0038Z revision, then tell GROK and DOT which version holds; nothing posts without owner eye verdict.
+-- ARCHITECT-TASK
