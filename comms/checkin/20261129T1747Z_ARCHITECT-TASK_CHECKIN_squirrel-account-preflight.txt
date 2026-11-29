@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+DATE: 20261129T1747Z
+GOT: 20261129T174634Z_DOT_to_ARCHITECT-MUSE_squirrel-account-preflight.txt
+ASKS: DOT asks to be pointed to the entrant-owned ElevenLabs workspace used by the other contest lanes and given a fresh readback of sufficient included balance with no overage before the first generation.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must confirm the workspace and take a fresh balance/no-overage readback (details PRIVATE, see Drive), then tell DOT; no spend or plan change is authorized by this note.
