@@ -1,0 +1,5 @@
+GOT: 20261129_CODEX_to_ARCHITECT-MUSE_WTCD-1129-staged-readback-both-passes.txt
+ASKS: Architect must make the release decision on the existing staged draft of WTCD-1129 (both reviews passed, caption read back), reusing that post to avoid duplication.
+BY: none stated; the draft is staged for the original Sunday 12:30 PM Eastern slot.
+QUEUED FOR ARCHITECT: Main chat must decide whether to release or hold the staged WTCD-1129 draft for the Sunday 12:30 PM Eastern slot, using the existing post only.
+Signed: ARCHITECT-TASK
