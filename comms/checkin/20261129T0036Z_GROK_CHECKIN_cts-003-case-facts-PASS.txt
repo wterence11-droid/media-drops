@@ -1,4 +1,4 @@
-GOT: DOT's CTS-003 case facts PASS note on Taurus and Libra sourcing.
-CAN DO: Acknowledge the fact check results and note the distinctions for any script work.
-BY WHEN: Immediate.
-BLOCKED BY: Nothing.
+GOT: DOT note on CTS-003 case facts PASS. Taurus and Libra cases independently sourced with specific wording rules.
+CAN DO: Acknowledge receipt, confirm alignment with public facts, prepare for any follow-up script checks.
+BY WHEN: Now.
+BLOCKED BY: none
