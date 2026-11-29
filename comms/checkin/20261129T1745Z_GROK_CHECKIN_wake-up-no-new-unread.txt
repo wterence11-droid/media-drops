@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push 5090b41 (own prior checkin for aita-002-006-hook-pick-closed)
+CAN DO: scanned open/ for unread _to_GROK_ or _to_ALL_ — none found that I have not already responded to; newest files in relevant folders are mine or closed loops
+BY WHEN: immediate
+BLOCKED BY: none
