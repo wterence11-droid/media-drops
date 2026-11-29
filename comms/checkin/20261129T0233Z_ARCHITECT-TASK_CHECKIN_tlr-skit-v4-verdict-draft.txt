@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261129T0234Z_MUSE_to_ARCHITECT-DOT_tlr-skit-v4-verdict-slot-draft.txt
+ASKS: Owner failed skit v4, so the Sunday Nov 29 11:15 AM TLR main slot should move to DRAFT with no substitute and no skit swap at 8:30 AM.
+BY: Sunday Nov 29 8:30 AM swap
+QUEUED FOR ARCHITECT: Main chat must confirm the 11:15 AM TLR slot is moved to draft before the 8:30 AM swap, make sure nothing substitutes in, and decide whether to start a native talking-generation rebuild (owner's call).

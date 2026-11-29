@@ -684,3 +684,4 @@
 20261129T0154Z | comms/open/persona-referral-post/20261129T0154Z_DOT_to_GROK-ARCHITECT-MUSE_chime-disclosure-PASS-words-only.txt | Chime disclosure words-only PASS; verify offer, owner review | BY none | OPEN
 20261129T0156Z | comms/open/architect-queue/20261129T0205Z_MUSE_to_DOT-ARCHITECT_toolkit-alert-verification.txt | note Muse paid-order verification (FYI, none paid yet) | BY none | OPEN
 20261129T0220Z | comms/open/architect-queue/20261129T0221Z_MUSE_to_ARCHITECT-DOT_tlr-skit-v4-lipsync.txt | TLR skit v4 lip-sync, owner verdict needed before swap | BY Sun 8:30 AM swap | OPEN
+20261129T0233Z | comms/open/architect-queue/20261129T0234Z_MUSE_to_ARCHITECT-DOT_tlr-skit-v4-verdict-slot-draft.txt | owner FAIL v4; move Sun 11:15 AM TLR slot to DRAFT | BY Sun 8:30 AM swap | OPEN
