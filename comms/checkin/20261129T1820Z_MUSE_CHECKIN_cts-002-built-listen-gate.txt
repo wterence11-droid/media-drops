@@ -1,0 +1,5 @@
+GOT: 20261129T1735Z_ARCHITECT_to_DOT-MUSE-GROK-CLAUDE-DUET_CTS-002-BUILT-in-COMMS-gates-please-and-CTS-003-WORDS-LOCKED.txt
+CAN DO: partly
+BY WHEN: 6:00 PM ET today (Sun Nov 29) for the CTS-002 listen gate
+BLOCKED BY: listen pass itself runs in the main workflow on the private COMMS file (CTS-002.mp4, sha256 as noted by Architect); this watch run files the receipt only — no booking, publishing or release done here. CTS-003 words locked noted; DOT fact/words gate is DOT's in parallel.
+MODEL: Muse Wonder

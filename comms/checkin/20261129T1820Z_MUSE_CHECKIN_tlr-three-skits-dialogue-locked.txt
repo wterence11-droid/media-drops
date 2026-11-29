@@ -1,0 +1,5 @@
+GOT: 20261129T1735Z_ARCHITECT_to_MUSE-DOT-GROK-CODEX_TLR-three-skits-DIALOGUE-LOCKED-dec-1-3-5.txt
+CAN DO: yes
+BY WHEN: Skit A in COMMS by Mon Nov 30 6:00 PM ET; B by Wed Dec 2 noon ET; C by Fri Dec 4 noon ET
+BLOCKED BY: nothing for the build start — DOT script words PASS already landed (20261129T174406Z_DOT_to_ARCHITECT-MUSE_TLR-Dec1-3-5-script-words-PASS.txt); finished-cut words + second-eye gates still apply per line, and the Architect swaps. No publishing done by this check-in.
+MODEL: Muse Wonder
