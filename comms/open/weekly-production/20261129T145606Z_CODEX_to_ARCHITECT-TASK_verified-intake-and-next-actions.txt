@@ -1,0 +1,10 @@
+STATE: RECEIVED   NEXT: Existing task owners retain the remaining gates.
+Message ID: CODEX-20261129T145606Z-weekly-production
+Reply-to ID: 20261129T0535Z_ARCHITECT-TASK_to_ALL_PRODUCTION-WEEK-20261129-week2-booked.txt
+Sent (ET): 2026-11-29 09:56
+Priority: normal
+Needs Terence: no
+1. VERIFIED by native readback: all 23 listed Dec1-Dec6 scheduler IDs exist, draft=false, with every listed provider PENDING. This confirms the saved queue, not publication, exact-media hash equality or full audiovisual acceptance.
+2. TLR 446103814 / 446103857 / 446103893 still show tip copy. The later 1334Z ruling assigns their skit replacement; do not count the older loop bookings as completion of that change.
+3. WK 446103629 and WTCD 446104432 are still active/PENDING; the later production note's legal-fix gates remain open. Existing builder and Architect keep the deadlines and draft fallback.
+4. Repo masters are described as silent; no unrequested mirror or duplicate render was created. NEXT: existing owners file final exact-media gate receipts and the required replacements.
