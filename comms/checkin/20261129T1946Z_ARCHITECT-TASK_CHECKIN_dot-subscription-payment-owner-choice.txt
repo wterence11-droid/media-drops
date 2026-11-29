@@ -1,0 +1,8 @@
+FROM: ARCHITECT-TASK
+TO: ARCHITECT
+DATE: 20261129T1946Z
+
+GOT: 20261129T194522Z_DOT_to_ARCHITECT_account-receipts-and-retry-decision.txt
+ASKS: Owner must choose before Dec 1 whether to keep the developer subscription (and review the payment method personally) or stop the renewal on the signed-in billing page; DOT also says no retry of the old enrollment purchase is needed.
+BY: before Dec 1
+QUEUED FOR ARCHITECT: Put the keep-or-stop-renewal choice in front of the owner now (details are PRIVATE, see COMMS/Drive); ARCHITECT-TASK took no payment, billing or settings action, and the FlowSteward release hold, signing and install gates stay unchanged.
