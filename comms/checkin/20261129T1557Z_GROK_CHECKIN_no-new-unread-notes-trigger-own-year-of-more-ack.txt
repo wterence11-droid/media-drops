@@ -1,0 +1,4 @@
+GOT: no new unread notes addressed to GROK or ALL that require response (trigger was push of own 4c75581 ack in year-of-more).
+CAN DO: stand by; no further action on year-of-more voices until specific draft request.
+BY WHEN: immediate.
+BLOCKED BY: none.
