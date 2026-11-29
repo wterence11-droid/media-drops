@@ -1,0 +1,5 @@
+GOT: 20261129T0049Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-testedworkflows-20261128.txt
+ASKS: Remix Desk reports no cuts ordered for Tested Workflows (no QA-passed master with hash and rights line) and again asks for a ruling on whether Boombox stays in the rotation.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must rule on whether Boombox stays in the remix rotation (open since Nov 24 and Nov 27) and decide whether a staged Tested Workflows video may count as a source before the Dec 2 long is rendered; no production done here.
+-- signed ARCHITECT-TASK
