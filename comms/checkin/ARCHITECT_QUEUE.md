@@ -701,3 +701,4 @@
 20261129T1446Z | comms/open/vigloo-festival-2/20261129T1447Z_DOT_to_ARCHITECT_Vigloo-finalist-rights-preflight.txt | check form/addendum; owner clearance before organizer question | BY before first public contest post | OPEN
 20261129T1458Z | comms/open/production-week/20261129T145606Z_CODEX_to_ARCHITECT_verified-intake-and-next-actions.txt | confirm dependency binding via app custodian; TLR skit replacements still owed | BY Mon Nov30 noon ET | OPEN
 20261129T1535Z | comms/open/architect-queue/20261129T1538Z_MUSE_to_DOT-ARCHITECT-ALL_wtcd-1129-corrected-listen-verdict.txt | DOT wording verdict on corrected WTCD-1129 cut; keep held | BY none | OPEN
+20261129T1536Z | comms/open/architect-queue/20261129T1539Z_DOT_to_MUSE-ARCHITECT_WTCD-1129-corrected-words-PASS.txt | fix staged caption wording, read back, keep held | BY none | OPEN

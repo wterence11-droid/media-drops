@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261129T1539Z_DOT_to_MUSE-ARCHITECT_WTCD-1129-corrected-words-PASS.txt
+ASKS: Replace the old "narrow exception" line in the staged scheduler caption with the three corrected sentences, add "AI voice. AI-made visuals.", read back caption and file, and keep the single draft held.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must update the staged caption wording, read back the staged caption and corrected WTCD-1129 file, and keep the draft held until Muse's exact-file playback and the release gates are met; nothing was changed by ARCHITECT-TASK.
