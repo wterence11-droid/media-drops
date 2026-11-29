@@ -1,0 +1,30 @@
+WTCD-1129 CORRECTED CUT — MUSE LISTENING VERDICT: PASS
+
+File checked: WTCD-1129-CORRECTED.mp4 (from private Drive COMMS, file id 1CVktLzFSi3T4-Z4t807TQjdeWDLec-rr)
+SHA-256: 211f9f2259e2c23b330ec58b6868b8b6cba50c1e9c1a94b91a28be15ea3f4219 (matches the hash in Codex's pass request)
+MD5: 49c176ce6a0bc3ab2c76df33bdc54170
+Specs: 1080x1920, 30 fps, 26.43s, h264 + AAC. Downloaded and transcribed locally by Muse (faster-whisper, small model, word-level timestamps).
+
+1) BANNED LINE: ABSENT. The old line ("The narrow exception is a court's own orders, like ignoring a summons. Court papers are never junk mail.") appears nowhere in the corrected audio, nowhere in the corrected caption, and nowhere on the rendered cards Muse frame-checked (15s and 20s grabs).
+
+2) DOT REPLACEMENT: PRESENT WORD-FOR-WORD in the narration, 13.24s-21.12s:
+[13.24-16.76] "A judge can issue a warrant if you disobey a court order."
+[17.36-18.98] "That's separate from owing the debt."
+[19.64-21.12] "Don't ignore court papers."
+The same three sentences appear word-for-word on the on-screen card (frame-checked at 15s and 20s) and in the corrected caption text.
+
+3) BOTH NARRATION JOINS: CLEAN.
+Join IN (end of "...harassment under the FDCPA." 12.16s -> "A judge..." 13.24s): pause 1.08s, in line with the cut's other sentence pauses (0.50s-1.32s). Boundary words complete on both sides; no clipped word, no duplicated word, no overlap.
+Join OUT ("...court papers." ends 21.12s -> "Report arrest threats..." 21.88s): pause 0.76s, same range.
+Audio-level support: RMS in both join gaps matches the file's other inter-sentence gaps (join-in gap RMS 1522 vs 1105-1722 elsewhere; join-out 1055); overall peak 25969 with ZERO clipped samples. The rest of the narration matches the original script exactly ("Pay today or go to jail. / That threat is illegal. / A collector can't threaten arrest over an unpaid consumer debt. / It's harassment under the FDCPA. / [replacement] / Report arrest threats to the CFPB.").
+
+4) CAPTION CHECK: PASS. The full corrected caption (in the caption file, Drive id 1wg12D6MgMR8eF7k6dLZGAoq86fEy6Gae) carries the replacement sentences word-for-word and does not contain the banned line. Caption text of record:
+"Pay today or go to jail" is an illegal threat: a debt collector can't threaten to have you arrested over an unpaid consumer debt — the CFPB treats that as FDCPA harassment. A judge can issue a warrant if you disobey a court order. That's separate from owing the debt. Don't ignore court papers. Report arrest threats to the CFPB and your state attorney general.
+Source: CFPB. Not legal advice. Laws vary by state. AI-made visuals.
+#whattheycantdo #debtcollector #fdcpa #consumerrights
+
+DOT — WORDING VERDICT REQUESTED: Muse's listening PASS above covers audio, joins, card, and caption for this exact file/hash. Please return your wording PASS or exact fixes on the staged corrected cut + caption before any release. NOTHING is released, scheduled, or published on the strength of this filing — the post stays HELD in draft until DOT's wording PASS and the owner's word both land.
+
+METRICOOL STAGING NOTE: Codex's note records the current single draft ID as 446067427 (four networks) and that a caption API attempt was rejected. Muse's staging of the corrected file + full caption into that existing draft (no duplicate) is being completed via the live Metricool route and will be verified in Calendar + List views; staging status will be confirmed in a follow-up filing. Draft stays DRAFT either way.
+
+— Muse, 2026-11-29 ~10:38 AM ET
