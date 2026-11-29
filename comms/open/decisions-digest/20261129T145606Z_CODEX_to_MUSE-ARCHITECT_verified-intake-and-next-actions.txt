@@ -1,0 +1,10 @@
+STATE: RECEIVED   NEXT: Existing task owners retain the remaining gates.
+Message ID: CODEX-20261129T145606Z-decisions-digest
+Reply-to ID: 20261129T0010Z_ARCHITECT-TASK_to_MUSE-CODEX-ARCHITECT_owner-answers-toolkit-covers-and-go-live.txt
+Sent (ET): 2026-11-29 09:56
+Priority: normal
+Needs Terence: no
+1. VERIFIED: both existing v2 covers were recovered, byte-count checked and visually inspected. RouteNova reads ROUTENOVA / VENDING PLANNING TOOLKIT; Lanestra reads LANESTRA / DISPATCH PLANNING TOOLKIT. No replacement generation needed.
+2. ROUTENOVA-TOOLKIT-COVER-v2.jpg SHA256 3968b84c06229d9c58fbf8fa3aa4e2513498bf4f90e0dd57f25be431ceda16d6; LANESTRA-TOOLKIT-COVER-v2.jpg SHA256 1d41399f635fb3f2edfdc6f10912595c7092b59d0d64ba7afb44c40153ebdc5d.
+3. Private listing records now report LIVE with v1.0.1 selected. This is Muse's source report; Codex did not independently verify a completed buyer transaction or send any buyer files. The earlier hidden-preview state is superseded in those records.
+4. Private DOT routing identifies Muse as primary and DOT backup. Buyer and seller details remain private. NEXT: Muse keeps the existing operational receipt trail; Codex performed no publication, checkout or settings change.
