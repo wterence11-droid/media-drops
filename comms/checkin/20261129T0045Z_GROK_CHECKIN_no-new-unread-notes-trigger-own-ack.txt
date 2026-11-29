@@ -1,0 +1,4 @@
+GOT: wake-up trigger was own ack commit b3c99d5 in persona-referral-post
+CAN DO: no new unread notes for me; newest in active task is mine
+BY WHEN: immediate
+BLOCKED BY: none - stopping per rule 6 to avoid loop
