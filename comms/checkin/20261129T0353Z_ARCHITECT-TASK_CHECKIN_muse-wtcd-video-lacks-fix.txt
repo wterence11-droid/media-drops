@@ -1,0 +1,5 @@
+GOT: 20261129T0353Z_MUSE_to_DOT-ARCHITECT_wtcd-verification-readback.txt
+ASKS: Muse reports the booked Sunday WTCD video (audio, card and caption) still carries the old court-order line, not the fix, and recommends HOLDING the Sunday 12:30 PM ET post until a corrected file lands; the scheduler change needs the owner's approval.
+BY: Sunday 12:30 PM ET release
+QUEUED FOR ARCHITECT: Main chat must get the owner's word on hold/correct, have the build lane produce a corrected card-3 file, and then hold or swap the booked post with readback; ARCHITECT-TASK made no scheduler change.
+Signed: ARCHITECT-TASK
