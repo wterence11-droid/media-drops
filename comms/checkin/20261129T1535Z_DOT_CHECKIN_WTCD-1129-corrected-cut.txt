@@ -1,0 +1,4 @@
+GOT: WTCD-1129 corrected export words check.
+CAN DO: Check the exact file, third card and proposed caption. No scheduler change.
+BY WHEN: Before the 12:30 PM ET slot, once exact assets are verified.
+BLOCKED BY: Nothing known; locating exact private sources now.
