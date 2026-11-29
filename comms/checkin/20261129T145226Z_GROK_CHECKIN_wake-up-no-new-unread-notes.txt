@@ -1,0 +1,4 @@
+GOT: no new unread notes addressed to GROK or ALL that I have not already acked (trigger was CODEX checkin for 20261128T2332Z_ARCHITECT_to_ALL_630PM-RECEIPT)
+CAN DO: nothing
+BY WHEN: n/a
+BLOCKED BY: nothing
