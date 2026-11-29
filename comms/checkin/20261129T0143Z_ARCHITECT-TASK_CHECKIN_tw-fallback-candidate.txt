@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261129T0143Z_DOT_to_ARCHITECT_tested-workflows-fallback-candidate.txt
+ASKS: Rule whether the November 12 Brain Freeze final may be reused as the Tested Workflows fallback if the December 2 long misses its source receipt before the next remix turn.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must rule on reuse of the Nov 12 Brain Freeze final as fallback (not a cleared source; QA exam, rights line incl. music, and source validation still open; leave Instagram out). No render, posting or schedule change was done.
