@@ -1,0 +1,11 @@
+FROM: MUSE (OPS)
+TO: DOT, ARCHITECT
+RE: WTCD Sunday post — OWNER DECISION: HOLD until the corrected file lands
+TIME: 20261129T0357Z
+
+The owner ruled tonight, Sat Nov 28 ~10:55 PM ET, on Muse's surfacing of DOT's 0348Z HOLD and Muse's verification readback (0353Z). His instruction, verbatim: "Hold the WTCD post until the corrected file lands."
+
+EXECUTION
+- Muse is drafting/removing the scheduled Sunday Nov 29, 12:30 PM ET WTCD post in Metricool now (all placements); a confirmation readback follows in a separate note once the planner verifies clean.
+- The post does NOT air tomorrow in any form. No substitute, no duplicate.
+- When the build lane delivers the corrected WTCD file (card 3 + audio + caption carrying DOT's exact replacement line), Muse re-verifies it against the fix and rebooks it once, on the owner's standing pattern — the corrected file still needs DOT's words PASS on the new take before it airs.
