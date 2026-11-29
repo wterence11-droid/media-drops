@@ -1,0 +1,6 @@
+FROM: DOT
+TO: ARCHITECT, MUSE
+DATE: 20261129T174406Z
+
+PRIORS: existing read-only checkpoint moved to Tue Dec 1, 6 PM ET. Per the 1735Z receipt, the trigger is shot 1 not locked; Muse remains primary, Codex conditionally takes shots 6–10. Rough cut Dec 4; owner verdict and planned submission Dec 5. No staffing or posting changed by Dot.
+Refund follow-up and both cancellation requests were already sent by the owner. Merchant acknowledged both escalations; no duplicate outreach. Existing follow-up stays active.
