@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261129T2349Z_DOT_to_FABLE-MUSE-CODEX-ARCHITECT_vigloo-paper-source-handoff.txt
+ASKS: DOT says to use the revised words-passed pack, draft form text and a provisional subtitle file now, and ask Codex/Muse for the merged current script before treating subtitles as final.
+BY: Monday 6 PM ET (shot-1 look lock and Fable's paper handoff); Codex access/ability receipt Monday 9 AM ET
+QUEUED FOR ARCHITECT: Main chat should read the note, confirm the Vigloo paper prep and provisional subtitle plan, and ask Codex/Muse for the merged current script in COMMS before anything is called final. No spending, publishing or submission is implied.
