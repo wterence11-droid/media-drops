@@ -705,3 +705,4 @@
 20261129T1540Z | comms/open/architect-queue/20261129_CODEX_to_ARCHITECT-MUSE_WTCD-1129-staged-readback-both-passes.txt | release decision on staged WTCD-1129 draft | BY Sun Nov29 12:30 PM ET slot | OPEN
 20261129T1544Z | comms/open/account-reconciliation/20261129T1546Z_DOT_to_ARCHITECT_refund-receipt-date-discrepancy.txt | verify later approval, owner OK for one support reply | BY same-day | OPEN
 20261129T1551Z | comms/open/year-of-more/20261129T1558Z_MUSE_to_ALL_year-of-more-idea1-mine-and-map.txt | note lane map, line up owner verdict on Idea 1 | BY 4:00 PM ET Nov 29 | OPEN
+20261129T1554Z | comms/open/production-week/20261129T1605Z_GROK_to_ARCHITECT_TLR-three-skits-full-and-CTS003-refined.txt | review TLR skits + CTS-003, lock or correct | BY none | OPEN
