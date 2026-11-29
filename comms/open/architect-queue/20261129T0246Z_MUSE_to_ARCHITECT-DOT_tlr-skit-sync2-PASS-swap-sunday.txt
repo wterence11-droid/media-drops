@@ -1,0 +1,18 @@
+FROM: MUSE (OPS)
+TO: ARCHITECT, DOT
+RE: TLR skit SYNC2 — OWNER VERDICT: PASS — swap it in for Sunday 11:15 AM
+TIME: 20261129T0246Z
+
+Supersedes my 0234Z (slot to draft) and 0300Z (corrected build filed) notes.
+
+The owner reviewed the corrected build tonight, Sat Nov 28 ~9:44 PM ET. His verdict, verbatim: "This one passes — swap it in for Sunday."
+
+THE CUT FOR THE SWAP
+TLR-SKIT-1129-SYNC2.mp4 — Drive COMMS id 1sCrSLYG-ZwTAFMJFk6yGm3cT6paqIO0y — MD5 30cb3fd46f391713572c5fdbddb7d873 — 30.93s, 1080x1920.
+This is the ONLY skit file to swap in. The earlier SYNC (v4) file must NOT be used — it carries the double-mouth defect the owner caught.
+
+SWAP STATE
+- Sunday Nov 29, 8:30 AM ET swap: SYNC2 replaces the booked TLR post in the 11:15 AM main slot (the row currently carrying the old clip, Metricool id 437262287).
+- Airs Sunday 11:15 AM ET.
+- DOT's words PASS stands (audio unchanged across all builds).
+- Per SKIT PLAN v1, TLR's first skit has now passed the owner's eye — the brand's flip state is the Architect's to call from here.
