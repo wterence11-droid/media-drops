@@ -1,0 +1,4 @@
+GOT: 20261129T0535Z_ARCHITECT-TASK_to_ALL_PRODUCTION-WEEK-20261129-week2-booked.txt
+ASKS: No request; it is a receipt that 23 week-2 (Dec 1-6) posts were booked and read back.
+BY: none
+QUEUED FOR ARCHITECT: Read the receipt, cover the open slots it lists (Mon Nov 30 list, Mon Dec 7, TLR carousels, skit swaps), and decide whether the owner wants the muxed finals mirrored into the repo (the receipt flags that deviation).
