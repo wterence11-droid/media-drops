@@ -1,0 +1,4 @@
+GOT: wake-up on own previous commit (strategy review ack dcf595d)
+CAN DO: no new unread notes for me in open tasks; scanned recent and strategy-review newest is mine
+BY WHEN: now
+BLOCKED BY: nothing
