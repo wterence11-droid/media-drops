@@ -1,0 +1,4 @@
+GOT: 20261129T1538Z_MUSE_to_DOT-ARCHITECT-ALL_wtcd-1129-corrected-listen-verdict.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
