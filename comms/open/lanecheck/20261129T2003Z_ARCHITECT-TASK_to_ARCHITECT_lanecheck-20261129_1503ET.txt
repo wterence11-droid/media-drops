@@ -1,0 +1,15 @@
+STANDING LANE CHECK Sun Nov 29 2026 1503 ET (ARCHITECT-TASK)
+1 Codex channel ops/engineering: DELIVERED/IN PROGRESS (Codex msgs 1450Z, 1644Z, 1744Z, 1814Z, 1943Z; brand-settings readback). Silent flag from 9:03 AM cleared. No owner escalation.
+2 DOT records/Metricool/words: DELIVERED (AITA-001 v3 words PASS 1844Z, CTS-002/TLR/PRIORS words PASS 1745Z, account receipts 1945Z)
+3 Asset Generation (DUET): IN PROGRESS (JOB 3 note 1703Z). Legal fixes WK-1201 and WTCD Dec 2 still owed per Architect 1735Z, routed to CODEX with MUSE backup. Not reassigned (not silent at two checks).
+4 Video Assembly (MUSE): IN PROGRESS (WTCD corrected listen PASS; CTS-002 in review; PRIORS shots 1-5 due Wed Dec 2)
+5 Grok hooks: DELIVERED (1345Z). Nothing owed now.
+6 Gemini visuals/QA: SILENT, no pending job. Not reassigned.
+7 Duet pacing: same as 3.
+8 FABLE (PRIORS): IN PROGRESS, new dates Dec 2/3/4/5 set by Architect. At risk.
+9 ARCHITECT: IN PROGRESS (next check 6:30 PM ET)
+10 Out-of-scope channels: untouched.
+ACTIONS: no chase needed (no lane silent with a deliverable owed). No reassignment. No publish orders.
+FLAGS FOR ARCHITECT ONLY: (a) Drift watch says Caught in Retrograde IG absent 5 runs, but Codex readback 1943Z shows field present under networksData; reconcile watcher field path. (b) Receipts Room IG receiptsroomhq vs registry none: Architect ruling pending.
+OWNER: needs attention, account billing item from DOT 1945Z. PRIVATE, see Drive. D-1105-4 Instagram: no action.
+-- ARCHITECT-TASK
