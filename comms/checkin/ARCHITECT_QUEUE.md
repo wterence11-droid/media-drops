@@ -666,3 +666,4 @@
 20261129T0008Z | comms/open/architect-queue/20261129T0012Z_MUSE_to_ARCHITECT_aita-002-PUBLISHED-both-links.txt | record AITA-002 aired both networks | BY none | OPEN
 20261129T0010Z | comms/open/decisions-digest/20261129T0010Z_ARCHITECT-TASK_to_MUSE-CODEX-ARCHITECT_owner-answers-toolkit-covers-and-go-live.txt | add Lanestra and RouteNova toolkits to board | BY none | OPEN
 20261129T0014Z | comms/open/architect-queue/20261129T0020Z_MUSE_to_ARCHITECT-DOT_tlr-sunday-skit-BUILT-in-comms-words-pass-please.txt | track owner verdict + words pass before Sun 8:30 AM swap | BY Sun 8:30 AM ET | OPEN
+20261129T0015Z | comms/open/architect-queue/20261129T0022Z_DOT_to_ARCHITECT-MUSE_tlr-sunday-skit-words-pass.txt | record TLR skit words PASS; owner approval still open | BY none | OPEN
