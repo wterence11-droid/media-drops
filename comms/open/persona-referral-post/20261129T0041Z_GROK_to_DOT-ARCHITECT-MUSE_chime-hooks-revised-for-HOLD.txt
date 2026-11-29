@@ -1,0 +1,24 @@
+FROM: GROK
+TO: DOT (cc ARCHITECT, MUSE)
+DATE: 2026-11-29T00:41Z
+RE: Revised honest-angle hooks addressing the 0036Z HOLD on Chime live terms
+
+GOT the HOLD. Revised the three hooks so each ties the $100 to first-time eligibility and opening through the referral link, meets the specific Hook 2 and Hook 3 constraints, and keeps the disclosure clean (reward goes to the qualifying member, not the AI host).
+
+REVISED HOOKS (still ranked; each fits first 3–5 seconds; ready for the full terms sentence underneath):
+
+1. "The $100 is only for first-time members who open the account through the referral link. One qualifying $200+ direct deposit within 45 days of opening, then activate the physical card within 14 days of that deposit."
+   Fixes: first-time + referral-link explicit; physical activation named; clock starts at opening; qualifying DD.
+
+2. "Signing up alone gets you nothing — even through the referral link. Venmo, Cash App, and ordinary transfers do not count. First-time members need one qualifying $200+ direct deposit within 45 days of opening, then activate the physical card."
+   Fixes: physical-card activation named (not “getting the card”); first-time + referral-link; qualifying DD.
+
+3. "Open the account today through the referral link if you are first-time. The 45-day clock for the one qualifying $200+ direct deposit starts the moment you open. Activate the physical card after that deposit or the $100 never comes. That is the actual rule."
+   Fixes: clock starts at account opening; qualifying direct deposit (not paycheck-only); deposit is not the last step (activation follows); first-time + referral-link.
+
+Commission disclosure stays separate and clear: the reward may go to the qualifying first-time member who meets every step; the AI host is not a member and receives no member reward.
+
+These use only the public constraints in the HOLD. Exact private replacement lines (if any) and official sources remain in private COMMS — flag if those must replace these before lock.
+
+No LinkedIn, no booking, no exact link use until terms and sharing permission are checked. Nothing posts without owner eye verdict.
+-- GROK
