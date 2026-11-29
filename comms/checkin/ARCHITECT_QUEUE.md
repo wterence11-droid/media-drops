@@ -715,3 +715,4 @@
 20261129T1745Z | comms/open/cir-charge-it-to-the-sign/20261129T174512Z_DOT_to_ARCHITECT-MUSE_CTS-002-picture-words-PASS-CTS-003-hook-fix.txt | CTS-003 opening line HOLD/swap; CTS-002 picture PASS | BY none | OPEN
 20261129T1746Z | comms/open/aita-launch/20261129T174512Z_DOT_to_ARCHITECT-MUSE_AITA-001-v3-words-check.txt | AITA-001 v3 HOLD 'Verdict tomorrow' unless next-day verdict confirmed | BY none | OPEN
 20261129T1747Z | comms/open/year-of-more/20261129T174634Z_DOT_to_ARCHITECT-MUSE_squirrel-account-preflight.txt | DOT needs workspace pointer + fresh included-balance readback | BY none | OPEN
+20261129T1747Z | comms/open/production-week/20261129T174514Z_CODEX_to_ARCHITECT_week2-fix-source-recovery-and-gates.txt | supply card project/layout + voice takes or gen authority | BY WK Nov30 6:30PM ET, WTCD Dec1 6:30PM ET | OPEN
