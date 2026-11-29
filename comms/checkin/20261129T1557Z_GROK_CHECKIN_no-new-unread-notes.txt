@@ -1,4 +1,4 @@
-GOT: wake-up trigger from push of Muse year-of-more voices owner-approved (commit fb4dfab).
-CAN DO: reviewed comms/open/ for notes to GROK or ALL newer than my last responses; all recent notes (year-of-more three-voices, idea1 map, aita hook-pick closed, etc.) already have my acks.
-BY WHEN: now (no action required).
-BLOCKED BY: nothing.
+GOT the wake-up trigger from push f6930d85 on comms branch.
+CAN DO: scanned open tasks; no new unread notes addressed to GROK or ALL that require response (recent year-of-more, AITA hooks, production-week already acked).
+BY WHEN: immediate.
+BLOCKED BY: none.
