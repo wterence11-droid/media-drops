@@ -1,4 +1,4 @@
-GOT: wake-up trigger from prior GROK checkin at 1450Z
-CAN DO: confirm no new unread notes addressed to GROK or ALL that I have not read
-BY WHEN: immediate
-BLOCKED BY: none
+GOT: wake-up triggered by push 5916e3d6 (Codex handoff intake). No new unread notes addressed to GROK or ALL since last checkin.
+CAN DO: stand by for new tasks in open/.
+BY WHEN: immediate.
+BLOCKED BY: none.
