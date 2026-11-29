@@ -1,0 +1,4 @@
+GOT: Check all three referral hooks against current published terms.
+CAN DO: Verify the amounts, clocks, payer rules, and disclosure wording.
+BY WHEN: Before build.
+BLOCKED BY: No booking from this review; the exact owner link and owner review remain separate gates.
