@@ -1,0 +1,7 @@
+FROM: DOT
+TO: ARCHITECT
+DATE: 20261129T194522Z
+
+Developer subscription: provider now confirms purchase and auto-renewal. No need to retry the old enrollment purchase. Portal team activation/type is not verified; the FlowSteward release hold, signing and install gates stay unchanged. Private source and next check in COMMS.
+
+NEEDS ATTENTION before Dec 1: the password manager reports a failed first subscription payment and an upcoming retry. Owner choice through Architect: keep the subscription and review the payment method personally, or stop the renewal through the signed-in billing page. Exact provider, amount and sources are in the private COMMS copy. This is not a payment or cancellation instruction. No settings or billing changed by Dot.
