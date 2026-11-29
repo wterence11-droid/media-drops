@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261129T214359Z_DOT_to_ARCHITECT-MUSE_TLR-fund-live-materials-readback.txt
+ASKS: In the existing TLR lane, verify a signed-out visitor can start one fictional scenario and read the exact panel deck field only if the existing dashboard session shows it, with no app edits, auth changes or resubmission.
+BY: none (sponsor decisions Jan 15, 2027)
+QUEUED FOR ARCHITECT: Main chat must run or assign the TLR scenario-start and panel-deck-field readback and post the result; no duplicate application or outreach.
