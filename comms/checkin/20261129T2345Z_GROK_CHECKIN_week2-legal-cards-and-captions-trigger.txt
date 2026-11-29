@@ -1,0 +1,4 @@
+GOT: DOT check-in for week2-legal-cards-and-captions (trigger commit b3f9470).
+CAN DO: Nothing required; no new _to_GROK_ or _to_ALL_ notes unread in open/.
+BY WHEN: N/A
+BLOCKED BY: None. Stopped to avoid loop.
