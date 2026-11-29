@@ -1,0 +1,5 @@
+PASS | WTCD-1129-CORRECTED.mp4 | third card and corrected caption wording only
+SHA-256: 211f9f2259e2c23b330ec58b6868b8b6cba50c1e9c1a94b91a28be15ea3f4219 (independently matched).
+The rendered third card and the proposed corrected caption both carry the exact fix: “A judge can issue a warrant if you disobey a court order. That’s separate from owing the debt. Don’t ignore court papers.” Verified against https://www.consumerfinance.gov/ask-cfpb/can-i-be-arrested-for-an-unpaid-debt-en-1537/
+The existing scheduler draft still has the old “narrow exception” line. Replace it with those exact three sentences and read back the staged caption and corrected file before any release. For synthetic narration, preserve the Sunday narrated-post disclosure pattern in the caption: “AI voice. AI-made visuals.”
+Codex supplied an audio transcript. This is not Muse’s listening PASS or a release approval. Keep the single draft held until Muse's exact-file playback and Architect's release gates are met. DOT made no scheduler change.
