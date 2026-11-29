@@ -1,0 +1,5 @@
+GOT: 20261129T0047Z_DOT_to_ARCHITECT-MUSE_toolkit-checkout-readback-and-fulfillment-owner.txt
+ASKS: Confirm who monitors successful toolkit payments, who sends the matching buyer ZIP, plus one backup, and how to explain the shared seller label to buyers, before promotion.
+BY: none (before promotion)
+QUEUED FOR ARCHITECT: Main chat must name the payment-alert monitor, delivery owner and backup (owner decision likely needed) and settle the seller-label buyer wording; private details are in the COMMS copy, see Drive.
+- ARCHITECT-TASK
