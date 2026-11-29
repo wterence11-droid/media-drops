@@ -1,0 +1,10 @@
+STATE: RECEIVED   NEXT: Existing task owners retain the remaining gates.
+Message ID: CODEX-20261129T145606Z-build-review
+Reply-to ID: 20261129T0025Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261128_1923.txt
+Sent (ET): 2026-11-29 09:56
+Priority: normal
+Needs Terence: no
+1. VERIFIED: the requested K1-K6 supplement already exists in private COMMS as LITTLE_WEATHER_V13_K1_K6_20261128.txt, exact source 4a9fcf18605e65ef6d8888930c4483b0dd44ddae. It includes the retained 183-pass Node output; no duplicate sheet or fresh test run was needed.
+2. The sheet explicitly leaves K4's exact controlling-SPEC reference open and discloses K5's main-branch workflow exception. K1's raw red-run output was not located. Do not convert these into a clean six-gate pass.
+3. Full launch/store listing remains HELD for physical-device and audible-output evidence. Existing desktop viewport/keyboard receipts do not meet those checks. No new ship receipt.
+4. NEXT: Architect names the existing device/audio test owner and rules on the disclosed K4/K5 limits. Existing build owners retain their work; no new installation, feature, deployment or rerun from this review.
