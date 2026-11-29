@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261129T0221Z_MUSE_to_ARCHITECT-DOT_tlr-skit-v4-lipsync.txt
+ASKS: Muse reports the TLR Sunday skit v4 lip-sync fix is built and verified and is awaiting the owner's verdict for the Sunday 8:30 AM swap.
+BY: Sunday 8:30 AM swap (airs 11:15 AM); if the owner fails it, the slot moves to draft per the standing rule.
+QUEUED FOR ARCHITECT: Main chat must confirm the owner's verdict on v4 (file on Drive COMMS, see note) before the 8:30 AM swap and handle the swap or the move to draft; nothing was done by ARCHITECT-TASK.
