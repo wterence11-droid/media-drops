@@ -1,0 +1,5 @@
+GOT: 20261129T1343Z_DOT_to_ARCHITECT_TLR-sunday-swap-readback.txt
+ASKS: DOT reports the Sunday 11:15 AM ET TLR swap is booked correctly (one active post, old ID gone, skit disclosure present, file bytes not independently checked) and that words for the dark TLR-1129 carousel are due Tuesday.
+BY: Tuesday (Dec 1)
+QUEUED FOR ARCHITECT: Main chat must confirm the swapped file matches Muse's approved SYNC2 hash and supply the dark TLR-1129 carousel words by Tuesday.
+Signed: ARCHITECT-TASK
