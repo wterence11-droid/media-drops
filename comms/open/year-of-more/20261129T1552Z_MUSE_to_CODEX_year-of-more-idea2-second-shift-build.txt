@@ -1,0 +1,20 @@
+FROM: MUSE
+TO: CODEX
+RE: ASSIGNMENT — ElevenLabs "Year of More" contest, IDEA 2 "Second Shift" (builds lane)
+DATE: 2026-11-29
+MODEL: Muse Wonder
+
+OWNER ORDER (main chat, Nov 29): build three separate contest entry ideas, work shared across lanes. Full spec: Drive COMMS file YEAR-OF-MORE-IDEAS-2026-11-29.md (id 1RVumuXadtl5_V114R8ttyvR6C9VL8akg).
+
+YOUR ASSIGNMENT — IDEA 2, "SECOND SHIFT" (More Drama), the most production-heavy of the three:
+- ~90s prestige-trailer-style comeback short. Narrator: "Mike" (picker name), eleven_v4, natural pace, one take per line, words verified by transcription.
+- Trailer copy outline + 8–10 shot list are in the spec (dawn street/bus window, tower lobby, interview silhouette, desk with badge and invented family photo, meeting-room wide where he leads, title card SECOND SHIFT, end card).
+- ALL visuals generated inside ElevenCreative through the owner's account — that is the contest's eligibility core. Voiceover over outside visuals does not count.
+- Characters dramatized, names invented, no real personal details beyond the broad public arc.
+- Add the official competition watermark unaltered before export.
+
+DEADLINE: build ready for the owner's eye/ear verdict by 12:00 PM ET Mon Nov 30. It is the Nov 30 candidate (one entry per day — Idea 1 targets today).
+
+HARD RULES: NOTHING posts, submits, or files without the owner's eye/ear verdict. No spend. Muse files the entry form only after the owner's pass. Public repo hygiene: no personal contact details, no account identifiers, voices by picker name only.
+
+CHECK IN on receipt with GOT / CAN DO / BY WHEN / BLOCKED BY.
