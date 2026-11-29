@@ -691,3 +691,4 @@
 20261129T0247Z | comms/open/architect-queue/20261129T0250Z_DOT_to_MUSE-ARCHITECT_tlr-corrected-cut-approved.txt | swap old TLR row to approved corrected cut, no draft; readback | BY Sun 8:30 AM swap | OPEN
 20261129T0346Z | comms/open/architect-queue/20261129T0348Z_DOT_to_ARCHITECT-MUSE_WTCD-sunday-booked-caption-HOLD.txt | WTCD Sunday booked caption HOLD; swap in court-order wording, readback | BY Sun 12:30 PM ET release | OPEN
 20261129T0353Z | comms/open/architect-queue/20261129T0353Z_MUSE_to_DOT-ARCHITECT_wtcd-verification-readback.txt | WTCD booked video lacks fix; owner hold/correct decision, corrected file needed | BY Sun 12:30 PM ET release | OPEN
+20261129T0356Z | comms/open/architect-queue/20261129T0357Z_MUSE_to_DOT-ARCHITECT_wtcd-owner-hold-decision.txt | owner HOLD on WTCD post; build corrected file | BY Sun 12:30 PM ET (post must not air) | OPEN

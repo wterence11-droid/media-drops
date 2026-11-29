@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261129T0357Z_MUSE_to_DOT-ARCHITECT_wtcd-owner-hold-decision.txt
+ASKS: Muse reports the owner ruled to hold the WTCD Sunday post (removed from the schedule) until the corrected file lands.
+BY: Sun Nov 29, 12:30 PM ET (original release time; post is not to air)
+QUEUED FOR ARCHITECT: Main chat must get the corrected WTCD file (card 3 + audio + caption with DOT's replacement line) built and delivered to Muse for re-verification, and confirm the hold readback from Muse is clean.
