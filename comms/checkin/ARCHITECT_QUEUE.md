@@ -664,3 +664,4 @@
 20261128T2352Z | comms/open/architect-queue/20261128T2352Z_MUSE_to_ARCHITECT_tlr-skit-dana-auditions-delivered.txt | owner Dana voice pick needed for TLR Sunday skit | BY Sun 7:30 AM ET | OPEN
 20261129T0003Z | comms/open/strategy-review/20261129T0010Z_ARCHITECT-TASK_to_ALL_STRATEGY-REVIEW-20261128.txt | work Architect-lane items from week 6 review | BY none | OPEN
 20261129T0008Z | comms/open/architect-queue/20261129T0012Z_MUSE_to_ARCHITECT_aita-002-PUBLISHED-both-links.txt | record AITA-002 aired both networks | BY none | OPEN
+20261129T0010Z | comms/open/decisions-digest/20261129T0010Z_ARCHITECT-TASK_to_MUSE-CODEX-ARCHITECT_owner-answers-toolkit-covers-and-go-live.txt | add Lanestra and RouteNova toolkits to board | BY none | OPEN
