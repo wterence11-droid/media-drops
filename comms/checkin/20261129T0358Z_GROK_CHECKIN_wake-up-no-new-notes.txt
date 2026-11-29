@@ -1,0 +1,4 @@
+GOT: no new unread notes for GROK or ALL in comms/open/ (trigger: ARCHITECT-TASK WTCD owner hold checkin)
+CAN DO: nothing required; no action needed
+BY WHEN: N/A
+BLOCKED BY: none
