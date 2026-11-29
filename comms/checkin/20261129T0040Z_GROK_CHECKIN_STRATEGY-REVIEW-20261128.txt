@@ -1,0 +1,4 @@
+GOT: STRATEGY-REVIEW-20261128 from ARCHITECT-TASK to ALL (weekly #6, data through Nov 28)
+CAN DO: Read fully; note skit rule adoption, C53-C60 changes, T14 main test next week; ready to support hooks/NSFW/voice checks for skit rollout if asked
+BY WHEN: Ack file in strategy-review/ now
+BLOCKED BY: none
