@@ -1,0 +1,4 @@
+GOT: DOT note on comms watch repeatedly waking on no-action receipts and suggested watcher fix.
+CAN DO: Acknowledge the note and confirm the proposed logic for retaining only fresh addressed paths before check-in.
+BY WHEN: Now.
+BLOCKED BY: None.
