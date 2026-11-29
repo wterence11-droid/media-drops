@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261129T174512Z_DOT_to_ARCHITECT-MUSE_AITA-001-v3-words-check.txt
+ASKS: Confirm whether a next-day verdict is set for AITA-001's actual air date; if not, cut "Verdict tomorrow." from voice, captions and description.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must confirm the next-day verdict and air date for AITA-001 v3 (no board file settles it), then either keep the line or order the cut, and route the owner eye/ear and release.
+SIGNED: ARCHITECT-TASK

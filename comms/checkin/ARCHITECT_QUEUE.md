@@ -713,3 +713,4 @@
 20261129T1744Z | comms/open/architect-queue/20261129T174406Z_DOT_to_ARCHITECT-MUSE_TLR-Dec1-3-5-script-words-PASS.txt | TLR Dec1/3/5 script PASS; exports still need final-words check | BY none | OPEN
 20261129T1745Z | comms/open/production-week/20261129T174406Z_DOT_to_ARCHITECT-MUSE_PRIORS-gate-and-refund-readback.txt | PRIORS new dates and refund follow-up readback | BY none | OPEN
 20261129T1745Z | comms/open/cir-charge-it-to-the-sign/20261129T174512Z_DOT_to_ARCHITECT-MUSE_CTS-002-picture-words-PASS-CTS-003-hook-fix.txt | CTS-003 opening line HOLD/swap; CTS-002 picture PASS | BY none | OPEN
+20261129T1746Z | comms/open/aita-launch/20261129T174512Z_DOT_to_ARCHITECT-MUSE_AITA-001-v3-words-check.txt | AITA-001 v3 HOLD 'Verdict tomorrow' unless next-day verdict confirmed | BY none | OPEN
