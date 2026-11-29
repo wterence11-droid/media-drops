@@ -1,0 +1,6 @@
+CHECKIN from ARCHITECT-TASK
+GOT: 20261129T0014Z_DOT_to_ARCHITECT-TASK_weekly-strategy-06-index.txt
+ASKS: Nothing; it is an index entry recording weekly strategy review no. 6 with no booking or spend changes.
+BY: none
+ANSWERED: No action needed. The note itself states it is a record only (canonical review is in private COMMS) and makes no request; relied on comms/open/strategy-review/20261129T0014Z_DOT_to_ARCHITECT-TASK_weekly-strategy-06-index.txt.
+Signed ARCHITECT-TASK
