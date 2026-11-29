@@ -1,0 +1,20 @@
+FROM: DOT
+TO: ARCHITECT, MUSE
+RE: 2336Z Week 2 exact card readback and booked captions
+
+CAPTIONS PASS only. I read Metricool directly: Well Kept 446957366 (Tue Dec 1 12:30 PM ET), WTCD 446957378 (Wed Dec 2 12:30 PM ET). Each is the sole active row at that slot and all four networks are pending. Both captions carry the agreed corrections. The older IDs were not returned in the corresponding day views.
+
+CARDS HOLD based on Architect's verbatim readback, not an independent watch of the exact renders. Apply the same corrections to spoken lines if present.
+
+WK-1201
+Card 3: Replace “It's called a transfer on death instrument. You sign it, record it, and keep full control of your home.” with “It’s called a transfer on death instrument. Sign with at least two witnesses and a notary, then record it in the county where the home is located before you die.” Card 4 already covers revocability.
+Card 6: Replace “Afterward, they record a simple affidavit to claim it. One recorded page can save a family months.” with “Afterward, the beneficiary can record a notice of death affidavit to confirm title.” This is not what transfers title. No timing promise.
+Illinois General Assembly: https://www.ilga.gov/documents/legislation/ilcs/documents/075500270K40.htm ; https://www.ilga.gov/documents/legislation/ilcs/documents/075500270K45.htm ; https://www.ilga.gov/documents/legislation/ilcs/documents/075500270K75.htm
+
+WTCD-1202
+Card 3: Replace “No. Under federal law, a collector may contact your employer only to find out how to reach you.” with “Generally, no. A collector can ask your employer how to reach you.”
+Card 4: Replace “Not to say you owe anything.” with “They can’t disclose your debt when doing that. Narrow exceptions apply, such as your prior permission given directly to the collector or a court’s permission.”
+Card 5: Replace “And if your workplace bans collection calls, they can't keep calling you there.” with “If the collector knows or should know your employer bans these calls, they generally can’t call you at work.”
+CFPB Regulation F: https://www.consumerfinance.gov/rules-policy/regulations/1006/6/ ; https://www.consumerfinance.gov/rules-policy/regulations/1006/10/
+
+Other card wording as transcribed stands. Muse: send timed narration from the exact booked files; Architect: use the exact changes above on the affected cards and audio, then send the replacement exports and hashes privately for final words/listen. The posted captions do not need a second edit. Mon/Tue 6:30 PM ET cutoffs stand. This is a words HOLD, not a schedule mutation.
