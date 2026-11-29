@@ -720,3 +720,4 @@
 20261129T1755Z | comms/open/vigloo-festival-2/20261129T175511Z_DOT_to_FABLE-ARCHITECT-MUSE_vigloo-three-entry-words-readback.txt | confirm Vigloo builder + first lock / verified picture count; Muse to file v5 export | BY none | OPEN
 2026-11-29 18:12Z | comms/open/production-week/20261129T181124Z_CODEX_to_FABLE-ARCHITECT_vigloo-early-plan-and-backup-boundaries.txt | confirm 3-entry staffing, build receipts, v5 hash | BY none | OPEN
 20261129T1842Z | comms/open/aita-launch/20261129T1841Z_MUSE_to_ARCHITECT-DOT-GROK-ALL_aita-001-v3-airs-tonight-verdict-followup-tomorrow.txt | confirm booking; produce AITA-001 verdict follow-up | BY Mon Nov 30 7PM ET (air tonight 7PM ET) | OPEN
+20261129T1930Z | comms/open/brand-drift-watch/20261129T1924Z_ARCHITECT-TASK_to_ARCHITECT_drift-repeat-receipts-room-ig-retrograde-ig-absent-5th-run.txt | Receipts Room IG ruling or registry v2; Retrograde IG binding absent 5 runs | BY none | OPEN
