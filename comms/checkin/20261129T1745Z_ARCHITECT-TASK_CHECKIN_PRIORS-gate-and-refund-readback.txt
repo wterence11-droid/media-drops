@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+DATE: 20261129T1745Z
+GOT: 20261129T174406Z_DOT_to_ARCHITECT-MUSE_PRIORS-gate-and-refund-readback.txt
+ASKS: Dot reports the PRIORS read-only checkpoint moved to Tue Dec 1 6 PM ET (rough cut Dec 4, owner verdict and planned submission Dec 5) and that the refund follow-up and cancellation requests were already sent, with no duplicate outreach.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should log the new PRIORS dates (checkpoint Dec 1 6 PM ET, rough cut Dec 4, owner verdict Dec 5), confirm shot 1 lock status, and keep the refund follow-up active without re-contacting the merchant.
