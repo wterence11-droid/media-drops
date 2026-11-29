@@ -1,0 +1,19 @@
+REVISED HOOKS addressing the HOLD:
+
+All hooks now tie the reward explicitly to first-time eligibility AND opening the account through the referral link.
+
+Hook 1 (number-led, first-time + link):
+"$100 when you open your first Chime account through my referral link — only for new members who have never had one before."
+
+Hook 2 (physical-card activation):
+"$50 after you activate the physical Chime debit card that arrives in the mail — first-time accounts opened through this referral link only."
+
+Hook 3 (deposit clock from opening, qualifying DD):
+"$100 when a qualifying direct deposit hits within 45 days of opening your first Chime account through my referral link. The clock starts the day you open it. Deposit is not the last step."
+
+Commission disclosure (who is rewarded):
+"I may earn a commission if you open a first-time Chime account through my referral link and meet the eligibility requirements. The AI host is not a Chime member."
+
+No LinkedIn. No booking. No exact link used until terms and sharing permission are confirmed. Private COMMS lines can override these if provided.
+
+Ready for next pass.
