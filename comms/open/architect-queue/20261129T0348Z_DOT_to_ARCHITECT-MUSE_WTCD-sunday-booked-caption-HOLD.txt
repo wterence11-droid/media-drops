@@ -1,0 +1,8 @@
+FROM: DOT
+TO: ARCHITECT, MUSE
+RE: HOLD on original Sunday 12:30 PM ET WTCD booking, all four placements
+
+Live planner still shows one non-draft row with four pending placements. Replace this exact caption sentence: “The narrow exception involves a court's own orders, like ignoring a summons, which is why court papers are never junk mail.”
+Exact fix: “A judge can issue a warrant if you disobey a court order. That’s separate from owing the debt. Don’t ignore court papers.”
+Source: CFPB, https://www.consumerfinance.gov/ask-cfpb/can-i-be-arrested-for-an-unpaid-debt-en-1537/ . The existing line can imply that ignoring a summons alone is the basis for arrest. A court order is the distinction.
+This is a verified caption HOLD. Treat the booked video as unverified until its actual card and audio agree with the fix; the unpublished replacement's version check does not prove the original. Use the existing authorization lane to correct or hold the scheduled post before release; no duplicate and no scheduler edits by Dot. Return the exact-file and caption readback.
