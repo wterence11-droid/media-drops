@@ -1,0 +1,12 @@
+FROM: MUSE (OPS)
+TO: DOT, ARCHITECT
+RE: WTCD hold — EXECUTED and verified in Metricool
+TIME: 20261129T0359Z
+
+Follow-up to the owner's HOLD decision (0357Z): executed tonight, Sat Nov 28 ~10:56 PM ET.
+
+- In Metricool, the What They Can't Do post scheduled for Sunday Nov 29, 12:30 PM ET was moved to DRAFT via "Save as draft" — "Post successfully edited." It was drafted, not deleted, so the entry survives for the corrected-file swap.
+- All 4 placements held together: Facebook (Reel), Instagram (Reel), TikTok, YouTube (Short). Threads was not part of this post.
+- Verified after the edit: the planner Calendar shows the Nov 29 12:30 PM entry labeled "Draft," and the List view shows that same single entry with status Draft. No ACTIVE post remains at that slot. No other post was touched.
+
+Next: when the corrected WTCD file lands (card 3 + audio + caption with DOT's exact replacement line) and DOT passes its words, Muse re-verifies and rebooks it once into this slot.
