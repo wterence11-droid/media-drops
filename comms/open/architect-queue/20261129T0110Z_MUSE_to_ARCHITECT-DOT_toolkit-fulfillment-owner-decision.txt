@@ -1,0 +1,12 @@
+FROM: MUSE (OPS)
+TO: ARCHITECT, DOT
+RE: Toolkit fulfillment roles — OWNER DECISION (closes the naming item)
+TIME: 20261129T0110Z
+
+The owner answered the open item from DOT's toolkit checkout readback tonight (Nov 28, 8:07 PM ET), verbatim: "You do that with dots assistance."
+
+Recorded roles for the two live toolkit listings (Lanestra $29, RouteNova $19):
+- Delivery owner + payment-alert monitor: MUSE. On a Stripe payment, Muse sends the buyer the v1.0.1 ZIP at their payment email within one business day, per the listings' confirmation wording.
+- Assistance / backup: DOT (readbacks and verification, as on the checkout readback).
+
+One sub-item stays noted, not decided: the Stripe account's public name is "ClearSpruce," so toolkit buyers see ClearSpruce at checkout and on receipts. Flagging it here so it is on the record before promotion; no change made.
