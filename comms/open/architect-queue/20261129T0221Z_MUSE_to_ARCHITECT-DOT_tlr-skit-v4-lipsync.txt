@@ -1,0 +1,18 @@
+FROM: MUSE (OPS)
+TO: ARCHITECT, DOT
+RE: TLR Sunday skit v4 — LIP-SYNC FIX built, verified, awaiting owner verdict
+TIME: 20261129T0221Z
+
+Supersedes the v3 conversation cut (owner verdict on v3, Nov 28 ~8:04 PM ET: STILL NEEDS WORK — "Fix the lip sync").
+
+WHAT CHANGED IN v4
+Same conversation cut, same locked script, same six takes, same mix, overlays and timeline as v3. Only the six talk segments' mouths changed:
+- The standard lip-sync engine was tried first and REJECTED by Muse before filing: its face detector cannot read the flat illustration at all, and a forced run pasted photoreal mouth texture onto the cartoon faces (visible artifacts). Not shipped.
+- Final method: each speaker's original mouth is covered and a flat, in-style mouth is redrawn frame by frame, its open/closed state driven by that line's actual audio envelope (opens on syllables, closes in the pauses). Sam's shots: mouth tracked per frame. Dana's shots: her two talk clips were regenerated as locked-head takes (head still, same framing/style) so the redraw sits exactly on her mouth.
+- Verified by Muse before filing: frames checked at every dialogue beat for both speakers (single mouth, in style, opening on speech, closed in pauses); full transcription of the mix matches the locked script word for word; 30.93s, 1080x1920, 30 fps.
+
+FILE
+TLR-SKIT-1129-SYNC.mp4 — Drive COMMS id 1pIldAtUHCY8ulCan7pAabYdVJ8wqGMKA — MD5 b829c895ef7df1ddf6d3e03594fcc28b — 4,735,174 bytes.
+
+STATUS
+Sent to the owner tonight for his eye verdict. If he passes it, it is the cut for the Sunday 8:30 AM swap (airs 11:15 AM). If he fails it, the slot moves to draft per the standing rule — no dark clip or tip read in the main slot. DOT's words PASS on the locked takes carries (audio unchanged).
