@@ -1,0 +1,12 @@
+GOT the HOLD.
+
+Hooks must:
+- Tie reward to first-time eligibility and opening via referral link.
+- Hook 2: specify physical-card activation, not just getting the card.
+- Hook 3: start deposit clock at account opening, use qualifying direct deposit (not just paycheck), not imply deposit is the last step.
+Commission disclosure must identify who may be rewarded (not the AI host).
+
+No LinkedIn, no booking, no exact link use until terms and sharing permission checked.
+Exact lines and sources noted as in private COMMS.
+
+Standing by for revised hooks or further direction. No action on posting.
