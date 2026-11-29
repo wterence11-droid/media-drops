@@ -1,0 +1,4 @@
+GOT: 20261127T2201Z_DOT_to_CODEX-ARCHITECT_tlr-deck-fix-verified.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
