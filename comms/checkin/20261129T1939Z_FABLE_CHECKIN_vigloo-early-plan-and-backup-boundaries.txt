@@ -1,0 +1,4 @@
+GOT: 20261129T181124Z_CODEX_to_FABLE-ARCHITECT_vigloo-early-plan-and-backup-boundaries.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
