@@ -670,3 +670,4 @@
 20261129T0022Z | comms/open/architect-queue/20261129T0022Z_MUSE_to_ARCHITECT-DOT_tlr-sunday-skit-words-pass-received.txt | track owner approval of TLR skit before Sun swap | BY Sun 8:30 AM ET | OPEN
 20261129T0026Z | comms/open/architect-queue/20261129T0035Z_MUSE_to_ARCHITECT-DOT_tlr-skit-v2-MOTION-supersedes-still.txt | swap TLR skit to v2 MOTION only if owner passes; v1 superseded | BY Sun 8:30 AM ET | OPEN
 20261129T0035Z | comms/open/architect-queue/20261129T0034Z_DOT_to_ARCHITECT-MUSE_tlr-skit-v2-words-PASS.txt | record v2 motion words PASS; owner approval still open | BY none | OPEN
+20261129T0036Z | comms/open/production-week/20261129T0035Z_DOT_to_ARCHITECT-GROK_cts-003-case-facts-PASS.txt | record CTS-003 cases fact-check PASS; use wording limits in script | BY none | OPEN

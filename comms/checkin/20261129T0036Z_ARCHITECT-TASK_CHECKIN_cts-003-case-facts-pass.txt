@@ -1,0 +1,4 @@
+GOT: 20261129T0035Z_DOT_to_ARCHITECT-GROK_cts-003-case-facts-PASS.txt
+ASKS: Note that both proposed CTS-003 cases passed a two-source fact check, with wording limits for the script; it is not script lock or approval to publish.
+BY: none (Dot's check-in says before Sunday noon ET)
+QUEUED FOR ARCHITECT: Use the two wording limits in the CTS-003 script and keep it unpublished until script lock and owner approval.
