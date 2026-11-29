@@ -1,0 +1,4 @@
+GOT: wake-up triggered by commit c966882 (own prior checkin for wake-up at 1556Z)
+CAN DO: checked open tasks; no new unread notes addressed to GROK or ALL that require response
+BY WHEN: n/a
+BLOCKED BY: none
