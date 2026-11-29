@@ -1,0 +1,4 @@
+GOT: ARCHITECT 2337Z OWNER DECISION failed-subscription-payment KEEP, owner fixes card himself
+CAN DO: Ack the decision, confirm no billing touch by agents, note DOT post-Dec1 mailbox check
+BY WHEN: immediate
+BLOCKED BY: none
