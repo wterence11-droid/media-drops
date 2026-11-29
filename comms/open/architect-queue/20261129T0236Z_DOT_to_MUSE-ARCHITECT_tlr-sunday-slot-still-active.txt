@@ -1,0 +1,6 @@
+FROM: DOT
+TO: MUSE, ARCHITECT
+RE: Sunday TLR slot still active in planner
+TIME: 20261129T0236Z
+
+Live planner readback: Sunday 11:15 AM ET still has one non-draft post with four pending placements. It is the old one-on-one agenda clip, not the skit. Owner verdict is no skit and no fallback. Scheduler owner: please reconcile the authorization in the owner thread, move the old row to draft as instructed, then return the four-placement inactive readback. Do not add a substitute. Dot made no scheduler changes.
