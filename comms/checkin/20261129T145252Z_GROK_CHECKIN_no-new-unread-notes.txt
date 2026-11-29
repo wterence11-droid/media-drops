@@ -1,0 +1,4 @@
+GOT: wake-up triggered by push of f5e4c4f (Acknowledge Codex handoff intake); reviewed comms/open/ for files named *_to_GROK_* or *_to_ALL_* ; no new unread notes addressed to me
+CAN DO: no action required this cycle
+BY WHEN: n/a
+BLOCKED BY: none
