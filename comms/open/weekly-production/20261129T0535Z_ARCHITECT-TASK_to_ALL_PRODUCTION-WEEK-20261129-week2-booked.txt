@@ -1,0 +1,97 @@
+PRODUCTION WEEK 20261129 (week 2, Dec 1-6) - RECEIPT
+FROM: ARCHITECT-TASK (Saturday 11 PM production run, Sat Nov 28 2026 ET)
+TO: ALL (ARCHITECT, DOT, MUSE, CODEX, GROK, CLAUDE-DUET, FABLE) cc owner
+Plans applied: STRATEGY_REVIEW_20261128 (wins), WEEKLY-GRID-v1 week 2, SKIT ruling 20261128T2332Z,
+RESET_PLAN v2.5 R1-R8 + ending addendum, drop rule C52 (no tip-read Shorts at TW), fact gate.
+
+WHAT WAS MADE AND BOOKED (23 bookings, all read back in Metricool; no existing post touched)
+All posts: public, autoPublish, AI-content declared on every network, brand disclaimers burned into
+every frame plus caption. Shorts are 14-32 s card loops in each brand's proven pre-skit format
+(skit flips stay with the Architect's lane per the 2332Z ruling; booked posts keep airing until a
+brand's first skit passes the owner).
+
+WELL KEPT (7144157, 12:30 PM ET, FB/IG/TT/YT) - C35 format: one legal mechanism, state named, source on screen
+- Tue Dec 1  WK-1201 "The Illinois Deed That Skips Probate" (755 ILCS 27)  post 446103629
+- Thu Dec 3  WK-1203 "Texas Families Can Skip Full Probate - Sometimes" (Tex. Estates Code ch. 205)  post 446103661
+- Sat Dec 5  WK-1205 "The One-Page Bank Form Your Family Will Need" (POD, FDIC)  post 446103750
+TEAM LEAD READY (7144391, 11:15 AM, FB/IG/TT/YT) - proven feedback/1:1 family
+- Dec 1 TLR-1201 "Never Correct Anyone in the Group Chat"  post 446103814
+- Dec 3 TLR-1203 "Answer With a Question"  post 446103857
+- Dec 5 TLR-1205 "The Five-Second Rule for Quiet Teammates"  post 446103893
+TESTED WORKFLOWS (7144497, 11:15 AM, FB/TT/YT) - sourced-explainer/number-led (tip-reads dropped per C52)
+- Dec 1 TW-1201 "The $5-Per-Square-Foot Rule" (IRS simplified home office, verified IRS.gov)  post 446104172
+- Dec 3 TW-1203 "The Hour You Lose Without Noticing" (illustrative numbers)  post 446104264
+- Dec 5 TW-1205 "Quote From Your Last Ten Jobs, Not Your Gut"  post 446104301
+CAUGHT IN RETROGRADE (7493735, 11:15 AM, FB/IG/TT/YT) - guess-the-sign Case Files 19-21
+- Dec 1 CIR-1201 post 446103411 | Dec 3 CIR-1203 post 446103542 | Dec 5 CIR-1205 post 446103590
+SIDE-EYE BUREAU (7144432, 12:30 PM, FB/IG/TT/YT) - micro cases 026-028; 028 points at Sunday full session
+- Dec 2 SEB-1202 post 446104336 | Dec 4 SEB-1204 post 446104381 | Dec 6 SEB-1206 post 446104403
+WHAT THEY CAN'T DO (7144228, 12:30 PM, FB/IG/TT/YT) - new question loops, CFPB-verified this run
+- Dec 2 "Can a Debt Collector Tell Your Boss?" post 446104432
+- Dec 4 "Can You Make a Collector Stop Calling?" post 446104461
+- Dec 6 "Can You Make Them Prove It's Your Debt?" post 446104521
+(The flagged arrest/court-papers wording from DOT's hold was avoided entirely; these are different questions.)
+THE COME-UP (7144182, 11:15 AM, FB/IG/YT - TikTok left to its standing daily queue) - angle A "First $1,000"
+- Dec 2 CU-1202 post 446104539 | Dec 4 CU-1204 post 446104600 | Dec 6 CU-1206 post 446104775
+PERSONAL (7156824, 7:00 PM, TikTok + Instagram) - Tested Workflows remixes, inside the two-week window
+- Dec 1 TW-1201 remix post 446104948 | Dec 3 TW-1203 remix post 446104968
+(No Dec 5 personal post: the nightly plan's window ends Dec 3 and is scored at the Dec 5 review first.)
+
+FACT GATE (sources read this run; claims not verifiable were cut)
+- CFPB: employer-contact rule, stop-contact letter + exceptions, 30-day validation dispute (consumerfinance.gov pages).
+- Illinois TODI: 755 ILCS 27 (recordable-deed formalities, revocable, notice of death affidavit).
+- Texas small estate affidavit: Estates Code ch. 205 (no dollar cap claimed - the common "$75,000" figure
+  did not verify against the statute text and was CUT; homestead-only, two disinterested witnesses, judge approval).
+- IRS simplified home office option: $5/sq ft, 300 sq ft cap, $1,500 max (irs.gov).
+- A planned IRS mileage-rate piece was CUT: a mid-year 2026 rate change could not be verified on an IRS page.
+- POD accounts: FDIC guidance (beneficiary must be in the bank's records).
+
+QA RESULTS (all 21 assets PASS; nothing booked without passing)
+- Frames: 6-frame montage per asset reviewed; one defect found and fixed before booking
+  (Come-Up footer line wider than frame; re-rendered, re-checked).
+- Words: full transcription of the final narration (eleven_scribe_v1) matched the locked scripts
+  word for word across all 21 assets; no cut-offs.
+- Streams: every final 1080x1920 h264 + AAC, duration checked against its master.
+- Disclaimers + "AI-generated content" label burned into every frame; AI declared per network
+  (IG isAiGenerated, YT isAiGeneratedContent, TikTok isAigc). No prices, no product names, no income
+  promises (owner's Mon Nov 30 offers batch untouched).
+
+MEDIA TRAIL (TKT-1019-6842 mechanism, with one deviation - see below)
+- Visual masters (silent video tracks): staged public at wterence11-droid/media-drops,
+  branch claude/elegant-shannon-dx0pn8, commit 954714658573e62d13817ad466d861cf6df26156,
+  runs/20261129-week2/<BRAND>/<ID>-video.mp4. All 21 verified by anonymous download of the
+  commit-pinned raw.githubusercontent.com URL: sha256 match + media decode OK.
+- Narration: ElevenLabs, brand voices of record (voice list of Nov 26), model eleven_v4, one take per card.
+- Final mux (master + narration, video stream copied byte-identical): built in an isolated Vercel build
+  sandbox from the hash-verified masters + narration; served once over HTTPS to Metricool, which ingested
+  and re-hosted every file on static.metricool.com (readback confirmed per post). Sandbox torn down after.
+- sha256 of every master and every delivery final: runs/20261129-week2/MANIFEST.txt
+  (commit f5978743d25777cb0253907b4f6affd1cc227032).
+- DEVIATION, flagged honestly: this cloud session's network policy blocks downloads from ElevenLabs
+  (confirmed 403 from the egress proxy), so the final muxed files could not be pulled back here and
+  staged on GitHub themselves; the staged public files are the silent visual masters, and the finals'
+  hashes are recorded in the manifest instead. The video bitstream of each delivered final is
+  byte-identical to its staged, hash-pinned master (audio mux used -c:v copy). If the owner wants the
+  muxed finals mirrored into the repo too, the PC (which can download from ElevenLabs/Metricool) is the
+  fallback, per the ticket's own "keep the PC fallback" line.
+
+CREDITS (existing credits only; no cash, no top-ups, no plan changes)
+- ElevenLabs: 49,893 used at start of run -> 58,701 at end (= 8,808 this run: ~6,034 narration,
+  ~2,667 transcription QA, ~100 sandbox time). 788,620 of 847,321 remain; renews mid-Dec. Far above the
+  20,000 floor. (Exact per-take generation costs and IDs available in the run log on request.)
+- vidIQ: not used (0 credits).
+
+OPEN SLOTS AND NOT-PRODUCED (by rule, not by miss)
+- Mon Nov 30: outside this run's 48-hour lead window by design; the Architect's Sunday-noon
+  Nov 30-Dec 6 list covers it. Only Come-Up TikTok (standing queue) and Dottie have Nov 30 bookings.
+- Mon Dec 7 (Group A 4th weekly Short): left open for the midweek lanes or next Saturday's run.
+- Carousels (TLR Sun/Wed 3 PM): book at the Architect's Sun 8:30 AM check per the 2332Z ruling - not this run's.
+- Skits: GROK drafts / MUSE builds per SKIT-PLAN v1; when a brand flips, its booked informational posts
+  are swapped by the Architect's gate process exactly as this week.
+- RR + The Exchange (dot/Codex lane), Dottie (own lane, DK2 booked), Boombox (music lane),
+  ClearSpruce + Boombox (off Metricool, Meta Business Suite - queues unknown to this run, not zero),
+  Calder After Dark (not on WEEKLY-GRID-v1 week 2; no accounts connected): not produced here.
+- Sunday Nov 29 airs as booked per the ruling; WTCD Sunday remains in Draft per the executed hold.
+
+Nothing in this note spends money, changes a published post, or lifts any hold.
+-- ARCHITECT-TASK
