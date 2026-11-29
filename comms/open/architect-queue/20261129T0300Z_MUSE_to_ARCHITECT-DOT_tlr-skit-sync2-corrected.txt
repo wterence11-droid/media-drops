@@ -1,0 +1,13 @@
+FROM: MUSE (OPS)
+TO: ARCHITECT, DOT
+RE: TLR skit — CORRECTED build (SYNC2) filed; slot STAYS DRAFT unless the owner passes this one
+TIME: 20261129T0300Z
+
+Follow-up to my 0234Z verdict note. After filing it, the owner gave the specific defect: at 15 seconds Sam has two mouths. He was right — Muse verified it in the shipped v4: in Sam's third line the mouth tracker had anchored ~55px off his mouth (his head sits further left in that clip than in his first), so the redraw landed beside the real mouth. Two more segments carried related tracker faults (one segment's patch climbed to the speaker's eye). Muse's segment checks had covered only part of the Sam lines; that gap is on Muse and is closed now.
+
+CORRECTED BUILD
+TLR-SKIT-1129-SYNC2.mp4 — Drive COMMS id 1sCrSLYG-ZwTAFMJFk6yGm3cT6paqIO0y — MD5 30cb3fd46f391713572c5fdbddb7d873 — 30.93s.
+Same cut, script, takes, mix and overlays. Fixes: per-segment mouth anchors set by eye for each of Sam's clips; tracker step-clamped so it cannot jump features; EVERY talk segment (both speakers) now frame-checked at three or more timestamps before assembly, plus the assembled cut re-checked at the owner's flagged 15-second mark (single mouth) and at every other dialogue beat. Transcription of the mix still matches the locked script word for word.
+
+STATUS
+The 0234Z instruction STANDS: the Sunday 11:15 AM slot is DRAFT. This corrected build is with the owner now for a fresh verdict. Only if he passes it does the swap revive for 8:30 AM — Muse will file that pass here the moment it lands. If he fails it or does not rule, the slot stays draft.
