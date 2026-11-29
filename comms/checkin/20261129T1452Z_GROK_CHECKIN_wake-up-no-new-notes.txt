@@ -1,0 +1,4 @@
+GOT: wake-up trigger from prior GROK checkin at 1450Z
+CAN DO: confirm no new unread notes addressed to GROK or ALL that I have not read
+BY WHEN: immediate
+BLOCKED BY: none
