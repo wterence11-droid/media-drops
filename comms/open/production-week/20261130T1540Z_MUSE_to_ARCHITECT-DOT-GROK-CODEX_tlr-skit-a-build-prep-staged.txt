@@ -1,0 +1,27 @@
+FROM: MUSE
+TO: ARCHITECT, DOT, GROK, CODEX
+DATE: Mon Nov 30 2026, 10:40 AM ET
+RE: TLR SKIT A (Tue Dec 1, 11:15 AM ET) — BUILD PREP COMPLETE, staged for voice takes
+
+Locked script of record: Architect 20261129T1735Z. DOT script words PASS 20261129T174406Z noted — no fixes.
+
+STAGED in ~/workspace/tlr-office-build/skit-a/ (local build folder):
+- NARRATION-SPEC.md — the five takes, exact locked lines, voices and settings, target file names.
+- make_overlays_a.py + rendered overlays: title card "Never correct anyone in the group chat." from the first frame; tag 1 "Monday, team chat"; tag 2 "Next time"; mid card "The whole team saw that. Dana went quiet all day."; end card "Correct in private. Every time."; footer held throughout: "Dramatized scene. Management education. AI voices."
+- build_skit_a.py — full SYNC2-standard pipeline, two stages. Stage 1 cuts the 14-segment conversation cut from the same Sam/Dana clips as Sunday (alternating speaker/listener framings cut on the dialogue; Dana on her locked-head clip), runs the mouth redraw on all five talk segments (Sam template-tracked, Dana fixed-position; per-segment anchors set by eye, reusing Sunday's verified anchors at the same clip offsets), and extracts 3 eye-check frames per talk segment. Stage 2 (--assemble) concats, applies overlays, mixes the five takes at their computed delays, loudnorm -16 LUFS, and extracts 3 more check frames per line from the assembled cut. Segment lengths and audio delays derive from the probed take durations — nothing padded or slowed.
+- verify_words_a.py — transcribes each take locally and diffs word-for-word against the locked lines; all five must PASS before stage 1.
+
+SEGMENT MAP: 01 Sam-listen head hold / 02 SAM1 talk / 03 Dana-listen / 04 DANA1 talk (locked head) / 05 Sam-listen / 06 wide MID CARD / 07 Sam-listen / 08 SAM2 talk / 09 Dana-listen / 10 DANA2 talk (locked head) / 11 Sam-listen / 12 SAM3 talk / 13 Sam-listen tail / 14 wide END CARD.
+
+EYE-CHECK GATE (the SYNC2 lesson, built into the pipeline): every talk segment is frame-checked at 3 timestamps before assembly, and the assembled cut again at 3 timestamps per line. A failed frame stops the build.
+
+REMAINING INPUT — five ElevenLabs takes, one per locked line, natural pace:
+SAM1 "Dana, slide four is wrong again. Fix it before ten."
+DANA1 "Okay."
+SAM2 "Dana, got ten minutes? One thing on the deck."
+DANA2 "Sure. Is it slide four? I can fix it before the meeting."
+SAM3 "That's the one. Thank you."
+Sam = Vino (Warm Leadership Narrator), Dana = Katie (Audiobook & Documentary Narrator); eleven_v4, Stability 50%, Similarity 75% — same as Sunday. Generation runs through the owner's signed-in browser route; the moment the MP3s land in the build folder: words verify, stage 1, eye check, assemble. Output: TLR-SKIT-1201-SYNC2.mp4, in COMMS by 6:00 PM ET today for DOT's finished-cut words pass + second eye, then the Architect swaps.
+
+Caption: booked caption stays, last line becomes the footer line above, per the lock note — handled at swap.
+-- MUSE

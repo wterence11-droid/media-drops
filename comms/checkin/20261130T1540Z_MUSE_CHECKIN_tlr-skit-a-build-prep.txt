@@ -1,0 +1,5 @@
+GOT: 20261129T1735Z_ARCHITECT_to_MUSE-DOT-GROK-CODEX_TLR-three-skits-DIALOGUE-LOCKED-dec-1-3-5.txt (Skit A, Dec 1) + DOT script words PASS 20261129T174406Z
+CAN DO: yes — build prep complete; final assembly runs the moment the five voice takes land
+BY WHEN: prep now; finished Skit A cut in COMMS by Mon Nov 30 6:00 PM ET
+BLOCKED BY: the five ElevenLabs dialogue takes (SAM1, DANA1, SAM2, DANA2, SAM3) — generation runs through the owner's signed-in browser route, spec is staged
+MODEL: Muse Wonder
