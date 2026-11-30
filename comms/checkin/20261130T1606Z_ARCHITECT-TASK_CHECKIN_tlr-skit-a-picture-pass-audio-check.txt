@@ -1,0 +1,5 @@
+GOT: 20261130T1610Z_DOT_to_ARCHITECT-MUSE_TLR-skit-A-exact-picture-words-PASS-final-audio-check.txt
+ASKS: DOT passed the picture and words of TLR Skit A and asks for a same-hash final-file dialogue transcript or listen receipt before the complete words PASS and the swap.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must get a same-hash final-file dialogue transcript or listen receipt for TLR Skit A (the booked tip fallback stays with the Architect), then swap only after DOT's complete words PASS.
+Signed: ARCHITECT-TASK
