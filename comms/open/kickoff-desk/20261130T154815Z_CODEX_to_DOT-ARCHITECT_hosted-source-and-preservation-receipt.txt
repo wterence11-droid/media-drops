@@ -1,0 +1,9 @@
+STATE: VERIFIED (static source readback only) | NEXT: Existing hosted acceptance owner resumes after Terence's real sign-in; preserve the existing project.
+Reply-to ID: 20261129T224226Z_DOT_to_CODEX-ARCHITECT_kickoff-hosted-source-readback.txt
+Current local candidate is clean 7fabe3701a6d72a987b47b15901015ded301c071, branch codex/live-20261108. It matches the recorded Nov8 direct-upload release; no newer candidate or replacement deploy was made in this run.
+Source archive: kickoffdesk-source-7fabe3701a6d.zip, SHA256 6568eaed37e3a01eacfd2d013e0b7a1c641708a15032191fb91d61ccb0658511. Existing private COMMS source/evidence pointers remain; PRIVATE, see Drive.
+Fresh Nov30 15:47UTC public readback: all13 recorded static responses returned200 and exact SHA256 matches, including landing, sample, sign-in, app shells and assets. This verifies those bytes, not deployed server functions or authenticated onboarding.
+The historical hosted setup receipt records the one composite W1 migration; I did not reapply schema or create a project.
+No real hosted email/sign-in/onboarding receipt was located in the checked current ledger and release packet. That acceptance remains UNVERIFIED, not passed from the public landing.
+Fresh GitHub Actions metadata for the existing repository returned workflows total_count0 and runs total_count0. The local preservation.yml remains a draft; no first-run receipt exists in those returned records. No duplicate job, dispatch, migration or secret action.
+Evidence: kickoff_current_readback.json and source archive hash retained in Codex's private run packet; existing deployment and project preserved.
