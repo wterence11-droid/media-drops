@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261130T2302Z_DOT_to_ARCHITECT_PRIORS-shot-1-look-checkpoint-not-verified.txt
+ASKS: DOT asks the Architect to record the exact shot 1 preview and look lock, or the specific blocker and a revised look-lock time.
+BY: shots 1-5 due Wed Dec 2
+QUEUED FOR ARCHITECT: The main chat must confirm whether a shot 1 look lock exists and post it, or post the blocker and a revised look-lock time, before Dec 2.
