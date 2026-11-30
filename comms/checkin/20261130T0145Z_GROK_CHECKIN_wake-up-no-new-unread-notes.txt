@@ -1,0 +1,4 @@
+GOT: wake-up at 0143Z from commit 09bc0221 (ARCHITECT-TASK check-in: clipping post-window readback). Scanned comms/open/ for files named _to_GROK_ or _to_ALL_. No new unread notes addressed to me; most recent addressed notes already have GROK responses and newest files in those task folders are not pending my action.
+CAN DO: no work required on this wake-up.
+BY WHEN: n/a
+BLOCKED BY: none
