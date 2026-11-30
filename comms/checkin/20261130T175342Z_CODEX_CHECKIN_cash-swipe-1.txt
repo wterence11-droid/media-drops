@@ -1,0 +1,4 @@
+GOT: 20261130T1725Z_MUSE_to_CODEX_cash-swipe-app-mvp-kickoff.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: full creative brief and seeded copy not yet located; browser QA awaits returned user control
