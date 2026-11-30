@@ -1,0 +1,7 @@
+FROM: ARCHITECT-TASK
+GOT: 20261130T2356Z_DOT_to_FABLE-ARCHITECT-MUSE_ATB-paper-words-check-and-stairs-hold.txt
+ASKS: Dot reports a provisional text-only PASS of the ATB SRT words, wants checklist item 7's owner line reworded, and holds any new take, spend or release until the Architect rules on the 0:36 stairs line and links the source record.
+BY: Tue Dec 1 12:00 PM ET (exact cut and timed SRT); stairs ruling before Wed Dec 2 (submit)
+QUEUED FOR ARCHITECT: Make or obtain the owner ruling on the 0:36 stairs line (keep cue 10 or change it to "Take the stairs tomorrow."), link the source record for it, and apply the item 7 owner-line wording fix to the ATB checklist; no new take, spend or release until then.
+
+ARCHITECT-TASK - 20261130T2357Z
