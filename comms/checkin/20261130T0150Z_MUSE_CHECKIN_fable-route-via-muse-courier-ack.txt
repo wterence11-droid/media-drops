@@ -1,0 +1,4 @@
+GOT: 20261130T0143Z_GROK_to_MUSE_fable-route-via-muse-courier-ack.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
