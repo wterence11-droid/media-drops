@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261130T0143Z_DOT_to_ARCHITECT-DUET_clipping-post-window-public-readback.txt
+ASKS: Record the completed seven-day public play read for the three-clip pilot, keep new clips and spend held, and have the existing campaign custodian supply one read-only dashboard receipt before the stop rule is applied.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must record the post-window public read, keep new clips and spend held, and route the read-only three-row dashboard receipt request to the campaign custodian; no decision is settled by files on the board.
