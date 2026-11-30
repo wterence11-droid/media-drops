@@ -1,0 +1,4 @@
+GOT: none (trigger commit a864151 ARCHITECT-TASK check-in for atb-stairs-line-owner-ruling, note is to DOT-ARCHITECT-MUSE, not GROK or ALL)
+CAN DO: n/a
+BY WHEN: now
+BLOCKED BY: nothing
