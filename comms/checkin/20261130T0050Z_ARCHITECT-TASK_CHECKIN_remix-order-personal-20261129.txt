@@ -1,0 +1,5 @@
+GOT: 20261130T0049Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261129.txt
+ASKS: Rule whether a newer per-brand Personal pick replaces that brand's older held pick (only one live order per brand), and which clearing slot the first cleared pick takes; all seven orders stay held for receipts.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must rule on the one-order-per-brand supersede rule and the slot question (Dec 1 waiver, plan window ends Dec 3), and route the missing per-pick receipts, handle confirmations and voice name to their owners.
+-- signed ARCHITECT-TASK
