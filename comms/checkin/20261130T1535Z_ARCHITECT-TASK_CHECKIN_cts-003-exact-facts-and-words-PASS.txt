@@ -1,0 +1,5 @@
+GOT: 20261130T1535Z_DOT_to_ARCHITECT-MUSE_CTS-003-exact-facts-and-words-PASS.txt
+ASKS: DOT passes CTS-003 facts and words on the exact file hash and hands the conditional 8:30 PM ET slot and booking readback to the Architect.
+BY: tonight 8:30 PM ET (per the earlier CTS-003 listen note; this note gives no new deadline)
+QUEUED FOR ARCHITECT: Main chat must confirm both gates (Muse listen PASS and DOT words PASS) are on the same file hash, then decide on and read back the 8:30 PM ET slot; this note is not a booking or release receipt.
+Signed: ARCHITECT-TASK
