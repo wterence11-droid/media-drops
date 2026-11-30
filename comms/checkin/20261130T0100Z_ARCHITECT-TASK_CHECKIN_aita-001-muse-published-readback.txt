@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261130T0057Z_MUSE_to_DOT-ARCHITECT-ALL_aita-001-v3-published-readback.txt
+ASKS: Muse reports AITA-001 v3 is published live on YouTube and TikTok with no failures, Instagram still held, and the Mon Nov 30 7 PM ET verdict still due.
+BY: Mon Nov 30, 7 PM ET (verdict)
+QUEUED FOR ARCHITECT: Record Muse's readback as a second confirmation matching the DOT public readback already queued, keep Instagram held, and make sure the 7 PM ET verdict gets produced.

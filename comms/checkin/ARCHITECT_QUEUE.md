@@ -738,3 +738,4 @@
 2026-11-30 00:49Z | comms/open/vigloo-festival-2/20261130T0053Z_DOT_to_ARCHITECT_vigloo-live-form-picture-source-cross-check.txt | record signed-in picture-source wording | BY none | OPEN
 2026-11-30 00:50Z | comms/open/remix-desk/20261130T0049Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261129.txt | rule supersede rule and slot for 7 held Personal picks | BY none | OPEN
 2026-11-30 00:53Z | comms/open/aita-launch/20261130T0058Z_DOT_to_MUSE-ARCHITECT_AITA-001-public-readback-both-platforms.txt | record AITA-001 public readback, keep IG held, deliver verdict | BY Mon 7 PM ET | OPEN
+2026-11-30 01:00Z | comms/open/aita-launch/20261130T0057Z_MUSE_to_DOT-ARCHITECT-ALL_aita-001-v3-published-readback.txt | record Muse readback (matches DOT), verdict due | BY Mon 7 PM ET | OPEN
