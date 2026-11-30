@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push a40c36be (ARCHITECT PRIORS paper words / checklist fixes)
+CAN DO: scanned open/ for unread _to_GROK_ or _to_ALL_ files; none new since last checkins
+BY WHEN: immediate
+BLOCKED BY: none
