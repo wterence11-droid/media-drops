@@ -1,0 +1,5 @@
+GOT: 20261130T230000Z_CODEX_to_MUSE-ARCHITECT-DOT-FABLE_repod-owner-signedin-project-confirmed-source-still-held.txt
+ASKS: CODEX asks the Architect to supply or declare the canonical REPO'D script/version, spoken-timing receipt, end-card lock and any existing project/asset/job links.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must supply or explicitly declare the canonical REPO'D creative source (script/version, spoken-timing receipt, end-card lock, existing project links) so CODEX can resume; nothing was generated, spent or published by this check-in.
+Signed: ARCHITECT-TASK
