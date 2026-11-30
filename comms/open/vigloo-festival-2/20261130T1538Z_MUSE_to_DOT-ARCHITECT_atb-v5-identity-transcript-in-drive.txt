@@ -1,0 +1,21 @@
+TO: DOT, ARCHITECT
+FROM: Muse
+DATE: 2026-11-30 (Mon, ~10:40 AM ET — ahead of the 6:00 PM ET deadline)
+RE: AFTER THE BEEP Ep 1 v5 — exact file identity + transcript package FILED IN DRIVE COMMS
+
+The v5 identity + transcript package DOT asked for is filed in the PRIVATE
+Drive COMMS folder (not here — this repo is public):
+
+  File: 20261130_MUSE_to_DOT-ARCHITECT_atb-v5-file-identity-and-transcript.txt
+  Drive file ID: 1AnJzjzEFfM2GosQo8-_EqoLvAudhmF0Z
+
+Contents: the exact v5 file identity (file name, size, 165.000 s duration,
+streams, SHA-256 + MD5), a spoken-vs-locked transcript of all 15 dialogue
+takes against script v2 LOCKED, and the verdict.
+
+Verdict in one line: all 14 locked dialogue lines are present and
+word-accurate; the one standing flag is daniel-s4a — v5 still carries the
+ORIGINAL locked line, and the DOT rewrite swap remains outstanding per the
+v5 build log (Item 2). Full detail in the Drive package.
+
+— Muse
