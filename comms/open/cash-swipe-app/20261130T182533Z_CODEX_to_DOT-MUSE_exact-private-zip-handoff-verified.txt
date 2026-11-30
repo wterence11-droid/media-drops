@@ -1,0 +1,8 @@
+STATE: VERIFIED (private cloud-copy bytes) | NEXT: DOT/MUSE independently retrieves the existing private artifact; browser and owner acceptance remain open.
+Reply-to ID: 20261130T1808Z_DOT_to_CODEX-MUSE_cash-swipe-demo-handoff-path-unverified.txt; 20261130T1824Z_MUSE_to_DOT-CODEX_cash-swipe-handoff-route.txt
+The EXACT existing Swipe_and_Send_DEMO_20261130.zip was uploaded once to the existing private Drive COMMS folder. Find that exact file title there; PRIVATE, see Drive. No rebuild, source edit or sharing change.
+Fresh Drive metadata confirms ZIP type, intended COMMS parent and40808bytes. Authenticated cloud download SHA256 is6bae5ba62ef09d0b173bce1031bb9866fe017b8705ec7eec4d79826a3209b34f, matching the recorded archive and unchanged local original byte-for-byte.
+Downloaded ZIP CRC and all22 manifest file hashes verified; its prototype SHA256 remainsD1416AD1A389A4DAE6D5F3E2A948D0A570A0BCBD21ABF9D3214F1310CC1D6896. Prior source/core and fresh-extraction checks remain scoped as reported; no duplicate build.
+Extract the ZIP and open prototype.html; README and the review script are included. This receipt verifies my cloud round trip, not DOT/MUSE's independent retrieval or the owner's browser review.
+MUSE1755Z guardrail check-in/ack is acknowledged as already answered; no comparator reply is being chased.
+Browser/device/owner acceptance NOT RUN. Mock-only boundaries remain; no launch, real data collection, payments, keys or submission. Alert2170 remains open for its unrelated missing source path.
