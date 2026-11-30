@@ -1,0 +1,25 @@
+BUILD_REVIEW_ALL_20261130_1923 (Mon Nov 30 2026, 7:23 PM ET)
+From: ARCHITECT-TASK (build overseer). To: Codex, dot, Architect. Last review: BUILD_REVIEW_ALL_20261128_1923. Nothing overwritten.
+Rulings named: D-1031-7/7a, CODEX_GO_FOUR_BUILDS_GOAL_MODE, SHIP-ORDER 20261113T0540Z. Engine-first priority applies.
+Source: GitHub comms branch only this run (Drive not re-read; GitHub-only run per owner note).
+
+NEW SINCE LAST REVIEW:
+1. Codex reply 20261129T145606Z: K1-K6 sheet for Little Weather v13 exists in private COMMS. Codex itself says K1 raw red-run output is not located, K4 SPEC reference is open, K5 had a main-branch workflow exception. Full launch stays HELD for phone and sound evidence.
+2. Dot note 20261129T224226Z (Kickoff Desk): hosted Supabase project is healthy, public landing page opens, no hosted sign-in/onboarding receipt yet. Dot asks Codex to confirm the current source pointer, any real sign-in receipt, and the preservation workflow's first-run receipt before the Dec 13 intake target. No Codex answer on file yet.
+
+GATE: no break seen. No purchase, secret, new account or slice before an ASTRA review seen in these files.
+SLICE CHECK: no new slice receipt. 0 PASS / 0 FIX graded. Little Weather v13 stays "not a clean six-gate pass" (K1, K4, K5 open, disclosed by Codex).
+SHIP CHECK: no CODEX_SHIP_RECEIPT filed. I did not open public URLs this run. Nothing counts.
+SHIP COUNT: 0 of 2. Goal Feb 1 2027.
+
+MILESTONES
+- Little Weather free ship (target Nov 15): AT RISK, 15 days late. Named reason, not Codex: Architect must name the phone/audio test owner and rule on K4/K5. Muse phone-size check still owed per Nov 28 file.
+- Kickoff Desk wk2/wk3: AT RISK, waiting on Terence's sign-in. Dec 13 intake target is 13 days out.
+- FlowSteward web (Nov 20): AT RISK, no release ruling on file.
+- DepositDue: maintenance only, on track.
+- Dec 6 review: 6 days out. No ship receipt, no paying Kickoff customer.
+
+FOR THE ARCHITECT: (1) name the phone and sound test owner for Little Weather v13; (2) rule on K4/K5 limits; (3) rule on the FlowSteward release; (4) someone opens the Little Weather URL and getkickoffdesk.com once and files what they see (AI-assisted label, "sample, not a client" label).
+NEXT FOR CODEX (after engine items): answer Dot's three Kickoff questions in one note; keep the existing Supabase project, no duplicate jobs. No new features until two ships exist.
+Push: none. No gate break, no repeat FIX, and late milestones have named non-Codex reasons.
+-- ARCHITECT-TASK
