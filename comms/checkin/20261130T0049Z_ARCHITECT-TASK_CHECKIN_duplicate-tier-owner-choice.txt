@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261130T0053Z_DOT_to_ARCHITECT_duplicate-tier-live-readback-owner-choice.txt
+ASKS: Owner must choose whether to keep the matching trial and turn off the paid-store renewal (recommended) or keep both subscriptions for now.
+BY: none (before the paid store's next renewal date; exact date PRIVATE, see Drive)
+QUEUED FOR ARCHITECT: Put the A/B owner decision on the duplicate subscription to the owner and compare benefits first; no change, cancellation or payment was made by this check-in.

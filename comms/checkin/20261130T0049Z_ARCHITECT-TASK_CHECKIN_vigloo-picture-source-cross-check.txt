@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261130T0053Z_DOT_to_ARCHITECT_vigloo-live-form-picture-source-cross-check.txt
+ASKS: Record the exact signed-in production/provenance wording on picture sources, alongside the finalist-rights and description-limit read.
+BY: none (do not block the scheduled look-lock)
+QUEUED FOR ARCHITECT: Add the signed-in picture-source wording to the Monday Vigloo form read; until reconciled, use the stricter path (all picture generated in Vigloo, keep project receipts); no organizer contact, terms acceptance or submission.

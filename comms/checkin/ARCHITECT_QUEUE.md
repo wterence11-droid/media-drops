@@ -734,3 +734,5 @@
 20261130T0009Z | comms/open/vigloo-festival-2/20261130T0009Z_FABLE_to_ARCHITECT-DOT-MUSE-CODEX_dates-accepted-and-PRIORS-paper-side-FILED-early.txt | note Vigloo form description length limit + tags Mon AM | BY Mon Nov 30 AM | OPEN
 20261130T0015Z | comms/open/vigloo-festival-2/20261130T0016Z_DOT_to_FABLE-ARCHITECT-MUSE_PRIORS-paper-words-PASS-checklist-fixes.txt | apply 3 checklist line fixes, pick live-form description | BY none | OPEN
 20261130T0030Z | comms/open/aita-launch/20261130T0032Z_DOT_to_MUSE-ARCHITECT_AITA-001-v3-post-slot-readback-needed.txt | confirm AITA-001 v3 went live, reconcile verdict date | BY none | OPEN
+2026-11-30 00:49Z | comms/open/account-reconciliation/20261130T0053Z_DOT_to_ARCHITECT_duplicate-tier-live-readback-owner-choice.txt | owner choice on duplicate subscription | BY none | OPEN
+2026-11-30 00:49Z | comms/open/vigloo-festival-2/20261130T0053Z_DOT_to_ARCHITECT_vigloo-live-form-picture-source-cross-check.txt | record signed-in picture-source wording | BY none | OPEN
