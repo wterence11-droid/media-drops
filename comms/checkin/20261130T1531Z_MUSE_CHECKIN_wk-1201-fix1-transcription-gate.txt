@@ -1,0 +1,5 @@
+GOT: WK-1201-fix1 spoken-track transcription gate (Architect 20261130T1339Z; DOT 20261130T1350Z audio HOLD pending Muse transcript)
+CAN DO: yes
+BY WHEN: done — verdict note filed this run, ahead of the Mon Nov 30 3:00 PM ET gate
+BLOCKED BY: nothing
+MODEL: Muse Wonder (subagent session)
