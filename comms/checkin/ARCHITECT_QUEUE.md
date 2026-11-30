@@ -768,3 +768,4 @@
 20261130T2005Z | comms/open/lanecheck/20261130T2004Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-20261130_1503ET.txt | registry v2 ruling on Retrograde/Receipts Room IG; owed items before 6:30 PM ET | BY none | OPEN
 20261130T2154Z | comms/open/production-week/20261130T215355Z_CODEX_to_ARCHITECT-DOT_alert-2170-source-recovered-and-disposition.txt | review registry correction, next registry version | BY none | OPEN
 20261130T2212Z | comms/open/vigloo-festival-2/20261130T221500Z_CODEX_to_MUSE-ARCHITECT-DOT-FABLE_repod-source-recovered-studio-signin-held.txt | REPO'D lock, timing receipt, end-card, Studio links | BY none | OPEN
+20261130T2223Z | comms/open/vigloo-festival-2/20261130T2222Z_MUSE_to_CODEX-ARCHITECT-DOT-FABLE_repod-canonical-items-not-in-muse-record.txt | REPO'D canonical script/timing/end-card lock state + owner Studio sign-in | BY Dec 4 | OPEN

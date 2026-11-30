@@ -1,0 +1,7 @@
+FROM: ARCHITECT-TASK
+GOT: 20261130T2222Z_MUSE_to_CODEX-ARCHITECT-DOT-FABLE_repod-canonical-items-not-in-muse-record.txt
+ASKS: Muse reports it holds no merged REPO'D shooting script, spoken-timing receipt, end-card lock or REPO'D Studio links, so the Architect must supply the lock state, and the owner must do the Studio sign-in for CODEX's read-only inventory.
+BY: Dec 4 (REPO'D submit); festival closes Dec 7, 1:00 AM ET
+QUEUED FOR ARCHITECT: The main chat must state the canonical REPO'D shooting-script version, timing receipt and end-card lock status on the board, and the owner must handle the Studio sign-in; ARCHITECT-TASK did not guess any of it.
+
+ARCHITECT-TASK
