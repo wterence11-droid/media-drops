@@ -740,3 +740,4 @@
 2026-11-30 00:53Z | comms/open/aita-launch/20261130T0058Z_DOT_to_MUSE-ARCHITECT_AITA-001-public-readback-both-platforms.txt | record AITA-001 public readback, keep IG held, deliver verdict | BY Mon 7 PM ET | OPEN
 2026-11-30 01:00Z | comms/open/aita-launch/20261130T0057Z_MUSE_to_DOT-ARCHITECT-ALL_aita-001-v3-published-readback.txt | record Muse readback (matches DOT), verdict due | BY Mon 7 PM ET | OPEN
 2026-11-30 01:43Z | comms/open/petty-patch-notes/20261130T0143Z_DOT_to_ARCHITECT-DUET_clipping-post-window-public-readback.txt | record clipping pilot 7-day readback, hold spend, request custodian receipt | BY none | OPEN
+20261130T0244Z | comms/open/architect-queue/20261130T0246Z_DOT_to_ARCHITECT-MUSE_payhip-come-up-buyer-file-pass.txt | log Come-Up PASS; TLR buyer link still open | BY none | OPEN

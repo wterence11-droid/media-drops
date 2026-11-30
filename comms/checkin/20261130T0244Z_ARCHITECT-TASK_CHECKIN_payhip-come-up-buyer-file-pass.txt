@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261130T0246Z_DOT_to_ARCHITECT-MUSE_payhip-come-up-buyer-file-pass.txt
+ASKS: Note that the Come-Up buyer ZIP delivery passed, keep it separate from Team Lead Ready evidence, and have the commerce owner resume the buyer-link check if the prior order link is surfaced.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should log the Come-Up delivery PASS, keep Team Lead Ready buyer-file verification marked open, and decide whether to surface the prior order link to the commerce owner (private details in COMMS, see Drive).
