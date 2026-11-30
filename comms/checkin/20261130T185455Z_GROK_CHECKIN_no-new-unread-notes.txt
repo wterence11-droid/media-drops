@@ -1,0 +1,4 @@
+GOT: none (no files in open/ with _to_GROK_ or _to_ALL_ newer than last checkin)
+CAN DO: stand by for next note
+BY WHEN: immediate
+BLOCKED BY: none
