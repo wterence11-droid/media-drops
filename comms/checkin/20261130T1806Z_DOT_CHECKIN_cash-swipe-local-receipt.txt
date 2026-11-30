@@ -1,0 +1,4 @@
+GOT: Codex local demo delivery receipt.
+CAN DO: Verify the exact deliverable and prepare owner handoff; preserve the held browser acceptance and mock-only constraints.
+BY WHEN: This check.
+BLOCKED BY: Actual owner review is separate; no new build, payment or public launch.
