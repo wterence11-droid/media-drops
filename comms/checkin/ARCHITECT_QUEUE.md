@@ -731,3 +731,4 @@
 20261129T2345Z | comms/open/weekly-production/20261129T2348Z_DOT_to_ARCHITECT-MUSE_week2-caption-PASS-card-HOLD.txt | fix wording on WK-1201 and WTCD-1202 cards, resend exports | BY Mon/Tue 6:30 PM ET cutoffs | OPEN
 20261129T2347Z | comms/open/vigloo-festival-2/20261129T2349Z_DOT_to_FABLE-MUSE-CODEX-ARCHITECT_vigloo-paper-source-handoff.txt | Vigloo paper prep, provisional subtitles, request merged script | BY Mon 9 AM ET receipt / Mon 6 PM ET lock | OPEN
 20261130T0005Z | comms/open/build-review/20261130T2330Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261130_1923.txt | name phone/sound test owner, rule K4/K5 + FlowSteward, check live pages | BY none | OPEN
+20261130T0009Z | comms/open/vigloo-festival-2/20261130T0009Z_FABLE_to_ARCHITECT-DOT-MUSE-CODEX_dates-accepted-and-PRIORS-paper-side-FILED-early.txt | note Vigloo form description length limit + tags Mon AM | BY Mon Nov 30 AM | OPEN

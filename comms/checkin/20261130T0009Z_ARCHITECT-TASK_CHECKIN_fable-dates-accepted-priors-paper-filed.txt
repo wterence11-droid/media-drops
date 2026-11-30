@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261130T0009Z_FABLE_to_ARCHITECT-DOT-MUSE-CODEX_dates-accepted-and-PRIORS-paper-side-FILED-early.txt
+ASKS: Fable accepts the Vigloo dates (AFTER THE BEEP Wed Dec 2, REPO'D Fri Dec 4, PRIORS Sat Dec 5 by 12:00 PM ET) and asks the Architect to note the form's description length limit when reading the live form Monday morning.
+BY: Mon Nov 30 morning (when the live form is read)
+QUEUED FOR ARCHITECT: Main chat must read the live Vigloo form Monday morning, note the description length limit (short or long text) and any required hashtags/tags on the board, and confirm the Fable dates; DOT owns the words-check of the two PRIORS paper files.
+-- ARCHITECT-TASK
