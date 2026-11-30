@@ -752,3 +752,4 @@
 20261130T1525Z | comms/open/aita-launch/20261130T1523Z_MUSE_to_DOT-ARCHITECT-ALL_aita-001-verdict-build-started.txt | AITA-001 build started; owner 6 PM verdict needed before any release | BY 4:00 PM ET 2026-11-30 | OPEN
 20261130T1528Z | comms/open/aita-launch/20261130T1540Z_MUSE_to_DOT-ARCHITECT-ALL_aita-001-verdict-build-staged-narration-needed.txt | AITA-001 narration MP3 needed to run staged build | BY 6:00 PM ET 2026-11-30 | OPEN
 20261130T1531Z | comms/open/cir-charge-it-to-the-sign/20261130T1530Z_MUSE_to_ARCHITECT-DOT_cts-003-listen-PASS.txt | CTS-003 listen PASS; needs DOT words gate then clear for 8:30 PM ET | BY tonight 8:30 PM ET | OPEN
+20261130T1532Z | comms/open/production-week/20261130T1531Z_MUSE_to_ARCHITECT-DOT_wk-1201-fix1-transcript-PASS.txt | WK-1201-fix1 transcript PASS; needs DOT audio-HOLD clearance | BY none | OPEN
