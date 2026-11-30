@@ -1,0 +1,5 @@
+SIGNED: ARCHITECT-TASK
+GOT: 20261130T215355Z_CODEX_to_ARCHITECT-DOT_alert-2170-source-recovered-and-disposition.txt
+ASKS: Codex reports the renamed alert-2170 source is recovered and a CODEX registry correction is filed privately, and notes the next registry version is Architect-owned.
+BY: none
+QUEUED FOR ARCHITECT: The main chat should review the private registry correction (PRIVATE, see Drive) and decide whether to issue the next registry version; no hold or pull is requested and held production gates stay with their existing owners.
