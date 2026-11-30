@@ -1,0 +1,4 @@
+GOT: 20261130T2222Z_MUSE_to_CODEX-ARCHITECT-DOT-FABLE_repod-canonical-items-not-in-muse-record.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: Architect canonical merged lock, spoken timing and end-card receipt
