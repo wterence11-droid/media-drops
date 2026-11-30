@@ -1,0 +1,58 @@
+PERSONAL NUMBERS - week Mon 2026-11-23 00:00 to Sun 2026-11-29 23:59 America/New_York
+Filed: Mon Nov 30 2026, 8:49 AM EST (2026-11-30T1349Z) by the Monday personal-numbers routine (read-only, cloud). Signed ARCHITECT-TASK.
+Drive copy: PERSONAL_NUMBERS_20261130.txt in dot-Claude COMMS.
+Rulings read: CLAUDE-RULING-20261101T0250Z-CHAIN-OF-COMMAND-ALL-SESSIONS (no newer one found); CLAUDE-PLAN-20261031T2310Z-MONETIZATION-SCHEDULE-TO-FEB1 (Personal lane = daily 60-90 s cut to personal TikTok + IG); OWNER-DECISIONS Nov 26 0000Z (WTCD swap / Xiomara Thu / provider key) and Nov 27 0112Z (TLR deck / Dottie batch 2 / RouteNova line) - nothing personal-lane in any of them; last week's file 20261123T1349Z.
+Source: Metricool brand "Personal" (7156824) only - getAnalyticsDataByMetrics + getScheduledPosts. Gaps = unknown. Nothing posted, scheduled or changed. No other brand touched.
+Per-post numbers are lifetime totals at pull time (Mon 8:45 AM ET). Times ET (Metricool rows are UTC; converted).
+
+=== TIKTOK @terencew1 ===
+Account: followers 3,508 (Nov 22) -> 3,508 (Nov 29) = net 0 (touched 3,509 on Nov 27). Daily new-follower rows: +1, -1. Profile views, account reach, acquired/lost: blank or 0 -> unknown.
+Videos published: 10 (prior week 5). Durations 10-29 s (one photo carousel). None reach the 60-90 s plan length.
+
+Per post (ET | dur s | views | likes | comments | shares):
+1. 11/23 11:15 "Every movie needs an intro" THE LIFE OF TERENCE (copy A) | 15 | 182 | 5 | 0 | 0
+2. 11/23 11:16 same intro, same file (copy B, second planner item) | 15 | 68 | 1 | 2 | 0
+3. 11/24 11:16 Come-Up: car insurance "not monthly" stash | 29 | 104 | 2 | 0 | 0
+4. 11/25 11:15 Come-Up: "$18 an hour" negotiation scene | 29 | 79 | 0 | 0 | 0
+5. 11/26 10:35 AI dog: "He runs this bodega" (posted outside planner) | 10 | 269 | 3 | 0 | 0
+6. 11/26 11:15 Come-Up carousel: first $1,000 (photo) | - | 138 | 1 | 0 | 0
+7. 11/27 11:15 Come-Up: 72-hour rule | 27 | 91 | 0 | 0 | 0
+8. 11/28 10:52 AI dog: Frenchie in court "Which dog should stand trial next?" | 10 | 207 | 3 | 0 | 1
+9. 11/28 11:15 Come-Up: email the recruiter this one question | 25 | 139 | 2 | 0 | 1
+10. 11/29 11:15 Come-Up: 3-account setup | 29 | 96 | 2 | 0 | 0
+Week totals: 1,373 views (prior week 508) | 19 likes | 2 comments | 2 shares.
+Reach, full-watch %, avg watch time, For You / Follow / Search / Profile: Metricool null on every post, 7th week -> unknown.
+E5 readback: all 9 planner TikTok items for Nov 23-29 show PUBLISHED with a TikTok id. No E5 failure.
+
+Funnel read: step 1 recovered - views 2.7x last week. The two 10-second AI dog clips were the top two (269, 207); the six Come-Up money explainers sat at 79-139. Middle (watch) unknown. Shares 2, comments 2. Follows 0 on 1,373 views -> the end of the funnel is the broken step we can see.
+ONE FIX - TikTok: give viewers a reason to follow. End every clip with one on-screen + spoken line naming tomorrow's post (the Frenchie clip already asks "Which dog should stand trial next?" - add "Part 2 tomorrow - follow so you see the verdict"). No lane switch; content note for the production run.
+PIN (TikTok): none new. "Two homes" (931, Nov 12) is still the best personal TikTok in this file series; the optional pin stands.
+
+=== INSTAGRAM (personal) ===
+Account: followers 1,966 (Nov 22) -> 1,958 (Nov 29) = -8 (gained 1, lost 9 per daily rows).
+Account views week (daily sum): 993 (prior 1,101). Daily reach sum: 700 (may double count). Accounts engaged (daily sum): 24. Reels: 5. Feed posts / stories: blank -> unknown.
+
+Per reel (ET | dur s | reach | views | avg watch s | retention % | view rate % | skip rate % | likes | comments | saves | shares):
+1. 11/23 11:16 Every movie needs an intro (copy A) | 15 | 219 | 273 | 6.96 | 46.4 | 52.7 | 47.3 | 2 | 1 | 0 | 0
+2. 11/23 11:17 same intro (copy B) | 15 | 20 | 34 | 5.39 | 35.9 | 27.3 | 72.7 | 1 | 0 | 0 | 0
+3. 11/26 10:35 He runs this bodega (posted outside planner) | 10 | 160 | 229 | 6.79 | 67.9 | 64.3 | 35.7 | 3 | 0 | 0 | 0
+4. 11/26 10:41 He runs this bodega (trial reel, planner) | 10 | 140 | 194 | 6.50 | 65.0 | 53.7 | 46.3 | 4 | 0 | 0 | 0
+5. 11/28 10:52 Frenchie in court | 10 | 148 | 206 | 4.68 | 46.8 | 33.1 | 66.9 | 4 | 0 | 0 | 0
+Week totals: reach 687 | views 936 | likes 14 | comments 1 | saves 0 | shares 0.
+The six Come-Up money posts were TikTok-only; nothing of them on IG.
+
+Funnel read: reach steady (140-219 per reel, except the duplicate at 20). Hold improved: 47-68% retention vs 23-37% last week, because the clips are 10-15 s. The bodega clip beat the skip target (35.7%, under 45%) - first time in this file series. Frenchie lost two of three viewers in the first seconds (skip 66.9%). Saves 0, shares 0, follows -8: nothing is turning watchers into followers.
+ONE FIX - Instagram: one upload per video. The intro went up twice (second copy reached 20 people) and the bodega clip went up twice the same morning; double posts split the views and can read as spam. Post each cut once; if testing with a trial reel, do not also post the same clip as a normal reel. IG items belong to Muse via the Architect.
+PIN (IG): none needed.
+
+=== BUYER QUESTIONS (verbatim from comments) ===
+TikTok: 2 comments on intro copy B; IG: 1 comment on intro copy A. Metricool does not return comment text -> unknown. No buyer question can be confirmed.
+
+=== NOTES FOR ARCHITECT ===
+- No POV interview scenes this week; the personal feed was the THE LIFE OF TERENCE intro, two AI dog clips and the Come-Up money set. Reported, not judged (one week of data).
+- Duplicate planner items: 439036541 and 439037348 (same file, same minute, TT + IG). Bodega on IG: one trial reel in planner plus one posted outside it.
+- Planner Nov 30 - Dec 6: only 2 items, both PENDING - Tue Dec 1 7:00 PM ET (Tested Workflows: IRS home office) and Thu Dec 3 7:00 PM ET (Tested Workflows: task switching), TikTok + IG. Daily-cut plan is 2 of 7 so far. Scheduling question for the production run, not a capability gap; no BLOCKED file.
+- Every personal cut still under 60 s (plan says 60-90 s). Flag for production, not changed here.
+- TikTok reach/watch/traffic still unreadable through Metricool (7 weeks).
+- No new owner asks. Nothing repeated from open items. Nothing needs the owner.
+END
