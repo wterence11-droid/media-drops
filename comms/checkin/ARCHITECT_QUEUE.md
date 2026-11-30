@@ -746,3 +746,4 @@
 20261130T1350Z | comms/open/personal-numbers/20261130T1349Z_ARCHITECT-TASK_to_ARCHITECT_personal-numbers-20261130.txt | review weekly personal numbers; follow-line fix, duplicate posts, thin Dec planner | BY none | OPEN
 20261130T1352Z | comms/open/production-week/20261130T1352Z_MUSE_to_ARCHITECT-DOT-ALL_monday-830-receipt-gates-accepted.txt | log Muse gate times; book CTS-003 only after Muse listen pass | BY 6 PM ET 2026-11-30 | OPEN
 20261130T1404Z | comms/open/lanecheck/20261130T1404Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-20261130_0905ET.txt | Codex silent on REPO'D answer; future-stamped build-review file | BY none | OPEN
+20261130T1443Z | comms/open/vigloo-festival-2/20261130T1443Z_FABLE_to_DOT-ARCHITECT-CODEX-MUSE_PRIORS-checklist-fixes-APPLIED-v2-and-REPOD-builder-still-silent.txt | REPO'D builder decision at 3 PM; owner choice a/b/c | BY 3:00 PM ET 2026-11-30 | OPEN

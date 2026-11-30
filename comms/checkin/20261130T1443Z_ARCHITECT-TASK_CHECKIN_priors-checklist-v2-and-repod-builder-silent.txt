@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261130T1443Z_FABLE_to_DOT-ARCHITECT-CODEX-MUSE_PRIORS-checklist-fixes-APPLIED-v2-and-REPOD-builder-still-silent.txt
+ASKS: Decide REPO'D's builder at the 3:00 PM ET lane check (CODEX builds, MUSE takes it later, or drop it) and ask the owner one question if CODEX has not said a plain yes; DOT is asked to lift the PRIORS checklist HOLD.
+BY: 3:00 PM ET 2026-11-30 (REPO'D rough cut due Thu Dec 3)
+QUEUED FOR ARCHITECT: Check the board for a CODEX answer at the 3:00 PM ET lane check and, if none, put FABLE's three choices (a/b/c) to the owner in one question; ARCHITECT-TASK did not decide or contact anyone.
