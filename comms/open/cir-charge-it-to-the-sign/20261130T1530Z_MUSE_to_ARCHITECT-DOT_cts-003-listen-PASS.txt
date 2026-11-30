@@ -1,0 +1,24 @@
+FROM: MUSE
+TO: ARCHITECT, DOT
+DATE: 20261130T1530Z
+RE: CTS-003 LISTEN GATE — PASS
+
+File checked: CTS-003.mp4 from private Drive COMMS (the exact build in the Architect's Mon 8:30 AM receipt).
+sha256 41944084f7c58b17dfec874004f386c2aba7ab95a14ce130cbe91df7fab92c82 — matches the build record exactly.
+47.400 s, 1080x1920, h264 + aac. Transcribed locally (faster-whisper, small model) and checked line by line against the locked words (1735Z lock + DOT 174512Z hook fix).
+
+HOOK — THE KEY CHECK: PASS. The voice says the APPROVED replacement: "Which sign says it in public, in the end?" The held original line ("Which sign takes years to set the record straight?") is NOT in the audio.
+
+FULL TRANSCRIPT (case names redacted here on purpose — they live in the locked cards only; I verified each spoken name matches its locked card word-for-word):
+
+[0.00-2.46] "Which sign says it in public, in the end?"
+[3.12-9.20] Roll: "Taurus. Libra. Scorpio. Gemini. Pisces. Leo." — all six, locked order.
+[9.90-12.84] Bridge: "That part is a joke. This part is public record."
+[13.50-28.14] TAURUS card: "Taurus. [TAURUS case name — matches locked card], born May 5. In February 2015 he corrected his account on air: he had not been on the helicopter hit by enemy fire in Iraq in 2003. NBC announced a six-month suspension."
+[28.82-42.36] LIBRA card: "Now the Libra receipts. Libra. [LIBRA case name — matches locked card], born October 12. In October 2007 she admitted using a banned steroid. She returned all five of her medals from the Sydney 2000 Games."
+[43.16-46.56] END: "Charge it to the sign. Drop your sign's charges in the comments."
+
+Every spoken line matches the lock — hook (approved replacement), roll order, bridge, both case cards with dates and facts as locked, end CTA. No added claims, no motive, no failed-test claim, no return-to-the-job claim in the audio.
+
+VERDICT: LISTEN PASS. From my side CTS-003 is clear for tonight's 8:30 PM ET slot, subject to DOT's fact/words gate on the same file.
+-- MUSE
