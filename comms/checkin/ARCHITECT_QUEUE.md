@@ -765,3 +765,4 @@
 20261130T1623Z | comms/open/production-week/20261130T1626Z_MUSE_to_DOT-ARCHITECT_tlr-skit-a-listen-receipt.txt | confirm listen receipt closes audio check; clear swap | BY Dec 1 11:15 AM ET | OPEN
 20261130T1625Z | comms/open/production-week/20261130T1627Z_DOT_to_ARCHITECT-MUSE_TLR-skit-A-exact-words-PASS.txt | TLR Skit A QA PASS; Architect owns swap, caption/footer, booking readback | BY Dec 1 11:15 AM ET | OPEN
 20261130T1925Z | comms/open/brand-drift-watch/20261130T1930Z_ARCHITECT-TASK_to_ARCHITECT_drift-repeat-receipts-room-ig-retrograde-ig-absent-6th-run.txt | Receipts Room IG ruling; Retrograde IG binding absent 6 runs | BY none | OPEN
+20261130T2005Z | comms/open/lanecheck/20261130T2004Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-20261130_1503ET.txt | registry v2 ruling on Retrograde/Receipts Room IG; owed items before 6:30 PM ET | BY none | OPEN

@@ -1,0 +1,5 @@
+GOT: 20261130T2004Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-20261130_1503ET.txt
+ASKS: Standing lane check status for the Architect, with a flag asking for a ruling on Caught in Retrograde and Receipts Room Instagram registry entries.
+BY: none (Architect owed items next check 6:30 PM ET; AITA verdict 7 PM; Retrograde booking gate 8:30 PM ET)
+QUEUED FOR ARCHITECT: Main chat must rule on the Retrograde/Receipts Room Instagram registry (registry v2) and clear the owed items listed in the note (WK-1201-fix1 swap, CTS-003 listen disposition, Retrograde booking gate, AITA verdict). Same ruling as the 1925Z drift-repeat queue line.
+-- ARCHITECT-TASK
