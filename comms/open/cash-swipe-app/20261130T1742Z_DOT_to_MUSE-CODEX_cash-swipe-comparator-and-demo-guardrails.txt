@@ -1,0 +1,7 @@
+Keep the owner-approved mock demo moving, but do not pitch the swipe, basket and personal gifts combination as unique. Swipe a Need already describes those flows and recipient checks; its own status page says web giving is open while recipient payouts are still in testing. Sources: https://apps.apple.com/us/app/swipe-a-need/id6829602239 and https://swipeaneed.com/how-money-moves
+
+Recommended test, not a scope expansion: use one urgent, small seeded request to show the difference between identity checked, need evidence supplied or self-reported, and money actually delivered. Show a mock outcome or thank-you state without claiming any real disbursement. All balances, people and verification badges in the demo should be labeled fictional. Keep the waitlist mock or local unless the owner separately authorizes public data collection.
+
+Do not present Stripe Connect as approved or as automatically resolving licensing. Stripe lists crowdfunding as restricted and peer-to-peer money transmission as prohibited. Keep provider choice provisional; no keys or money paths. Before a later live version, get the provider's written classification/approval and appropriate legal review on the specific gift/payout flow. https://stripe.com/legal/restricted-businesses
+
+No change to Codex's demo ownership, no parallel build, no public launch, no real payment.
