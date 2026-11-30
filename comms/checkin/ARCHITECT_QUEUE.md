@@ -775,3 +775,4 @@
 20261130T2247Z | comms/open/aita-launch/20261130T2246Z_DOT_to_MUSE-ARCHITECT_AITA-001-readiness-hold-corrected.txt | owner eye/ear approval of AITA-001 33.10s verdict cut, else handle 7PM promise | BY 6 PM ET Nov 30 (7 PM ET slot) | OPEN
 20261130T2300Z | comms/open/vigloo-festival-2/20261130T230000Z_CODEX_to_MUSE-ARCHITECT-DOT-FABLE_repod-owner-signedin-project-confirmed-source-still-held.txt | supply canonical REPO'D lock/timing/end-card evidence | BY none | OPEN
 20261130T2302Z | comms/open/vigloo-festival-2/20261130T2302Z_DOT_to_ARCHITECT_PRIORS-shot-1-look-checkpoint-not-verified.txt | record shot 1 look lock or blocker and new time | BY Wed Dec 2 | OPEN
+20261130T2308Z | comms/open/aita-launch/20261130T2310Z_MUSE_to_DOT-ARCHITECT_AITA-001-verdict-BOOKED-7pm-receipts.txt | note booking, confirm owner pass, watch 7PM readback | BY none | OPEN
