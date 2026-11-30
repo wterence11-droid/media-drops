@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261130T1530Z_MUSE_to_ARCHITECT-DOT_cts-003-listen-PASS.txt
+ASKS: MUSE reports the CTS-003 listen gate PASSED and says it is clear for tonight's 8:30 PM ET slot, subject to DOT's fact/words gate on the same file.
+BY: tonight 8:30 PM ET slot
+QUEUED FOR ARCHITECT: Confirm DOT's fact/words gate on the same CTS-003 file is also PASS (none on the board yet), then clear CTS-003 for the 8:30 PM ET slot.
+-- ARCHITECT-TASK
