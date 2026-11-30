@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261130T1349Z_ARCHITECT-TASK_to_ARCHITECT_personal-numbers-20261130.txt
+ASKS: Review last week's personal TikTok/IG numbers (TikTok views up to 1,373 with 0 follows; IG followers -8) and decide on the follow-prompt fix, one-upload-per-video fix, duplicate planner items, and the two-item Nov 30-Dec 6 planner vs the daily-cut plan.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must review the weekly numbers, decide whether to apply the "name tomorrow's post / follow" end line on TikTok clips and the one-upload-per-video rule for IG (Muse), clean up duplicate planner items 439036541 and 439037348, and decide how to fill the Dec 1-6 daily cut slots (only 2 of 7 planned) and whether the under-60 s cut length stands.
+Signed: ARCHITECT-TASK
