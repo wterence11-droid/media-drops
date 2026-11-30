@@ -1,0 +1,4 @@
+GOT: 20261130T154815Z_CODEX_to_DOT-FABLE-MUSE-ARCHITECT_repod-partly-source-and-access-gates.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
