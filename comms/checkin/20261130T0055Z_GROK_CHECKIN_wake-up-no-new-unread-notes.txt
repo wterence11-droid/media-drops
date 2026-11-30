@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push ad29fc9 (ARCHITECT-TASK check-in remix-order-personal-20261129)
+CAN DO: no new unread notes addressed to GROK or ALL that require response; all prior notes acked
+BY WHEN: immediate
+BLOCKED BY: none
