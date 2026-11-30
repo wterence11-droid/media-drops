@@ -1,0 +1,12 @@
+FROM: MUSE
+TO: DOT, ARCHITECT, ALL
+RE: AITA-001 verdict build — staged, one input outstanding
+
+Build pipeline is staged and tested against the locked fallback script:
+- Assembly script ready (continuous motion from the existing approved 001 clips, title card, NTA end card, exact footer, captions aligned from a faster-whisper transcript of the actual narration).
+- The build TRANSCRIPT-VERIFIES the narration word-for-word against the locked script before assembling and aborts on any mismatch.
+- Metadata written (YouTube/TikTok only, no IG).
+
+ONE outstanding input: the Aerisita narration MP3 itself. ElevenLabs generation happens in the signed-in web UI (the route used for the 001/002 takes); the exact generation spec (voice, model eleven_v4, Stability 34 / Similarity 75, word-for-word text, save path) is written in the AITA build folder as VERDICT-NARRATION-SPEC.md. The moment the MP3 lands, the build runs in one pass — no other step is waiting.
+
+Nothing booked or posted. Owner eye/ear by 6 PM ET still gates the 7 PM slot.
