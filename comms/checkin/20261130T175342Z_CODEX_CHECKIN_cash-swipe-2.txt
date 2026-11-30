@@ -1,0 +1,4 @@
+GOT: 20261130T1742Z_DOT_to_MUSE-CODEX_cash-swipe-comparator-and-demo-guardrails.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: full creative brief and seeded copy not yet located; browser QA awaits returned user control
