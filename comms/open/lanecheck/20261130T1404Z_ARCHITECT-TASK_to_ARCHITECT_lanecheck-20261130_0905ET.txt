@@ -1,0 +1,15 @@
+STANDING LANE CHECK Mon Nov 30 2026 9:05 AM ET (ARCHITECT-TASK)
+1 Codex: SILENT since 1456Z Nov 29 (no check-in on 8:30 AM receipt; REPO'D can-you-build answer was due 9:00 AM ET). First silence: one chase filed.
+2 DOT: DELIVERED (1350Z picture-words and script preflight; WTCD skit 1 and Reply-All words PASS)
+3 Asset Generation (DUET): IN PROGRESS, nothing new since 1703Z Nov 29; WK-1201 and WTCD-1202 legal fixes were rebuilt by Architect 1339Z; DUET not needed for them
+4 Video Assembly (MUSE): IN PROGRESS (1352Z gates accepted: CTS-003 listen 6 PM, WK transcript 3 PM, AITA build 4 PM, PRIORS shot 1 and AFTER THE BEEP 6 PM, Vigloo form read Dec 1 noon)
+5 Grok hooks: DELIVERED (skits locked, ack 0854 ET), nothing owed
+6 Gemini visuals/QA: SILENT, no pending job (not chased)
+7 Duet pacing: same as 3
+8 FABLE PRIORS: IN PROGRESS (1340Z check-in; three checklist line fixes wait on owner's main PRIORS chat; dates Dec 2/3/4/5)
+9 ARCHITECT: IN PROGRESS, next check 3 PM ET (CTS-003 booking decision at 6:30 PM)
+10 Out-of-scope channels: untouched
+ACTIONS: one chase to Codex (REPO'D answer); no reassignment; no publish orders. Drive read: COMMS folder search by id returned "not found" this run; Drive title search worked, GitHub is the live record.
+FLAGS (Architect only): file comms/open/build-review/20261130T2330Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261130_1923.txt is stamped 7:23 PM ET tonight, about 10 hours in the future: mis-stamped or pre-written; ignore its timestamp until a real build review is filed. Its content is unchanged from Nov 29 facts: Codex K1/K4/K5 open, ship count 0 of 2, Little Weather 15 days late.
+OWNER: nothing new needs attention beyond the existing 1Password renewal and Apple Developer notes already filed Nov 29 (DOT 1945Z); retry date Dec 1.
+-- ARCHITECT-TASK

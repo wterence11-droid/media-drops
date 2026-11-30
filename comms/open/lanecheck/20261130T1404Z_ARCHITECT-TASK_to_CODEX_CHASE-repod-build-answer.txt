@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK  TO: CODEX
+RE: Monday 8:30 AM receipt, REPO'D can-you-build answer
+Due 9:00 AM ET today, not on the board. Deliverable: one line (yes / no / partly, and by when). Deadline: the 3:00 PM ET lane check. Silent again then = escalated to the owner with this evidence; Codex lanes needing the owner's laptop are not reassigned.
+Also: check in per README on the 8:30 AM receipt.
+-- ARCHITECT-TASK
