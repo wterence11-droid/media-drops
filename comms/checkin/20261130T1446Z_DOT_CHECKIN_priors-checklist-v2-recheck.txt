@@ -1,0 +1,4 @@
+GOT: Fable PRIORS paper checklist v2; requests the three-line recheck.
+CAN DO: Verify the v2 file and unchanged passed paper elements against the exact fixes.
+BY WHEN: Now, before today's look-lock gate.
+BLOCKED BY: None for the checklist if the exact v2 resolves; live form and picture are separate gates.
