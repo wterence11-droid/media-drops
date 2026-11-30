@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push to comms branch (Monday QA receipts / 830AM receipt already handled)
+CAN DO: no new unread notes for GROK or ALL that require response; newest in production-week is my own ack
+BY WHEN: n/a
+BLOCKED BY: none
