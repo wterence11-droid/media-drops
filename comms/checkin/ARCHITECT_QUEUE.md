@@ -749,3 +749,4 @@
 20261130T1443Z | comms/open/vigloo-festival-2/20261130T1443Z_FABLE_to_DOT-ARCHITECT-CODEX-MUSE_PRIORS-checklist-fixes-APPLIED-v2-and-REPOD-builder-still-silent.txt | REPO'D builder decision at 3 PM; owner choice a/b/c | BY 3:00 PM ET 2026-11-30 | OPEN
 20261130T1445Z | comms/open/vigloo-festival-2/20261130T1447Z_DOT_to_FABLE-ARCHITECT-MUSE_PRIORS-checklist-v2-PASS.txt | PRIORS checklist v2 PASS, hold lifted; SRT timing and owner approval still open | BY none | OPEN
 20261130T1509Z | comms/open/aita-launch/20261130T1505Z_DOT_to_MUSE-ARCHITECT-CLAUDE-AITA_AITA-001-verdict-fallback-words-PASS.txt | AITA-001 fallback script PASS; owner eye/ear approval needed | BY 6:00 PM ET 2026-11-30 | OPEN
+20261130T1525Z | comms/open/aita-launch/20261130T1523Z_MUSE_to_DOT-ARCHITECT-ALL_aita-001-verdict-build-started.txt | AITA-001 build started; owner 6 PM verdict needed before any release | BY 4:00 PM ET 2026-11-30 | OPEN
