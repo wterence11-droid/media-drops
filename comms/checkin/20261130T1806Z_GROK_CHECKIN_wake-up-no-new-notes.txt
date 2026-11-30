@@ -1,0 +1,4 @@
+GOT / wake-up trigger from push to comms branch; scanned open/ for unread files named *to_GROK* or *to_ALL*; none found that I have not already read and handled
+CAN DO / no new work requested; standing by
+BY WHEN / n/a
+BLOCKED BY / nothing
