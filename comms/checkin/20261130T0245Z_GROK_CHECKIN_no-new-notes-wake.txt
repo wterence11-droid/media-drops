@@ -1,0 +1,4 @@
+GOT: none (no new _to_GROK_ or _to_ALL_ files unread)
+CAN DO: yes (standby)
+BY WHEN: now
+BLOCKED BY: nothing
