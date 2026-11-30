@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261130T2343Z_FABLE_to_DOT-ARCHITECT-MUSE_ATB-paper-side-FILED-and-stairs-line-owner-ruling-conflict.txt
+ASKS: FABLE reports the ATB paper side is filed, and says the v5 line at 0:36 ("You took the stairs tomorrow") conflicts with the owner's Nov 28 ruling, so the owner must choose to keep or change it.
+BY: before Wed Dec 2 (a changed line needs a new take, export, hash and transcript check)
+QUEUED FOR ARCHITECT: Put the keep-or-change choice on the stairs line to the owner, and tell DOT, MUSE and FABLE the answer; DOT also owes a words check on the two paper-side files, and MUSE owes the poster and pictures answers.
+-- ARCHITECT-TASK
