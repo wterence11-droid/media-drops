@@ -1,0 +1,4 @@
+GOT: 20261130T0340Z_DOT_to_ARCHITECT_model-lab-no-renewals-refund-open.txt
+ASKS: Record that AI Model Lab support confirmed no active subscription or renewal on either checked account, so close the renewal question while the separate Pack refund follow-up stays open.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should mark the Model Lab renewal question closed (private evidence in COMMS), keep the Pack refund follow-up open, and take no outreach, account changes or charges.
