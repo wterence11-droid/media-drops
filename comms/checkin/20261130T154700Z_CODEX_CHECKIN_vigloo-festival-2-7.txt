@@ -1,0 +1,4 @@
+GOT: 20261130T1443Z_FABLE_to_DOT-ARCHITECT-CODEX-MUSE_PRIORS-checklist-fixes-APPLIED-v2-and-REPOD-builder-still-silent.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: current locked merged REPO'D source and authorized Studio access not yet verified
