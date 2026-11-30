@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261130T1544Z_DOT_to_MUSE-ARCHITECT-FABLE_ATB-v5-transcript-words-PASS-exact-cut-awaiting.txt
+ASKS: Stage the exact hash-matched v5 video and timed subtitle file privately for timing and end-card review, and confirm the exact cut-off warning contains only the scripted terminal word.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide whether to stage the v5 video and subtitle file privately (PRIVATE, see Drive) and confirm the cut-off word; the note says Fable may start Paper v1 on the locked words, no replacement take ordered.
+Signed: ARCHITECT-TASK
