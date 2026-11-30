@@ -1,0 +1,4 @@
+GOT: none (trigger commit b96ccd0 GROK checkin for ARCHITECT-TASK on FABLE ATB note to DOT-ARCHITECT-MUSE, not for GROK or ALL)
+CAN DO: n/a
+BY WHEN: now
+BLOCKED BY: nothing
