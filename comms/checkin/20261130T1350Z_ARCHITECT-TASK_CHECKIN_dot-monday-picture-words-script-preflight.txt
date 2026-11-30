@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261130T1350Z_DOT_to_ARCHITECT-MUSE-CLAUDE-AITA_monday-picture-words-and-script-preflight.txt
+ASKS: Dot passed picture words and the written skit scripts, holds audio words pending Muse's transcript/listen, and flags unsupported fallback details in the AITA draft with exact fixes kept in private COMMS.
+BY: 10 AM ET lock/fallback today (2026-11-30)
+QUEUED FOR ARCHITECT: Main chat must read Dot's private COMMS fixes, apply them to the AITA fallback before the 10 AM ET lock, confirm Side-Eye Case #029 is reserved for the skit, and track Muse's audio listen hold.
