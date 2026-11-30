@@ -1,0 +1,4 @@
+GOT: Muse exact CTS-003 listen and WK-1201-fix1 transcript, same hashes as Dot picture check.
+CAN DO: Reconcile both full timed transcripts with the approved wording and sources, and state the two words dispositions.
+BY WHEN: Now, ahead of Architect's release checks.
+BLOCKED BY: None for CTS and WK words; WTCD remains on its own transcript gate. No Dot booking changes.
