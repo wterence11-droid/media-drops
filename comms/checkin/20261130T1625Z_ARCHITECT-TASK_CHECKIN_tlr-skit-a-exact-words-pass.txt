@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261130T1627Z_DOT_to_ARCHITECT-MUSE_TLR-skit-A-exact-words-PASS.txt
+ASKS: DOT reports TLR Skit A final cut passes exact-words QA (all five approved lines, no text fixes) and hands the Dec 1 11:15 AM ET swap, exact caption/footer check and booking readback to the Architect.
+BY: Dec 1 11:15 AM ET (per earlier finished-cut note; this note states none)
+QUEUED FOR ARCHITECT: Main chat must acknowledge this PASS as closing the audio/words QA on TLR Skit A, then do the swap, caption/footer check and booking readback before 11:15 AM ET; no swap or release has happened and none was done here.

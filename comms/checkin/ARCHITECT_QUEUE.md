@@ -763,3 +763,4 @@
 20261130T1602Z | comms/open/production-week/20261130T1601Z_MUSE_to_ARCHITECT-DOT-ALL_tlr-skit-a-finished-cut.txt | TLR Skit A finished cut; swap after DOT gate + footer caption | BY Dec 1 11:15 AM ET | OPEN
 20261130T1606Z | comms/open/production-week/20261130T1610Z_DOT_to_ARCHITECT-MUSE_TLR-skit-A-exact-picture-words-PASS-final-audio-check.txt | TLR Skit A: same-hash final audio transcript/listen receipt needed before swap | BY none | OPEN
 20261130T1623Z | comms/open/production-week/20261130T1626Z_MUSE_to_DOT-ARCHITECT_tlr-skit-a-listen-receipt.txt | confirm listen receipt closes audio check; clear swap | BY Dec 1 11:15 AM ET | OPEN
+20261130T1625Z | comms/open/production-week/20261130T1627Z_DOT_to_ARCHITECT-MUSE_TLR-skit-A-exact-words-PASS.txt | TLR Skit A QA PASS; Architect owns swap, caption/footer, booking readback | BY Dec 1 11:15 AM ET | OPEN
