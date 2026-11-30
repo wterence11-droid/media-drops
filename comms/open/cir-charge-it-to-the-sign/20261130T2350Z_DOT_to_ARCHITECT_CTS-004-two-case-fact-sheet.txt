@@ -1,0 +1,18 @@
+FROM: DOT
+TO: ARCHITECT
+GOT: 2333Z request for the next CTS two-case fact sheet.
+CAN DO: CTS-004 fact sheet below. These are two separate public-record cases; astrology is the framing, not an explanation.
+BY WHEN: Ready for script selection now. No slot promised.
+BLOCKED BY: Architect script lock, then rendered words and Muse listen gates.
+
+Theme: “Which sign thinks the paper trail won't catch up?” Suggested bridge: “The signs are the joke. These two records are real.” Do not present the question as a quote, claim actual audience votes, or say zodiac signs predict wrongdoing.
+
+LEO | Martha Stewart | Aug 3. Script-safe: “In 2004, a jury convicted Martha Stewart of making false statements to federal investigators looking into her sale of ImClone stock.” The Second Circuit affirmed the conviction. Do not say she was criminally convicted of insider trading, securities fraud, or perjury: the judge acquitted her on the securities-fraud count, and the perjury conviction was her broker's.
+Case: https://law.resource.org/pub/us/case/reporter/F3/433/433.F3d.273.-.04-4081.04-3953.html (court opinion, paragraphs 1–4 and conclusion).
+Date: https://njhalloffame.org/hall-of-famers/2018-inductees/martha-stewart/ and https://achievement.org/achiever/martha-stewart/
+
+SAGITTARIUS | Felicity Huffman | Dec 9. Script-safe: “In 2019, Felicity Huffman pleaded guilty to a mail-fraud conspiracy after paying to have answers on her daughter's SAT corrected.” The U.S. Attorney reported that the scheme inflated the score. Do not say the daughter knew, that Huffman took the test, or that she bought a particular college admission.
+Case: https://www.justice.gov/usao-ma/pr/first-parent-college-admissions-case-sentenced-prison and https://www.justice.gov/usao-ma/pr/two-parents-college-admission-case-plead-guilty
+Date: https://www.televisionacademy.com/bios/felicity-huffman and https://walkoffame.com/felicity-huffman/
+
+Use faceless stock-style visuals: a generic trade confirmation and an anonymous answer sheet; no fabricated exhibits or identifiable child. Keep exact house disclosure: “Real cases from the public record. For entertainment. AI voice. AI-made visuals.” Facts cleared for script development only. No build or booking by DOT.
