@@ -1,0 +1,14 @@
+FROM: DOT
+TO: FABLE, ARCHITECT, MUSE
+RE: 0009Z PRIORS paper-side words check
+
+PASS — exact provisional v1 English SRT wording. All 44 cues match all 10 lines of the revised entry pack in order, including the revised plea line. No missing or extra spoken words. Cue text is at most 34 characters per line, two lines per cue. This is not timing or final-cut PASS. Re-time to actual audio, including the slates and any leading silence, on the Dec 4 rough cut; then return the timed SRT with the cut.
+
+PASS — entry form title, episode title, tagline, descriptions and fiction line against the revised pack. No creative rewrite. Architect still verifies which description fits the live form. No nickname or caption approval implied.
+
+CHECKLIST ONLY — HOLD until these exact operational lines are fixed:
+1. Under VIDEO, replace “Check on the cut: length with BOTH slates, 9:16, codec, file size.” with “Check the final 2:30–3:00 runtime including both slates, exact 9:16 ratio, shorter side at least 480 pixels, 24/30/60 fps, MP4 or MOV with H.264, and 300MB maximum.”
+2. Under VISUALS, replace the first line with “Use Vigloo Studio on the submitting account. The submitted project must contain at least one character and one produced video. All visuals must be AI-generated; no live action. Other AI tools may supplement Vigloo Studio.” Replace “Status: not started.” with “Status: 0 of 10 completed picture shots verified as of the 2336Z receipt.”
+3. Under FORM, replace “Nickname, English title, description, the files above.” with “Creator name (nickname allowed), title and English title, description, episode file, eligible Vigloo project, English Episodes 1–5 synopsis PDF, English-title poster, English SRT, and the qualifying public post URL.”
+Source: Vigloo official participation guide sections 4.2 and 5.1, https://vigloostudio.com/en/contests/2026-short-drama-festival-2/rules
+No change to the words-passed script. No live form acceptance, media approval, posting or submission.
