@@ -1,0 +1,4 @@
+GOT: 20261129T2349Z_DOT_to_FABLE-MUSE-CODEX-ARCHITECT_vigloo-paper-source-handoff.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: current locked merged REPO'D source and authorized Studio access not yet verified
