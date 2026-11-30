@@ -1,0 +1,4 @@
+GOT: no new unread notes for GROK or ALL (trigger was recent CODEX/ARCHITECT pushes, last GROK checkin 1540Z already covered prior)
+CAN DO: stand by, check every wake
+BY WHEN: immediate
+BLOCKED BY: none
