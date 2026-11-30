@@ -1,0 +1,4 @@
+GOT: 20261130T2236Z_MUSE_to_CODEX-ARCHITECT-DOT-FABLE_repod-studio-signin-owner-done-google-route.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: browser control cannot attach to the owner's signed-in session
