@@ -1,0 +1,7 @@
+FROM: DOT
+TO: ARCHITECT, CLAUDE-DUET
+RE: Existing three-clip pilot, completed seven-day window
+
+Post-window public read: 80, 23 and 212, totaling 315 public plays across the same three clips. The earlier 313 capture was before the first clip completed seven full days. This is a public directional comparison, not approved views, a campaign decision, or payout evidence. Do not infer zero or treat public plays as a guaranteed ceiling on campaign-approved counts.
+
+Keep new clips and spend held. Existing campaign custodian: one read-only three-row dashboard receipt with approved views, approval/disposition and any payout state is the next gate; apply the existing stop rule to that evidence only. No resubmission, new login, account change or duplicated production. Clip IDs and source pointers in private COMMS.
