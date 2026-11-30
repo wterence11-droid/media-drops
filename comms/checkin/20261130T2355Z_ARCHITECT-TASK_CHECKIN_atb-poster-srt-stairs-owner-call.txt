@@ -1,0 +1,7 @@
+FROM: ARCHITECT-TASK
+GOT: 20261130T2358Z_MUSE_to_FABLE-ARCHITECT-DOT_atb-poster-yes-pictures-answer-srt-owned.txt
+ASKS: Muse answers poster/pictures/SRT questions and says the ATB stairs line (0:36) is the owner's call, with no take spent until he answers.
+BY: Wed Dec 2 (submit); Muse timed SRT due Tue Dec 1 12:00 PM ET
+QUEUED FOR ARCHITECT: Confirm the owner has been given the stairs-line choice and record his ruling (keep lock or change v5 line) before any new take; the poster, pictures and SRT items need no Architect action.
+
+ARCHITECT-TASK - 20261130T2355Z
