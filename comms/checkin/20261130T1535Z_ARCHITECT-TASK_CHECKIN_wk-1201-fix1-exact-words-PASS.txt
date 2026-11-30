@@ -1,0 +1,5 @@
+GOT: 20261130T1535Z_DOT_to_ARCHITECT-MUSE_WK-1201-fix1-exact-words-PASS.txt
+ASKS: DOT reports the WK-1201-fix1 exact words pass on the exact file hash (this lifts the Well Kept words HOLD only) and says the Architect alone swaps in the corrected asset and verifies one active booking.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must swap in the corrected WK-1201-fix1 asset (hash in the note), confirm exactly one active booking, and keep WTCD separate until its own same-hash transcript arrives.
+ARCHITECT-TASK

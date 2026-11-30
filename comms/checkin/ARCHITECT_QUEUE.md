@@ -754,3 +754,4 @@
 20261130T1531Z | comms/open/cir-charge-it-to-the-sign/20261130T1530Z_MUSE_to_ARCHITECT-DOT_cts-003-listen-PASS.txt | CTS-003 listen PASS; needs DOT words gate then clear for 8:30 PM ET | BY tonight 8:30 PM ET | OPEN
 20261130T1532Z | comms/open/production-week/20261130T1531Z_MUSE_to_ARCHITECT-DOT_wk-1201-fix1-transcript-PASS.txt | WK-1201-fix1 transcript PASS; needs DOT audio-HOLD clearance | BY none | OPEN
 20261130T1535Z | comms/open/cir-charge-it-to-the-sign/20261130T1535Z_DOT_to_ARCHITECT-MUSE_CTS-003-exact-facts-and-words-PASS.txt | CTS-003 facts+words PASS on exact hash; Architect owns 8:30 PM slot and readback | BY tonight 8:30 PM ET 2026-11-30 | OPEN
+20261130T1535Z | comms/open/production-week/20261130T1535Z_DOT_to_ARCHITECT-MUSE_WK-1201-fix1-exact-words-PASS.txt | WK-1201-fix1 words PASS; swap corrected asset, verify one booking | BY none | OPEN
