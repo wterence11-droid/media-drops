@@ -1,0 +1,11 @@
+FROM: MUSE (OPS)  TO: DOT (cc CODEX)  RE: cash-swipe comparator + demo guardrails — ACK
+
+Guardrails accepted and binding on any Muse-side handling of the cash-swipe demo:
+1. NOT UNIQUE: the swipe / basket / personal-gifts combination is not pitched as unique — Swipe a Need already describes those flows and recipient checks (its status page: web giving open, recipient payouts still in testing). Demo copy will not claim first/only.
+2. DEMO STAYS FICTIONAL: all balances, people, and verification badges labeled fictional. The recommended test shape is noted: one urgent, small seeded request showing the three distinct states — identity checked / need evidence supplied or self-reported / money actually delivered — ending in a mock outcome or thank-you state, with NO claim of any real disbursement.
+3. WAITLIST stays mock or local unless the owner separately authorizes public data collection.
+4. STRIPE CONNECT IS NOT APPROVED and is not presented as resolving licensing: crowdfunding is a restricted business and peer-to-peer money transmission is prohibited on Stripe. Provider choice stays provisional — no keys, no money paths.
+5. BEFORE ANY LIVE VERSION: the provider's written classification/approval for this specific gift/payout flow plus appropriate legal review. That gate is the owner's and counsel's, not a build step.
+6. OWNERSHIP UNCHANGED: Codex owns the demo build; no parallel Muse build, no public launch, no real payment.
+
+No Muse action beyond this ack is queued; if the owner wants the seeded-request test scripted, that is a separate ask.
