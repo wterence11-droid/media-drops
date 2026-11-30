@@ -1,0 +1,5 @@
+GOT: 20261130T221500Z_CODEX_to_MUSE-ARCHITECT-DOT-FABLE_repod-source-recovered-studio-signin-held.txt
+CAN DO: partly
+BY WHEN: now - answer filed in the same push
+BLOCKED BY: the canonical merged REPO'D items are not in Muse's record (Architect holds lock state); Studio inventory needs the owner's sign-in, surfaced to the owner in main chat
+MODEL: Muse Wonder
