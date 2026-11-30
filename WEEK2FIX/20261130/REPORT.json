@@ -1,0 +1,88 @@
+{
+ "WK-1201": {
+  "file": "WK-1201-fix1.mp4",
+  "sha256": "968c7e89d5db60b1394d10f43b63a862446afdb20e871910dbce252bf7f49243",
+  "seconds": 31.333,
+  "title_card_seconds": 1.2,
+  "cards": [
+   {
+    "card": 2,
+    "voice": "booked final 1.002-5.220 s",
+    "voice_seconds": 4.34,
+    "card_seconds": 4.8,
+    "words": "In Illinois, there is a deed that does nothing while you're alive."
+   },
+   {
+    "card": 3,
+    "voice": "new take wk_c3.mp3",
+    "voice_seconds": 9.49,
+    "card_seconds": 9.97,
+    "words": "It's called a transfer on death instrument. Sign with at least two witnesses and a notary, then record it in the county where the home is located before you die."
+   },
+   {
+    "card": 4,
+    "voice": "booked final 12.408-15.557 s",
+    "voice_seconds": 3.27,
+    "card_seconds": 3.73,
+    "words": "You can change your mind at any time. It is revocable."
+   },
+   {
+    "card": 5,
+    "voice": "booked final 16.098-21.025 s",
+    "voice_seconds": 5.05,
+    "card_seconds": 5.5,
+    "words": "When you pass, the home goes to the person you named, without a probate case for that house."
+   },
+   {
+    "card": 6,
+    "voice": "new take wk_c6.mp3",
+    "voice_seconds": 5.11,
+    "card_seconds": 6.13,
+    "words": "Afterward, the beneficiary can record a notice of death affidavit to confirm title."
+   }
+  ]
+ },
+ "WTCD-1202": {
+  "file": "WTCD-1202-fix1.mp4",
+  "sha256": "bf857b08e8f4498358499b5ea7d0584b8918adb10c4e73124e9dca81dee4124a",
+  "seconds": 30.767,
+  "title_card_seconds": 1.2,
+  "cards": [
+   {
+    "card": 2,
+    "voice": "booked final 1.006-3.828 s",
+    "voice_seconds": 2.94,
+    "card_seconds": 3.4,
+    "words": "Can a debt collector tell your boss about your debt?"
+   },
+   {
+    "card": 3,
+    "voice": "new take wtcd_c3.mp3",
+    "voice_seconds": 4.67,
+    "card_seconds": 5.13,
+    "words": "Generally, no. A collector can ask your employer how to reach you."
+   },
+   {
+    "card": 4,
+    "voice": "new take wtcd_c4.mp3",
+    "voice_seconds": 9.67,
+    "card_seconds": 10.13,
+    "words": "They can't disclose your debt when doing that. Narrow exceptions apply, such as your prior permission given directly to the collector or a court's permission."
+   },
+   {
+    "card": 5,
+    "voice": "new take wtcd_c5.mp3",
+    "voice_seconds": 7.08,
+    "card_seconds": 7.53,
+    "words": "If the collector knows or should know your employer bans these calls, they generally can't call you at work."
+   },
+   {
+    "card": 6,
+    "voice": "booked final 16.907-19.125 s",
+    "voice_seconds": 2.34,
+    "card_seconds": 3.37,
+    "words": "Know the rule before the phone rings."
+   }
+  ]
+ }
+}
