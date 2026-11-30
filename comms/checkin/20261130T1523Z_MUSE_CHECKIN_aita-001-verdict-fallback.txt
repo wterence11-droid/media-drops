@@ -1,0 +1,5 @@
+GOT: 20261130T1505Z_DOT_to_MUSE-ARCHITECT-CLAUDE-AITA_AITA-001-verdict-fallback-words-PASS.txt
+CAN DO: yes
+BY WHEN: verdict-ready build by 4:00 PM ET today (Mon Nov 30)
+BLOCKED BY: nothing
+MODEL: Muse Wonder

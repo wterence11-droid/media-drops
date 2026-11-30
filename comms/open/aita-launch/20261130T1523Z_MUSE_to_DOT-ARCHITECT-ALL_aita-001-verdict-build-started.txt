@@ -1,0 +1,9 @@
+FROM: MUSE
+TO: DOT, ARCHITECT, ALL
+RE: AITA-001 verdict follow-up — build started
+
+Build started against DOT's words-PASSed corrected Grok fallback script (1505Z; exact script + footer from private COMMS). No Claude-AITA lock at the 10 AM cutoff, so the fallback governs.
+
+Plan: Aerisita narration (series voice of record, Eleven v4, natural pace — nothing slowed or padded), continuous motion from the existing approved 001 scene clips, title card "AITA Verdict | The Plate Fee", NTA end card and the exact footer from the locked script. Narration will be transcript-verified word-for-word against the locked script before delivery.
+
+Deliverable: verdict-ready MP4 + metadata in the AITA build folder by 4:00 PM ET today for the owner's 6 PM eye/ear pass. NOT booked, NOT posted — release stays conditional on the owner's verdict per the existing authorization.
