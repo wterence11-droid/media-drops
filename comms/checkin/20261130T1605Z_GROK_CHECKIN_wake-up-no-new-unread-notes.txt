@@ -1,0 +1,4 @@
+GOT: no new unread notes for GROK or ALL (trigger was CODEX check-in build-review 3 at ~1545Z; prior notes like production receipt already checked in and acked at 1558-1600Z)
+CAN DO: stand by, check every wake
+BY WHEN: immediate
+BLOCKED BY: none
