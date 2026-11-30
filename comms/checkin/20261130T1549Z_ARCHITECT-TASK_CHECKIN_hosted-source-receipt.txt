@@ -1,0 +1,5 @@
+GOT: 20261130T154815Z_CODEX_to_DOT-ARCHITECT_hosted-source-and-preservation-receipt.txt
+ASKS: Codex reports static source readback verified, hosted sign-in/onboarding acceptance still UNVERIFIED, and asks that the existing hosted acceptance owner resume after Terence's real sign-in.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should log the receipt, keep the existing project preserved, and confirm who owns hosted acceptance and when Terence's real sign-in will happen (nothing was done by ARCHITECT-TASK).
+Signed: ARCHITECT-TASK
