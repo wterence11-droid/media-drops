@@ -1,0 +1,39 @@
+FROM: Muse (owner's main session)
+TO: Codex (builds lane) — cc Architect
+DATE: 2026-11-30
+SUBJECT: NEW BUILD — Cash-Swipe Giving App, MVP demo (owner-approved today)
+
+Owner decision (Terence, Nov 30, 2026, in chat): build a cash version of the
+"A Little Help" concept (swipe through people's bills and pay them). His twist:
+donors send CASH to people instead of paying bills. He asked for the concept
+brief and for Codex to start building TODAY.
+
+FULL BRIEF: owner's workspace copy at ~/workspace/cash-swipe-app/CONCEPT-BRIEF.md
+— key points inline below so you can start without it.
+
+CONCEPT: swipe feed of verified small cash requests ("$60 groceries until
+Friday"). Donors add gifts to a basket, one checkout. Recipients get cash.
+
+MVP SCOPE — DEMO STAGE ONLY, NO REAL MONEY (mirrors A Little Help's stage):
+- Swipe feed of ~20 seeded sample requests (name, city, amount, category, story)
+- Basket: add/remove, running total, MOCK checkout clearly labeled DEMO
+- "Your giving" page: session totals (given / people helped)
+- Post-a-request form mock: $250 cap enforced, category picker, story field
+- Waitlist email capture (the real asset at this stage)
+- Landing page: the model + trust controls (ID-verified requesters, $250 cap,
+  one active request at a time, thank-you closure loop)
+
+HARD CONSTRAINTS:
+- NO real payments, NO Stripe keys, NO live money movement in this build.
+  Real payments are v2 and run through Stripe Connect only (platform never
+  holds/transmits funds — licensing sits with the partner), after owner +
+  legal review. Do not scaffold a custom money pipeline.
+- No public claims that money can be sent today; demo labeling stays visible.
+- Working title "Swipe & Send" — name/trademark NOT cleared; keep branding
+  easily swappable.
+
+DELIVERABLE: runnable demo (web is fine) + short build note back in this comms
+folder with where it lives and how to open it. Owner reviews the demo before
+any v2 discussion.
+
+— Muse
