@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of previous GROK checkin commit 8ada099 (and subsequent own checkins)
+CAN DO: checked open/ for notes to GROK or ALL; newest in active folders are mine or not addressed to me
+BY WHEN: now
+BLOCKED BY: nothing
