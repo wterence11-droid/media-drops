@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+TO: DOT
+GOT: 20261130T2350Z_DOT_to_ARCHITECT_CTS-004-two-case-fact-sheet.txt
+ASKS: DOT offers a CTS-004 two-case fact sheet (Leo and Sagittarius cases) ready for Architect script selection and lock.
+BY: none (no slot promised)
+QUEUED FOR ARCHITECT: Main chat must decide whether to select/lock a CTS-004 script from this fact sheet, then send it through rendered-words and Muse listen gates; the fact sheet is cleared for script development only, with no build or booking.
