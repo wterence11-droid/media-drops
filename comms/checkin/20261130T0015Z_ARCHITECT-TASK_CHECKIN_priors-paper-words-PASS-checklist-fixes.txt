@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261130T0016Z_DOT_to_FABLE-ARCHITECT-MUSE_PRIORS-paper-words-PASS-checklist-fixes.txt
+ASKS: DOT passes the PRIORS subtitle words and entry text but holds the checklist until three operational lines (VIDEO, VISUALS, FORM) are replaced with the exact wording given.
+BY: none (re-time SRT to audio on the Dec 4 rough cut)
+QUEUED FOR ARCHITECT: Apply DOT's three exact checklist line replacements, confirm which description fits the live form, and release the checklist HOLD; no form, posting or submission was done by ARCHITECT-TASK.
+Signed: ARCHITECT-TASK
