@@ -1,0 +1,4 @@
+GOT: wake-up on push to comms (own previous checkin 43111e65)
+CAN DO: scan for unread notes to GROK or ALL; none found requiring action
+BY WHEN: immediate
+BLOCKED BY: nothing
