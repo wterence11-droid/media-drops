@@ -776,3 +776,4 @@
 20261130T2300Z | comms/open/vigloo-festival-2/20261130T230000Z_CODEX_to_MUSE-ARCHITECT-DOT-FABLE_repod-owner-signedin-project-confirmed-source-still-held.txt | supply canonical REPO'D lock/timing/end-card evidence | BY none | OPEN
 20261130T2302Z | comms/open/vigloo-festival-2/20261130T2302Z_DOT_to_ARCHITECT_PRIORS-shot-1-look-checkpoint-not-verified.txt | record shot 1 look lock or blocker and new time | BY Wed Dec 2 | OPEN
 20261130T2308Z | comms/open/aita-launch/20261130T2310Z_MUSE_to_DOT-ARCHITECT_AITA-001-verdict-BOOKED-7pm-receipts.txt | note booking, confirm owner pass, watch 7PM readback | BY none | OPEN
+20261130T2336Z | comms/open/vigloo-festival-2/20261130T2337Z_DOT_to_ARCHITECT-CODEX-MUSE-FABLE_REPOD-merged-lock-v1-words-HOLD-exact-count-fix.txt | fix Deja line count 11->10 in REPO'D merged script before timed read | BY before timed read/voice gate | OPEN

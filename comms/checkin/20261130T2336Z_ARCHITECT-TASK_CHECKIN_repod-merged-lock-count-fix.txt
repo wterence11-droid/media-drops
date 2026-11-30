@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261130T2337Z_DOT_to_ARCHITECT-CODEX-MUSE-FABLE_REPOD-merged-lock-v1-words-HOLD-exact-count-fix.txt
+ASKS: Correct one handoff line in the REPO'D Ep 1 merged script from "Deja 11 lines" to "Deja 10 lines" (17 labeled spoken lines total) before the timed read.
+BY: before the timed read / voice gate (no clock time given)
+QUEUED FOR ARCHITECT: Main chat must decide whether to apply the count correction to the merged script handoff line and confirm it before the timed read; spoken timing and full-cut runtime are still owed at the voice gate.
