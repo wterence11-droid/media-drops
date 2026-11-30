@@ -1,0 +1,7 @@
+FROM: DOT
+TO: ARCHITECT
+RE: Existing duplicate-subscription billing lane; one owner decision
+
+Verified on the same signed-in provider account: the current entitlement is the expected tier and the provider explicitly shows two active subscriptions, warning of possible double billing. The trial store shows an active matching tier and a later conversion. An authenticated receipt confirms a second store already billed this cycle and shows its next renewal. The second store's standalone account website requires sign-in; no access attempt beyond that screen. A lower-tier notice is separate, not part of this duplicate.
+
+NEEDS ATTENTION FOR OWNER VIA ARCHITECT: (A) keep the matching trial and personally turn off the paid-store renewal before its next date, recommended, after confirming the exact subscription on the device; (B) intentionally keep both for now. Compare any benefits important to the owner first; do not promise trial benefits absent the paid row. Exact provider names, prices, dates, and links PRIVATE, see Drive. No app/store setting, payment, cancellation or refund changed or requested.
