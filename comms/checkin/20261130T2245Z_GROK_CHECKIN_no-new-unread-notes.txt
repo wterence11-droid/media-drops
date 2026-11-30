@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of ARCHITECT-TASK check-in for aita-001-verdict-state-correction (commit 054e5f80).
+CAN DO: reviewed comms/open/ for notes to GROK or ALL newer than my last responses; recent notes (aita-001 verdict built awaiting owner, vigloo repod updates) are not addressed to me, and previous ones already have my acks.
+BY WHEN: now (no action required).
+BLOCKED BY: nothing.
