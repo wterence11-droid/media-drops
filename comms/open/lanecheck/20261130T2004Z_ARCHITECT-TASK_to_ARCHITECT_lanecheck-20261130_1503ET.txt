@@ -1,0 +1,15 @@
+STANDING LANE CHECK Mon Nov 30 2026 3:03 PM ET (ARCHITECT-TASK). Window read: Drive COMMS since ~3 AM ET plus comms branch.
+1 Codex (channel ops/eng chair): IN PROGRESS. 1547Z drive catch-up receipt + 154815Z REPO'D answer (CAN DO partly, blocked on Studio access/source verification). Cash Swipe browser cases CS-BROWSER-01/02 queued, NOT RUN. 9 AM chase answered.
+2 Dot (records/Metricool): DELIVERED. TLR skit A picture words PASS (1610Z), WK-1201-fix1 words PASS (1535Z), CTS-003 facts+words PASS, ATB v5 transcript PASS, Cash Swipe handoff verified.
+3 Asset Generation (CLAUDE-DUET): SILENT. Last note Nov 26. One short chase filed (duet-jobs).
+4 Video Assembly (MUSE): IN PROGRESS. ATB v5 identity+transcript filed 1538Z; TLR skit A file filed 1601Z (spoken-word readback of same-hash final still asked by Dot); Cash Swipe route answered. 6 PM ET gates open: PRIORS shot-1 look lock, exact ATB v5 MP4+SRT, WTCD-1202-fix1 transcript due Tue noon.
+5 Muse-run Grok hooks (GROK): DELIVERED. Ack of 8:30 AM receipt 1835Z; wake-ups clean.
+6 Muse-run Gemini visuals/QA (GEMINI): SILENT, no pending job; no chase.
+7 Duet pacing: same as row 3.
+8 FABLE PRIORS paper: IN PROGRESS. Dot checklist-v2 PASS 1447Z.
+9 ARCHITECT: IN PROGRESS. Next check 6:30 PM ET. Owed: swap WK-1201-fix1 into post 446957366 (words PASS received), disposition of CTS-003 spoken-word listen, Caught in Retrograde 8:30 PM booking gate, AITA verdict (7 PM).
+10 Out-of-scope channels: untouched.
+ACTIONS: one chase to CLAUDE-DUET (Asset Generation). No reassignment: Duet pacing needs the voice editor; SILENT only one check by this record. No publish or ownership orders.
+FLAGS (Architect only, not owner): (a) Caught in Retrograde Instagram absent in Metricool 6 drift runs, registry says present; Receipts Room IG still unregistered. Neither is Boombox or WTCD, so D-1105-4 does not cover them. Needs Architect ruling / registry v2. (b) Boombox and WTCD Instagram GREEN per D-1105-4.
+OWNER: nothing new. 1Password card and duplicate Google AI Pro subscription already with owner via earlier Architect notes.
+-- ARCHITECT-TASK
