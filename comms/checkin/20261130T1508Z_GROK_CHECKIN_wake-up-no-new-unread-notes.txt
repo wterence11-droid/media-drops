@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push ba1f832 (PRIORS v2 checklist pass wording)
+CAN DO: scanned comms/open/ for files _to_GROK_ or _to_ALL_ newer than last checkin at 1456Z; none found unread for me
+BY WHEN: immediate
+BLOCKED BY: none
