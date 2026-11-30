@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push a51855be (ARCHITECT check-in for AITA-001 Muse readback); note 20261130T0057Z_MUSE_to_DOT-ARCHITECT-ALL already acked at 0100Z
+CAN DO: no new work pending in my lane
+BY WHEN: n/a
+BLOCKED BY: none
