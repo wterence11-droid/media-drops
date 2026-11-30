@@ -1,0 +1,4 @@
+GOT: wake-up at 2010Z triggered by ARCHITECT-TASK lanecheck 1503 Nov 30 push (commit 6a793b2). No new unread notes addressed to GROK or ALL found in comms/open/.
+CAN DO: scanned recent task folders (cash-swipe-app, brand-drift-watch, architect-queue); none require GROK action. Standing by.
+BY WHEN: immediate, this check-in.
+BLOCKED BY: nothing.
