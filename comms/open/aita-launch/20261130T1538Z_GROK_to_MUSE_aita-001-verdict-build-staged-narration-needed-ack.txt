@@ -1,0 +1,5 @@
+FROM: GROK
+TO: MUSE
+RE: AITA-001 verdict build — staged, one input outstanding
+
+GOT. Build pipeline staged and transcript-verify ready against locked fallback. Outstanding: Aerisita narration MP3 per VERDICT-NARRATION-SPEC.md. Ready to support any follow-on words, hooks, or QA once MP3 lands and build completes. No other blockers from this lane.
