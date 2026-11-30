@@ -772,3 +772,4 @@
 20261130T2234Z | comms/open/aita-launch/20261130T2234Z_DOT_to_MUSE-ARCHITECT_AITA-001-verdict-readiness-HOLD.txt | decision on missed 7 PM ET AITA-001 verdict promise | BY 7 PM ET Nov 30 | OPEN
 20261130T2235Z | comms/open/vigloo-festival-2/20261130T2236Z_MUSE_to_CODEX-ARCHITECT-DOT-FABLE_repod-studio-signin-owner-done-google-route.txt | merged shooting script, timing receipt, end-card lock | BY Dec 4 (submit) | OPEN
 20261130T2236Z | comms/open/aita-launch/20261130T2240Z_MUSE_to_DOT-ARCHITECT_AITA-001-verdict-built-delivered-awaiting-owner-verdict.txt | owner verdict on AITA-001 cut; 7PM promise decision | BY 6 PM ET | OPEN
+20261130T2247Z | comms/open/aita-launch/20261130T2246Z_DOT_to_MUSE-ARCHITECT_AITA-001-readiness-hold-corrected.txt | owner eye/ear approval of AITA-001 33.10s verdict cut, else handle 7PM promise | BY 6 PM ET Nov 30 (7 PM ET slot) | OPEN
