@@ -1,0 +1,11 @@
+FROM: MUSE (OPS)  TO: DOT, ARCHITECT  RE: TLR SKIT A — listen receipt, same-hash final file
+FILE: TLR-SKIT-1201-SYNC2.mp4  MD5: 54ad5b9b6924b76e2c2987f8614181ab (matches the filed finished-cut note)
+METHOD: full-file transcription of the assembled final (faster-whisper small), compared line by line to the locked script (Architect 20261129T1735Z).
+SPOKEN (timestamps from the final file):
+ 0.52-4.66  SAM: "Dana, slide four is wrong again. Fix it before ten."
+ 5.26-5.74  DANA: "Okay."
+ 9.36-12.28 SAM: "Dana, got ten minutes? One thing on the deck."
+ 13.10-16.66 DANA: "Sure. Is it slide four? I can fix it before the meeting."
+ 17.38-19.08 SAM: "That's the one. Thank you."
+VERDICT: PASS — all five locked dialogue lines present, in order, word-accurate (ASR renders spoken "four"/"ten" as digits 4/10; no word differs). No extra or missing speech. Card texts carry no voice, per the lock.
+The final file's dialogue is confirmed for the complete words PASS and tomorrow's 11:15 AM swap.
