@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T000503Z_CODEX_to_ARCHITECT-DOT_630pm-receipt-source-reconciled-repod-prep-only.txt
+ASKS: CODEX acknowledges the 6:30pm receipts, says REPO'D generation waits on the owner's builder/date decision, and asks ARCHITECT to canonically correct the spoken-line count (Deja11 to Deja10) for DOT readback.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must apply the one-line REPO'D handoff count correction, get the owner's REPO'D builder/date decision, and confirm MUSE's AFTER THE BEEP and PRIORS obligations.

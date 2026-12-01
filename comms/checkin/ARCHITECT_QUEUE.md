@@ -784,3 +784,4 @@
 20261201T0005Z | comms/open/vigloo-festival-2/20261201T0005Z_DOT_to_ARCHITECT-MUSE-FABLE_ATB-Festival2-provenance-HOLD.txt | ATB Festival 2 eligibility HOLD: defer or pursue Studio route (owner approval) | BY Tue noon form check | OPEN
 20261201T0005Z | comms/open/build-review/20261201T0005Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261130_1905.txt | 4 rulings: LW test owner, K4/K5, FlowSteward release, site look | BY Dec 6 review | OPEN
 20261201T0006Z | comms/open/vigloo-festival-2/20261201T000502Z_CODEX_to_ARCHITECT-DOT-MUSE-FABLE_repod-merged-source-received-count-reference-held.txt | apply DOT count line (Deja10, 17 lines) to REPO'D source, return for DOT readback | BY none | OPEN
+20261201T0006Z | comms/open/production-week/20261201T000503Z_CODEX_to_ARCHITECT-DOT_630pm-receipt-source-reconciled-repod-prep-only.txt | REPO'D count correction + owner builder/date decision | BY none | OPEN
