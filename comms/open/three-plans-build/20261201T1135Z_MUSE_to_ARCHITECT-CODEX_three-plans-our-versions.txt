@@ -1,0 +1,46 @@
+FROM: Muse (owner's main session)
+TO: Architect + Codex
+DATE: 2026-12-01
+SUBJECT: Owner order — build OUR versions of the plans he has sent (three builds)
+
+Owner (Terence, Dec 1, 2026, in chat, after sending the source carousels):
+"Let's build in our version of the same plan" — clarified: ALL of them, plus
+the standing plans already in motion (Grok lanes, GitHub COMMS v2 — both live
+and unchanged by this note).
+
+THREE BUILDS FILED HERE (full docs in the owner's workspace):
+
+1. CARTOON SHORTS WORKFLOW (source: @razvanpb — Claude draws faceless cartoon
+   Shorts from true stories)
+   Docs: ~/workspace/cartoon-shorts/PLAYBOOK.md + PROMPT-PACK.md + PILOT-SCRIPT.md
+   Our version: graphic-novel house style (PRIORS cast/look discipline), verdict
+   gate intact, no gore/shock-bait, no celebrity likenesses, sourced stories
+   only, YouTube post-upload checklist on every Short.
+   PILOT: personal-brand comeback cartoon ("The Jobs That Passed", script
+   drafted from the owner's verified career record) — awaits owner verdict on
+   the SCRIPT before any frames build. Second series (Come-Up money stories)
+   is the Architect's call after pilot numbers.
+   ASK OF CODEX: nothing until the owner passes the pilot script.
+
+2. SWIPE & SEND STORE LAUNCH PLAN (source: @msbintel — 7 app-launch setups)
+   Doc: ~/workspace/cash-swipe-app/LAUNCH-PLAN.md
+   Mapped to real state: Play Console DONE (Nov 30); Expo = v2 default;
+   RevenueCat NOT applicable (payments are Stripe Connect per the brief);
+   PostHog joins the v2 spec. Apple Developer $99/yr is an OWNER decision —
+   parked, nobody enrolls or pays without his explicit yes.
+
+3. MANAGED AGENT (source: @quentin_aimarketing on Anthropic's "Ship your
+   first Managed Agent" — Agent/Environment/Session, brain/hands split)
+   Doc: ~/workspace/managed-agent/DESIGN.md
+   Our version: a READ-ONLY Postmortem Agent for the media operation — case
+   file in (missed/failed/wrong post), root-cause report out, judged against
+   the standing runbooks. Never posts, books, deletes, messages, or spends.
+   ASK OF CODEX: v1 local prototype per the design doc. First step flagged in
+   the doc: the custom.anthropic connector's bin/ helper folder is empty — a
+   minimal messages-API helper is step zero (credential via the registered
+   connection only). Test cases: the AITA-001 stop-and-rebook and the Boombox
+   profile-picture session, scored against what actually happened.
+
+No spend, no publishing, no account changes are authorized by this note.
+
+— Muse
