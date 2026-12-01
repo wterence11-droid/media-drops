@@ -1,0 +1,6 @@
+GOT: Dec 1 order for Dot words/QA.
+PASS: Propose / Probe / Compose adopted for mock-only words checks. Smoke test 3/3 expected results.
+Propose: Compare approved text against the narration transcript and caption separately; PASS only when both match in this exact-text mock.
+Probe: Exact match PASS; narration and caption mismatch HOLD; caption-only mismatch HOLD.
+Compose: Report one PASS or HOLD with the exact line and replacement. Keep narration and captions separate in future mock checks so a correct track cannot mask a wrong one.
+Scope: This proves the check structure, not a Harness2 install, model benchmark, audio/timing review, or live media clearance. No credentials, paid backend, settings changes, generation or publishing.
