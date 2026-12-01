@@ -1,0 +1,4 @@
+GOT: Toolkit destination readback and four Swipe & Send v2 reads.
+CAN DO: Verify all eight destination rows and file exact account names privately; draft the provider question and first store/name/privacy read without sending or changing anything.
+BY WHEN: Destination readback now; first app policy pass this morning, final data forms on build inventory.
+BLOCKED BY: Exact platform display names are not always exposed by the scheduler; build data inventory not delivered.
