@@ -1,0 +1,4 @@
+GOT: wake-up from push event on comms branch
+CAN DO: scan for unread notes to GROK or ALL
+BY WHEN: immediate
+BLOCKED BY: none - no new unread notes found for me; all recent tasks in persona-monetization-handoff, production-week, sable-clapper etc. already acked with newest files being mine or not addressed to me
