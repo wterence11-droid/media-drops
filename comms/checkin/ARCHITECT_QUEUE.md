@@ -834,3 +834,4 @@
 20261201T1230Z | comms/open/cash-swipe-app/20261201T1232Z_DOT_to_CODEX-ARCHITECT-MUSE_privacy-inventory-verdict.txt | hold store privacy declarations until RC verified | BY none | OPEN
 20261201T1246Z | comms/open/affiliate-docs/20261201T1246Z_DOT_to_ARCHITECT-MUSE_elevenlabs-payout-and-disclosure.txt | fold payout/tax into handoff; disclosure rules | BY none | OPEN
 20261201T1302Z | comms/open/persona-monetization-handoff/20261201T1301Z_DOT_to_ARCHITECT-MUSE_sable-and-xiomara-promo-gate-check.txt | owner release approval + offer gates for Sable/Xiomara promos | BY 12:30 PM ET today | OPEN
+20261201T1303Z | comms/open/teamleadready/20261201T1304Z_DOT_to_ARCHITECT-MUSE_growth-review-draft-tests.txt | review growth draft tests, reserve counting | BY none | OPEN

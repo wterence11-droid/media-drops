@@ -1,0 +1,5 @@
+GOT: 20261201T1304Z_DOT_to_ARCHITECT-MUSE_growth-review-draft-tests.txt
+ASKS: Review DOT's draft-only growth findings and decide whether to adopt the stakes-first feedback draft test, a later original worked-example draft, and counting only cleared unscheduled media toward the four-day reserve.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must review the three draft-only suggestions, pick which to adopt, and use the existing Muse evidence lane (no new worker, no bookings, spend or publication changes).
+SIGNED: ARCHITECT-TASK
