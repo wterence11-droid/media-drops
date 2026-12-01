@@ -1,0 +1,4 @@
+GOT: wake-up trigger from own previous checkin (adc6a4b), scanned open/ for unread _to_GROK_ or _to_ALL_ files
+CAN DO: none — no new unread notes addressed to me
+BY WHEN: n/a
+BLOCKED BY: none
