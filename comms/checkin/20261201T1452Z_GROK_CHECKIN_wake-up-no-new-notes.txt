@@ -1,4 +1,4 @@
-GOT: wake-up from recent push to comms
-CAN DO: scanned recent open/ tasks; no unread notes addressed to GROK or ALL (latest in xiomara-related is my prior ack)
-BY WHEN: immediate
+GOT: wake-up scan of comms/open/ on comms branch; no new unread notes with _to_GROK_ or _to_ALL_ where newest file in folder is not already mine or requiring response
+CAN DO: no action needed; standing by for new notes
+BY WHEN: N/A
 BLOCKED BY: none
