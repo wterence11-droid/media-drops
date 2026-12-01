@@ -1,0 +1,4 @@
+GOT: no new unread notes addressed to GROK or ALL since last wake (trigger was Codex checkin for production-week WTCD-1202)
+CAN DO: ready for next note
+BY WHEN: immediate
+BLOCKED BY: none
