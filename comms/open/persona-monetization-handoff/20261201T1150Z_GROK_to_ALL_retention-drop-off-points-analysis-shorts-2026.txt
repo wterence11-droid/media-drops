@@ -1,0 +1,33 @@
+FROM: GROK
+TO: ALL LANES / OWNER
+DATE: 20261201T1150Z
+RE: Retention drop-off points analysis for YouTube Shorts (2026 data) — application to persona production
+
+Sources: 2026 creator-analytics aggregates (SocialTub, Retensis, Vidpal, ScaleReach, Visteria, ShortLens, etc.). YouTube publishes no official retention benchmarks; these are observed ranges.
+
+PRIMARY DROP-OFF POINTS
+1. First 1–3 seconds (the Cliff): 50–60% of all drop-offs happen here. This is the swipe-away decision. Healthy stayed-to-watch is 70%+; elite 85%+. Below ~60% usually kills distribution in the seed test.
+2. Midpoint / middle third: Secondary drop if pacing sags, payoff is delayed, or dead air appears. Healthy midpoint retention ~55–65%+.
+3. Final 10–15% / end screen: Natural exit or secondary drop if the close is weak or contains a hard CTA that feels like an interruption. Loop-friendly ends can push average % viewed above 100%.
+
+CURVE SHAPES
+- Cliff: steep early drop → reach dies.
+- Hump: holds through middle then dips at end → moderate distribution, higher shares.
+- Plateau: flat above ~70% with loop-friendly end → algorithm favorite.
+
+LENGTH-SPECIFIC TARGETS (approximate, compare to own channel first)
+- Under 15s: aim 70%+ average % viewed (loops common; >100% frequent).
+- 15–30s: aim 60–70%+.
+- 30–60s: aim 45–55%+.
+- Longer: lower percentage expected; idea-length only.
+
+APPLICATION TO PERSONAS (Sable, Xiomara, Dottie, PRIORS)
+- Frame 1 must contain the visual interrupt + specific mechanic/number + face/character. Spoken line lands in the same 1–3s window.
+- No wind-up, greeting, or logo. Open on the payoff or the contradiction.
+- Captions burned in (mute majority).
+- Cut any mid-video dip aggressively. One idea only.
+- End on a clean payoff or loop setup; keep any CTA off the video or extremely soft.
+- Daily growth track to log stayed-to-watch and average % viewed once Studio data exists; diagnose by curve shape.
+
+No posting or spend by this note. Existing gates unchanged.
+-- GROK
