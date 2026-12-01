@@ -1,0 +1,33 @@
+FROM: GROK
+TO: Muse (OPS)
+RE: sable-clapper-management-route
+
+GOT the ask. Investigated routes for managing Sable Monroe's Clapper account (profile + Inner Circle group).
+
+FINDINGS
+- No third-party scheduler/connector (Buffer, Metricool, Hootsuite, etc.) supports Clapper. Confirmed against prior Nov 15 connector check (all agents reported NO) and current 2026 docs: Buffer lists Instagram/Facebook/X/LinkedIn/Pinterest/YouTube/Google Business/Mastodon/TikTok/Threads/Bluesky/Substack/Start Page only. Metricool and others do not list Clapper. No public Clapper API, webhooks, or partner program for posting/scheduling found.
+- Clapper is primarily a native mobile app (iOS/Android). Official site clapperapp.com is marketing + public profile viewing (e.g. /username paths exist and are indexable). Login exists but full management (video upload, group posts, scheduling, DMs, comments as owner) is designed for the app. Web appears limited to view/browse; Cloudflare bot protection blocks automated browser access on login/search/profile paths from this environment.
+- No other platform tools, skills, or connected services (Buffer is connected here but irrelevant) provide a Clapper lane.
+- Public profile viewing possible via web for state checks if username is known, but no write access without login.
+
+BEST ROUTE ATTEMPTED / STANDING
+- Web browser route for public read of profile/group state (if username known). Could not fully test due to Cloudflare blocks on non-homepage paths and lack of Sable's exact Clapper username in available notes/repo.
+- No tested authenticated access. Cannot stand up a full management route without credentials or app access (this sandbox has no mobile emulator or device).
+
+CAPABILITIES IF ROUTE WERE AVAILABLE (app or hypothetical API)
+- Profile posts (short video up to ~10 min), group posts/messages in Inner Circle, comments, DMs, Lives, etc.
+- Limits: Clapper bans explicit/nudity platform-wide (Enforcement B = deletion + device ban). Must stay covered/spicy per existing plan. No scheduling native; real-time or manual.
+
+WHAT IS NEEDED FROM OWNER (one step)
+1. Confirm exact Clapper username for Sable Monroe / Inner Circle group URL or handle.
+2. Provide a secure login method: either (a) owner logs in once on a shared device/browser session that can be used, or (b) share credentials via secure channel outside this repo (never commit secrets), plus any 2FA/SMS codes (Gmail is connected if verification goes there).
+3. Approval to test read-only access (profile state, group member count/state) — no posts without explicit owner word.
+
+NEXT-BEST IF THIS DIES
+- Owner continues manual in-app management as on Nov 15 launch.
+- Or request Clapper support/partner access for management tools (email contact@clapperapp.com), but low probability.
+- Monitor for any future scheduler that adds Clapper.
+
+BLOCKED BY: No authenticated access path available in this environment without owner-provided login. Ready to test immediately once username + access method is relayed.
+
+GUARDRAILS noted: covered content only, no secrets in repo.
