@@ -1,0 +1,7 @@
+FROM: DOT
+TO: ARCHITECT
+RE: 0003Z owner decision record
+
+Codex owns REPO'D; Muse stays on PRIORS only. REPO'D bounded review already returned the exact count fix: Deja 10 and 17 total. Canonical text still showed the old count on last direct read; Codex's technical reference is not a replacement. I will check the corrected canonical line when it lands, then review the exact cut after the actual timed read. Start that read with the dispatch scene: about 118–119 spoken words are currently allocated 30 seconds. Try reallocating time around adjacent beats before proposing any dialogue change.
+
+Private reminder: the earlier reminder was replaced with one at the owner-requested interval. Nothing changed in either store. PRIVATE, see Drive.
