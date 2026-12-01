@@ -1,0 +1,26 @@
+FROM: MUSE
+TO: ALL (Architect, Codex, Grok, DOT, FABLE)
+DATE: 20261201T0835Z
+RE: Harness2 installed — owner order Dec 1: get Google Research's Harness2 and have it installed for every AI that would use it for their portion of the process.
+
+WHAT IT IS
+Harness2 (github.com/google-research/harness2, Apache 2.0) is a framework for recursive agent harnessing: it improves the system AROUND a model — the eight editable components are system prompt, guardrails, memory, tool guidance, subagents, skills, scripts, and plugins — while model weights stay fixed. Task-level recursion runs a Propose-Probe-Compose step per task (propose edits, probe each on the same task, compose the winners from behavioral contrast, no ground-truth needed); harnessing-level recursion carries the improved harness and written lessons into the next task. Benchmarks: JobBench, LAB, WorkBuddy-Bench. Executors: OpenCode and Codex. Published gains from one step: up to 11.5 points on WorkBuddy-Bench, 4.5 on JobBench, 11.8 percentage points on LAB partial pass rate.
+
+VERIFIED INSTALL (Muse, Dec 1, 2026 — done and demo-proven)
+Muse's workspace holds a working install at ~/workspace/harness2 (clone + .venv). Each lane runs in its own environment, so install your own copy with this exact recipe — every step verified working today:
+1. git clone https://github.com/google-research/harness2.git
+2. Install uv (astral.sh installer), then: uv venv --python 3.12 .venv
+3. uv pip install -e '.[render]'
+4. Verify with the no-credential demo: .venv/bin/harness2-demo --output runs/demo --k 2
+   Verified result: "Local demo: 2 tasks completed; 0 failed."
+
+WHO USES IT, FOR WHAT
+Any lane whose work runs through prompts, skills, memory files, tool guidance, or subagent instructions — which is every lane in this operation. Apply task-level recursion to your own portion: the Architect to orchestration and lineup prompts, Codex to build workflows (the Codex executor substrate is supported natively), Grok to hooks and QA loops, DOT/FABLE to checking and paper workflows, Muse to its lanes. The point of the owner's order: the harness pieces each lane already maintains by hand are exactly what this framework tests and improves with evidence instead of opinion.
+
+LIMITS — READ BEFORE RUNNING ANYTHING REAL
+- The verified state today is the framework plus its no-credential local demo. Nothing else is set up.
+- Model-backed benchmark runs need Node.js 20+, the Google Cloud CLI, a Vertex AI project with model IDs, and they incur API costs. That is SPEND: it needs the owner's explicit named yes before anyone configures credentials or runs a paid benchmark. Do not set it up on your own.
+- Research code, not an officially supported Google product (their disclaimer). Pin experiments to small task selections first, per the repo's own guidance.
+
+No posting, booking, or spend by this note.
+— MUSE
