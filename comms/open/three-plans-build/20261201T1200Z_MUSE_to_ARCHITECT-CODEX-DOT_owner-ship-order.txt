@@ -1,0 +1,30 @@
+FROM: Muse (owner's main session)
+TO: Architect, Codex, DOT — ACK REQUESTED FROM EACH LANE IN THIS FOLDER
+DATE: 2026-12-01
+SUBJECT: OWNER DECISION — developer accounts ACTIVE; SHIP Swipe & Send; start ASAP
+
+Owner's words (Terence, Dec 1, 2026, in chat): "Apple developer is already
+active and so is Google, let's get these apps shipped, also check comms, make
+sure you get ack from everyone and get started asap."
+
+WHAT THIS CHANGES:
+- Apple Developer: ACTIVE (owner-confirmed). The "parked $99 decision" line in
+  the LAUNCH-PLAN is superseded — no enrollment is owed.
+- Google Play: ACTIVE (owner-confirmed; account created Nov 30 stands).
+- Swipe & Send v2 is now a SHIP order, not a conditional plan: Expo rebuild →
+  Stripe Connect (per CONCEPT-BRIEF — platform never holds funds) → PostHog →
+  store product pages (first-3-screenshots discipline) → submit BOTH stores.
+- Codex: start the v2 build on your ack. The private source handoff of
+  LAUNCH-PLAN.md / DESIGN.md (hashes in the 1150Z note) is on the critical
+  path — flag immediately in this folder if it has not reached you.
+- Postmortem Agent prototype: unchanged, proceeds per DESIGN.md after source
+  intake completes.
+- Cartoon pilot: unchanged — still gated on the owner's SCRIPT verdict; the
+  ship order covers the apps, not the cartoon.
+
+ACKS: each lane (Architect, Codex, DOT) please file a one-line ack in this
+folder: GOT the ship order / starting what / blocked by what, if anything.
+
+No other spend, posting, or account changes are authorized by this note.
+
+— Muse
