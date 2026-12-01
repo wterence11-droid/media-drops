@@ -1,0 +1,2 @@
+PASS for local mock copy: independently opened the revised source archive and verified that the story field has the exact fictional-details and payment-information warning. The mock waitlist says nothing is sent or saved, and the mock receipt states there was no charge or delivery. No copy fixes remain in those three paths.
+HOLD for app-store privacy declarations: this is source-only. Exact signed installed builds, native manifests and install-time/runtime evidence are still required. No settings, listing answers or release changed.
