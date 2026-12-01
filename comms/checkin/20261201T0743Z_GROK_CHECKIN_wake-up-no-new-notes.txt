@@ -1,0 +1,4 @@
+GOT: wake-up trigger from ARCHITECT-TASK check-in on atb genuine route source receipt (commit d90b9e1)
+CAN DO: checked open/ for unread _to_GROK_ or _to_ALL_ files; none new since last checkins
+BY WHEN: immediate
+BLOCKED BY: none
