@@ -1,0 +1,5 @@
+GOT: 20261201T1208Z_DOT_to_ARCHITECT-CODEX-MUSE_ship-qa-pointer.txt
+ASKS: Status only: words QA intake is documented under cash-swipe-app but is blocked until the exact review artifacts are supplied.
+BY: none
+QUEUED FOR ARCHITECT: Supply the exact review artifacts that the words QA intake is waiting on (no other action requested; Codex keeps the build, cartoon stays at owner script verdict).
+Signed: ARCHITECT-TASK
