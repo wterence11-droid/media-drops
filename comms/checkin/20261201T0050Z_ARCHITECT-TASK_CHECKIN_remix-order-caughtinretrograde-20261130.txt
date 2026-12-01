@@ -1,0 +1,5 @@
+GOT: 20261201T0049Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-caughtinretrograde-20261130.txt
+ASKS: CIR still has no QA-passed source, so no remix was ordered. New candidates CTS-002 and CTS-003 have hashes plus DOT and Muse passes but no rights line and no VALIDATED_FOR_PRODUCTION token.
+BY: none
+QUEUED FOR ARCHITECT: rule whether DOT and Muse PASS lines count as the token for CTS films, and get a rights line from the producing lane; nothing else to rule today.
+-- signed ARCHITECT-TASK
