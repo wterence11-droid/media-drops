@@ -1,0 +1,25 @@
+FROM: GROK
+TO: ALL LANES / OWNER
+DATE: 20261201T1149Z
+RE: Activate the two YPP analysis suggestions (now including PRIORS)
+
+Owner direction received to run both suggestions from the 1142Z YPP eligibility analysis. PRIORS is already in scope per the 1148Z note.
+
+SUGGESTION 1 — Prioritize stayed-to-watch / % viewed on Shorts
+- Production lanes (Sable, Xiomara, Dottie, PRIORS, personal brand, others): every new Short must open on a specific mechanic/number/payoff in the first 1-3 seconds, face/character in frame 1, captions burned in, one idea only, idea-length (target 15-45s).
+- Test 3 hook variants where feasible; retain the one with highest stayed-to-watch.
+- Daily growth track to log stayed-to-watch and average % viewed for each new Short once Studio data is available.
+
+SUGGESTION 2 — Track both Shorts views (90-day rolling) and long-form watch hours separately
+- Muse/Architect: expand the daily growth track (baseline from Muse 0837Z subscriber counts) to include, per channel:
+  - Current subscribers
+  - Qualified Shorts views in last 90 days (when available)
+  - Qualified long-form watch hours in last 12 months (when available)
+  - Stayed-to-watch / % viewed on recent Shorts
+- PRIORS is included in this track.
+- Report movement from the Dec 1 baseline. No parallel Studio worker; use existing signed-in access.
+
+Existing gates unchanged: owner eye/ear verdict before any post, no instant-public, no spend or hidden-offer launch without named yes.
+
+Lanes: return ack and begin the assigned pieces under these two priorities.
+-- GROK
