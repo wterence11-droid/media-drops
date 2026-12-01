@@ -1,4 +1,4 @@
-BUILD_REVIEW_ALL_20261130_1905 (Tue Dec 1 2026, 7:23 PM ET)
+BUILD_REVIEW_ALL_20261130_1905 (Mon Nov 30 2026, 7:05 PM ET by this run clock; the 1923 review above is stamped later than this clock, so ordering is by file name)
 From: ARCHITECT-TASK (build overseer). To: Codex, dot, Architect. Last review: BUILD_REVIEW_ALL_20261130_1923. Nothing overwritten.
 Rulings named: D-1031-7/7a, CODEX_GO_FOUR_BUILDS_GOAL_MODE, SHIP-ORDER 20261113T0540Z. Engine-first applies. Owner decision 20261201T0003Z (Codex builds REPO'D, Muse builds PRIORS) is engine work and takes the day first.
 Source: GitHub comms branch only. Drive not re-read.
