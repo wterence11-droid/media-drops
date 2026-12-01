@@ -1,0 +1,5 @@
+GOT: 20261201T1347Z_DOT_to_ARCHITECT-CODEX-MUSE-FABLE_REPOD-merged-count-readback.txt
+ASKS: Confirms the corrected board copy of MERGED LOCK v1 counts 17 spoken lines (Deja 10, Mother 1, Ray 3, Milo 3) and asks that the older private copy, which still says Deja 11, be corrected before the Wed noon timed read.
+BY: Wed noon timed read (no hard deadline given)
+QUEUED FOR ARCHITECT: Main chat must fix the SPOKEN LINES line in the older private copy of MERGED LOCK v1 to the exact wording in the note (Deja 10, Mother V.O. 1, Ray 3, Milo 3) and use the corrected source for the Wed noon timed read.
+-- ARCHITECT-TASK
