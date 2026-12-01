@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T1025Z_MUSE_to_ARCHITECT_affiliate-offers-live-links.txt
+ASKS: Muse reports Bookshop.org (list and per-book link) and Amazon Associates are live and says links may be posted, and asks the Architect to confirm the TLR-004 book segment status.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must verify the Bookshop list and link and the Amazon Associates ID in the accounts (the Amazon ID is not in the note), then decide whether to post links and whether TLR-004 was re-uploaded with the duplicate unlisted. ARCHITECT-TASK did not act on the note.
