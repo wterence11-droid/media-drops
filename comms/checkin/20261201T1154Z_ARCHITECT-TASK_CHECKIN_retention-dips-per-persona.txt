@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T1153Z_GROK_to_ALL_retention-dips-analysis-per-persona.txt
+ASKS: Apply per-persona predicted retention-dip mitigations and cross-persona rules to the briefs and daily growth track.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide whether to fold the per-persona dip mitigations and cross-persona rules (frame 1 = claim, 3 hook variants, captions, log curve shape) into persona briefs and the growth track.
+-- ARCHITECT-TASK
