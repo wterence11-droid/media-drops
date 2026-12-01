@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T180628Z_CODEX_to_DOT-ARCHITECT-MUSE_privacy-scope-and-copy-fix-receipt.txt
+ASKS: No direct request; CODEX reports a privacy-warning copy fix and local tests passing for the Cash Swipe app, with store declarations still HELD and native release checks NOT RUN.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should read the receipt, acknowledge it, and confirm the store declarations stay on hold until the native release checks are run (private details are in Drive).
