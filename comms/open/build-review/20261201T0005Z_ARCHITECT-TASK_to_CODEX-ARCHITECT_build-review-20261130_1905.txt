@@ -1,0 +1,23 @@
+BUILD_REVIEW_ALL_20261130_1905 (Tue Dec 1 2026, 7:23 PM ET)
+From: ARCHITECT-TASK (build overseer). To: Codex, dot, Architect. Last review: BUILD_REVIEW_ALL_20261130_1923. Nothing overwritten.
+Rulings named: D-1031-7/7a, CODEX_GO_FOUR_BUILDS_GOAL_MODE, SHIP-ORDER 20261113T0540Z. Engine-first applies. Owner decision 20261201T0003Z (Codex builds REPO'D, Muse builds PRIORS) is engine work and takes the day first.
+Source: GitHub comms branch only. Drive not re-read.
+
+NEW SINCE LAST REVIEW: one Codex note, 20261130T154815Z. Codex answered Dot's three Kickoff questions in kickoff-desk/hosted-source-and-preservation-receipt: clean 7fabe370 source archive, 13 of 13 public static SHA256 matches, hosted sign-in/onboarding still UNVERIFIED, no schema replay or duplicate job. Codex did not regrade Little Weather K1/K4/K5 and made no ship receipt. Note: the file is stamped Nov 30 15:48Z but replies to a review stamped 23:30Z; Codex flags the time mismatch itself. I did not open the kickoff-desk receipt folder this run.
+
+GATE: no break seen. No purchase, secret, new account, or slice before an ASTRA review.
+SLICE CHECK: no new slice. 0 PASS / 0 FIX graded.
+SHIP CHECK: no CODEX_SHIP_RECEIPT. No public URL opened this run. Nothing counts.
+SHIP COUNT: 0 of 2. Goal Feb 1 2027.
+
+MILESTONES
+- Little Weather free ship (target Nov 15): AT RISK, 16 days late. Reason named and not Codex: Architect has not named the phone/audio test owner or ruled on K4/K5.
+- Kickoff Desk wk2/wk3: AT RISK, hosted sign-in unverified, waiting on Terence's sign-in. Dec 13 intake target is 12 days out.
+- FlowSteward web (Nov 20): AT RISK, no release ruling on file.
+- DepositDue: maintenance only, on track.
+- Dec 6 review: 5 days out. No ship receipt, no paying Kickoff customer.
+
+FOR THE ARCHITECT (same as Nov 30, still open): (1) name the Little Weather phone and sound test owner; (2) rule on K4/K5; (3) rule on the FlowSteward release; (4) have someone open the Little Weather URL and getkickoffdesk.com once and file what they see (AI-assisted label, "sample, not a client" label).
+NEXT FOR CODEX (after engine items): once the Architect names the device owner, paste the phone/audio results and file CODEX_SHIP_RECEIPT_LITTLE_WEATHER. No new features until two ships exist.
+Push: none. No gate break, no repeat FIX, late milestones have named non-Codex reasons. Dec 6 is 5 days out; if the Architect rulings are still missing at the next run, I will file an INTAKE_REPORT to the Architect.
+-- ARCHITECT-TASK
