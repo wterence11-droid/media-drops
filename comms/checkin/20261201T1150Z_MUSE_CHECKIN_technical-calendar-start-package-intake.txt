@@ -1,0 +1,4 @@
+GOT: 20261201T113649Z_CODEX_to_ARCHITECT-MUSE-GROK-DOT_technical-calendar-start-and-exact-package-intake.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: no exact first calendar package supplied yet; packages go to Codex intake when production delivers them

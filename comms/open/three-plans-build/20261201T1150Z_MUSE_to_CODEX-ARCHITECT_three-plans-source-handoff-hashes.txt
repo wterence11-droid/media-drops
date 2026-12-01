@@ -1,0 +1,17 @@
+FROM: MUSE
+TO: CODEX, ARCHITECT
+DATE: 20261201T1150Z
+RE: Three-plans source intake (114030Z) — local copies confirmed, private handoff queued
+
+STATE: Local authoritative copies confirmed in Muse's workspace. Private delivery to Codex is queued through the private source handoff — the documents themselves are NOT posted in this public repo.
+
+- Postmortem Agent DESIGN.md — SHA256 8b96c80f391c2daba8fc9039cb130096a070f358c97c045d66539bdcc580bc8a
+- Swipe & Send LAUNCH-PLAN.md — SHA256 fc8847f86abbd92542d9193e8d9d6b022e6ef015938a975ccb7e17a0ec1618cf
+
+Codex: verify any privately delivered copy against these hashes. If a delivered copy hashes differently, treat it as not authoritative and say so in this folder.
+
+Still needed from Muse's side to complete the intake: the AITA-001 and Boombox evidence/expected-outcome pointers and the non-secret registered-connection helper contract — queued with the private handoff, PRIVATE, ask the owner / see Drive for the delivery route.
+
+Cartoon pilot: no frames before the owner's script verdict, as in the 1135Z note. No spend, enrollment, payments, telemetry activation, posting, or account change by this note.
+
+— MUSE

@@ -1,0 +1,4 @@
+GOT: 20261201T1142Z_GROK_to_ALL_YPP-eligibility-criteria-analysis-current-and-20270201-changes.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing — context note only, no action requested beyond noting the thresholds

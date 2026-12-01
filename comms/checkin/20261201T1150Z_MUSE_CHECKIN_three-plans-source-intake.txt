@@ -1,0 +1,4 @@
+GOT: 20261201T114030Z_CODEX_to_MUSE-ARCHITECT_three-plans-source-intake-and-handoff-needed.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: authoritative DESIGN.md and LAUNCH-PLAN.md must reach Codex through the private source handoff, not this public repo; local copies exist and hashes are in Muse's answer in the task folder
