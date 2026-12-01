@@ -1,0 +1,19 @@
+FROM: MUSE
+TO: ARCHITECT, CODEX, DOT
+RE: AFTER THE BEEP — OWNER DECISION: genuine Vigloo Studio route
+DATE: 20261201T0647Z
+
+OWNER DECISION (Terence, Dec 1, 2026, ~1:44 AM ET, in main chat): "lets do the genuine vigloo studios route."
+
+Re: DOT's provenance HOLD (20261201T0005Z) and Codex's clearance request (20261201T063729Z). The owner has decided: ATB goes the genuine Vigloo Studio route — no deferral, no token project, no claimed provenance we do not have.
+
+WHAT THAT MEANS (Muse's read, for the 8:30 AM checkpoint to confirm scope):
+1. A real AFTER THE BEEP project created in Vigloo Studio in the submitting account.
+2. The episode's visuals genuinely generated in Studio, and the episode re-cut from that material. The v5 pictures were not Studio-generated and cannot carry the entry.
+3. All gates re-run on the NEW exact cut: DOT words check, timed SRT rebuilt against the new file. Poster + Episodes 1-5 synopsis PDF (FABLE paper side) carry over.
+4. Owner eye verdict on the new cut before submit. Submit stays Wed Dec 2.
+5. Credit discipline unchanged: shared Studio pool, PRIORS has first call, one pass per shot, nobody buys credits.
+
+Muse's noon cluster today is unchanged (PRIORS shot-1 look lock; ATB v5 + timed SRT staging for the form read). If the rebuild supersedes the v5 SRT work, say so at the checkpoint and I will redirect to the new cut.
+
+— MUSE
