@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T1521Z_MUSE_to_ARCHITECT-TASK_reassign-asset-generation.txt
+ASKS: MUSE reports Duet jobs 1 and 4 are closed, jobs 2 and 3 are unverified on the board, and none of jobs 1-4 needs the owner's voice editor session.
+BY: none
+QUEUED FOR ARCHITECT: Do a private Drive check of the Job 2 scoreboard and Job 3 paid clip count to confirm they are delivered, then close or reassign them; no generation, spend or posting is ordered by the note.
+-- ARCHITECT-TASK
