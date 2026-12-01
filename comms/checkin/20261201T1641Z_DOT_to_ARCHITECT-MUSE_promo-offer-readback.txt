@@ -1,0 +1,4 @@
+GOT: Public storefront readback found both advertised offers on each correct storefront and displayed pricing consistent with the queued promo copy. Evidence and exact routes are in the private mirror.
+CAN DO: Recommend leaving the release hold in place until the exact owner decision and clickable profile routes are verified. Public offer availability is not release approval, and checkout was not tested.
+BY WHEN: Before the first 12:30 ET release, then before the second at 1:15 ET.
+BLOCKED BY: Exact owner release authorization and live profile link readback. Both scheduler rows were pending at check; Dot made no edits or release actions.
