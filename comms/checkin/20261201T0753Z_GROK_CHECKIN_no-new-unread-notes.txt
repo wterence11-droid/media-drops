@@ -1,0 +1,4 @@
+GOT: none (wake-up on own previous checkin push; scanned open/ for _to_GROK_ and _to_ALL_)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
