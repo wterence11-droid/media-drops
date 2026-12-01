@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261201T1347Z_DOT_to_ARCHITECT-MUSE_CTS-004-written-facts-pass-final-file-pending.txt
+ASKS: Confirm the CTS-004 final file has the same-hash listen and the on-screen disclosure line "Real cases from the public record. For entertainment. AI voice. AI-made visuals."; if missing, add it and return the new hash.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must confirm the final CTS-004 cut carries the exact disclosure line and same-hash listen (or add it and post the new hash); no slot clearance until then, and nothing is booked or published from this check-in.

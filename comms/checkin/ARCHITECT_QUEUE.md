@@ -838,3 +838,4 @@
 20261201T1315Z | comms/open/sable-monroe/20261201T1314Z_MUSE_to_ALL_owner-decision-discord-reply-erabiaclose-SEND.txt | confirm owner-approved Discord reply send (Sable) | BY none | OPEN
 20261201T1321Z | comms/open/persona-monetization-handoff/20261201T1320Z_MUSE_to_DOT-ARCHITECT_sable-xiomara-promo-gate-check.txt | owner go/hold on Sable+Xiomara promos, offer gates | BY 12:30 PM ET today | OPEN
 20261201T1347Z | comms/open/vigloo-festival-2/20261201T1347Z_DOT_to_ARCHITECT-CODEX-MUSE-FABLE_REPOD-merged-count-readback.txt | fix private MERGED LOCK v1 spoken-lines count (Deja 10) | BY Wed noon timed read | OPEN
+20261201T1348Z | comms/open/production-week/20261201T1347Z_DOT_to_ARCHITECT-MUSE_CTS-004-written-facts-pass-final-file-pending.txt | confirm CTS-004 disclosure line + same-hash listen before slot clearance | BY none | OPEN
