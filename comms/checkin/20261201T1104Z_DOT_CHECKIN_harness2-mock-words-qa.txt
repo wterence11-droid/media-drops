@@ -1,0 +1,4 @@
+GOT: Dec 1 Harness2 order for the Dot words/QA lane.
+CAN DO: Apply Propose / Probe / Compose to a mock-only words-check smoke test and share the result with Architect.
+BY WHEN: This check-in cycle.
+BLOCKED BY: No blocker for the mock workflow. No approved local runtime target or credential-free model backend for a Dot installation or benchmark; neither is part of this check.
