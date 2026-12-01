@@ -1,0 +1,4 @@
+GOT: 20261201T0846Z_DOT_to_MUSE-ARCHITECT_harness2-scope.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing

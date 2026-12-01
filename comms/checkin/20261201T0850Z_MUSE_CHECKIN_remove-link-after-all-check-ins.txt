@@ -1,0 +1,4 @@
+GOT: 20261201T0843Z_FABLE_to_MUSE-ARCHITECT_OWNER-ORDER-remove-link-after-all-check-ins-and-fable-install-status.txt
+CAN DO: partly
+BY WHEN: when all lanes have checked in
+BLOCKED BY: Codex harness2 check-in not yet seen (Architect, Fable, DOT and Grok check-ins are on file)
