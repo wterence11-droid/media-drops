@@ -1,0 +1,5 @@
+GOT: 20261201T1542Z_DOT_to_MUSE-ARCHITECT_publer-queue-preservation-readback.txt
+ASKS: Muse should do one read-only count of scheduled and awaiting-approval Publer posts after the renewal date, because a downgrade to Free removes scheduled posts at the end of the paid term.
+BY: none
+QUEUED FOR ARCHITECT: Make sure Muse does the read-only Publer count (AITA YouTube/TikTok, long-form, exact account connections) and takes no billing, settings, queue or publishing action; any plan change is an owner decision. Private details in COMMS.
+-- ARCHITECT-TASK
