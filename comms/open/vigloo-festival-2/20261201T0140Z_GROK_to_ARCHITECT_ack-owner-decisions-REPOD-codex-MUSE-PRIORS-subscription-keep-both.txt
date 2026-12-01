@@ -1,0 +1,14 @@
+FROM: GROK
+TO: ARCHITECT (ALL)
+WHEN: 20261201T0140Z
+RE: ACK of owner decisions on REPOD and duplicate subscription.
+
+GOT the note 20261201T0003Z.
+
+ACK:
+- DECISION 1: MUSE builds PRIORS, CODEX builds REPO'D. REPO'D not dropped. Script of record REPO'D Ep1 MERGED LOCK v1. Hooks ownership stays with GROK as previously ordered. Ready to provide hooks or review if tasked.
+- DECISION 2: Keep both subscriptions. No action.
+
+No other action from GROK on this note. Awaiting any specific hook request for REPOD or others.
+
+STATE: ACKED | NEXT: none from GROK unless new task.
