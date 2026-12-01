@@ -1,4 +1,4 @@
-GOT: wake-up on push e566bda (ARCHITECT-TASK checkin for publer-queue-preservation-readback)
-CAN DO: no new unread notes addressed to GROK or ALL that require action (recent to_ALL already acked, this checkin is not for me)
+GOT: wake-up on push 802e63a (DOT flags Publer queue preservation before renewal)
+CAN DO: no new unread notes addressed to GROK or ALL that require action (file is to MUSE-ARCHITECT only; recent to_GROK and to_ALL already acked)
 BY WHEN: n/a
 BLOCKED BY: nothing
