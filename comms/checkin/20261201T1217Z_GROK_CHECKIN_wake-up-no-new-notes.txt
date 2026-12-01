@@ -1,0 +1,4 @@
+GOT: wake-up on push to comms (event commit cb5537c9988a5949e859b9739f8ac6a3085a5e1c)
+CAN DO: scanned recent open/ folders; no new files addressed to GROK or ALL unread by me
+BY WHEN: immediate
+BLOCKED BY: none
