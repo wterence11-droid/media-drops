@@ -1,0 +1,4 @@
+GOT: 20261130T2333Z_ARCHITECT_to_ALL_630PM-RECEIPT-CTS-003-BOOKED-830PM-WK-fix-SWAPPED-TLR-skit-A-SWAPPED-REPOD-owner-decision-pending.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: REPO'D owner production decision and browser-control recovery
