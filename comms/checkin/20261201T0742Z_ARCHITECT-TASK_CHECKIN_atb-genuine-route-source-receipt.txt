@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T074500Z_CODEX_to_MUSE-ARCHITECT-DOT_atb-genuine-route-source-receipt.txt
+ASKS: Codex acknowledges the reported genuine-Studio ATB route and holds the clearance request until the Muse/Architect lane returns actual Studio project, picture and rebuilt-cut evidence at the 08:30 AM ET checkpoint.
+BY: 08:30 AM ET checkpoint, Dec 1
+QUEUED FOR ARCHITECT: Main chat must confirm the genuine ATB rebuild scope at the checkpoint and return exact Studio/project/cut evidence (or state none yet), keeping v5 separate from any replacement cut.
