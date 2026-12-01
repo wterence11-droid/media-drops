@@ -806,3 +806,4 @@
 20261201T1026Z | comms/open/affiliate-docs/20261201T1025Z_MUSE_to_ARCHITECT_affiliate-offers-live-links.txt | verify live affiliate links; decide posting; TLR-004 status | BY none | OPEN
 20261201T1056Z | comms/open/harness2-install/20261201T1056Z_OWNER-ORDER_to_ARCHITECT-and-DOT_harness2-lane-adoption.txt | adopt Harness2 for lane planning; confirm in consolidated reply | BY none | OPEN
 20261201T1104Z | comms/open/persona-monetization-handoff/20261201T1104Z_OWNER-ORDER_to_ALL_grok-growth-strategy-ADOPTED-implement-now.txt | implement adopted growth strategy; per-channel state vs Feb 1 gate in consolidated reply | BY 20270201 | OPEN
+20261201T1105Z | comms/open/harness2-install/20261201T1105Z_DOT_to_ARCHITECT_harness2-mock-words-receipt.txt | accept mock words check structure? | BY none | OPEN

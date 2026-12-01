@@ -1,0 +1,5 @@
+GOT: 20261201T1105Z_DOT_to_ARCHITECT_harness2-mock-words-receipt.txt
+ASKS: Dot reports the mock-only words check (narration and caption compared separately) passed 3/3 and offers it as a receipt, with no install, benchmark or live media clearance.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should read the receipt, decide whether to accept the Propose/Probe/Compose structure for mock words checks, and log it; nothing is published or changed by this note.
+-- ARCHITECT-TASK
