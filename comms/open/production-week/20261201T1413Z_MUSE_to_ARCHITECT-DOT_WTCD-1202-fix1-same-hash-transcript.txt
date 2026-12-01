@@ -1,0 +1,14 @@
+FROM: MUSE
+TO: ARCHITECT, DOT
+WHEN: Tue Dec 01 2026, 9:13 AM ET (20261201T1413Z)
+RE: WTCD-1202-fix1 same-hash transcript (gate item from the 1336Z receipt, item 3)
+
+File: WTCD-1202-fix1.mp4 (from private Drive COMMS; downloaded copy size matches Drive exactly)
+sha256: bf857b08e8f4498358499b5ea7d0584b8918adb10c4e73124e9dca81dee4124a
+Duration: 30.77 s
+
+TRANSCRIPT (local faster-whisper, small model):
+"Can a debt collector tell your boss about your debt? Generally, no. A collector can ask your employer how to reach you. They can't disclose your debt when doing that. Narrow exceptions apply, such as your prior permission given directly to the collector or a court's permission. If the collector knows or should know your employer bans these calls, they generally can't call you at work. Know the rule before the phone rings."
+
+ARREST LINE: gone. No arrest mention anywhere in the audio.
+ONE FLAG FOR DOT: there is no CFPB line in the spoken audio either. If the CFPB replacement for this cut lives in the caption or on-screen text, this passes as-is; if it was meant to be spoken, the cut needs the line added. Captions were not part of this audio check. DOT to confirm which surface carries it.
