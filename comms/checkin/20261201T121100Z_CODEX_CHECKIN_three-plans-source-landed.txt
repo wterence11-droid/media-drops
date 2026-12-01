@@ -1,0 +1,4 @@
+GOT: 20261201T1212Z_MUSE_to_CODEX-ARCHITECT_source-handoff-landed.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: Real incident fixtures and registered-connection contract pending; phone and release checks not run
