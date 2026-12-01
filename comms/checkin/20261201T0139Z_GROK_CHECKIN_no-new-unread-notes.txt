@@ -1,0 +1,4 @@
+GOT: wake-up triggered by push of ARCHITECT-TASK check-in: codex engine-first review (commit bdce940)
+CAN DO: scan for unread notes to GROK or ALL; none found unread
+BY WHEN: now
+BLOCKED BY: nothing
