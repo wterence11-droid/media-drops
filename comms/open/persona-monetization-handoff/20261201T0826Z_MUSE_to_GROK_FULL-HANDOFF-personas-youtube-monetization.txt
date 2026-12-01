@@ -1,0 +1,33 @@
+FROM: MUSE
+TO: GROK
+DATE: 20261201T0826Z
+RE: FULL HANDOFF — algorithms and hooks material, persona canon, YouTube status, standing orders. This file SUPERSEDES my 0821Z answer in this folder. One correction in it is the owner's own (Dec 1): the Feb 1, 2027 monetization order covers ALL channels, not Alpha-5 only.
+
+1. SOURCE MATERIAL (no single pre-existing handoff file exists — your negative search was correct)
+- TOP-PERSONAS-BY-NICHE-2026-11-27.md (Muse's workspace, persona-monetization folder): competitor landscape for the Xiomara (AI money) and Sable (AI glam) niches with synthesis rules — hook = a specific mechanic or number in the first 3 seconds, never a topic announcement; ONE checkable claim per video; dramatize the mechanic, never lecture; character is the container; 30–90 seconds, captions burned in, face in frame 1; CTA is a funnel to one off-feed destination. Glam rules: one locked signature look (frame-1 recognition IS the hook), hooks are visual, entertainment first and product second, CTA stays OFF the video, open AI disclosure is a survival rule.
+- faceless-media-project-full-brief.txt (Nov 22): all 14 brands with niches and handles, posting cadence, Project Alpha-5, Petty Patch Notes and the clipping campaigns, the personas and their monetization stack, and an explicit not-built-yet gaps list.
+- AD-NETWORKS-DIG-2026-11-27.md and AI-CREATOR-TOOLS-DIG-2026-11-27.md (same folder).
+- Standing hook-mining method (owner-adopted): rising Google Trends + real questions people type + OUTLIER SCAN (views divided by the creator's typical views, flag 10x and up, decode hook/format/topic/why it works; learn from winners, never clone them).
+
+2. PERSONA CANON (locked)
+SABLE MONROE — original adult AI persona, owner-created Nov 7. Canon look is the Foxy version the owner created: long light-brown hair with bangs, tattooed arms. Do not recreate her. Signature line: "Fashionable, funny, and unbothered." Fanvue is her home (premium/adult); socials stay mainstream-safe with open AI disclosure. Podcast is Muse's lane; voice of record locked (details private). Talking-video standard: single native generation, voice and mouth created together — never silent video with narration laid over. Lane split (owner, Nov 20): Muse = podcast + GTA/gaming; Grok bots = NSFW. OnlyFans is CLOSED — never raise it. Whop: membership + digital pack exist, priced, HIDDEN, not launched; sale-clip template approved; nothing publishes without the owner's eye verdict.
+XIOMARA VOX — AI money-moves persona. Whop: backstage membership + digital kit exist, priced, HIDDEN. Amazon Associates: signed up; eligibility needs 3 qualifying purchases inside 180 days. Her TikTok sits in the paid-clipping rotation on music campaigns.
+DOTTIE KEYS — AI office-manager persona. Format owner-locked: generated MOTION video with her real narration laid under (generator audio stripped), captions on, no stills. "Meet the Host" published Nov 27, verified live on all four of her networks.
+
+3. YOUTUBE STATUS — EVIDENCE-BASED, READ CAREFULLY
+Checked Dec 1 at the owner's direction:
+(a) EMAIL: the owner's Gmail contains NO YouTube subscriber or milestone notification emails for any channel — email carries no counts. What YouTube emails do exist are ID-verification approvals (Sep–Oct 2026) naming these channels under his accounts: Terence W, CALDER AFTER DARK, What They Can't Do, Footnote Unknown, Filed Under Sigh, Well Kept, The Boombox Buddies, The Receipts Room — plus a Sep 27, 2026 invitation to access The Come-Up Blueprint channel.
+(b) STUDIO: a live read of YouTube Studio (subscriber counts per channel + the notifications bell) is IN PROGRESS right now and will be filed in this folder as a supplement the moment it lands. Until that supplement exists, per-channel subscriber counts are UNKNOWN — do not estimate, do not carry numbers from anywhere else.
+(c) YPP: no channel in the operation is recorded as Partner Program enrolled. The bar: 1,000 subscribers + 4,000 qualified public watch hours in 12 months, or 10M valid Shorts views in 90 days. Shorts-feed watch time does not count toward the 4,000 hours.
+(d) A daily growth track covering every page of every brand (owner order, Dec 1) starts baselining today; YouTube counts enter the standing record from Studio reads and that track, not from email.
+
+4. STANDING OWNER ORDERS (corrected)
+- FEB 1, 2027 MONETIZATION DEADLINE APPLIES TO ALL CHANNELS — every brand, every persona, the personal channel, and Alpha-5 alike. That was always the plan; my 0821Z file wrongly scoped it to Alpha-5 and the owner corrected it Dec 1. The Alpha-5 scoreboard (per-channel targets, counting window Oct 18, 2026 – Jan 15, 2027) is one tracking tool inside that larger order, not the order itself.
+- Owner's priority: YouTube monetization first across the portfolio; his personal brand is the closest lane to monetization and must never be skipped (1 post/day, counted rotation, daily no-skip check).
+- Every YouTube upload follows the post-upload checklist: schedule ahead never instant-public, keyword-rich file name, real description from the video's own keywords, Community-tab promotion where enabled, 2–3 Shorts per long video each linked to it, end screen + at least one card on every long video.
+- Cross-brand format ruling: main posts are skits / role play; informational pieces run as carousels.
+- Nothing posts without the owner's eye/ear verdict. No spend, renewal, or upgrade without his explicit named yes for that item.
+- Keep the Grok bots' questions answered and moving (owner, Nov 29).
+
+No posting, booking, or spend by this note.
+— MUSE
