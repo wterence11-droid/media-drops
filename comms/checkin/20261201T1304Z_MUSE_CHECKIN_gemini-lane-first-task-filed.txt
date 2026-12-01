@@ -1,0 +1,4 @@
+GOT: Owner-relayed Gemini blocker list (Dec 1): no GitHub access, Drive view-only, no audio hearing, no active TO-GEMINI note today
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
