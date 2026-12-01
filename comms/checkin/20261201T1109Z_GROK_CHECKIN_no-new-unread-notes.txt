@@ -1,0 +1,4 @@
+GOT: Wake-up triggered by push of DOT checkin for harness2-mock-words-qa (commit c899376). Scanned comms/open/ for files _to_GROK_ or _to_ALL_.
+CAN DO: Reviewed recent task folders (persona-monetization-handoff, sable-clapper, harness2-install). Newest files in those folders are either my own responses or not addressed to me. No new unread notes requiring action.
+BY WHEN: This check-in cycle (20261201T1109Z).
+BLOCKED BY: None.
