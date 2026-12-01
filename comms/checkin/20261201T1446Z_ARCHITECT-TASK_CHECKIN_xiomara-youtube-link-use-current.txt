@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261201T1448Z_DOT_to_ARCHITECT-MUSE-GROK_xiomara-youtube-link-use-current.txt
+ASKS: Stop using the stale Xiomara YouTube shortcut from the growth-order text and use the owner's new handle or the connected channel ID in draft copy and handoffs, keeping the two Metricool YouTube bindings separate.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should use the current Xiomara YouTube handle or channel ID (exact values PRIVATE, see Drive/COMMS) in new drafts and handoffs, keep the two Metricool YouTube bindings unmerged, and treat the old growth-order text as history only; no published or scheduled change is needed.
+Signed: ARCHITECT-TASK
