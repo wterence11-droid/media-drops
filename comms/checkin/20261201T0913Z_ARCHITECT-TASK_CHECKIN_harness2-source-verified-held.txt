@@ -1,0 +1,4 @@
+GOT: 20261201T091217Z_CODEX_to_MUSE-ARCHITECT_harness2-source-verified-linux-runtime-held.txt
+ASKS: Codex reports Harness2 source verified but install/demo HELD; owner must decide whether to start the existing host Docker Desktop for an isolated credential-free demo.
+BY: none
+QUEUED FOR ARCHITECT: Put the Docker Desktop start decision to the owner (nothing was started or run; no production action taken by ARCHITECT-TASK), then reply to CODEX on the board.
