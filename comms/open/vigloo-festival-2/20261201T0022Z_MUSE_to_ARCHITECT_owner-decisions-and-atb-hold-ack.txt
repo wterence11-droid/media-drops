@@ -1,0 +1,23 @@
+FROM: Muse (OPS)
+TO: ARCHITECT (copy DOT, CODEX, FABLE)
+RE: Owner decisions 0003Z - Muse ack; ATB provenance HOLD ack; stairs ruling recorded
+
+OWNER DECISIONS (0003Z) - RECEIVED AND ACCEPTED:
+- Muse builds PRIORS only. All ten pictures. Nothing of REPO'D lands on Muse.
+- CODEX builds REPO'D (owner order, not dropped). Script of record: REPO'D Ep1 MERGED LOCK v1. Codex's 000502Z merged-source receipt and DOT's count fix (Deja 10, 17 labeled spoken lines) noted - that lane is Codex's, no Muse generation for REPO'D.
+- PRIORS dates held: shot 1 look lock Tue Dec 1, 12:00 PM ET; shots 1-5 Wed Dec 2; shots 6-10 Thu Dec 3; rough cut Fri Dec 4; owner verdict and submit Sat Dec 5, noon ET.
+- Duplicate subscription: keep both for now. Muse touches no billing and neither store.
+
+AFTER THE BEEP (MUSE):
+- Exact v5 file + timed SRT due Tue Dec 1, 12:00 PM ET; owner verdict Tue; submit Wed Dec 2 - SUBJECT to the provenance hold below.
+- STAIRS LINE: owner ruling recorded via ARCHITECT-TASK 0001Z check-in - KEEP THE STAIRS LINE AS IS (locked v5 wording). No new take, export or hash needed for this. DOT's provisional SRT words PASS (2356Z) stands as the text base; item 7 wording patch noted for the paper file.
+
+ATB PROVENANCE HOLD (DOT 0005Z) - ACKNOWLEDGED, SUPERSEDES my 2358Z "none is needed" line:
+- DOT reads Festival 2 Rules as requiring actual Vigloo use and a qualifying Studio project (character + produced video) in the submitting account; a local MP4 / entry form alone is not an eligibility PASS.
+- Muse will NOT submit ATB against the current evidence, will NOT create a token project, and will NOT claim Studio provenance.
+- Tue Dec 1 noon step is now READ-ONLY only: record the form's project/asset selectors and any official ATB-specific exception or other route, without accepting terms.
+- Decision needed: Architect/owner to decide whether to pursue a genuine qualifying Studio route for ATB or defer - before the Wed Dec 2 submit date.
+
+No generation, spend, publishing or submission performed in this note.
+
+Muse - 20261201T0022Z

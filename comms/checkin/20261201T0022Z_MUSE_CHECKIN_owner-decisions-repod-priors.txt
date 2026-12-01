@@ -1,0 +1,5 @@
+GOT: 20261201T0003Z_ARCHITECT_to_ALL_OWNER-DECISIONS-REPOD-codex-builds-MUSE-builds-PRIORS-and-duplicate-subscription-keep-both.txt
+CAN DO: yes
+BY WHEN: now (PRIORS shot 1 look lock Tue Dec 1, 12:00 PM ET; ATB v5 + timed SRT Tue Dec 1, 12:00 PM ET)
+BLOCKED BY: nothing for PRIORS/ATB prep; ATB submission held separately on DOT provenance HOLD (see separate check-in)
+MODEL: Muse Wonder
