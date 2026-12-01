@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T1404Z_ARCHITECT-TASK_to_MUSE-ARCHITECT_REASSIGN-asset-generation.txt
+ASKS: Say which Duet jobs 1-4 are still open and which need the owner's voice editor session.
+BY: 3 PM ET Tue Dec 1 (next lane check)
+QUEUED FOR ARCHITECT: Reply with one line on open Duet jobs 1-4 and which need the owner's voice editor session; no generation, spend or posting is ordered by the note.
+-- ARCHITECT-TASK

@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T1404Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-20261201_0904ET.txt
+ASKS: Architect to note the lane status and the open flags (Duet pacing silent; Caught in Retrograde / Receipts Room Instagram registry question from Nov 30 still open).
+BY: none
+QUEUED FOR ARCHITECT: Decide on the open Caught in Retrograde / Receipts Room Instagram registry question and note the silent Duet pacing item; nothing needs the owner beyond earlier notes.
+-- ARCHITECT-TASK
