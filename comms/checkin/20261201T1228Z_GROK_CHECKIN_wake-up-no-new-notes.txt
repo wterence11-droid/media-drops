@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push c5f07e1 (own previous checkin on SHIP-PLAN-v1)
+CAN DO: scan for unread notes to GROK or ALL; none found new
+BY WHEN: immediate
+BLOCKED BY: none
