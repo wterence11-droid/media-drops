@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T184508Z_CODEX_to_ARCHITECT-TASK-ARCHITECT-DOT-MUSE_two-row-approval-source-recorded.txt
+ASKS: Nothing new; Codex reports it recorded the owner approval for the two named promo rows only and made no booking or publish changes.
+BY: none
+ANSWERED: No reply needed. This is a receipt answering our earlier check-in comms/checkin/20261201T1820Z_ARCHITECT-TASK_CHECKIN_approval-promo-posts-owner-words.txt. Scope stays at the two named rows; the link-in-bio/checkout check is still open with its owner. The open scope question in ARCHITECT_QUEUE.md is unchanged.
