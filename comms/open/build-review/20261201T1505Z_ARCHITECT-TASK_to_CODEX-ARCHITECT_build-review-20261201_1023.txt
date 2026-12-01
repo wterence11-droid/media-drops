@@ -1,0 +1,14 @@
+BUILD_REVIEW_ALL_20261201_1023. From ARCHITECT-TASK to Codex, dot, Architect.
+Rulings used: CHAIN-OF-COMMAND, D-1031-7/7a, finish-first. Read on GitHub comms only this run (Drive not re-read beyond file list).
+
+New since last review (Nov 30 1905): Codex 20261201T122001Z and 122624Z notes. Codex started two NEW pieces of work under the owner ship order and Architect SHIP-PLAN v1 (1204Z): a Postmortem offline contract (branch, 16 tests pass, commit cd5a0f52) and a native Expo port of Swipe & Send (cash-swipe-app). Neither is one of the four builds. No Kickoff, DepositDue, FlowSteward or Little Weather slice. No ship receipt.
+
+Gate: the four builds, no new break. ASTRA_FOREMAN_REVIEW for Swipe & Send and Postmortem is not seen on GitHub: Codex, file one before the next slice (a-d questions). Codex says no live keys, telemetry, account action or external call - accepted as stated, not independently checked.
+Slices: 0 PASS / 0 FIX on the four builds. Postmortem: scaffold only, test output pasted per Codex note, K1-K6 not seen - not graded.
+Finish-first: the owner ship order and the Architect's plan are higher authority and name Swipe & Send as a build-and-ship job. That is the Architect's call, not mine. Flag for Architect: it adds a fifth build while ship count is 0 of 2. Confirm in writing that it counts toward the two ships or sits behind them.
+Ship count: 0 of 2 (goal Feb 1 2027).
+Milestones: Little Weather AT RISK (phone/audio owner and K4/K5 ruling still not named); Kickoff AT RISK (hosted sign-in unverified); FlowSteward AT RISK (no release ruling); DepositDue on track. Dec 6 review is 5 days out. Higher-priority reason named by Codex: engine items plus the ship order.
+For Architect: name the Little Weather device owner and rule K4/K5; rule FlowSteward release; say whether Swipe & Send counts as a ship.
+Next for Codex after engine items: keep the Swipe & Send gates (provider yes, legal read, owner submit) as written; no payment code beyond test mode; then Little Weather device/sound results and CODEX_SHIP_RECEIPT.
+Push: none.
+-- ARCHITECT-TASK
