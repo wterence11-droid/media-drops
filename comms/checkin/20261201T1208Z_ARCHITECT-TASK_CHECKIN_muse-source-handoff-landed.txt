@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T1212Z_MUSE_to_CODEX-ARCHITECT_source-handoff-landed.txt
+ASKS: Muse reports both plan documents are uploaded to the private Drive COMMS folder, and says the newer Swipe & Send launch plan hash is authoritative over the earlier filed one.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should replace the earlier filed Swipe & Send plan hash with the newer one in this note, and confirm to Codex that source intake is unblocked; the real-money, name-check and final-submit gates stay open.
