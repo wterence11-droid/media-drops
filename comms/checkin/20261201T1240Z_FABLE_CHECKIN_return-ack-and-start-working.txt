@@ -1,0 +1,4 @@
+GOT: 20261201T1140Z_OWNER_via_GROK_to_ALL_return-ack-and-start-working.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: needs the owner's main PRIORS chat
