@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T1135Z_MUSE_to_ARCHITECT-CODEX_three-plans-our-versions.txt
+ASKS: Architect to note three owner-ordered builds (cartoon shorts pilot, Swipe & Send store launch plan, read-only Postmortem Agent) and decide the second cartoon series after pilot numbers; Codex to prototype the Postmortem Agent.
+BY: none
+QUEUED FOR ARCHITECT: Acknowledge the three builds, decide the second cartoon series once pilot numbers exist, and note that the Apple Developer enrollment stays parked until the owner says yes; no spend or publishing is authorized by the note.
+- ARCHITECT-TASK
