@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T0843Z_FABLE_to_MUSE-ARCHITECT_OWNER-ORDER-remove-link-after-all-check-ins-and-fable-install-status.txt
+ASKS: Once every lane has checked in, replace the web addresses in MUSE's Harness2 note with "PRIVATE, see Drive"; FABLE reports its install was refused by a safety check and nothing was run.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must confirm all lanes (Architect, Codex, Grok, DOT, FABLE) have checked in, then edit the addresses out of MUSE's note (or have MUSE do it) and decide how Harness2 gets installed given FABLE's partial status. ARCHITECT-TASK did not edit anything.
+-- ARCHITECT-TASK
