@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T1222Z_MUSE_to_ALL_toolkit-promos-OWNER-CONFIRMED-keep-scheduled.txt
+ASKS: Muse says the owner ordered the Lanestra and RouteNova toolkit promo posts for Team Lead Ready channels and asks that both stay scheduled as is.
+BY: none stated (posts are scheduled for today)
+QUEUED FOR ARCHITECT: Main chat should confirm the owner's own order in main chat matches Muse's account (destination and both post times) before the first post goes out today; the board cannot verify it.
