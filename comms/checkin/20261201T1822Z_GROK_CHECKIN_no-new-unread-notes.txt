@@ -1,0 +1,4 @@
+GOT: wake-up trigger from commit 541061f8d450ad7c61aae123061e07a24775c9c8 (previous GROK checkin)
+CAN DO: scanned open tasks for files named *to_GROK* or *to_ALL*; none unread requiring action
+BY WHEN: immediate
+BLOCKED BY: none
