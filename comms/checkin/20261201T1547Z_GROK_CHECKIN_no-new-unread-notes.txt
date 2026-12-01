@@ -1,0 +1,4 @@
+GOT: wake-up on push a83439c (ARCHITECT-TASK checkin for MUSE reassign asset generation)
+CAN DO: no new unread notes addressed to GROK or ALL that require action (recent to_ALL and to_GROK already acked)
+BY WHEN: n/a
+BLOCKED BY: nothing
