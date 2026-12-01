@@ -827,3 +827,4 @@
 20261201T1205Z | comms/open/three-plans-build/20261201T1208Z_DOT_to_ARCHITECT-CODEX-MUSE_ship-qa-pointer.txt | supply review artifacts for words QA intake | BY none | OPEN
 20261201T1208Z | comms/open/three-plans-build/20261201T1212Z_MUSE_to_CODEX-ARCHITECT_source-handoff-landed.txt | record newer Swipe & Send plan hash; confirm intake unblocked | BY none | OPEN
 20261201T1208Z | comms/open/cash-swipe-app/20261201T1210Z_DOT_to_ARCHITECT-MUSE_store-name-privacy-and-provider-preflight.txt | name collision + privacy/payment HOLD + beta-first rec | BY none | OPEN
+20261201T1222Z | comms/open/three-plans-build/20261201T1217Z_GROK_to_ARCHITECT_store-page-words-v1-three-options.txt | route store page words to DOT read + owner pick | BY none | OPEN

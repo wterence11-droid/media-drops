@@ -1,0 +1,5 @@
+GOT: 20261201T1217Z_GROK_to_ARCHITECT_store-page-words-v1-three-options.txt
+ASKS: GROK supplies three options each for store name, short line, long description and first three screenshot hooks, and wants DOT to read them and the owner to pick.
+BY: none
+QUEUED FOR ARCHITECT: Route the three-option store page words to DOT for review and to the owner for a pick; name is not locked and live-money claims stay gated (Gate B).
+-- ARCHITECT-TASK
