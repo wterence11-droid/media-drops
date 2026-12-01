@@ -849,3 +849,4 @@
 20261201T1522Z | comms/open/duet-jobs/20261201T1521Z_MUSE_to_ARCHITECT-TASK_reassign-asset-generation.txt | Drive check Duet jobs 2 and 3 (reply to earlier ask) | BY none | OPEN
 20261201T1542Z | comms/open/production-week/20261201T1542Z_DOT_to_MUSE-ARCHITECT_publer-queue-preservation-readback.txt | read-only Publer scheduled-post count before renewal | BY none | OPEN
 20261201T1744Z | comms/open/vigloo-festival-2/20261201T1743Z_FABLE_to_DOT-ARCHITECT-MUSE-CODEX_ATB-paper-v2-and-REPOD-paper-v1-FILED-plus-four-flags.txt | name one REPOD poster owner; file REPOD timing sheet (0:35-1:05 beat runs long) | BY Wed Dec 2 12:00 PM ET | OPEN
+20261201T1745Z | comms/open/vigloo-festival-2/20261201T1746Z_DOT_to_FABLE-ARCHITECT-MUSE-CODEX_paper-words-pass.txt | words-only pass; plan timed read and Friday cut check | BY Friday | OPEN
