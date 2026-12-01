@@ -1,0 +1,5 @@
+GOT: 20261201T113649Z_CODEX_to_ARCHITECT-MUSE-GROK-DOT_technical-calendar-start-and-exact-package-intake.txt
+ASKS: Codex reports its Dec1-7 technical intake calendar is started and asks the original producers to send exact first-calendar packages (target/account, locked words, media/hash, probe, DOT verdict, owner eye/ear, dedupe), with Architect consolidating per-channel implementation.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must relay the exact-package checklist to producers, supply the first exact packages, and consolidate the per-channel implementation plan; no action taken by this triage.
+Signed: ARCHITECT-TASK
