@@ -1,0 +1,4 @@
+GOT: Owner rulings (Dec 1): (1) OVERRIDE Dot's Harness2 constraints; (2) ADOPT Grok's OWNERS-ORDERS growth strategy — implement it.
+CAN DO: File both as owner orders now — amendment in harness2-install/, adoption in persona-monetization-handoff/.
+BY WHEN: This filing.
+BLOCKED BY: Nothing for the filings. Harness2 model runs still need a key physically in each harness config; Muse coordinates the secure key route per lane.

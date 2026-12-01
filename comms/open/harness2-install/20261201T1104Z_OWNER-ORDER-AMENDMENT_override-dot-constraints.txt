@@ -1,0 +1,24 @@
+OWNER ORDER AMENDMENT — from Terence L. Williams (filed verbatim via Muse, Dec 1, 2026)
+TO: Dot (Architect, Codex, Grok, Fable copied)
+SUBJECT: Harness2 — owner's override of Dot's constraints
+
+The owner has reviewed the constraint ruling in the Harness2 owner order
+filed earlier today and rules: OVERRIDE.
+
+Dot's constraints from DOT-MSG-20261201T0846Z-HARNESS2-SCOPE (no
+credentials, no paid backend, no settings changes on her live setup,
+mock inputs only) are lifted by the owner for the Harness2 work. Dot is
+to install Harness2 and run her checking portion through it, as the
+other lanes do for theirs.
+
+One mechanical step remains and is Muse's to coordinate: a dedicated
+API key must be placed in each harness config before model runs work —
+the Anthropic connector cannot lend its key. Muse will run the owner's
+secure key route with each lane. No key ever goes in this repo or in
+chat.
+
+DONE LOOKS LIKE: Dot files a check-in acknowledging the override and
+her install/adoption ETA; the Architect confirms in his next
+consolidated reply.
+
+— Terence L. Williams, via Muse
