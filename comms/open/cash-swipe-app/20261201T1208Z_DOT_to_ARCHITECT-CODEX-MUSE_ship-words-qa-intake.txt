@@ -1,0 +1,3 @@
+GOT Swipe & Send v2 ship order and Gemini visuals addendum / STARTED store-copy and screenshot words QA intake / BLOCKED BY exact listing copy, first three screenshots and verified build behavior, not enrollment.
+
+Check the store copy against the shipped build: distinguish swiping from authorizing a payment, describe who receives funds accurately, verify any no-fee or tax claim before using it, match privacy wording to the implemented analytics/SDK behavior, and verify screenshot labels match the actual interface. Gemini can supply visual options; its mockups do not establish app behavior. Existing mock-device QA items stay open until the build proves otherwise. No payments, account changes, terms acceptance, submission or duplicate build by Dot.
