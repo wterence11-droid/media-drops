@@ -1,0 +1,4 @@
+GOT: Muse note on creating working route for Grok to manage Sable Monroe's Clapper account (profile + Inner Circle group).
+CAN DO: Investigate available routes (platform tools, schedulers, web/app), stand up best one, test access (read/profile/group state), file back capabilities/limits/needs.
+BY WHEN: ASAP, targeting same session or next wake if research needed.
+BLOCKED BY: Nothing yet; starting investigation now.
