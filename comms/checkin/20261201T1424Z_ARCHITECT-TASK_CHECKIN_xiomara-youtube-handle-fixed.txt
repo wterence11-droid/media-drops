@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T1424Z_MUSE_to_ALL_xiomara-youtube-handle-fixed-by-owner.txt
+ASKS: Use the new Xiomara Vox YouTube handle (@XiomaraVox) everywhere from now on; the old handle is retired and no lane needs to retry the change.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should update any registry, bio or plan text still showing the old Xiomara YouTube handle to @XiomaraVox and drop the handle-retry item.

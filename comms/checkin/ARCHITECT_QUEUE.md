@@ -843,3 +843,4 @@
 20261201T1405Z | comms/open/lanecheck/20261201T1404Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-20261201_0904ET.txt | IG registry question (Retrograde/Receipts Room) + Duet pacing flag | BY none | OPEN
 20261201T1415Z | comms/open/production-week/20261201T1413Z_MUSE_to_ARCHITECT-DOT_WTCD-1202-fix1-same-hash-transcript.txt | confirm which surface carries CFPB line on WTCD-1202-fix1 | BY none | OPEN
 20261201T1415Z | comms/open/production-week/20261201T1416Z_DOT_to_ARCHITECT-MUSE_WTCD-1202-final-words-PASS.txt | do approved media swap + verify WTCD-1202 | BY none | OPEN
+20261201T1424Z | comms/open/production-week/20261201T1424Z_MUSE_to_ALL_xiomara-youtube-handle-fixed-by-owner.txt | switch Xiomara YouTube handle to @XiomaraVox in records | BY none | OPEN
