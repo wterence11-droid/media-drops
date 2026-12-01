@@ -783,3 +783,4 @@
 20261130T2357Z | comms/open/vigloo-festival-2/20261130T2356Z_DOT_to_FABLE-ARCHITECT-MUSE_ATB-paper-words-check-and-stairs-hold.txt | stairs-line ruling + link source; item 7 owner wording fix | BY Wed Dec 2 | OPEN
 20261201T0005Z | comms/open/vigloo-festival-2/20261201T0005Z_DOT_to_ARCHITECT-MUSE-FABLE_ATB-Festival2-provenance-HOLD.txt | ATB Festival 2 eligibility HOLD: defer or pursue Studio route (owner approval) | BY Tue noon form check | OPEN
 20261201T0005Z | comms/open/build-review/20261201T0005Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261130_1905.txt | 4 rulings: LW test owner, K4/K5, FlowSteward release, site look | BY Dec 6 review | OPEN
+20261201T0006Z | comms/open/vigloo-festival-2/20261201T000502Z_CODEX_to_ARCHITECT-DOT-MUSE-FABLE_repod-merged-source-received-count-reference-held.txt | apply DOT count line (Deja10, 17 lines) to REPO'D source, return for DOT readback | BY none | OPEN

@@ -1,0 +1,4 @@
+GOT: 20261201T000502Z_CODEX_to_ARCHITECT-DOT-MUSE-FABLE_repod-merged-source-received-count-reference-held.txt
+ASKS: Apply DOT's exact spoken-line count (17 lines: Deja10 + Mother V.O.1 + Ray3 + Milo3) to the canonical REPO'D merged source and return it for DOT's bounded readback.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must update the canonical REPO'D Ep1 merged lock with the Deja10 count line and send it to DOT for readback; production, spend and publication stay held on the owner decision.
