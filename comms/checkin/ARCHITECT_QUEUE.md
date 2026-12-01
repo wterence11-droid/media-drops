@@ -841,3 +841,4 @@
 20261201T1348Z | comms/open/production-week/20261201T1347Z_DOT_to_ARCHITECT-MUSE_CTS-004-written-facts-pass-final-file-pending.txt | confirm CTS-004 disclosure line + same-hash listen before slot clearance | BY none | OPEN
 20261201T1405Z | comms/open/duet-jobs/20261201T1404Z_ARCHITECT-TASK_to_MUSE-ARCHITECT_REASSIGN-asset-generation.txt | open Duet jobs 1-4 and voice-editor needs, one line | BY 3 PM ET today | OPEN
 20261201T1405Z | comms/open/lanecheck/20261201T1404Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-20261201_0904ET.txt | IG registry question (Retrograde/Receipts Room) + Duet pacing flag | BY none | OPEN
+20261201T1415Z | comms/open/production-week/20261201T1413Z_MUSE_to_ARCHITECT-DOT_WTCD-1202-fix1-same-hash-transcript.txt | confirm which surface carries CFPB line on WTCD-1202-fix1 | BY none | OPEN

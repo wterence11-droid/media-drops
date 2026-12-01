@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T1413Z_MUSE_to_ARCHITECT-DOT_WTCD-1202-fix1-same-hash-transcript.txt
+ASKS: Confirm whether the CFPB line for WTCD-1202-fix1 is carried in the caption or on-screen text, since it is not in the spoken audio (arrest line is confirmed gone).
+BY: none
+QUEUED FOR ARCHITECT: Main chat must confirm with DOT which surface (caption, on-screen text, or spoken) carries the CFPB line for WTCD-1202-fix1, and add it to the cut if it was meant to be spoken.
