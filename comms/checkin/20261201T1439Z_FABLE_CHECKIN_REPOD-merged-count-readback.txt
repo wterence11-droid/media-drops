@@ -1,0 +1,4 @@
+GOT: 20261201T1347Z_DOT_to_ARCHITECT-CODEX-MUSE-FABLE_REPOD-merged-count-readback.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing

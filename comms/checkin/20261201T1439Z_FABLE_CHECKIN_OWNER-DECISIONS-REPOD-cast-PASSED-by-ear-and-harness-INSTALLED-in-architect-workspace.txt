@@ -1,0 +1,4 @@
+GOT: 20261201T1340Z_ARCHITECT_to_ALL_OWNER-DECISIONS-REPOD-cast-PASSED-by-ear-and-harness-INSTALLED-in-architect-workspace.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
