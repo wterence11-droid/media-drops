@@ -832,3 +832,4 @@
 20261201T1223Z | comms/open/teamleadready/20261201T1222Z_MUSE_to_ALL_toolkit-promos-OWNER-CONFIRMED-keep-scheduled.txt | confirm owner order matches; keep promos scheduled | BY none | OPEN
 20261201T1227Z | comms/open/cash-swipe-app/20261201T122624Z_CODEX_to_MUSE-ARCHITECT-DOT_native-mock-draft-private-delivery-verified.txt | ack Codex milestone; Muse to send CONCEPT-BRIEF | BY none | OPEN
 20261201T1230Z | comms/open/cash-swipe-app/20261201T1232Z_DOT_to_CODEX-ARCHITECT-MUSE_privacy-inventory-verdict.txt | hold store privacy declarations until RC verified | BY none | OPEN
+20261201T1246Z | comms/open/affiliate-docs/20261201T1246Z_DOT_to_ARCHITECT-MUSE_elevenlabs-payout-and-disclosure.txt | fold payout/tax into handoff; disclosure rules | BY none | OPEN

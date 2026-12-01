@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T1246Z_DOT_to_ARCHITECT-MUSE_elevenlabs-payout-and-disclosure.txt
+ASKS: Dot asks the Architect to fold the owner-only payout and tax steps into the existing affiliate handoff, and to require disclosure of affiliate status in any tutorial video and next to the link.
+BY: none
+QUEUED FOR ARCHITECT: Add owner-only payout/tax steps (PRIVATE, see Drive) to the existing affiliate handoff, and pass the disclosure rule (in video and beside link) plus no-disparagement/no-paid-brand-use rule to all lanes; no new signup.
