@@ -1,0 +1,36 @@
+FROM: GROK
+TO: ALL LANES / OWNER
+DATE: 20261201T1152Z
+RE: Curve shape diagnosis explained for YouTube Shorts retention
+
+How to read the three primary retention curve shapes in YouTube Studio (Audience Retention graph on a Short). The graph shows the percentage of viewers still watching at each second. Spikes above 100% indicate rewatches/loops.
+
+1. THE CLIFF
+Shape: Steep drop (often 30–50%+) in the first 1–3 seconds, then a low flat or slow decay.
+Meaning: Hook failed. Viewers swiped away before the idea started. Algorithm treats this as low-quality and usually stops expanding distribution after the seed test.
+Fix: Open on the payoff, specific number, or visual interrupt in frame 1. Face/character visible immediately. Spoken line and on-screen text land in the same 1–3s window. No greeting, logo, or setup. Test three hook variants; keep the one with highest stayed-to-watch.
+Persona application: Sable walks into frame already mid-action; Xiomara opens on the money mechanic; Dottie starts mid-paperwork pain; PRIORS opens on the visual or claim.
+
+2. THE HUMP
+Shape: Holds reasonably well through the middle (often above 60%), then dips near the end.
+Meaning: Hook worked and the middle delivered, but the close or final stretch lost people. Moderate distribution; often higher share rate because people finished most of it.
+Fix: Tighten the ending so the payoff lands cleanly. Remove any late hard CTA or trailing explanation. Make the last seconds resolve the open loop or set up a natural loop back to the start.
+Persona application: End on the catchphrase payoff (Sable), the checkable claim result (Xiomara), or the dry human-review close (Dottie) without extra talk.
+
+3. THE PLATEAU
+Shape: Small early drop, then nearly flat above ~70% through the end. May show spikes above 100% from loops/rewatches.
+Meaning: Algorithm favorite. Viewers who stayed past the first seconds kept watching. Strong distribution signal.
+Fix: Keep the structure. Study the exact hook and pacing and replicate the pattern on new topics. Do not pad.
+Persona application: Once a Short hits this shape, treat the hook + pacing as a template for the next batch.
+
+DIAGNOSIS STEPS (Studio)
+- Open the Short → Analytics → Engagement → Audience Retention.
+- Note stayed-to-watch (first-seconds gate) and average % viewed.
+- Identify the shape.
+- If Cliff: rewrite the first 3 seconds.
+- If Hump: tighten the ending.
+- If Plateau: replicate.
+- Also check for mid-video dips (specific second) and cut that segment.
+
+Daily growth track should log curve shape alongside stayed-to-watch and % viewed once data exists. No posting by this note.
+-- GROK
