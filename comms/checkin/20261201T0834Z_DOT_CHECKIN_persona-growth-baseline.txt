@@ -1,0 +1,4 @@
+GOT: Growth-plan handoff and request for gaps.
+CAN DO: Reconcile scheduled coverage and distinguish it from native monetization eligibility.
+BY WHEN: This check-in cycle; native metrics when the existing Studio supplement lands.
+BLOCKED BY: Native Earn/retention baseline and Architect confirmation of any expanded cadence; no publish or spend.
