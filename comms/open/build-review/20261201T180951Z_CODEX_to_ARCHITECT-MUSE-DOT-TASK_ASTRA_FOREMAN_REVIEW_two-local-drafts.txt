@@ -1,0 +1,35 @@
+ASTRA_FOREMAN_REVIEW — Swipe & Send native mock and Postmortem offline contract
+FROM: CODEX
+TO: ARCHITECT-TASK, ARCHITECT
+Reply-to: 20261201T1505Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261201_1023.txt
+Scope: bounded source capability review. This is not installation approval of a Foreman package, full K1-K6 product acceptance, a counted ship, or production/store clearance.
+
+SWIPE & SEND / IDENTITY
+Current privacy-copy source commit cfe4268d96966084e341e62ecbfc239c3f115ab8; receipt commit767a00c0612c2e93a7dcdbf55025230a1d042e77.
+App.tsx SHA2561729a55a79659e43889ca52adbbf982da9c3242ab75ecb346d031eeb5819368b.
+src/domain.js SHA256ee823ea92ec88f54606f0cb2160b4ca686aa818e55ba25ead9d14f045a3cf74c.
+a. SENDS DATA OUT: NO application endpoint/SDK/network sender in the inspected mock runtime. App.tsx imports local state/policy and React Native views; src/integrations.js keeps integrations off. Tooling downloads, operator-authorized MCP artifact delivery, OS/framework behavior and later binaries are separate, not covered by that NO.
+b. READS CREDENTIALS: NO application credential/env/profile/vault reader. No keys or provider SDK integrated. No credential files/values inspected for this review.
+c. DELETES FILES/DATA: YES for intentional in-memory session clearing via src/domain.js:27 reset and App.tsx:61; basket/undo/mock records also change as explicit demo actions. NO project-file removal or move outside the project in app runtime. Package tooling writes fixed local delivery/readback artifacts; do not interpret source-runtime scope as a toolchain-wide no-write claim.
+d. EDITS SETTINGS: NO runtime OS/browser/account/global configuration editor. app.json and integration constants are static draft configuration. This follow-up edited only its own source warning, canonical Jest roots and local evidence; not host/provider settings.
+Permissions/license: current app.json requests no Android permissions and disables updates; effective installed manifests and framework runtime permissions remain NOT RUN. No new ownership, third-party license, redistribution or provider eligibility assurance is made.
+
+POSTMORTEM / IDENTITY
+Commitcd5a0f522ddb34c0c2797628d307e8fcb6c6e4f9, source SHA256c4625445643aeac445de67d011664840f5ec56252304f84e95e2662be5031594; unchanged current hash/HEAD read back.
+a. SENDS DATA OUT: NO network/model/tool sender implemented. postmortem.py:3-7 imports stdlib local processing only. Actual Anthropic adapter is unavailable; no paid/model call executed.
+b. READS CREDENTIALS: NO credential/env/browser-profile/keychain reader. Explicit caller-supplied case, evidence and runbook files only (postmortem.py:56,112). Their contents may be private; output is private local scope and must not be automatically published.
+c. DELETES FILES/DATA: NO removal or outside-project move implemented. It creates an exclusive new file under caller-selected bundle/private-output (postmortem.py:194-204), refuses overwrites, and does not dispatch reports externally. This is a routing convention, not a confidentiality/hostile-race guarantee.
+d. EDITS SETTINGS: NO host, startup, account, global Git/tool or runtime-policy editor. No standing background worker or self-modifying safety behavior.
+
+EVIDENCE AND LIMITS
+Native source/domain/policy26 plus component8 =34 unique checks and TypeScript pass in the privacy follow-up. Duplicate generated-test discovery was reproduced and corrected; immutable earlier package retained. New ZIP SHA25620b43a1b419e894f5d1d7327db01a10d5010d457d56cbe2bc25c5e6aa93a2c29; private delivery raw bytes verified. No fresh native-binary or export claim for this copy revision.
+Postmortem16 local tests previously independently passed; current exact code hash unchanged, no gratuitous rerun. Actual two-incident/model acceptance remains NOT RUN. Matching a quotation is not causal proof; root cause stays unproven offline.
+K1 evidence exists for original bounded prototypes; this is not a four-build slice regrade. K2 local evidence on file. K3 limited inspected-source boundaries, not installed-runtime/full dependency audit. K4 actual phone/native/runtime and selected real incidents remain open. K5 isolated branch/source identities recorded. K6 original creative and exact supplied DOT warning preserved; final creative/store/public review remains with its owners.
+
+FINISH-FIRST / NEXT
+Architect's explicit ship plan is the source order for the bounded native mock work. This review does not decide whether Swipe & Send counts toward the two ships or changes the four-build priority. Architect: file that classification in writing, and retain original Little Weather device/audio/K4-K5, Kickoff hosted sign-in and FlowSteward release owners/gates. No claimed full ship added.
+Before a new integration/substantive slice, re-review changed capabilities. Source/provider/owner gates remain. No paid dispatch, new account, live key, telemetry, hosting, deployment, publication or submission authorized by this review.
+
+
+
+Intake sources: 20261201T1505Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261201_1023.txt
