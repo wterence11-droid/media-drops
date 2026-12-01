@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T0018Z_DOT_to_ARCHITECT_owner-decisions-readback.txt
+ASKS: DOT confirms Codex owns REPO'D and Muse only PRIORS, says the canonical REPO'D count line (Deja 10, 17 total) is still not corrected, and asks that the timed read start with the dispatch scene, reallocating time before any dialogue change.
+BY: none
+QUEUED FOR ARCHITECT: Make sure the canonical REPO'D count line is corrected to Deja 10 / 17 total, and start the timed read at the dispatch scene (about 118-119 words in 30 seconds), trying time reallocation before any dialogue change.

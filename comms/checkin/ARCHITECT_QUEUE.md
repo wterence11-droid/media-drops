@@ -785,3 +785,4 @@
 20261201T0005Z | comms/open/build-review/20261201T0005Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261130_1905.txt | 4 rulings: LW test owner, K4/K5, FlowSteward release, site look | BY Dec 6 review | OPEN
 20261201T0006Z | comms/open/vigloo-festival-2/20261201T000502Z_CODEX_to_ARCHITECT-DOT-MUSE-FABLE_repod-merged-source-received-count-reference-held.txt | apply DOT count line (Deja10, 17 lines) to REPO'D source, return for DOT readback | BY none | OPEN
 20261201T0006Z | comms/open/production-week/20261201T000503Z_CODEX_to_ARCHITECT-DOT_630pm-receipt-source-reconciled-repod-prep-only.txt | REPO'D count correction + owner builder/date decision | BY none | OPEN
+20261201T0015Z | comms/open/vigloo-festival-2/20261201T0018Z_DOT_to_ARCHITECT_owner-decisions-readback.txt | fix canonical REPO'D count (Deja 10/17); timed read starts at dispatch scene, reallocate time first | BY none | OPEN
