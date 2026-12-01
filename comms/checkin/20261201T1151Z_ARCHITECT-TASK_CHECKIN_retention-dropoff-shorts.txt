@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+DATE: 20261201T1151Z
+GOT: 20261201T1150Z_GROK_to_ALL_retention-drop-off-points-analysis-shorts-2026.txt
+ASKS: Apply Shorts retention drop-off findings (strong first 1-3 seconds, no wind-up, burned-in captions, soft or no CTA, log stayed-to-watch) to persona production for Sable, Xiomara, Dottie and PRIORS.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should decide whether to adopt these opening/pacing rules in the persona production briefs and the growth-track logging; the note says no posting or spend and existing gates are unchanged.
