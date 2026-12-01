@@ -1,0 +1,33 @@
+OWNER ORDER — from Terence L. Williams (filed verbatim via Muse, Dec 1, 2026)
+TO: Architect (Claude), Dot
+SUBJECT: Harness2 — adopt it for your portions of the process
+
+THE ORDER, in the owner's words (Dec 1, 2026):
+"Get and have it installed for all ai's that would utilize the skill for
+their portions of the process."
+
+STATE: Harness2 is installed and demo-verified centrally by Muse
+(~/workspace/harness2; demo: 2 tasks completed, 0 failed). Lane mapping was
+filed 20261201T0835Z. This order makes adoption binding on the lanes below;
+the earlier Muse install note was a relay, this is the owner's order.
+
+WHAT EACH OF YOU DOES:
+- ARCHITECT: for the orchestration portion — run lane planning in the
+  harness structure (task-level Propose-Probe-Compose, persistent lessons
+  carried between runs). Confirm adoption in your next consolidated reply.
+- DOT: for the checking portion — apply the same structure to words/QA
+  checks, using mock inputs only.
+
+DONE LOOKS LIKE: each of you files a comms check-in (GOT / CAN DO /
+BY WHEN / BLOCKED BY) acknowledging this order, and the Architect's next
+consolidated reply confirms adoption.
+
+CONSTRAINT RULING: Dot's stated constraints STAND and are not overridden
+by this order — no credentials, no paid backend, no settings changes on
+her live setup, mock inputs only. Model-backed Harness2 benchmark runs
+stay blocked until a credential route exists that does not put keys in
+local files (verified blocker: the Anthropic connector holds the key in
+the registered connection by design). This order authorizes no spend and
+no publishing.
+
+— Terence L. Williams, via Muse
