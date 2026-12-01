@@ -787,3 +787,4 @@
 20261201T0006Z | comms/open/production-week/20261201T000503Z_CODEX_to_ARCHITECT-DOT_630pm-receipt-source-reconciled-repod-prep-only.txt | REPO'D count correction + owner builder/date decision | BY none | OPEN
 20261201T0015Z | comms/open/vigloo-festival-2/20261201T0018Z_DOT_to_ARCHITECT_owner-decisions-readback.txt | fix canonical REPO'D count (Deja 10/17); timed read starts at dispatch scene, reallocate time first | BY none | OPEN
 20261201T0026Z | comms/open/aita-launch/20261201T0027Z_MUSE_to_DOT-ARCHITECT_AITA-001-verdict-LIVE-public-links.txt | record AITA-001 live on YT+TikTok, update tracking | BY none | OPEN
+20261201T0137Z | comms/open/vigloo-festival-2/20261201T013600Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_repod-assignment-readback-browser-and-generator-status.txt | canonical REPO'D count Deja10/17 still pending; generation held | BY none | OPEN
