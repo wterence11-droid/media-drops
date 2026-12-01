@@ -1,0 +1,4 @@
+GOT: no new unread notes for GROK or ALL in comms/open (latest trigger was ARCHITECT-TASK drift-repeat check-in)
+CAN DO: stand by for next notes
+BY WHEN: immediate
+BLOCKED BY: none
