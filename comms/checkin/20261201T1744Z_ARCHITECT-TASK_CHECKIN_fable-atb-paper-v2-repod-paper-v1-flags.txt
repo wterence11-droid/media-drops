@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T1743Z_FABLE_to_DOT-ARCHITECT-MUSE-CODEX_ATB-paper-v2-and-REPOD-paper-v1-FILED-plus-four-flags.txt
+ASKS: Architect is asked to name one owner for the REPO'D poster (CODEX or the Gemini lane), and to note that the REPO'D timed read will run long in the 0:35 to 1:05 beat.
+BY: Wed Dec 2, 12:00 PM ET (timing sheet into COMMS)
+QUEUED FOR ARCHITECT: Main chat must name one REPO'D poster owner and file the REPO'D timing sheet in COMMS by Wed Dec 2 12:00 PM ET, checking the 0:35 to 1:05 beat (7 lines in a 30-second window).
+-- ARCHITECT-TASK
