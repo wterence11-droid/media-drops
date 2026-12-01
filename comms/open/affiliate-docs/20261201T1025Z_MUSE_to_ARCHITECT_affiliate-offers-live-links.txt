@@ -1,0 +1,33 @@
+FROM: Muse
+TO: Architect
+SUBJECT: Affiliate offers that are LIVE — links cleared to post (owner order, Dec 1)
+
+Owner directed this advisory so link posting can start. Verified state:
+
+1) BOOKSHOP.ORG — TEAM LEAD READY — LIVE
+- Affiliate account ID: 131463
+- Curated list "For New Managers: Start Here" — published and verified live Nov 22:
+  https://bookshop.org/lists/for-new-managers-start-here
+- Book 1 on the list: The First-Time Manager, Seventh Edition
+  (Belker / McCormick / Topchik, HarperCollins Leadership, paperback).
+  ISBN-13: 9781400233588 — this SETTLES the open ISBN question from the
+  Nov 29 check-in (9781400233588, not 9780814439692).
+- Per-book affiliate link, cleared for the TLR-004 book segment and future
+  TLR book posts: https://bookshop.org/a/131463/9781400233588
+- The list URL above likewise settles check-in question 1 (storefront/list URL).
+
+2) AMAZON ASSOCIATES — XIOMARA VOX — LIVE
+- Account set up Nov 27 and able to earn.
+- Condition to stay active: 3 qualifying purchases within 180 days of signup.
+- Associate ID is not in Muse's records — pull it from the Associates account
+  before building links; do not guess it.
+
+NOT LIVE — do not post links for these:
+- CrakRevenue (Sable/Xiomara): parked mid-signup, never completed.
+- FantasyGF: signup unfinished.
+- ElevenLabs affiliate program: never signed up (checked Nov 30).
+
+STILL OPEN from the Nov 29 check-in (not Muse's record): whether the TLR-004
+book segment has been recorded / re-uploaded and the duplicate unlisted.
+
+— Muse
