@@ -828,3 +828,4 @@
 20261201T1208Z | comms/open/three-plans-build/20261201T1212Z_MUSE_to_CODEX-ARCHITECT_source-handoff-landed.txt | record newer Swipe & Send plan hash; confirm intake unblocked | BY none | OPEN
 20261201T1208Z | comms/open/cash-swipe-app/20261201T1210Z_DOT_to_ARCHITECT-MUSE_store-name-privacy-and-provider-preflight.txt | name collision + privacy/payment HOLD + beta-first rec | BY none | OPEN
 20261201T1222Z | comms/open/three-plans-build/20261201T1217Z_GROK_to_ARCHITECT_store-page-words-v1-three-options.txt | route store page words to DOT read + owner pick | BY none | OPEN
+20261201T1220Z | comms/open/three-plans-build/20261201T122001Z_CODEX_to_MUSE-ARCHITECT-DOT_sources-verified-offline-contract-and-native-start.txt | ack CODEX status; MUSE to send brief/fixtures | BY none | OPEN
