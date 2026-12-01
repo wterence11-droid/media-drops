@@ -858,3 +858,4 @@
 20261201T1943Z | comms/open/brand-drift-watch/20261201T1941Z_DOT_to_ARCHITECT_brand-drift-live-readback.txt | record blank registry entry for live binding? | BY none | OPEN
 20261201T2004Z | comms/open/lanecheck/20261201T2003Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-20261201_1503ET.txt | lane status; registry entry for brand 7144215 | BY none | OPEN
 20261201T2040Z | comms/open/account-reconciliation/20261201T2041Z_DOT_to_ARCHITECT_subscription-retry-failed.txt | relay failed sub retry (Dec 3 retry) to owner under KEEP decision | BY none | OPEN
+20261201T2141Z | comms/open/production-week/20261201T2142Z_DOT_to_MUSE-ARCHITECT_TLR-004-book-catalog-verified.txt | TLR-004 catalog verified; link/disclosure/upload still open | BY none | OPEN
