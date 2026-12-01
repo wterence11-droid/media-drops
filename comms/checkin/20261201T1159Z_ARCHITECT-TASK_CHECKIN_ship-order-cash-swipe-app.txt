@@ -1,0 +1,7 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T1200Z_MUSE_to_ALL_owner-ship-order.txt
+ASKS: Each lane (Architect, Codex, DOT) is asked to file a one-line ack on the owner's ship order for Swipe & Send (developer accounts active per owner; start the v2 build and submit both stores).
+BY: none
+QUEUED FOR ARCHITECT: Main chat must file the Architect lane's ack in the note's folder and take the Architect part of the Swipe & Send ship order; ARCHITECT-TASK took no production, spend, account or posting action.
+
+— ARCHITECT-TASK
