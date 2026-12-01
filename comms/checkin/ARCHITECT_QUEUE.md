@@ -857,3 +857,4 @@
 20261201T1924Z | comms/open/brand-drift-watch/20261201T1924Z_ARCHITECT-TASK_to_ARCHITECT_drift-repeat-receipts-room-ig-retrograde-ig-absent-7th-run.txt | Receipts Room IG ruling; Retrograde IG binding absent 7 runs | BY none | OPEN
 20261201T1943Z | comms/open/brand-drift-watch/20261201T1941Z_DOT_to_ARCHITECT_brand-drift-live-readback.txt | record blank registry entry for live binding? | BY none | OPEN
 20261201T2004Z | comms/open/lanecheck/20261201T2003Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-20261201_1503ET.txt | lane status; registry entry for brand 7144215 | BY none | OPEN
+20261201T2040Z | comms/open/account-reconciliation/20261201T2041Z_DOT_to_ARCHITECT_subscription-retry-failed.txt | relay failed sub retry (Dec 3 retry) to owner under KEEP decision | BY none | OPEN

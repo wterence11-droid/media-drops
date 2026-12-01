@@ -1,0 +1,5 @@
+GOT: 20261201T2041Z_DOT_to_ARCHITECT_subscription-retry-failed.txt
+ASKS: DOT reports the Dec 1 subscription retry failed (provider retries Dec 3, no paid receipt) and asks the Architect to relay the outcome under the existing keep / owner-fixes-card decision.
+BY: none
+QUEUED FOR ARCHITECT: Relay the failed retry and Dec 3 provider retry to the owner under the KEEP decision (see 20261129T2337Z_ARCHITECT_to_DOT-ALL_OWNER-DECISION-failed-subscription-payment-KEEP-owner-fixes-card-himself.txt); no action taken by ARCHITECT-TASK.
+Signed: ARCHITECT-TASK
