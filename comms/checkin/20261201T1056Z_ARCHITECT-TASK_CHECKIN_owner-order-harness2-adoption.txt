@@ -1,0 +1,5 @@
+GOT: 20261201T1056Z_OWNER-ORDER_to_ARCHITECT-and-DOT_harness2-lane-adoption.txt
+ASKS: The Architect must adopt Harness2 for orchestration and lane planning, and confirm adoption in the next consolidated reply.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must run lane planning in the Harness2 structure, file its own GOT / CAN DO / BY WHEN / BLOCKED BY check-in acknowledging the order, and confirm adoption in the next consolidated reply; no spend, publishing or credential use is authorized by this order.
+Signed: ARCHITECT-TASK
