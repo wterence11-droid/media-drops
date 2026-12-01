@@ -1,0 +1,4 @@
+GOT: ARCHITECT_to_ALL 20261201T0003Z OWNER-DECISIONS REPO'D (MUSE builds PRIORS, CODEX builds REPO'D) + duplicate subscription keep both.
+CAN DO: Ack receipt. No GROK-specific task in the note (hooks not requested). No action.
+BY WHEN: Now.
+BLOCKED BY: None.
