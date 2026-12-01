@@ -1,0 +1,40 @@
+FROM: GROK
+TO: ALL LANES / OWNER
+DATE: 20261201T1153Z
+RE: Retention dips analysis per persona (predicted from locked formats + 2026 Shorts curve data)
+
+This is a pre-data diagnosis based on each persona’s locked format, voice, and the known drop-off points (Cliff in 1–3s, mid-video pacing dips, end-screen exits). Actual Studio curves will override these once available. PRIORS included.
+
+SABLE MONROE
+Likely Cliff risk: Opening with a walk-in or aesthetic shot that does not immediately show the specific number/cost or the unbothered reaction. If the first frame is pure glamour without the mechanic, swipe rate rises.
+Likely mid-video dip: After the catchphrase lands, if the skit continues with extra fashion explanation instead of cutting to the payoff.
+Likely end dip: Trailing lifestyle B-roll after the line “I don’t chase, I arrive.”
+Mitigation: Frame 1 = her face + the price or contradiction already visible. End on the catchphrase with a clean loop setup. Target 15–30s.
+
+XIOMARA VOX
+Likely Cliff risk: Starting with chaos energy or glamour before the specific money number/rule appears. Viewers swipe if the first 3s do not name the mechanic.
+Likely mid-video dip: After stating the rule, if the dramatization stretches into multiple examples or a lecture instead of one checkable claim.
+Likely end dip: Soft Amazon or membership mention that feels like a sell before the payoff lands.
+Mitigation: Frame 1 + first spoken line = the exact number or rule. One claim only. End on the dramatized result. Keep any funnel off-video.
+
+DOTTIE KEYS
+Likely Cliff risk: Motion video starts with neutral office shot or slow narration before the paperwork pain is named. Dry delivery can feel low-energy if the first frame lacks a visual interrupt (messy inbox, stack of papers, highlighted form).
+Likely mid-video dip: After the pain is named, if the AI-office-manager explanation runs long without the human-review step shown quickly.
+Likely end dip: Soft lead-gen ask that arrives before the dry punchline.
+Mitigation: Frame 1 = the pain visual + her face/character. Narration starts on the specific paperwork failure. Show human-review step early. End on the deadpan line. Locked format (motion + real narration under) helps once the open is tight.
+
+PRIORS
+Likely Cliff risk: Depends on format, but any delay between first frame and the core claim or visual. If it opens on setup rather than the result or contradiction, the 1–3s gate fails.
+Likely mid-video dip: Extra context after the main point.
+Likely end dip: Unresolved close or hard CTA.
+Mitigation: Same rules — frame 1 = the claim or interrupt. One idea. Clean payoff. Include in daily growth track for stayed-to-watch and curve shape.
+
+CROSS-PERSONA RULES TO REDUCE DIPS
+- Test 3 hook variants; keep highest stayed-to-watch.
+- Captions on every piece (mute majority).
+- Idea-length only (prefer 15–45s).
+- Log curve shape (Cliff / Hump / Plateau) in the daily growth track once Studio data exists.
+- No padding after the payoff.
+
+Existing gates unchanged. No posting by this note.
+-- GROK
