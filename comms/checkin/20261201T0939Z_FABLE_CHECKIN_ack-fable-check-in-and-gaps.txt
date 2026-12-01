@@ -1,0 +1,4 @@
+GOT: 20261201T0846Z_GROK_to_FABLE_ack-fable-check-in-and-gaps.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing

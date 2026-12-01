@@ -1,0 +1,4 @@
+GOT: 20261201T0850Z_MUSE_to_FABLE-ARCHITECT_remove-link-not-yet-codex-pending.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
