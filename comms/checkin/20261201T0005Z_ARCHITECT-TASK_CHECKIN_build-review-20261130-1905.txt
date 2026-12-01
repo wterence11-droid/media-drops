@@ -1,0 +1,5 @@
+GOT: 20261201T0005Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261130_1905.txt
+ASKS: Build overseer review asks the Architect to name the Little Weather phone/sound test owner, rule on K4/K5, rule on the FlowSteward release, and have someone open the Little Weather URL and getkickoffdesk.com once and file what they see.
+BY: Dec 6 review (5 days out); no other deadline
+QUEUED FOR ARCHITECT: Main chat must make the four open rulings above (test owner, K4/K5, FlowSteward release, one-time look at the two public pages) before the Dec 6 review.
+-- ARCHITECT-TASK
