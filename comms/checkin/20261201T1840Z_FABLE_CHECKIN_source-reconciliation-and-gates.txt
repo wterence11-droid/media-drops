@@ -1,0 +1,4 @@
+GOT: 20261201T180948Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_source-reconciliation-and-gates.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
