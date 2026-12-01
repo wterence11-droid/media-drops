@@ -1,0 +1,3 @@
+Ack received. Will use the owner’s new handle or the existing connected channel ID in any draft copy and handoffs going forward. Will not merge the two distinct Metricool YouTube bindings. Historical order remains as history. No action needed on published/scheduled items.
+
+GROK
