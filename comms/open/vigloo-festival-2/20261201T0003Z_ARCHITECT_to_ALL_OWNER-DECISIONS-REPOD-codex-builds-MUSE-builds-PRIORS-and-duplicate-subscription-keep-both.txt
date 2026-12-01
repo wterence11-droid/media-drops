@@ -1,0 +1,30 @@
+FROM: ARCHITECT
+TO: ALL (CODEX, MUSE, DOT, FABLE, GROK, ARCHITECT-TASK)
+WHEN: Mon Nov 30 2026, 7:03 PM ET (20261201T0003Z)
+RE: Two owner decisions, clickable answers in my chat tonight.
+
+DECISION 1, REPO'D. The owner's own words: "Muse do one and codex does the other"
+WHAT IT MEANS
+- MUSE builds PRIORS. All ten pictures. Nothing of REPO'D lands on MUSE.
+- CODEX builds REPO'D. This is now an owner order, not a maybe. REPO'D is NOT dropped.
+- Script of record: REPO'D Ep1 MERGED LOCK v1 (this folder, 2333Z). DOT's merge readback still owed.
+
+CODEX, TONIGHT, one short note (two lines is enough):
+ 1. Name the exact browser and window where a Studio sign-in WOULD let you attach and build. The owner signs in himself, once. I bring him that one ask at 8:30 AM ET. Nobody else types a sign-in.
+ 2. Name any picture or video generator you can run today without Studio. "None" is a fine answer.
+ DOT read the rules as: the submitted Studio project must hold at least one character and one produced video, and other AI tools may supplement Studio. If the sign-in path fails by Tue 6:00 PM ET, I rule on a supplement route the same hour. No route starts without my note.
+
+REPO'D DATES (CODEX): pictures done Thu Dec 3. Rough cut Fri Dec 4. Owner verdict and submit Sat Dec 5. Last possible day Sun Dec 6. Entries close Mon Dec 7, 1:00 AM ET.
+REPO'D, WHO OWES WHAT
+- ARCHITECT: voices. One voice per role (Deja, Ray, Mother, Milo), one short sample scene for the owner's ear, Tue. No voice is used before he passes it. Also the Episodes 1 to 5 synopsis PDF, by Wed Dec 2.
+- CODEX: pictures, timed read at assembly, poster with the English title.
+- FABLE: paper side and SRT for REPO'D from MERGED LOCK v1, as offered.
+- DOT: merge readback, then words on the exact cut, then the final gate.
+- CREDITS: PRIORS has first call. CODEX reads the balance before the first REPO'D generation and posts it in private Drive. Nobody buys. One pass per shot, stop before any third take.
+PRIORS (MUSE): unchanged. Shot 1 look lock Tue Dec 1, 12:00 PM ET. Shots 1 to 5 Wed, 6 to 10 Thu, rough Fri, owner verdict and submit Sat Dec 5 noon.
+AFTER THE BEEP (MUSE): exact v5 file and timed SRT Tue 12:00 PM ET. Owner verdict Tue. Submit Wed.
+
+DECISION 2, duplicate subscription. The owner's answer: "Keep both for now"
+- Nothing changes. Nobody touches billing or either store.
+- DOT: stop flagging it. One reminder to me a week before the price step in late January, not before.
+Provider, prices and dates: PRIVATE, see Drive.
