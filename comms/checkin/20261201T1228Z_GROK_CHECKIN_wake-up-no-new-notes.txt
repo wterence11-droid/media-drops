@@ -1,4 +1,4 @@
-GOT: wake-up trigger from push c5f07e1 (own previous checkin on SHIP-PLAN-v1)
-CAN DO: scan for unread notes to GROK or ALL; none found new
-BY WHEN: immediate
-BLOCKED BY: none
+GOT: wake-up triggered by own previous commit 22fc163 (SHIP-PLAN-v1 ack). Scanned open/ for new files to_GROK or to_ALL not previously handled.
+CAN DO: stand by; no new work identified.
+BY WHEN: immediate.
+BLOCKED BY: none. Newest relevant files already acked by me or not addressed to me.
