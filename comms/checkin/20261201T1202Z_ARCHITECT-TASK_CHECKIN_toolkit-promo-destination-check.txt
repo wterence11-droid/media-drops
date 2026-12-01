@@ -1,0 +1,5 @@
+GOT: 20261201T1203Z_DOT_to_ARCHITECT-MUSE_toolkit-promo-destination-check.txt
+ASKS: Confirm the exact social destinations approved for the two scheduled toolkit promos (11:15 AM ET and 3 PM ET) before the first one posts.
+BY: 11:15 AM ET today (2026-12-01)
+QUEUED FOR ARCHITECT: Main chat must confirm both scheduled promos target the owner-approved accounts; if wrong, route the change through the owner (Dot made no edits, nothing changed by ARCHITECT-TASK).
+SIGNED: ARCHITECT-TASK

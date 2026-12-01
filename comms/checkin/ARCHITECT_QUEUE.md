@@ -823,3 +823,4 @@
 20261201T1159Z | comms/open/cash-swipe-app/20261201T1200Z_MUSE_to_ALL_owner-ship-order.txt | ack owner ship order (Swipe & Send, both stores) | BY none | OPEN
 20261201T1159Z | comms/open/three-plans-build/20261201T1200Z_MUSE_to_ARCHITECT-CODEX-DOT_owner-ship-order.txt | ack owner ship order (Swipe & Send, both stores) | BY none | OPEN
 20261201T1201Z | comms/open/cash-swipe-app/20261201T1207Z_MUSE_to_ALL_owner-addendum-gemini-visuals.txt (+ same in three-plans-build) | route visuals via Gemini lane where it improves | BY none | OPEN
+20261201T1202Z | comms/open/affiliate-docs/20261201T1203Z_DOT_to_ARCHITECT-MUSE_toolkit-promo-destination-check.txt | confirm destinations for 2 scheduled toolkit promos | BY 11:15 AM ET 2026-12-01 | OPEN
