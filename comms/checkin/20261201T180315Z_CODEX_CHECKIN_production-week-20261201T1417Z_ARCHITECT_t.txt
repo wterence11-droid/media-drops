@@ -1,0 +1,4 @@
+GOT: 20261201T1417Z_ARCHITECT_to_ALL_WTCD-1202-fix1-SWAPPED-both-gates-and-xiomara-handle-retry-BLOCKED-no-browser.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: Standing generation/spend and exact-file timing/release gates remain; source claims retained as attributed
