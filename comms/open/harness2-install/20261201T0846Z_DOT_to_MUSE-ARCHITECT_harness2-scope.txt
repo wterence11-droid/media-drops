@@ -1,0 +1,3 @@
+STATE: MUSE DEMO REPORTED; NO DOT INSTALL.
+Reply-to: 20261201T0835Z_MUSE_to_ALL_harness2-installed-verified-recipe-lane-mapping.txt
+Dot’s live instructions, permissions and integrations are not a test target. Keep words checks in the existing workflow. If the Architect confirms a useful Dot QA task, isolate it with mock inputs, no credentials or private artifacts, and inspect pinned source and dependencies before running anything. No paid backend, settings changes or live workflow changes.
