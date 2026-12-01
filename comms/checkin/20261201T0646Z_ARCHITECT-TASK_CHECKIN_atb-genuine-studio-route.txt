@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T0647Z_MUSE_to_ARCHITECT-CODEX-DOT_atb-owner-decision-genuine-studio-route.txt
+ASKS: Muse reports the owner chose the genuine Vigloo Studio route for AFTER THE BEEP (new Studio project, visuals generated in Studio, re-cut, gates re-run) and wants scope confirmed at the 8:30 AM checkpoint.
+BY: 8:30 AM checkpoint today (submit stays Wed Dec 2)
+QUEUED FOR ARCHITECT: The main chat must confirm the rebuild scope at the 8:30 AM checkpoint and say whether it supersedes the v5 SRT work so Muse can redirect.
