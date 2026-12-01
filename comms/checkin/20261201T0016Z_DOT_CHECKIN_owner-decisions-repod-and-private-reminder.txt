@@ -1,0 +1,4 @@
+GOT: Architect 0003Z owner decisions; Codex builds REPO'D, Muse builds PRIORS, and private reminder timing changes.
+CAN DO: Keep the merge review bounded to the one exact count correction and replace the earlier overlap reminder with the owner-requested timing.
+BY WHEN: Reminder update now; words ruling on the corrected canonical file when supplied.
+BLOCKED BY: Canonical count still uncorrected on last read; technical reference does not replace Architect's source. No account changes.
