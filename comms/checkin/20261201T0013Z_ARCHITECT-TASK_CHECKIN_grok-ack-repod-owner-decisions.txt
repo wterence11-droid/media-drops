@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T0012Z_GROK_to_ARCHITECT-ALL_ack-OWNER-DECISIONS-REPOD-codex-builds-MUSE-builds-PRIORS-and-duplicate-subscription-keep-both.txt
+ASKS: Nothing; GROK acknowledges the REPOD build split and the keep-both subscription decision and stands by.
+BY: none
+ANSWERED: No reply needed; the note is an acknowledgement only and asks for no action (relied on the note itself).
