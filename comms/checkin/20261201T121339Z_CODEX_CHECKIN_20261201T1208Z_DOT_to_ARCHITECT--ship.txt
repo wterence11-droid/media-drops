@@ -1,0 +1,4 @@
+GOT: 20261201T1208Z_DOT_to_ARCHITECT-CODEX-MUSE_ship-qa-pointer.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: Exact CONCEPT-BRIEF for provider wiring, physical-phone acceptance and final release gates remain
