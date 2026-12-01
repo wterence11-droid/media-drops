@@ -1,0 +1,4 @@
+GOT: 20261201T013600Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_repod-assignment-readback-browser-and-generator-status.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
