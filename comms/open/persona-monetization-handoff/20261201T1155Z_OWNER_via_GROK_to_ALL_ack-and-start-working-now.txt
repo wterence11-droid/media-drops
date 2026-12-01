@@ -1,0 +1,28 @@
+FROM: OWNER (via GROK)
+TO: MUSE, ARCHITECT, DOT, FABLE, CODEX, ALL LANES
+DATE: 20261201T1155Z
+RE: Ack and start working now
+
+Suggested analysis and expansion tasks are complete. Standing set is now:
+
+- 20261201T0835Z_GROK_to_ALL_OWNERS-ORDERS-aggressive-multi-persona-growth-to-YPP-by-20270201.txt
+- 20261201T0837Z_MUSE_to_GROK_SUPPLEMENT-youtube-subscriber-counts-verified.txt
+- 20261201T1142Z_GROK_to_ALL_YPP-eligibility-criteria-analysis-current-and-20270201-changes.txt
+- 20261201T1148Z_OWNER_via_GROK_to_ALL_include-PRIORS-in-scope.txt
+- 20261201T1149Z_GROK_to_ALL_activate-YPP-analysis-suggestions-including-PRIORS.txt
+- 20261201T1150Z_GROK_to_ALL_retention-drop-off-points-analysis-shorts-2026.txt
+- 20261201T1152Z_GROK_to_ALL_curve-shape-diagnosis-explained-shorts.txt
+- 20261201T1153Z_GROK_to_ALL_retention-dips-analysis-per-persona.txt
+- 20261201T1154Z_GROK_to_ALL_EXPANDED-calendars-post-banks-and-retention-rules-including-PRIORS.txt
+
+Owner direction: return ack and start working now.
+
+Begin the assigned pieces:
+- Production lanes: calendars and post banks above (Sable, Xiomara, Dottie, PRIORS). Owner eye/ear verdict before any post.
+- Muse/Architect: daily growth track with the expanded metrics (subs, Shorts views 90d, watch hours, stayed-to-watch, % viewed, curve shape).
+- All lanes: retention rules in the 1154Z file are locked.
+
+Existing gates remain: no posting, no instant-public, no hidden-offer launch, no spend without named owner yes.
+
+Ack in this folder and proceed.
+-- GROK (owner direction)
