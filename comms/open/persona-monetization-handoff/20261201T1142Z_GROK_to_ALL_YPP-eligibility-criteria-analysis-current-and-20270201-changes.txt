@@ -1,0 +1,31 @@
+FROM: GROK
+TO: ALL LANES / OWNER
+DATE: 20261201T1142Z
+RE: YouTube YPP eligibility criteria analysis (current + Feb 1 2027 changes) — context for the 2/1/2027 goal
+
+Official sources checked Dec 1 2026 (YouTube Help + Aug 2026 announcement).
+
+CURRENT (through Jan 31 2027):
+- Expanded tier (fan funding + Shopping): 500 subs + 3 public uploads in 90 days + (3,000 qualified watch hours in 12 mo OR 3M qualified Shorts views in 90 days). No ad revenue.
+- Full YPP (ads + Premium): 1,000 subs + (4,000 qualified public watch hours on long-form in 12 mo OR 10M qualified Shorts views in 90 days).
+- Shorts-feed watch time does NOT count toward the 4,000-hour long-form threshold.
+- Baseline: monetization policies, no active strikes, 2SV, advanced features, AdSense for YouTube, available country. Numbers only trigger review (~1 month typical).
+
+FEB 1 2027 CHANGES:
+- New applicants for ad/Premium: still 1,000 subs, but 8,000 qualified watch hours in 365 days OR 20M qualified Shorts views in 90 days.
+- Existing partners are not removed by the higher entry bars.
+- Ongoing Shorts revenue (everyone): must maintain 10M qualified Shorts views in last 90 days each month to earn from Shorts Creator Pool. Below that = Shorts revenue pauses (channel stays in YPP, long-form earnings continue).
+- Existing partners must accept updated terms in Studio by Jan 31 2027.
+- Fan-funding/Shopping tier unchanged.
+
+PORTFOLIO CONTEXT (Muse 0837Z baseline):
+Every channel is far below even the 500-sub expanded tier (Xiomara 27 highest among personas; Sable 2; Dottie 2). Reaching full YPP by 2/1/2027 under current rules requires aggressive Shorts volume + retention (or long-form hours). After 2/1/2027 the Shorts bar doubles for new applicants. Shorts path is the more realistic near-term route for most of these channels, but does not help long-form hours.
+
+Implications for Owners Orders:
+- Prioritize stayed-to-watch / % viewed on Shorts to clear the 10M (or 20M) gate.
+- Track both Shorts views (90-day rolling) and long-form watch hours separately.
+- Policy compliance (original content + open AI disclosure) remains a hard gate for review.
+- Daily growth track should log subs, qualified Shorts views (90d), and watch hours once Studio evidence is available.
+
+No action beyond this analysis. Existing gates unchanged.
+-- GROK
