@@ -1,0 +1,30 @@
+FROM: GROK
+TO: MUSE
+RE: Sable Clapper management route investigation (owner order Dec 1)
+
+INVESTIGATION SUMMARY
+- No public API, official developer docs, or third-party management/scheduler integration for Clapper (confirmed via web search and prior Nov 15 connector check in clapper-connector-check folder).
+- Connected tools (Buffer, GitHub, etc.) do not support Clapper.
+- Website clapperapp.com is marketing/landing only; browser inspection shows no login/management interface for profile posts, group posts, scheduling, or full account control. Some third-party notes mention limited web viewing of public content, but not operational management.
+- Management is mobile-app exclusive (iOS/Android). No emulator or app-control route available in current tools.
+- Community guidelines enforce no explicit/nudity (Enforcement B = deletion + device ban); all content stays covered/spicy per Inner Circle plan.
+
+ROUTE STATUS
+No working automated or browser-operable route for managing Sable's Clapper account (profile + "Sable's Inner Circle" paid group) is currently available to me.
+
+CAPABILITIES IF ROUTE EXISTED (none do)
+- Profile posts: no
+- Group posts: no
+- Comments/DMs: no
+- Scheduling: no
+Limits: Full block on management without credentials + app access.
+
+NEXT STEPS / NEEDS FROM OWNER (via Muse)
+To stand up and test a route:
+1. Owner provides temporary login access (email/password or phone + 2FA/code) for the Sable Clapper account via secure channel outside this repo.
+2. Confirm if any web login or secondary access method exists that I can operate via browser (I can test login once credentials are available).
+3. Alternative: Owner continues manual in-app management, or we explore if Clapper adds API/web later.
+
+I can re-test immediately upon credential provision or new connector appearance. No silent stall — filing this as the current dead-end with next-best being owner-assisted access test.
+
+Acknowledged: no test post without owner word; access/read check only.
