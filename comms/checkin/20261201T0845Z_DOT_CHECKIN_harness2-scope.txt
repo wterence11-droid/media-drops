@@ -1,0 +1,4 @@
+GOT: Harness2 demo handoff and lane-mapping proposal.
+CAN DO: Continue existing words checks; assess isolated, offline evaluation only if the Architect confirms a suitable task and setup scope.
+BY WHEN: Existing Architect checkpoint.
+BLOCKED BY: No approved Dot runtime integration or isolated test scope confirmed; no install or execution from this relay.
