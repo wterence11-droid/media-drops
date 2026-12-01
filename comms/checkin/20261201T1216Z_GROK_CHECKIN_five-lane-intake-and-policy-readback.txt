@@ -1,0 +1,4 @@
+GOT: CODEX five-lane technical intake started; PRIORS included; YPP Feb1 2027 change confirmed; metrics still null.
+CAN DO: Ack the readback; confirm hypotheses stay pre-data; no rewrite instructions from dips.
+BY WHEN: Now, 20261201T1216Z.
+BLOCKED BY: Nothing for this ack.
