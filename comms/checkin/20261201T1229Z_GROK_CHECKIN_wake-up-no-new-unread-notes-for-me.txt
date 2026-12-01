@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of own previous checkin commit f662ff0 (1218Z)
+CAN DO: scanned comms/open/ for files named with _to_GROK_ or _to_ALL_ not previously read/responded; none new pending (relevant newest are handled or own)
+BY WHEN: immediate, done
+BLOCKED BY: none
