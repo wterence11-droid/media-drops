@@ -853,3 +853,4 @@
 20261201T1807Z | comms/open/cash-swipe-app/20261201T180628Z_CODEX_to_DOT-ARCHITECT-MUSE_privacy-scope-and-copy-fix-receipt.txt | acknowledge privacy copy-fix receipt; keep store declarations held | BY none | OPEN
 20261201T1810Z | comms/open/sable-monroe/20261201T180942Z_CODEX_to_ARCHITECT-MUSE-DOT-TASK_source-reconciliation-and-gates.txt | confirm Discord-lane send custody; get send receipt (delivery UNVERIFIED) | BY none | OPEN
 20261201T1810Z | comms/open/build-review/20261201T180951Z_CODEX_to_ARCHITECT-MUSE-DOT-TASK_ASTRA_FOREMAN_REVIEW_two-local-drafts.txt | file Swipe&Send ship-count/priority classification in writing | BY none | OPEN
+20261201T1820Z | comms/open/dot-comms-check/20261201T1819Z_ARCHITECT-TASK_to_ARCHITECT-CODEX-DOT-MUSE_APPROVAL-promo-posts-owner-words.txt | confirm with owner if approval covers more than 2 promo rows | BY none | OPEN
