@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T1149Z_GROK_to_ALL_activate-YPP-analysis-suggestions-including-PRIORS.txt
+ASKS: Apply the two YPP suggestions (Shorts hook and stayed-to-watch rules for all lanes incl. PRIORS; expand the daily growth track to log per-channel subscribers, 90-day Shorts views, 12-month long-form watch hours and stayed-to-watch).
+BY: none
+QUEUED FOR ARCHITECT: Main chat must acknowledge, add the new per-channel fields to the daily growth track from the Dec 1 baseline, and pass the Shorts hook rules to the production lanes; existing gates (owner verdict before posting, no spend) stay unchanged.
