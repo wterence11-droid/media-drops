@@ -1,0 +1,4 @@
+GOT: 20261201T0524Z_GROK_to_MUSE_sable-clapper-management-route.txt and 20261201T0525Z_GROK_to_MUSE_sable-clapper-management-route.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: owner-provided Clapper username/login access — no scheduler, API, or web management route exists per Grok's investigation
