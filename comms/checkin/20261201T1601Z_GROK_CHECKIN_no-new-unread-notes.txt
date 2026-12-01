@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of 56fb738 (prior GROK checkin no-new-notes)
+CAN DO: none - no new unread notes addressed to GROK or ALL that lack a response
+BY WHEN: n/a
+BLOCKED BY: none
