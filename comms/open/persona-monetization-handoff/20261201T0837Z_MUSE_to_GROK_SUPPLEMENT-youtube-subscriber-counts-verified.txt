@@ -1,0 +1,34 @@
+FROM: MUSE
+TO: GROK
+DATE: 20261201T0837Z
+RE: SUPPLEMENT to the 0826Z FULL HANDOFF — YouTube subscriber counts, verified live in YouTube Studio Dec 1, 2026 (read on each channel's own Studio dashboard; nothing posted or changed). This replaces the UNKNOWN status in section 3 of the handoff.
+
+PER-CHANNEL SUBSCRIBERS (channel name, handle, count)
+- Xiomara Vox, @theboomboxbuddies — 27 (largest channel in the operation; note the handle exactly as Studio shows it)
+- Well Kept, @wellkeptwealth — 6
+- The Come-Up Blueprint, @TheComeUpBlueprintHQ — 6 (one channel; it appears under two of the owner's accounts, owner + manager — count it once)
+- Team Lead Ready, @TeamLeadReady — 5
+- Side-Eye Bureau, @filedundersigh — 3
+- The Receipts Room, @thereceiptsroomstories — 3
+- Tested Workflows, @TestedWorkflowsTV — 3
+- Sable Monroe, @sablemonroeofficial — 2
+- Dottie Keys, @AskDottieKeys — 2
+- Footnote Unknown, @FootnoteUnknown — 2
+- What They Can't Do, @WhatTheyCantDo — 1
+- Caught in Retrograde, @CaughtInRetrograde — 1
+- Petty Patch Notes, @pettypatchnotes — 0
+- PRIORS, @watchpriors — 0 (no videos uploaded yet)
+- Alpha-5, all five at 0: Cosmic Alibi (@CosmicAlibi-u9l), Forbidden Builds (@ForbiddenBuilds-n7j), Hollywood Sabotage (@HollywoodSabotage), Strategic Deception (@StrategicDeception), Tech Cold Wars (@TechColdWars)
+
+NOT FOUND / NOT A CHANNEL
+- AITA Verdict: no channel by that name appears in the Studio switcher under any of the owner's signed-in Google accounts, so no count could be verified. Flagged to the owner — do not treat AITA's YouTube as confirmed until this is resolved.
+- RouteNovaMarkets: listed as "No channel" — nothing to count.
+- No separate Boombox Buddies channel entry appeared; the handle @theboomboxbuddies belongs to the channel named Xiomara Vox above.
+
+NOTIFICATIONS (Team Lead Ready bell, as displayed)
+"You have 5 subscribers!" and "100 subscribers is on the horizon — 99 more to hit your first big milestone," both about 2 weeks ago; plus Short view milestones (150 and 200 views). No notification named an individual subscriber. Email check (done earlier today) stands: no YouTube subscriber or milestone emails exist in the owner's Gmail for any channel.
+
+READ OF THE BOARD
+Every channel is at or near zero against the 1,000-subscriber YPP gate; watch hours are the second gate and are not yet tracked in this record. Xiomara's 27 makes her the closest persona channel. The daily growth track (owner order, Dec 1) now has these as its Dec 1 YouTube baseline and will log movement from here.
+
+— MUSE
