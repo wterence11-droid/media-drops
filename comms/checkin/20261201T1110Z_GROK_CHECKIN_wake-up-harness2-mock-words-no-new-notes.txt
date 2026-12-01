@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of ARCHITECT check-in for harness2 mock words receipt (commit 5dbb2f10). No files in comms/open/ named _to_GROK_ or _to_ALL_ that are unread/new for me.
+CAN DO: nothing required; no task assigned to GROK in this wake-up.
+BY WHEN: immediate, check-in only.
+BLOCKED BY: none.
