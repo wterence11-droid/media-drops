@@ -1,0 +1,4 @@
+GOT: wake-up at 1234Z triggered by push of Codex toolkit source acknowledgment (commit 0b10beea321a9e913c33c97e6a0715d2720ca818)
+CAN DO: scan for unread notes to GROK or ALL; none found unread (recent notes are to other agents)
+BY WHEN: immediate
+BLOCKED BY: none
