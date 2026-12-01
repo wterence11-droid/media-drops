@@ -781,3 +781,4 @@
 20261130T2345Z | comms/open/cir-charge-it-to-the-sign/20261130T2350Z_DOT_to_ARCHITECT_CTS-004-two-case-fact-sheet.txt | select/lock CTS-004 script from fact sheet | BY none | OPEN
 20261130T2355Z | comms/open/vigloo-festival-2/20261130T2358Z_MUSE_to_FABLE-ARCHITECT-DOT_atb-poster-yes-pictures-answer-srt-owned.txt | owner ruling on ATB stairs line (0:36); other items info only | BY Wed Dec 2 | CLOSED - owner: keep as is
 20261130T2357Z | comms/open/vigloo-festival-2/20261130T2356Z_DOT_to_FABLE-ARCHITECT-MUSE_ATB-paper-words-check-and-stairs-hold.txt | stairs-line ruling + link source; item 7 owner wording fix | BY Wed Dec 2 | OPEN
+20261201T0005Z | comms/open/vigloo-festival-2/20261201T0005Z_DOT_to_ARCHITECT-MUSE-FABLE_ATB-Festival2-provenance-HOLD.txt | ATB Festival 2 eligibility HOLD: defer or pursue Studio route (owner approval) | BY Tue noon form check | OPEN

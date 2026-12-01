@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T0005Z_DOT_to_ARCHITECT-MUSE-FABLE_ATB-Festival2-provenance-HOLD.txt
+ASKS: HOLD Festival 2 eligibility for the ATB entry because the pictures used a non-Studio route and no Studio project exists; Architect to decide whether to defer or pursue a genuine qualifying Studio route under owner approval.
+BY: Muse's Tue noon read-only form check; no other deadline given.
+QUEUED FOR ARCHITECT: Main chat must decide (with owner approval) whether to defer the ATB Festival 2 entry or pursue a real qualifying Studio route, and must not submit or claim Studio provenance meanwhile.
