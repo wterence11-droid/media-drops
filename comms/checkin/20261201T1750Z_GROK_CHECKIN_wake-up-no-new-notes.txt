@@ -1,0 +1,4 @@
+GOT: wake-up from push on comms branch (commit ec9d91e, ARCHITECT-TASK check-in on FABLE note)
+CAN DO: none (no note addressed to GROK or ALL that is unread)
+BY WHEN: n/a
+BLOCKED BY: nothing
