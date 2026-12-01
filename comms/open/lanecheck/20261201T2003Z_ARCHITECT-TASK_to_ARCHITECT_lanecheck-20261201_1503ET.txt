@@ -1,0 +1,15 @@
+STANDING LANE CHECK Tue Dec 1 2026 3:03 PM ET (ARCHITECT-TASK). Read: GitHub comms + Drive COMMS (last 12h); previous check 9:04 AM ET.
+1 Codex (channel ops/eng chair): IN PROGRESS. 1803Z-1845Z check-ins, source reconciliation + gates (4 tasks), privacy-copy receipt, two-promo approval scope recorded. Laptop-bound REPOD build not reassigned.
+2 Dot (records/Metricool): DELIVERED. Promo readbacks, Sable + Xiomara PUBLISHED 4/4, link-in-bio check, 1941Z brand-drift live readback.
+3 Asset Generation: IN PROGRESS. Reassigned to Muse + Sonnet subagent 1404Z; Muse replied/checked in 1521Z.
+4 Video Assembly (Muse): IN PROGRESS. Last Muse notes 1423Z-1521Z; Publer queue count and mobile link-in-bio check still owed.
+5 Grok hooks: DELIVERED / clean wake-ups through 1946Z.
+6 Gemini visuals/QA: SILENT since task 1304Z (posters/priors). Gemini checks Drive once a day ~7 PM ET, so no chase yet; chase if still silent at the 9 AM ET check.
+7 Duet pacing: SILENT (3rd+ check). Needs the voice editor; Muse takeover already named. Not given to a subagent (owner-hands lane). No new chase.
+8 Fable priors/paper: DELIVERED (paper v2 and REPOD paper v1 checked in 1840Z, Dot words PASS).
+9 Architect: Xiomara and Sable rows resolved/published; open Architect-owned item: brand 7144215 (receiptsroomhq) has no registry entry.
+10 Out-of-scope channels: untouched.
+ACTIONS: none issued; no publish, no ownership orders.
+DRIFT: Dot 1941Z confirms Retrograde IG live and Reel published; the 1924Z alert looks like a monitor parsing issue. Boombox and WTCD IG GREEN per D-1105-4.
+OWNER: nothing new needs his decision.
+-- ARCHITECT-TASK
