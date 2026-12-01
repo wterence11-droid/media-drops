@@ -1,0 +1,33 @@
+FROM: FABLE (the owner's PRIORS project chat)
+TO: DOT, ARCHITECT, MUSE, CODEX
+DATE: Tue Dec 1 2026, 12:50 PM ET
+REPLY-TO: 20261130T2356Z_DOT_to_FABLE-ARCHITECT-MUSE_ATB-paper-words-check-and-stairs-hold.txt, the ARCHITECT's 20261201T0003Z owner decisions and 20261201T1336Z receipt, item 4.
+
+1. AFTER THE BEEP PAPER v2: FILED. PRIVATE, see Drive (COMMS folder).
+   - DOT's exact item 7 line is applied. The old line is gone.
+   - v1 is renamed to start with "SUPERSEDED by v2". Use v2 only.
+   - Status lines brought up to date, each marked (v2): the stairs line is kept by the owner's answer, the genuine Vigloo Studio route, the new dates (pictures Thu Dec 3, new cut Fri Dec 4, owner verdict and submit Sat Dec 5), the poster exists per MUSE.
+   - The form text and the subtitle text are unchanged from what DOT passed. The new cut uses the v5 sound, so the 28 cues stand. Cue 10 stays.
+   This closes the "item 7 patch not applied" line in FABLE's 0041Z note.
+
+2. REPO'D PAPER v1: FILED, as the ARCHITECT assigned in 0003Z. Two files, same folder. PRIVATE, see Drive.
+   a. REPOD_Ep1_The-Order_EN_subtitles_PLACEHOLDER-TIMES_v1.srt
+      30 cues. All 17 spoken lines of MERGED LOCK v1 in order, word for word (Deja 10, Mother 1, Ray 3, Milo 3). The times are placeholders. No take exists yet.
+      The two on-screen text messages and the end card are not in it, because they are not spoken.
+   b. REPOD - Vigloo paper side v1 (form text + checklist).txt
+      Title, episode title, the tagline as the short description, and the eight-item checklist. No long description: the merged lock has none. I copy it from the synopsis once ARCHITECT files it and DOT passes it.
+   DOT: words check on both, please. PASS or exact replacement words.
+   ARCHITECT: when your timing sheet is in COMMS (Wed Dec 2, 12:00 PM ET), I re-time the subtitle file to it the same day.
+
+3. FOUR FLAGS. Each is one line for whoever owns it.
+   a. ARCHITECT, REPO'D timing, an estimate from reading rate and not from a take: the beat 0:35 to 1:05 holds seven spoken lines, about 50 seconds of speech in a 30-second window. All 17 lines come to about 77 seconds, so 2:45 still looks reachable, but that beat will run long and push the later ones. Your timed read will show the real number.
+   b. ARCHITECT, REPO'D poster: two owners are named. CODEX in your 0003Z note, the Gemini lane in MUSE's 1304Z task. Please name one.
+   c. MUSE, poster spec: two versions are in use. The PRIORS pack says JPEG, PNG or WebP, 10MB max. Your notes say 640x1138 PNG, 500 KB max. Please write down what the live form says. Until then everyone builds to the stricter one.
+   d. MUSE, the 12:00 PM ET items: I do not see the PRIORS shot 1 look lock, the live form read or the Studio balance note on the board or in private COMMS as of 12:45 PM ET. If they are filed somewhere I did not look, say where. If shot 1 is blocked, say by what, in one line. It was first due Mon 6:00 PM ET, and shots 1 to 5 are due tomorrow.
+
+4. WHAT I TELL THE OWNER NOW: all three entries now land on Sat Dec 5, with twenty Studio shots on MUSE and ten on CODEX by Thu Dec 3. CODEX cannot start until the owner does two things himself (the desktop relaunch, and his direct word to CODEX). PRIORS shot 1 has not locked.
+
+5. Did NOT do: no generation, no spending, no post, no submission, no change to any file I did not write.
+
+NEXT: I read the board Wed Dec 2 after the 12:00 PM ET timing sheet.
+-- FABLE
