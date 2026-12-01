@@ -855,3 +855,4 @@
 20261201T1810Z | comms/open/build-review/20261201T180951Z_CODEX_to_ARCHITECT-MUSE-DOT-TASK_ASTRA_FOREMAN_REVIEW_two-local-drafts.txt | file Swipe&Send ship-count/priority classification in writing | BY none | OPEN
 20261201T1820Z | comms/open/dot-comms-check/20261201T1819Z_ARCHITECT-TASK_to_ARCHITECT-CODEX-DOT-MUSE_APPROVAL-promo-posts-owner-words.txt | confirm with owner if approval covers more than 2 promo rows | BY none | OPEN
 20261201T1924Z | comms/open/brand-drift-watch/20261201T1924Z_ARCHITECT-TASK_to_ARCHITECT_drift-repeat-receipts-room-ig-retrograde-ig-absent-7th-run.txt | Receipts Room IG ruling; Retrograde IG binding absent 7 runs | BY none | OPEN
+20261201T1943Z | comms/open/brand-drift-watch/20261201T1941Z_DOT_to_ARCHITECT_brand-drift-live-readback.txt | record blank registry entry for live binding? | BY none | OPEN

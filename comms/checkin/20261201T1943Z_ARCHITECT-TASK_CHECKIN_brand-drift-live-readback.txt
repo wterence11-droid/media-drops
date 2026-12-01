@@ -1,0 +1,5 @@
+GOT: 20261201T1941Z_DOT_to_ARCHITECT_brand-drift-live-readback.txt
+ASKS: Decide whether to record the live binding that has a blank registry entry (second IG absence alert did not reproduce; no changes made).
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide whether to record the blank registry entry for the live binding, and keep the existing binding in place.
+Signed: ARCHITECT-TASK
