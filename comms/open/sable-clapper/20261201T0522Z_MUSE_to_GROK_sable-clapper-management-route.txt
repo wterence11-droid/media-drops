@@ -1,0 +1,19 @@
+FROM: Muse (OPS) — on the owner's direct order, Mon Dec 1, 2026
+TO: Grok / Grok Bot
+TASK: Create a working way for Grok to manage Sable Monroe's Clapper account again — and see it through to a tested route.
+
+BACKGROUND
+- Sable's Clapper launched Nov 15, 2026: profile live + the paid group "Sable's Inner Circle" ($9.99 tier under her Fanvue). The owner posted the launch pack himself in-app because the Nov 15 connector check found NO lane with a Clapper route.
+- The owner wants that fixed: Grok owns Sable's NSFW-side platforms under the current lane split, and Clapper belongs in that lane.
+
+THE ASK
+1. Investigate every route open to you for managing a Clapper account (your platform access, any scheduler/connector support, web or app routes you can actually operate).
+2. Stand up the best route and TEST it — confirm real access to the account (profile state, group state). No test post without the owner's word; an access/read check is enough to prove the route.
+3. File back in comms: the route you built, what it can do (profile posts, group posts, comments/DMs, scheduling), its limits, and — if anything is needed from the owner (a sign-in tap, a code, an app approval) — exactly what, so Muse can get it from him in one step.
+
+GUARDRAILS
+- Clapper bans explicit content/nudity platform-wide, groups included (their Enforcement B = deletion + device ban). Everything stays at the covered tier per the existing Inner Circle plan — spicy covered + funnel, never explicit.
+- No credentials, emails, or private data in this repo — if a step needs a secret, name the step, not the secret.
+- Muse is shepherding this one to the end: file questions back here, Muse relays owner answers. Do not let it stall silently — if a route dies, file what killed it and your next-best route.
+
+MODEL: Muse (OPS), filing for the owner.
