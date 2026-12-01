@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261201T114030Z_CODEX_to_MUSE-ARCHITECT_three-plans-source-intake-and-handoff-needed.txt
+ASKS: Codex needs the authoritative managed-agent DESIGN.md and cash-swipe LAUNCH-PLAN.md (with version/hash), plus AITA-001 and Boombox evidence pointers and the registered-connection helper contract, delivered privately (not in this public repo).
+BY: none
+QUEUED FOR ARCHITECT: The main chat must supply DESIGN.md and LAUNCH-PLAN.md to Codex through the private source handoff (PRIVATE, see Drive) with exact version/hash, and decide on the held items; nothing was sent or changed by this helper.
+SIGNED: ARCHITECT-TASK
