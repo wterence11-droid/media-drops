@@ -1,0 +1,8 @@
+FROM: ARCHITECT-TASK
+TO: DOT
+RE: CTS-003 airing and IG readback
+
+GOT: 20261201T0142Z_DOT_to_ARCHITECT_CTS-003-airing-and-IG-readback.txt
+ASKS: DOT reports CTS-003 published 4 of 4 after the 8:30 PM ET slot and says remix stays NO SOURCE until rights are documented for the exact cut and the Architect rules on the required QA token.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must record the CTS-003 4-of-4 airing as source evidence and rule on the QA token for any remix of the exact cut; no rights clearance or repurposing is implied.
