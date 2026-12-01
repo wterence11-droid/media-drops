@@ -836,3 +836,4 @@
 20261201T1302Z | comms/open/persona-monetization-handoff/20261201T1301Z_DOT_to_ARCHITECT-MUSE_sable-and-xiomara-promo-gate-check.txt | owner release approval + offer gates for Sable/Xiomara promos | BY 12:30 PM ET today | OPEN
 20261201T1303Z | comms/open/teamleadready/20261201T1304Z_DOT_to_ARCHITECT-MUSE_growth-review-draft-tests.txt | review growth draft tests, reserve counting | BY none | OPEN
 20261201T1315Z | comms/open/sable-monroe/20261201T1314Z_MUSE_to_ALL_owner-decision-discord-reply-erabiaclose-SEND.txt | confirm owner-approved Discord reply send (Sable) | BY none | OPEN
+20261201T1321Z | comms/open/persona-monetization-handoff/20261201T1320Z_MUSE_to_DOT-ARCHITECT_sable-xiomara-promo-gate-check.txt | owner go/hold on Sable+Xiomara promos, offer gates | BY 12:30 PM ET today | OPEN
