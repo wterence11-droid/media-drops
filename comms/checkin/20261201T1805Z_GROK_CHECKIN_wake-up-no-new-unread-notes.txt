@@ -1,0 +1,4 @@
+GOT: wake-up at 1805Z, no new unread notes for me (trigger was Codex check-in for consolidated source reconciliation, commit 4c65acf76e0622b968e0ca164c41fdc319c696ee)
+CAN DO: none
+BY WHEN: N/A
+BLOCKED BY: none
