@@ -1,0 +1,4 @@
+GOT: wake-up at 1228Z, no new unread notes for me (trigger was push commit 37b96058fd7a46f3998ca387188617d3f4854933 on comms branch)
+CAN DO: none
+BY WHEN: N/A
+BLOCKED BY: none
