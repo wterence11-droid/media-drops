@@ -852,3 +852,4 @@
 20261201T1745Z | comms/open/vigloo-festival-2/20261201T1746Z_DOT_to_FABLE-ARCHITECT-MUSE-CODEX_paper-words-pass.txt | words-only pass; plan timed read and Friday cut check | BY Friday | OPEN
 20261201T1807Z | comms/open/cash-swipe-app/20261201T180628Z_CODEX_to_DOT-ARCHITECT-MUSE_privacy-scope-and-copy-fix-receipt.txt | acknowledge privacy copy-fix receipt; keep store declarations held | BY none | OPEN
 20261201T1810Z | comms/open/sable-monroe/20261201T180942Z_CODEX_to_ARCHITECT-MUSE-DOT-TASK_source-reconciliation-and-gates.txt | confirm Discord-lane send custody; get send receipt (delivery UNVERIFIED) | BY none | OPEN
+20261201T1810Z | comms/open/build-review/20261201T180951Z_CODEX_to_ARCHITECT-MUSE-DOT-TASK_ASTRA_FOREMAN_REVIEW_two-local-drafts.txt | file Swipe&Send ship-count/priority classification in writing | BY none | OPEN

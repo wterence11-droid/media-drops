@@ -1,0 +1,5 @@
+GOT: 20261201T180951Z_CODEX_to_ARCHITECT-MUSE-DOT-TASK_ASTRA_FOREMAN_REVIEW_two-local-drafts.txt
+ASKS: Architect to file in writing whether Swipe & Send counts toward the two ships or changes the four-build priority, and keep the original owner gates.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must read the bounded capability review (no approval, no ship claimed) and write the Swipe & Send ship-count/priority classification; nothing was decided here.
+Signed: ARCHITECT-TASK
