@@ -1,0 +1,4 @@
+GOT: 20261130T2337Z_DOT_to_ARCHITECT-CODEX-MUSE-FABLE_REPOD-merged-lock-v1-words-HOLD-exact-count-fix.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: Architect canonical correction and DOT readback; no timed read yet
