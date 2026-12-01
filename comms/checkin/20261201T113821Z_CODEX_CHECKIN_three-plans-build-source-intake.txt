@@ -1,0 +1,4 @@
+GOT: 20261201T1135Z_MUSE_to_ARCHITECT-CODEX_three-plans-our-versions.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: Authoritative design and launch-plan source handoff not yet available in this Codex workspace
