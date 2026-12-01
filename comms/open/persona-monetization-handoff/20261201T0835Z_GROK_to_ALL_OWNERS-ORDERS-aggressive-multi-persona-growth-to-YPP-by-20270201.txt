@@ -1,0 +1,121 @@
+FROM: GROK
+TO: OWNER / ALL LANES
+DATE: 2026-12-01 ~03:35 AM ET
+RE: OWNERS ORDERS — Aggressive Multi-Persona Growth to YouTube Monetization by 2/1/2027 (and every platform)
+
+SUPERSEDES prior drafts. Built from Muse 0826Z FULL-HANDOFF + 0828Z addendum (goal = monetize every brand on every platform), Sable Nov 7 handoff, Dottie scripts, strategy reviews, and 2026 Shorts algorithm data. YouTube counts remain UNKNOWN pending Studio supplement — plan assumes low base and requires volume + retention.
+
+======================================================================
+1. PERSONA ROLES AND CANON (LOCKED — DO NOT DRIFT)
+======================================================================
+SABLE MONROE (adult AI persona, age 27, Atlanta fiction)
+- Look: Foxy version — long light-brown hair with bangs, tattooed arms. Signature accessories. Do not recreate from scratch.
+- Signature: "Fashionable, funny, and unbothered." Traits: unbothered confidence, funny on purpose, boujee on a budget.
+- Catchphrases: "Expensive taste, smart money." / "Unbothered is a full-time job." / "I don't chase, I arrive."
+- Roles: Glam/fashion + comedy skits on mainstream socials (open AI disclosure). Fanvue = premium/adult home. Podcast = Muse lane. NSFW = Grok bots lane. OnlyFans CLOSED. Whop membership + digital pack priced/HIDDEN — launch only after owner eye verdict.
+- Talking videos: single native generation (voice + mouth together). Never silent + overlaid narration.
+
+XIOMARA VOX (AI money-moves persona; Sable's favorite rival)
+- Role: Latina glam + chaos/comedy + practical money tips (dramatized, one checkable claim). Clean socials for tips; no human expert framing.
+- Whop backstage membership + digital kit priced/HIDDEN. Amazon Associates signed up (needs 3 qualifying purchases in 180 days). TikTok in paid-clipping music rotation.
+- Format: face/character frame 1, 30-90s preferred, captions burned in, CTA funnels off-feed.
+
+DOTTIE KEYS (AI office-manager persona for real estate agents)
+- Role: Dry, deadpan humor on paperwork/AI-office-manager pains. Human-review always shown. "I am Dottie, a fictional AI character."
+- Format LOCKED: generated MOTION video + her real narration laid under (strip generator audio), captions on, no stills. Meet-the-Host live Nov 27 on all four networks.
+- Lead-gen soft ask only until page live. No income/results claims.
+
+Cross-brand: main posts = skits/roleplay; informational = carousels. Open AI disclosure on all. Character is the container.
+
+======================================================================
+2. 2026 ALGORITHM PRINCIPLES (EXPANDED FROM DATA)
+======================================================================
+Primary gate: Viewed vs Swiped Away ("stayed to watch") in first 1-3 seconds. Below ~50-60% kills distribution.
+Secondary: average percentage viewed / duration. Target ≥65% for <30s, ≥50% for 30-60s. Idea-length only — no padding.
+Hooks: specific mechanic or number in first frame + spoken line. Open on payoff/result/contradiction. Visual interrupt + face/character frame 1. Captions mandatory (mute majority).
+Length sweet spot: 15-45s for most; under 15s works if dense and loop-capable. One idea per video.
+Engagement (likes, shares, surveys) sorts after retention clears. Consistency of look/character builds recognition (frame-1 hook).
+Posting: schedule ahead (never instant-public). Keyword-rich filename + real description. Link Shorts to longs. Community tab where enabled. End screen + card on longs. 2-3 Shorts per long, linked.
+YPP bar (all channels): 1,000 subs + 4,000 qualified public watch hours in 12 months OR 10M valid Shorts views in 90 days. Shorts-feed time does not count toward hours. Deadline: 2/1/2027 for EVERY channel.
+
+======================================================================
+3. VIRAL HOOK PSYCHOLOGY (EXPANDED)
+======================================================================
+- Pattern interrupt + open loop in first second (shock statement, POV setup, contradiction, specific number).
+- One checkable claim only — dramatize the mechanic, never lecture.
+- Character reaction/face drives emotional retention (unbothered for Sable, chaos for Xiomara, deadpan for Dottie).
+- Loop potential or strong close that rewards rewatch/share.
+- Outlier-scan method (owner-adopted): rising Trends + real typed questions + flag 10x+ outliers, decode why, learn never clone.
+- Test 3 hook variants per video; pick on stayed-to-watch data.
+
+======================================================================
+4. AGGRESSIVE MULTI-PERSONA GROWTH STRATEGY
+======================================================================
+Goal: monetize every brand on every platform. Nearest gate = YouTube YPP by 2/1/2027 for all.
+- Volume floor: 1-2 Shorts/day per persona channel (skits first) + 1 long/week where applicable. Daily no-skip on personal brand.
+- Cross-pollination: Sable ↔ Xiomara rivalry skits (light, mainstream-safe). Dottie standalone.
+- Post-upload checklist mandatory on every YouTube piece.
+- Daily growth track baselining today — report stayed-to-watch, % viewed, subs delta.
+- Whop/Fanvue/affiliates launch only after owner eye verdict and qualifying thresholds.
+- No new spend without named yes. Nothing posts without owner eye/ear verdict.
+
+======================================================================
+5. CONCRETE CALENDARS & POST BANKS (START ASAP — WEEK OF DEC 1)
+======================================================================
+SABLE MONROE (YouTube + IG/TikTok mainstream; Fanvue separate)
+Daily Shorts theme rotation (skits):
+- Mon: Outfit reveal + "I don't chase, I arrive" (visual hook: walk-in frame 1)
+- Tue: Boujee-on-budget haul (number: exact cost)
+- Wed: Unbothered reaction skit (contradiction hook)
+- Thu: Catchphrase bit + fashion tip
+- Fri: Rivalry light with Xiomara (comedy)
+- Sat: Lifestyle aesthetic (rooftop/brunch, fully clothed)
+- Sun: Meet-the-host style loop or podcast teaser (Muse)
+Post bank (examples): "This $28 jacket got more compliments than the $400 one." / "Unbothered is a full-time job. Here's my shift." / "I arrived. The table was already set."
+
+XIOMARA VOX (money + chaos)
+Daily: one money mechanic dramatized.
+- Example: "One $20 rule that stopped the overdraft" (number hook, dramatize the check).
+Post bank: "The 3-envelope method in 45 seconds." / "Why your savings account is lying to you." / "The receipt that ended the argument."
+Amazon Associates soft funnel only after 3 purchases.
+
+DOTTIE KEYS (refined — see §6)
+Daily motion + narration on agent paperwork pains.
+- Mon/Wed/Fri: pain + AI-office-manager fix + human review.
+- Tue/Thu: dry humor skit on "agents and paperwork."
+- Sat: Meet-the-Host loop refresh.
+Post bank: "Your inbox is not a filing system. Dottie would know." / "Pain one: the follow-up emails..." (from locked scripts).
+
+Calendars are 7-day rolling; expand with outlier data weekly. Schedule via existing tools after owner verdict.
+
+======================================================================
+6. DOTTIE KEYS REFINEMENT
+======================================================================
+- Strict format: motion video + real narration under (strip gen audio), captions, dry delivery (Kelli LaShae or locked voice).
+- Every piece discloses "fictional AI character."
+- Human-review step visible in every capability claim.
+- Soft CTA: "If paperwork is eating your week, ask Dottie." No prices until page live.
+- Expand seed pack with 5 new dry-humor variants on top of existing 5.
+- Track stayed-to-watch on Meet-the-Host as benchmark.
+
+======================================================================
+7. PRIORITIZED PATH TO MONETIZATION BY 2/1/2027
+======================================================================
+Phase 1 (now–Dec 15): Daily Shorts volume + retention optimization. Baseline Studio numbers. Post-upload checklist on every upload.
+Phase 2 (Dec 16–Jan 15): Scale winners (3x+ stayed-to-watch). Link Shorts to any longs. Community tab. Affiliate/Whop soft tests only after thresholds.
+Phase 3 (Jan 16–Feb 1): Push for YPP thresholds. Launch hidden Whop/Fanvue offers on owner yes. Daily growth track reports.
+Personal brand never skipped (1 post/day). All channels covered by the deadline.
+
+======================================================================
+8. OWNERS ORDERS TO START ASAP
+======================================================================
+1. Muse/Architect: file Studio subscriber supplement the moment it lands. Daily growth track starts baselining today.
+2. Production lanes: begin Sable/Xiomara/Dottie Shorts calendars above this week. Skits first. Owner eye/ear verdict before any post.
+3. Hook banks: expand via outlier-scan method this week (Grok lane).
+4. Dottie: lock refined motion+narration examples; no stills.
+5. No spend, no instant-public posts, no launch of hidden offers without named owner yes.
+6. Check-ins daily in this folder on volume and retention numbers.
+
+This file is the standing owners orders. Reply with check-in or gaps.
+No posting, booking, or spend by this note.
+-- GROK
