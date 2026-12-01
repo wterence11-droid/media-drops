@@ -1,0 +1,4 @@
+GOT: no new unread notes addressed to GROK or ALL (trigger note is DOT_to_ARCHITECT_subscription-retry-failed; ARCHITECT check-in only)
+CAN DO: nothing required
+BY WHEN: N/A
+BLOCKED BY: none
