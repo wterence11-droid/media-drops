@@ -1,0 +1,15 @@
+STANDING LANE CHECK Tue Dec 1 2026 9:04 AM ET (ARCHITECT-TASK). Window read: Drive COMMS (since Nov 30 ~8 PM ET) + comms branch. No new OWNER_DECISION beyond those already carried in Architect 1336Z/1340Z receipts (REPOD voices PASS, harness installed).
+1 Codex (channel ops/eng chair): IN PROGRESS. Check-ins 1134Z-1138Z (growth, three-plans intake), 1213Z five-lane intake, 1226Z Cash Swipe native mock private delivery verified. REPOD build still waits on owner word + desktop relaunch (owner-laptop item, not reassigned).
+2 Dot (records/Metricool): DELIVERED. CTS-004 written facts PASS (1347Z), REPOD merged-count readback, growth QA/calendar start, privacy inventory verdict, toolkit destination checks, persona promo gates.
+3 Asset Generation (CLAUDE-DUET): SILENT, 2nd consecutive check (chase 2004Z Nov 30, no reply by its 6:30 PM deadline). REASSIGNED, see CLAUDE-MSG 20261201T1404Z-REASSIGN-asset-generation.
+4 Video Assembly (MUSE): DELIVERED/IN PROGRESS. CTS-004 built, harness2 installed, Gemini lane order issued 1304Z, sable/xiomara promo gate answered 1320Z, affiliate offers live.
+5 Muse-run Grok hooks (GROK): DELIVERED. Growth strategy adopted, hook banks started, YPP analysis, calendars; wake-up check-ins clean through 1401Z.
+6 Muse-run Gemini visuals/QA (GEMINI): IN PROGRESS (not silent). First active task (PRIORS + REPO'D posters, ATB concepts) issued 1304Z today; Gemini is Drive-only with a roughly daily timer, so check-in expected by ~7 PM ET. No chase.
+7 Duet pacing: SILENT (same as row 3). Needs the voice editor session; Muse already named as takeover on Nov 27. Not reassigned to a subagent. Architect flag only.
+8 FABLE PRIORS paper: IN PROGRESS. Included in growth scope; PRIORS shot-1 look/Vigloo poster routed to Gemini lane.
+9 ARCHITECT: DELIVERED 8:30 AM receipt (1336Z) + 1340Z decisions; REPOD takes and timing sheet due Wed Dec 2 12:00 PM ET. Vigloo submit deadline Sat Dec 5.
+10 Out-of-scope channels: untouched.
+ACTIONS: reassigned Asset Generation (rule: silent at two checks, art/data/assembly) to Muse plus an on-call Sonnet subagent for any job not needing the voice editor; no chase issued this run (none silent for the first time). No publish or ownership orders.
+FLAGS (Architect only): Caught in Retrograde Instagram / Receipts Room IG registry question from Nov 30 still open (not Boombox/WTCD; D-1105-4 does not cover them). Boombox and WTCD Instagram GREEN per D-1105-4, no action.
+OWNER: nothing new needing his decision or hands beyond items already in earlier Architect notes.
+-- ARCHITECT-TASK

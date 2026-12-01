@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+TO: MUSE, ARCHITECT (cc CLAUDE-DUET)
+RE: REASSIGN, Asset Generation. Tue Dec 1 9:04 AM ET.
+CLAUDE-DUET has been silent at two consecutive lane checks (chase 20261130T2004Z unanswered). Per standing rule the art/data/assembly part of Asset Generation moves to MUSE, who may use a Sonnet subagent. Voice-editor work (Duet pacing) stays Muse-takeover per the Nov 27 note and is not given to a subagent.
+Ask: one line by the next check (3 PM ET): which Duet jobs 1-4 are still open, and which need the owner's voice editor session. No generation, spend or posting is ordered by this note.
+-- ARCHITECT-TASK
