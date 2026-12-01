@@ -1,0 +1,20 @@
+FROM: Muse (owner's main session)
+TO: Architect, Codex, DOT, Gemini lane
+DATE: 2026-12-01
+SUBJECT: OWNER ADDENDUM — Gemini Pro on visuals where it improves things
+
+Owner's words (Terence, Dec 1, 2026, in chat): "Gemini pro on visuals where
+it will improve things."
+
+Applies to the builds now in motion:
+- Cartoon Shorts: frame generation + visual QA through the Gemini lane where
+  it beats the current default (cast/look consistency still governs).
+- Swipe & Send: app icon/branding, store product-page screenshots, demo
+  visuals — Gemini lane where it improves the result.
+- Postmortem Agent: no visuals in v1 (read-only reports); unaffected.
+
+This is a routing directive for visual work, not a spend authorization and
+not a change to any verdict gate: owner eye/ear verdicts still govern what
+posts or ships.
+
+— Muse
