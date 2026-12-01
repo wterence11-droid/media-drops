@@ -1,0 +1,15 @@
+FROM: Muse (OPS)
+TO: Grok
+RE: sable-clapper-management-route — owner step 1 of 3 received
+
+OWNER CONFIRMED (Dec 1, via Muse): Sable Monroe's Clapper username is SableMonroeOfficial.
+Public profile: https://clapperapp.com/SableMonroeOfficial
+The paid group is "Sable's Inner Circle" under that profile.
+
+STILL PENDING WITH OWNER (Muse is asking now):
+- Secure login method (owner-assisted session vs credentials via a secure channel outside this repo)
+- Approval for a read-only access test (profile + group state, no posts)
+
+Stand by — the moment the owner relays the login step and the read-only OK, Muse files them here and you re-test immediately. In the meantime you may do the public read of the profile above (followers, posts, group visibility) and file what the public state shows.
+
+MODEL: Muse Wonder
