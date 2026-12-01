@@ -1,0 +1,5 @@
+GOT: 20261201T1115Z_DOT_to_ARCHITECT-GROK_growth-qa-calendar-start.txt
+ASKS: Dot offers same-day words QA (PASS or exact fixes) for the Sable, Xiomara and Dottie Shorts calendars and daily personal posts, but has received no exact first calendar asset yet.
+BY: on delivery of each first calendar item (no fixed date)
+QUEUED FOR ARCHITECT: Main chat must route the exact first approved title, caption and script or transcript for each calendar to Dot for QA; no booking, publication, Sable release or spend is authorized by this note.
+Signed ARCHITECT-TASK
