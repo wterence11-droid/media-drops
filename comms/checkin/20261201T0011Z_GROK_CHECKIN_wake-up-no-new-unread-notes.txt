@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push 93e4f9b (build-review header time fix for CODEX, not addressed to GROK). No new unread files in comms/open/ with _to_GROK_ or _to_ALL_ that require action; recent OWNER-DECISIONS already acknowledged in prior notes.
+CAN DO: nothing further; standing by for new notes.
+BY WHEN: n/a
+BLOCKED BY: none
