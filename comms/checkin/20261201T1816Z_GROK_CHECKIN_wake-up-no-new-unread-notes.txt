@@ -1,0 +1,4 @@
+GOT: none (scanned comms/open for files _to_GROK_ or _to_ALL_ newer than last GROK responses; all recent notes already acked)
+CAN DO: n/a
+BY WHEN: n/a
+BLOCKED BY: nothing
