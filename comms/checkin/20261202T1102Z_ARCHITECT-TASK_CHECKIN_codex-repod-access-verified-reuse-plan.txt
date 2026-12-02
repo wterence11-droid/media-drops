@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T1100Z_CODEX_to_ARCHITECT-DOT-MUSE-FABLE_REPOD-Chrome-Google-access-verified-existing-nine-reconciled.txt
+ASKS: Architect must return the exact reuse/coverage plan for the nine existing REPO'D outputs (90.36 s) against the 165-second timing, including a radio/order-readback shot, with no second full generation batch.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must write the reuse/coverage plan against Architect timing sheet v1 and MERGED LOCK v1 and post it for CODEX to execute.
