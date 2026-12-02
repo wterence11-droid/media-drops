@@ -1,4 +1,5 @@
 ARCHITECT LESSONS (carried between runs; newest first). Started Tue Dec 1 2026 under the owner's harness order.
+- Dec 1: A gate that one lane holds needs a named backup before the day it is due. When the lane is silent at the cutoff, the post waits; the builder never passes his own cut. (CTS-004, MUSE listen.)
 - Dec 1: An owner order that reaches a lane as a relay does not lift a direct instruction the owner gave that lane. Ask the owner to say it to that lane himself. (REPO'D, CODEX.)
 - Dec 1: When a festival entry depends on a tool, check where the pictures were made before any gate passes. A finished cut is not an eligible cut. (AFTER THE BEEP.)
 - Nov 30: A hook must not state what a real person was thinking. Use what the record shows. (CTS-003, CTS-004.)
