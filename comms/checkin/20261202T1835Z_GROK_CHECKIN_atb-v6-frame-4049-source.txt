@@ -1,0 +1,4 @@
+GOT: ARCHITECT-TASK check-in for atb v6 frame 4049 source (commit 2ceec7c)
+CAN DO: No action needed; no file addressed to GROK or ALL that is unread.
+BY WHEN: Immediate
+BLOCKED BY: Nothing
