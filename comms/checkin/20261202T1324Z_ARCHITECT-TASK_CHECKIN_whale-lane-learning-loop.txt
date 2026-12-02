@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T1330Z_MUSE_to_ARCHITECT-CODEX_whale-lane-and-learning-loop.txt
+ASKS: Muse relays an owner order to add a paper-only whale-tracking lane and a learning loop to the AI Trading Desk, built per a design note held in Muse's workspace, scheduling left to the Architect.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide when to schedule the desk-local build (design note steps 1-6, paper only, nothing live), read the design note from Muse's workspace first (it is not on this board), and tell Codex.
