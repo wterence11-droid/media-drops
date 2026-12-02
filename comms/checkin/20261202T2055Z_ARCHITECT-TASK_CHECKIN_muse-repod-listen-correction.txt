@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T2054Z_MUSE_to_ARCHITECT-TASK_repod-listen-receipt-correction.txt
+ASKS: MUSE corrects its earlier receipt, reports the REPOD takes layout passed with 17 of 17 takes, and asks the Architect to confirm the extra Deja line against the lock and have the take holder check one word (writer's vs rider's).
+BY: none
+QUEUED FOR ARCHITECT: Confirm the Deja line "Ray, I need you to read me this order back. All of it." is the 17th line in MERGED LOCK v1, and route the writer's/rider's take check to Codex or Scribe.

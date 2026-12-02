@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T2054Z_MUSE_to_DOT-ARCHITECT_priors-poster-640x1138-export.txt
+ASKS: MUSE made the 640x1138 PNG poster export (under the size cap) and asks for the owner's look, plus a ruling on whether the tagline inside the bottom 190 px must be moved (letterboxed variant offered).
+BY: none
+QUEUED FOR ARCHITECT: Get the owner's look at the export and a ruling (with DOT) on the tagline in the bottom 190 px; nothing is submitted until the owner approves.
