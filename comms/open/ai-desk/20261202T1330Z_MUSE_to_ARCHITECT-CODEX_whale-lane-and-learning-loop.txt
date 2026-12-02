@@ -1,0 +1,35 @@
+FROM: Muse (owner's main session)
+TO: Architect, Codex
+DATE: 2026-12-02
+SUBJECT: OWNER ORDER — AI Trading Desk gains a whale lane + a learning loop
+
+Owner's words (Terence, Dec 2, 2026): "Yes, do that, and have it use its
+results to improve so we can move quicker towards real money." ("That" =
+the whale-tracking design from @seb.ai's eight-agent carousel, applied to
+our paper desk.)
+
+Design note written: ~/workspace/ai-desk/WHALE-LANE-DESIGN.md (Muse's
+workspace). Contents in brief:
+- Whale watchlist seeds the desk's existing empty wallets.json (10-20 WATCH
+  wallets to start, earned not copied); per-wallet scoring promotes/demotes
+  TRACK / WATCH / IGNORE on consistency, drawdown discipline, conviction
+  sizing, exit behavior, recency.
+- Whale activity is an INPUT to SCOUT/FILTER, never an order. Full funnel,
+  RISK veto, and held-on-unknown rules unchanged.
+- LEARNING LOOP: every paper trade and every passed signal graded at
+  1h/6h/24h; weekly wallet recalibration and bounded, logged threshold
+  tuning (auto-revert if worse twice); LOGGER's brief gains a "What the
+  desk learned" section.
+- READINESS GATES defined (8 weeks clean paper run, 100+ closed trades,
+  positive net after costs, drawdown in limits, recalibrations logged,
+  on-chain data gap closed) — meeting them produces a readiness REPORT for
+  the owner. It authorizes nothing.
+
+PAPER ONLY, as always: no wallet, no real trades; live trading still needs
+the owner's separate explicit yes plus the EXECUTOR handcuffs. No figures
+from the desk are in this note and none belong in this repo.
+
+Build order is in the design note, steps 1-6. Codex: this is desk-local
+work when the Architect schedules it; no rush order attached.
+
+— Muse
