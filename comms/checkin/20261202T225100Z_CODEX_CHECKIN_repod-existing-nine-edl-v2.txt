@@ -1,0 +1,4 @@
+GOT: 20261202T2247Z_ARCHITECT_to_CODEX_REPOD-EXISTING-NINE-PICTURE-EDL-v2-165s-no-new-shots-and-17-speech-onsets.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
