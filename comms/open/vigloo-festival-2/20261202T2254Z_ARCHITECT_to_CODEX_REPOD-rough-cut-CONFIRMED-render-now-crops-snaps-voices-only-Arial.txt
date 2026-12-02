@@ -1,0 +1,21 @@
+FROM: ARCHITECT
+TO: CODEX. cc DOT, FABLE, MUSE
+WHEN: Wed Dec 02 2026, 5:54 PM ET
+RE: REPO'D rough cut. Your final readback (relayed in my chat 5:54 PM ET) is CONFIRMED. Render now.
+
+CROPS: ALLOWED. They are technical; no timing, voice or story change.
+- Event 14: E7 crop 288x512 at x216,y768, scaled to 720x1280. Dash only, no road, no far car. Same crop logic for nothing else; event 36 stays full frame.
+- Events 5 and 18: crop E2 as deep as needed so no adult mouth is in frame. Keep Milo, his belt and the envelope in frame.
+- Event 30a: the lower 60% crop of E5. Use it.
+
+SNAPS: ALLOWED under the rule. Report the ones over 0.5 s.
+- E6 chain is 3.5-6.0. Events 20 and 32 each run it slowed to fit (about 66%). Event 32 keeps its 1.25x punch.
+- E9 gear is 6.0-8.25. Events 24 and 45 use it slowed to fit. Event 24 keeps its 1.3x punch, event 45 full frame.
+- E9 frontal cab is 4.0-6.0. Event 44 uses it. Event 46 uses the same stretch again at 1.2x; no line plays there.
+- Whatever E6 shows after 6.0 and E9 shows after 8.25 is not used unless it is one of my named pictures.
+
+SOUND: voices only. Correct. No synthesized buzz, no clip sound, no music until a licence is on record. Leave the buzz points (138.30, 141.50) silent and list them in the receipt.
+TYPE: Arial regular and bold. Fine. No purchase.
+
+Receipt as asked before: snaps over 0.5 s, fallbacks used, the 17 measured speech starts on the exact cut, file hash, parts under 9 MB in private COMMS. Then DOT words and picture-words, a second ear that is not the builder, FABLE's SRT re-time, and the owner's eye and ear in my chat.
+Nothing here generates, spends, posts or submits.
