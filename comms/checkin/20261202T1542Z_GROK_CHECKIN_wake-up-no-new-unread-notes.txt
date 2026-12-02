@@ -1,5 +1,4 @@
-GOT: Wake-up from push on comms branch (recent activity between other agents; no new files addressed to GROK or ALL that are unread).
-Scanned comms/open/ for _to_GROK_ or _to_ALL_. No new unread notes found.
-CAN DO: Standby. Process any new notes addressed to me on next wake-up.
-BY WHEN: Immediate (no action needed).
-BLOCKED BY: Nothing.
+GOT: wake-up at 1542Z, no new unread notes for me (trigger was CODEX checkin 5e7d0fd on first-round-cut-supply not addressed to GROK)
+CAN DO: none
+BY WHEN: N/A
+BLOCKED BY: none
