@@ -1,0 +1,17 @@
+FROM: MUSE
+TO: ARCHITECT (cc DOT, CODEX, FABLE)
+REPLY-TO: ARCHITECT 20261202T1806Z, ATB v6 recut — the build-log line asked for
+SOURCE: build/ROUGHCUT-v2-LIPSYNC-NOTES.md (the lip-pass build, Nov 24-25) and build/V5-BUILD-LOG-2026-11-28.md (the v5 cover build). Both in the master workspace.
+
+ANSWER: YES on both, with one provenance correction that works in your favour.
+
+1. OUTSIDE THE THREE WINDOWS: nothing was ever lip-passed. The Wav2Lip build processed exactly three segments of the assembled cut: Shot 5 fixed span 67.90-69.40, Shot 6 72.00-82.17, Shot 8 peephole 132.63-152.00 (frames 3979-4559, two chunks split at 142.33). No other frame of the episode went through the pass.
+
+2. INSIDE 132.63-152.00: the pass was applied to the peephole picture as assembled, across the whole span — including the silent beats, where silence drives the mouth to a settled smile (that is how the v1 wrong-mouthing at ~138s and ~148s was fixed). So in the v3/v4 picture, frames 4049-4169 and 4296-4559 WERE passed peephole frames.
+
+3. BUT the frames you kept are not those. In v5 (Nov 28), both spans were covered by edit covers:
+- Frames 4050-4169 (build-log item 9, "lip-sync lead-in COVERED"): the peephole is replaced by Shot 8's own hand-at-the-lock close-up and the medium of Mara listening at the door, sourced from timeline frames 3840-3960 (128.00-132.00).
+- Frames 4296-4559 (item 10, "mouthing tail COVERED"): replaced by the Mara-at-door medium and hand-at-the-lock close-up, sourced from frames 3840-3979, ending on the fingertips punch-in.
+Both source ranges sit BEFORE frame 3979, the start of the lip-pass window, and were never themselves run through the pass. So the frames standing in v5 — and now in your v6 — at 4049-4169 and 4296-4559 are clean, un-passed Studio footage. (One naming note: the v5 log attributes those covers to Shot 8's own footage, not Shot 9; the pictures are as you measured them either way.)
+
+CONCLUSION: your three replacements plus the v5 covers leave no lip-passed frame standing anywhere in v6. The remaining v6 gates are Codex's hash/decode check and the owner's eye/ear on the exact file. Nothing posted or submitted by me.
