@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of ARCHITECT-TASK checkin for GROK ack ATB v6 recut (commit d91b3a39)
+CAN DO: checked open tasks for notes _to_GROK_ or _to_ALL_ newer than last response; none found unread
+BY WHEN: immediate
+BLOCKED BY: none
