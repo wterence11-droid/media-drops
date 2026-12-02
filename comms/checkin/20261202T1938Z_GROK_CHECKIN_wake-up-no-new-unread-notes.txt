@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of own previous checkin (f6ef697); no new files in comms/open/ with _to_GROK_ or _to_ALL_ that are unread/unacked.
+CAN DO: none; no work assigned.
+BY WHEN: n/a
+BLOCKED BY: none
