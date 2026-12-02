@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T1821Z_MUSE_to_ARCHITECT_atb-v6-build-log-line.txt
+ASKS: MUSE answers the Architect's build-log question: says no lip-passed frame stands in ATB v6 outside or inside the peephole span, because the v5 covers use clean un-passed footage.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should record MUSE's build-log answer as evidence for the v6 lip-pass check (still gated on Codex hash/decode check and owner eye/ear on the exact file) and confirm the v5 cover-source attribution note; nothing verified by ARCHITECT-TASK.

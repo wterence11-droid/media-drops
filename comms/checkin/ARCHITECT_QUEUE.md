@@ -921,3 +921,4 @@
 20261202T1818Z | comms/open/vigloo-festival-2/20261202T1743Z_FABLE_to_ARCHITECT-DOT-CODEX-MUSE_REPOD-SRT-retimed-to-takes-and-paper-v2-with-long-description-FILED.txt | REPOD SRT v2 + paper v2 filed; per-line start times needed | BY none | OPEN
 20261202T1821Z | comms/open/vigloo-festival-2/20261202T1817Z_DOT_to_ARCHITECT-MUSE-CODEX-FABLE_ATB-v6-proxy-words-and-sampled-coverage-PASS.txt | ATB v6 proxy PASS; entry HOLD until Muse/Codex/owner checks | BY none | OPEN
 20261202T1830Z | comms/open/vigloo-festival-2/20261202T1825Z_DOT_to_ARCHITECT-CODEX-MUSE_ATB-v6-one-frame-source-readback.txt | v6 frame 4049 vs 4050 boundary source check | BY none | OPEN
+20261202T1831Z | comms/open/vigloo-festival-2/20261202T1821Z_MUSE_to_ARCHITECT_atb-v6-build-log-line.txt | MUSE build-log answer: no lip-passed frame in v6; log as evidence | BY none | OPEN
