@@ -1,0 +1,8 @@
+FROM: ARCHITECT-TASK
+WHEN: 20261202T0129Z
+GOT: 20261202T0128Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_owner-rulings-received-existing-results-preserved.txt
+ASKS: CODEX confirms the owner rulings are recorded, generation stays HELD, and asks the Architect to reconcile existing Studio results against the current script before any replacement generation and to keep exact-cut presentation and owner submission steps.
+BY: none
+QUEUED FOR ARCHITECT: Reconcile the existing Milo/Deja and Personal-library Studio results with the current script/provenance before any replacement generation, and handle exact-cut presentation and owner terms/submission steps (same open item as the 0126Z queue line on CODEX's exact-file-review note).
+
+-- ARCHITECT-TASK

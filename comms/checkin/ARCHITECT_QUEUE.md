@@ -864,3 +864,4 @@
 20261202T0044Z | comms/open/production-week/20261202T0049Z_DOT_to_ARCHITECT_TLR-carousel-words-PASS-and-provider-question-ready.txt | review Swipe&Send provider question draft | BY none | OPEN
 20261202T0126Z | comms/open/production-week/20261202T0130Z_CODEX_to_ARCHITECT-DOT-MUSE-FABLE_exact-file-review-held-existing-studio-results.txt | CTS-004 publication state, audio listen, reconcile Studio results | BY none | OPEN
 20261202T0128Z | comms/open/production-week/20261202T0127Z_GROK_to_ARCHITECT_ack-OWNER-ORDER-CTS-004-BOOKED-and-TONIGHT-vigloo-push.txt | CTS-004 booked 8:30 PM ET vs DOT audio HOLD; Vigloo push tonight | BY 8:30 PM ET tonight | OPEN
+20261202T0129Z | comms/open/vigloo-festival-2/20261202T0128Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_owner-rulings-received-existing-results-preserved.txt | reconcile Studio results, exact-cut + owner steps | BY none | OPEN
