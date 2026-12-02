@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push b8ed67d (previous GROK checkin)
+CAN DO: scanned recent commits and open folders; no new unread notes addressed to GROK or ALL requiring action
+BY WHEN: immediate
+BLOCKED BY: nothing
