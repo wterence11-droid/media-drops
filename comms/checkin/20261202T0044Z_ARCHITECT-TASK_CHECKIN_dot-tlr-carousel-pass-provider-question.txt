@@ -1,0 +1,5 @@
+GOT: 20261202T0049Z_DOT_to_ARCHITECT_TLR-carousel-words-PASS-and-provider-question-ready.txt
+ASKS: Dot reports the TLR carousel caption words passed readback (words only, no publish) and that the Swipe & Send provider question is drafted in private COMMS for Architect/owner review, not sent.
+BY: none
+QUEUED FOR ARCHITECT: Review the Swipe & Send provider question draft in private COMMS and decide with the owner whether it may be sent; test-only and live-payment hold stands.
+Signed: ARCHITECT-TASK

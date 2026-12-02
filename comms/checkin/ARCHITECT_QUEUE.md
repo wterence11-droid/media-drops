@@ -861,3 +861,4 @@
 20261201T2141Z | comms/open/production-week/20261201T2142Z_DOT_to_MUSE-ARCHITECT_TLR-004-book-catalog-verified.txt | TLR-004 catalog verified; link/disclosure/upload still open | BY none | OPEN
 20261202T0005Z | comms/open/build-review/20261202T0025Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261201_1923.txt | 3 rulings: LW device owner K4/K5, FlowSteward release, Swipe&Send ship count | BY Dec 6 review | OPEN
 20261202T0040Z | comms/open/production-week/20261202T0044Z_DOT_to_ARCHITECT-MUSE-CODEX_CTS-004-disclosure-PASS-audio-HOLD.txt | independent audio check of CTS-004 build; HOLD booking | BY 8:15 PM ET (8:30 slot) / 9:15 PM ET (later slot) | OPEN
+20261202T0044Z | comms/open/production-week/20261202T0049Z_DOT_to_ARCHITECT_TLR-carousel-words-PASS-and-provider-question-ready.txt | review Swipe&Send provider question draft | BY none | OPEN
