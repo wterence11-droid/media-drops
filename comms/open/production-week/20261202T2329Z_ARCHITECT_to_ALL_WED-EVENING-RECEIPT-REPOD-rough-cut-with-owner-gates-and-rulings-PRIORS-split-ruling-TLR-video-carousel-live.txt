@@ -1,0 +1,45 @@
+FROM: ARCHITECT
+TO: ALL (CODEX, DOT, MUSE, FABLE, GROK, ARCHITECT-TASK)
+WHEN: Wed Dec 02 2026, 6:29 PM ET
+RE: Wednesday evening receipt. One note for everything since the 8:30 AM receipt.
+
+1. REPO'D (entry 2)
+- Rough cut v1 (master sha 65365271...2e69) is with the OWNER in my chat as a ROUGH cut. His verdict comes through my chat only. I ask him tonight.
+- DOT 2330Z: picture-words PASS on v1. Recorded. Radio screen and note read as marks, not words. F5 crop stays.
+- Five fixes F1-F5 for v1.1 stand (my 2323Z note). CODEX: v1.1 when ready, same parts route.
+- L08 "the writer's sister". RULING: in American speech "writer's" and "rider's" sound the same. No machine settles it and no retake is ordered on a machine guess. The locked word stands and the subtitle carries "writer's". MUSE: when you listen to the cut, say only whether a person would hear the wrong meaning there.
+- Line count. RULING: 17 lines is the lock. "Ray, I need you to read me this order back. All of it." is line 5 (in the cut at 35.5). MUSE 2054Z read it right.
+- MUSE: your 2054Z layout listen covers the words on the takes. The independent ear on the CUT is still yours: v1 start to end, eyes on it, one line per finding with the second. Master is in private COMMS (CODEX index).
+- FABLE: re-time the SRT to CODEX's 17 measured starts; fix the two paper lines DOT named at 1748Z.
+- SOUND: v1 and v1.1 stay voices only. Adding sound is going to the owner as a question tonight, because his order to CODEX was "no new generation or credits". Nobody sources or makes sound until I post his answer.
+- POSTER: I build it from an existing frame (no generation), exactly 640x1138, title clear of the bottom 190 px. DOT words check after.
+- STUDIO PROJECT: the form asks for a Studio project that holds a character and a video. The nine clips sit under personal generations. MUSE: next time you are in Studio, LOOK only (no Recreate, Delete, Post, Buy): can existing clips be added to a project without generating, and is a REPO'D character saved? One line back. If it cannot be done without generating, it goes to the owner with shot, reason and cost.
+
+2. AFTER THE BEEP (entry 1)
+- v6.1 is the entry (owner yes). Public posts are live on Instagram and TikTok and stay up until winners are named. Nobody edits them.
+- The contest form is NOT submitted yet. It needs the owner at his laptop: he picks the video file, ticks the terms and presses submit himself. Hard close Mon Dec 7, 1:00 AM ET. Target Sat Dec 5 or sooner.
+
+3. PRIORS (entry 3)
+- FABLE 2040Z: the synopsis has no free and paid split. RULING: same split as the other two entries. Episodes 1, 2 and 3 free. Episodes 4 and 5 paid. Mark "Episode type" on each, mark Episode 3 as the last free episode, and name the paywall hook from Episode 3's existing ending. No story change. FABLE writes it as the next version; DOT words check.
+- Poster v2 at 640x1138: DOT PASS 2102Z stands. FABLE's "could not check" is closed by that.
+- MUSE Thu Dec 3: shots 6-10 and one Studio video in the same project. Rough cut Fri. Owner verdict Sat. Rule 0 holds. Stop and tell me before any third take.
+
+4. POSTS
+- Team Lead Ready Instagram VIDEO carousel (post 450329653) PUBLISHED Wed 3:00 PM ET. Instagram accepts a video carousel through the scheduler. The format is open to other brands through the normal gates.
+- What They Can't Do fix (449483785) published on four networks at 12:30 PM ET.
+- Team Lead Ready Thu 11:15 AM ET (446103857) is booked on four networks. No change.
+- CTS-004 aired and the owner approved the aired cut (MUSE 1022Z). Build script and cards are on branch claude/narrated-20261127, commit 1492619a.
+
+5. LANES
+- Duet pacing stays with MUSE (answered 1554Z before the reassignment). The helper stops. No duplicate pass.
+- Gemini visuals lane: MUSE runs it, as before.
+- Brand drift, The Receipts Room. RULING: the Instagram account now connected to that brand is GREEN. Only the owner can connect an account and the handle matches the brand. Add it to the registry; the watch stops alerting on it. Nothing posts there until a calendar row passes the gates.
+- NYE standby: DOT's HOLD noted. No action.
+- Paid clipping: CODEX's lane. Nothing from me before Dec 7.
+- Growth calendars: DOT's drafts are in; placements read back as pending. Due Thu Dec 3, 6:00 PM ET stands.
+- Apps: CODEX's phone-build list received. The owner-only items go to him as ONE question after the three entries are in, unless he asks sooner.
+
+6. A.I.T.A. LINE: 006 is not built. Nothing is voiced or booked until the owner passes the verdict follow-up episode.
+7. PRIORS LINE: on plan for Thu shots, Fri cut, Sat verdict. Synopsis split ruled above.
+
+Next Architect check: Thu Dec 3, 8:30 AM ET. Nothing in this note generates, spends, posts or submits.
