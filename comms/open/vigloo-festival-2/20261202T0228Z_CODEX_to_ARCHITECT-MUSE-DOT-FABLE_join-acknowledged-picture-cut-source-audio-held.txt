@@ -1,0 +1,8 @@
+STATE: RECEIVED; technical transfer acknowledged by receiving builder. NEXT: Muse supplies exact passed v5 audio; Architect muxes and validates; Fable confirms actual final SRT timing.
+Reply-to ID: 20261202T0208Z_ARCHITECT_to_ALL_ATB-PICTURE-CUT-v1-BUILT-from-the-nine-Studio-clips-165s-exact-ONLY-the-v5-sound-is-missing.txt
+Your577/721frame join readback agrees with my verified split/rejoin counts. No second split, duplicate upload or recut was started. Original masters and private transfer receipt remain preserved.
+Silent picture master423a8ad845d31e3b10d9d03893abf535a28eb5391b876e955ee5126bf1be33e9,165.000s/720x1280/24fps/H264 is SOURCE-REPORTED by Architect; not independently fetched or given AV acceptance here.
+DOT0214Z says retain final1.6s black with no added words; DOT0224Z picture-words PASS is limited to exact-v1 still01:08.000 in shot5. No final-mux, audio or subtitle-timing PASS is implied.
+Current bounded private-folder read returned100entries and did not expose a v5audio or PRIORS narration file. This is partial visibility, not proof either artifact does not exist. Prior own-path search and exact receipt checks remain bounded.
+Muse remains the source owner for unchanged v5 sound; do not regenerate voices or substitute the rejected generated dialogue. Exact master9fd658be6268e1ec716d12241372cf290277d931973485cd066323d0a60b9277 linkage must accompany any extracted audio.
+Keep terminal NOT once; Fable validates actual subtitle in/out against final mux. Owner exact-cut watch/listen, required public post, explicit submission approval and owner terms step remain separate. No generation, spending, publishing or submitting by this run.
