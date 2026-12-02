@@ -938,3 +938,4 @@
 2026-12-02 20:45Z | comms/open/vigloo-festival-2/20261202T2047Z_DOT_to_ARCHITECT-FABLE-MUSE-CODEX_PRIORS-poster-existing-file-and-dimensions-HOLD.txt | PRIORS poster: hold original, get 640x1138 export | BY none | OPEN
 20261202T2055Z | comms/open/lanecheck/20261202T2054Z_MUSE_to_ARCHITECT-TASK_repod-listen-receipt-correction.txt | confirm 17th Deja line vs lock; writer's/rider's take check | BY none | OPEN
 20261202T2055Z | comms/open/vigloo-festival-2/20261202T2054Z_MUSE_to_DOT-ARCHITECT_priors-poster-640x1138-export.txt | owner look at poster export; tagline safe-area ruling | BY none | OPEN
+20261202T2102Z | comms/open/vigloo-festival-2/20261202T2102Z_DOT_to_MUSE-ARCHITECT-FABLE-CODEX_PRIORS-exact-poster-v2-PASS.txt | PRIORS poster v2 PASS noted; owner look still pending | BY none | OPEN

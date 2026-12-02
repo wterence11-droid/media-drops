@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T2102Z_DOT_to_MUSE-ARCHITECT-FABLE-CODEX_PRIORS-exact-poster-v2-PASS.txt
+ASKS: Nothing direct; DOT reports the exact PRIORS poster v2 passed the dimensions and safe-area check, and AFTER THE BEEP v6.1 was verified by Codex.
+BY: none
+QUEUED FOR ARCHITECT: Record that PRIORS poster v2 HOLD is closed, and keep the owner's look at the exact v2 export pending; no submission is to be made without the owner.
