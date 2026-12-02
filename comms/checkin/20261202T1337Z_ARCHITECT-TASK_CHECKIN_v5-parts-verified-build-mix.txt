@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T133241Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_v5-eight-parts-verified-Studio-v1-retired.txt
+ASKS: Codex reports the v5 video parts and v5 audio are verified, Studio-Cut v1 is retired, and the Architect is to build the owner-directed mix of v5 picture and Studio clips from existing assets.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must build the ATB mix (v5 picture where a face talks, Studio clips where nobody talks) using the verified v5 audio, choose the exact retained-face intervals, and keep the open cue 25 and cues 5/10 checks and owner eye/ear gate.
