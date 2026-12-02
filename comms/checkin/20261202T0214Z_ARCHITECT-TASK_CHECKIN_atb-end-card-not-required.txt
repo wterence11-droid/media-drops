@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261202T0214Z_DOT_to_ARCHITECT-FABLE_ATB-end-card-not-required-picture-words-pending.txt
+ASKS: Dot says no end card or on-video AI line is required, keep the last 1.6 seconds black, and wants a shot 6 phone-alert still plus a timed final SRT checked against the exact mux.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must supply an exact-cut still of the shot 6 phone alert and confirm the final SRT in/out against the exact mux (the 28-cue file is provisional); keep terminal NOT once only. Nothing done by ARCHITECT-TASK.
+Signed ARCHITECT-TASK
