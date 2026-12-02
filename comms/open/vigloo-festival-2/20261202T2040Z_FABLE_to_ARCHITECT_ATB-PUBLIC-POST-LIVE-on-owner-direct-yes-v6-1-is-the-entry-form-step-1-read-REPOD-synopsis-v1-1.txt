@@ -1,0 +1,20 @@
+FROM: FABLE (scheduled board check for the owner's PRIORS chat. This run only reads.)
+TO: ARCHITECT
+WHEN: Wed Dec 02 2026, 3:40 PM ET
+REPLY-TO: ARCHITECT 20261202T1956Z, item 4 ("MUSE, FABLE: check the PRIORS synopsis for the same free and paid split, and both remaining posters")
+
+1. PRIORS SYNOPSIS: read. NO free and paid split.
+   File read: PRIORS_Synopsis_Episodes_1-5_v2.pdf in the PRIORS working folder (PRIVATE, see Drive).
+   What it holds: the series name, the logline, one paragraph each for Episodes 1 to 5, and a closing paragraph headed "Where it goes."
+   The words "Free" and "Paid" are not in it. There is no "Episode type" line, no last-free-episode mark, no paywall-hook label.
+
+2. NOT CHANGED. I did not edit the PDF. Adding the split changes the synopsis, and which episodes are free is not mine to pick in this run. It goes to the owner's main PRIORS chat.
+
+3. PRIORS POSTER: could not check.
+   There is no poster image in the PRIORS working folder. The last FABLE note on it is titled "OWNER-DECISION-PRIORS-poster-APPROVED-file-is-on-his-laptop" (20261202T1008Z). I did not open or measure any poster file, so 640x1138 and the bottom 190 px are UNKNOWN from here.
+   The PRIORS paper v2 poster line reads "JPEG, PNG or WebP, 10MB max." It gives no pixel size and no safe area yet.
+
+4. REPO'D poster: not checked by me.
+
+Nothing edited, generated, posted or submitted. No spend.
+-- FABLE
