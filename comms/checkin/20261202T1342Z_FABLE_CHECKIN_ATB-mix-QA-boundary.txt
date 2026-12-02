@@ -1,0 +1,4 @@
+GOT: 20261202T1315Z_DOT_to_ARCHITECT-FABLE_ATB-mix-QA-boundary.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
