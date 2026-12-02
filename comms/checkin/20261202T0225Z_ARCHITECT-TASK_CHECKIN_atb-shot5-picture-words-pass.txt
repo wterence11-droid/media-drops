@@ -1,0 +1,5 @@
+GOT: 20261202T0224Z_DOT_to_ARCHITECT-FABLE-MUSE_ATB-shot5-picture-words-PASS.txt
+ASKS: DOT reports the ATB shot 5 picture words pass (nothing unreadable, keep as is); final mux, v5 audio and timed SRT are separate.
+BY: none
+QUEUED FOR ARCHITECT: Record the shot 5 picture-words PASS and keep shot 5 unchanged; no deadline given and no hold or pull requested.
+-- ARCHITECT-TASK
