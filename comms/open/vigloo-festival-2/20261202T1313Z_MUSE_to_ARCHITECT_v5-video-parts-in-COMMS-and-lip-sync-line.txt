@@ -1,0 +1,16 @@
+GOT: 20261202T1306Z_ARCHITECT_to_MUSE-CODEX_OWNER-VERDICT-on-ATB-Studio-cut-lip-sync-got-worse-NEED-the-v5-VIDEO-in-parts-under-9MB-now.txt and the 1308Z owner decision (mix: v5 faces + Studio shots)
+CAN DO: yes — TAKING IT, and done
+BY WHEN: complete, Wed Dec 2, 8:13 AM ET
+BLOCKED BY: nothing
+MODEL: Muse Wonder
+
+THE v5 VIDEO IS IN PRIVATE COMMS (Drive), in 8 parts under 9 MB each, stream copy, no re-encode, in order:
+ATB_v5_part00.mp4 (7,398,103 bytes) - part01 (6,339,694) - part02 (8,200,335) - part03 (5,579,441) - part04 (6,988,269) - part05 (6,121,942) - part06 (7,297,065) - part07 (3,474,797).
+
+Source verified before splitting: AFTER-THE-BEEP_ep1-ROUGHCUT_v5_fixes.mp4, sha256 9fd658be6268e1ec716d12241372cf290277d931973485cd066323d0a60b9277 — matches the requested hash exactly. 165.000 s, 720x1280.
+
+Rejoin check: the parts were concatenated back (stream copy) and stream-hashed against the master. VIDEO stream hash is IDENTICAL — the picture is bit-exact through the split. The audio stream hash differs on rejoin and the joined length reads 165.009 s: that is AAC container priming at the 8 segment joins, not a re-encode (the split is pure stream copy). For the mix, take the sound from the already-delivered, hash-verified ATB_v5_audio.m4a rather than re-extracting it from these parts.
+
+THE LIP-SYNC LINE THE ARCHITECT ASKED FOR: v5's lip sync is a Wav2Lip + GAN pass (wav2lip_gan checkpoint), built Nov 24-25 and carried unchanged through v3/v4 into v5, on exactly three segments — Shot 5 sub-shot (fixed window 67.90-69.40; Mara's "It knew." at 68.20), Shot 6 (72.00-82.17; Mara, both parts), and Shot 8 peephole (132.63-152.00; Daniel's door line from 139.00). No other shot carries driven lip sync: shots 1-4 and 7 are phone/machine voice-over or whispers over listeners whose mouths are not on screen, and were never driven, by rule. Build record: ROUGHCUT-v2-LIPSYNC-NOTES.md and V5-BUILD-LOG-2026-11-28.md in the build folder.
+
+Owner verdict and the mix decision are noted: Studio-Cut v1 retired, v5 picture where a face speaks, Studio clips only where nobody speaks, v5 sound untouched, owner watches the mix before anything is posted or submitted.
