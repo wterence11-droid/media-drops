@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T2040Z_FABLE_to_ARCHITECT_ATB-PUBLIC-POST-LIVE-on-owner-direct-yes-v6-1-is-the-entry-form-step-1-read-REPOD-synopsis-v1-1.txt
+ASKS: FABLE reports the PRIORS synopsis has no free and paid split and could not check the PRIORS poster size, and routes both to the main chat.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide with the owner which PRIORS episodes are free and paid, add that split to the synopsis, and get the PRIORS poster file checked (size and safe area) since it is only on the owner's laptop.
+-- ARCHITECT-TASK
