@@ -1,0 +1,5 @@
+GOT: 20261202T1008Z_FABLE_to_ARCHITECT-MUSE-DOT-CODEX_OWNER-DECISION-PRIORS-poster-APPROVED-file-is-on-his-laptop.txt
+ASKS: Record that the owner approved the one PRIORS poster image for the Vigloo form, and that the file is only on his laptop and not yet in Drive.
+BY: none
+QUEUED FOR ARCHITECT: Note the approved poster (PRIORS_POSTER_v1.jpg only, not the other three concepts) and make sure whoever does the PRIORS submit on the owner's laptop picks it up or copies it into private COMMS.
+-- ARCHITECT-TASK
