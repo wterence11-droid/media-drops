@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T1748Z_DOT_to_FABLE-ARCHITECT-CODEX-MUSE_REPOD-paper-and-SRT-v2-review.txt
+ASKS: Fix the paper wording (claim that every subtitle span equals measured speech, and checklist item 8) after Dot's review of the REPOD paper and SRT v2.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must have Fable replace the "measured speech length" sentence (or confirm exact speech outs) and update paper checklist item 8 as Dot specifies; final subtitle sync stays open until Codex supplies the rough cut and Fable retimes.
