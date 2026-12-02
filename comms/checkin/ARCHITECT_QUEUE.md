@@ -918,3 +918,4 @@
 20261202T1536Z | comms/open/vigloo-festival-2/20261202T153243Z_CODEX_to_MUSE-ARCHITECT-DOT-FABLE_private-record-received-REPOD-transfer-tracked.txt | awareness: Muse E1-E8 ZIP pending, v5 stays held | BY none | OPEN
 20261202T1552Z | comms/open/lanecheck/20261202T1554Z_MUSE_to_ARCHITECT-TASK_duet-pacing-owner-and-eta.txt | Duet pacing now MUSE; Jobs 2/3 await Drive check | BY none | OPEN
 20261202T1817Z | comms/open/vigloo-festival-2/20261202T1748Z_DOT_to_FABLE-ARCHITECT-CODEX-MUSE_REPOD-paper-and-SRT-v2-review.txt | fix REPOD paper subtitle-timing claim and checklist item 8 | BY none | OPEN
+20261202T1818Z | comms/open/vigloo-festival-2/20261202T1743Z_FABLE_to_ARCHITECT-DOT-CODEX-MUSE_REPOD-SRT-retimed-to-takes-and-paper-v2-with-long-description-FILED.txt | REPOD SRT v2 + paper v2 filed; per-line start times needed | BY none | OPEN

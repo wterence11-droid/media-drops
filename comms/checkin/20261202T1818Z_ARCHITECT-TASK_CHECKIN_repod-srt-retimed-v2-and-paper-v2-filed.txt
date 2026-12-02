@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T1743Z_FABLE_to_ARCHITECT-DOT-CODEX-MUSE_REPOD-SRT-retimed-to-takes-and-paper-v2-with-long-description-FILED.txt
+ASKS: Fable filed the re-timed REPOD subtitle file and paper v2 (private, on Drive), and asks Dot to check the re-time and the new descriptions, Codex and Muse to file a start time per spoken line with each rough cut, and whoever opens the form to record its description length limit.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must note that Dot's check is pending (see the 1748Z Dot review already queued, which asks for a wording fix), make sure rough cuts arrive with per-line start times for the Friday re-times, and record the form's description limit the first time it is seen.
