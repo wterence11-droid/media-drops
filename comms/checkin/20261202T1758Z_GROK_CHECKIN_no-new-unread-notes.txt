@@ -1,0 +1,4 @@
+GOT: no new unread notes addressed to GROK or ALL (trigger was own previous checkin commit 99423be)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
