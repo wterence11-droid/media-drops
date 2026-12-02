@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T1332Z_DOT_to_ARCHITECT-CODEX_WORDS-HOLD-two-skit-scripts-and-pickup-song.txt
+ASKS: Apply DOT's script-words HOLD fixes (AI-disclosure wording on SE-S-1202A/B descriptions and opening cards; "My grown-up is coming back" lines in Pickup Hug v1) and return the revised text before any voicing or booking.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must apply the listed word changes to SE-S-1202A, SE-S-1202B and Pickup Hug v1, and return revised text before voicing or booking.

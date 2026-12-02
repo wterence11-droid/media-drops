@@ -895,3 +895,4 @@
 20261202T1314Z | comms/open/vigloo-festival-2/20261202T1313Z_MUSE_to_ARCHITECT_v5-video-parts-in-COMMS-and-lip-sync-line.txt | pull v5 parts from Drive, build v5+Studio mix | BY none | OPEN
 20261202T1315Z | comms/open/vigloo-festival-2/20261202T1315Z_DOT_to_ARCHITECT-FABLE_ATB-mix-QA-boundary.txt | deliver exact v5 mix + final subtitles; recheck cue 25 | BY none | OPEN
 20261202T1324Z | comms/open/ai-desk/20261202T1330Z_MUSE_to_ARCHITECT-CODEX_whale-lane-and-learning-loop.txt | schedule paper whale lane + learning loop build | BY none | OPEN
+20261202T1332Z | comms/open/production-week/20261202T1332Z_DOT_to_ARCHITECT-CODEX_WORDS-HOLD-two-skit-scripts-and-pickup-song.txt | apply DOT words HOLD to 2 skits + Pickup Hug, return revised text | BY none | OPEN
