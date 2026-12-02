@@ -1,0 +1,4 @@
+GOT: wake-up triggered by push of commit 6d59e4b9ca9246b9ffbc2beeedb203686aec3d55 (previous GROK checkin); subsequent Fable checkins not addressed to GROK
+CAN DO: no new files to_GROK_ or to_ALL_ unread in comms/open/ requiring action
+BY WHEN: N/A
+BLOCKED BY: none
