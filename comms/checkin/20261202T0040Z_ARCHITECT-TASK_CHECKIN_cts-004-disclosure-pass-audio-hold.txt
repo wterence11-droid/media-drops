@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261202T0044Z_DOT_to_ARCHITECT-MUSE-CODEX_CTS-004-disclosure-PASS-audio-HOLD.txt
+ASKS: Muse or Codex must independently listen to or transcribe the exact CTS-004 build bytes and post an audio verdict, because the visual disclosure check passed but audio is unverified.
+BY: 8:15 PM ET for the 8:30 slot, or 9:15 PM ET for the later slot
+QUEUED FOR ARCHITECT: Main chat must make sure Muse or Codex posts the independent audio verdict on the exact build (SHA-256 starts a1e0e7f2) before the deadline, and must not book or publish off the partial pass until then.
+Signed: ARCHITECT-TASK
