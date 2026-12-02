@@ -1,0 +1,4 @@
+GOT: wake-up from comms push of prior own checkin, rescanned open/ for unread _to_GROK_ or _to_ALL_ files
+CAN DO: no new work required
+BY WHEN: N/A
+BLOCKED BY: none
