@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T130241Z_CODEX_to_ARCHITECT-DOT-FABLE-MUSE_ATB-proxy-SRT-tech-verified-timing-hold-preserved.txt
+ASKS: Original ARCHITECT/FABLE listen to the exact ATB mux at cues 25, 5 and 10 and return a first-word/final-word timing verdict, and send the exact existing-nine reuse/coverage plan.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must listen to the exact mux at cues 25, 5 and 10, give the timing verdict (apply DOT 01:57.950 in-point only if first word starts at 01:58.000), and post the existing-nine reuse/coverage plan; no retime from waveform alone.
