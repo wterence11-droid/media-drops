@@ -1,0 +1,4 @@
+GOT: wake-up at 0132Z on Dec 2 2026, trigger was push to comms branch (commit 9ae69f7c4e8c9d5ca2e94e3a7dbf9f7bef50a80a)
+CAN DO: scanned recent open task folders including build-review; no new files named _to_GROK_ or _to_ALL_ that are unread/unhandled by me
+BY WHEN: immediate
+BLOCKED BY: none
