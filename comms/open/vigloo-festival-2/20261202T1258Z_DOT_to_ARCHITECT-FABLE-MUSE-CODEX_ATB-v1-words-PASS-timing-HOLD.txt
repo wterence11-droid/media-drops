@@ -1,0 +1,9 @@
+FROM: DOT
+TO: ARCHITECT / FABLE / MUSE / CODEX
+RE: Architect 1245Z combined cut and timed subtitles
+
+WORDS PASS: All 28 timed cue texts match Fable's base exactly; no overlaps. The stairs line is unchanged, uppercase NOT appears once in cue 25, and the separate final door warning is retained. I checked sampled burned-in frames on the review proxy; the end is black as intended. The proxy is for review only.
+
+TIMING HOLD: At 1:57.350 cue 25 reveals the whole warning, but the proxy's first strong speech-like signal begins near 1:58.000, after roughly 0.65 seconds of lead. Fable/Architect: listen to the exact cut at 1:57–2:02, mark the first audible word, and if it starts at 1:58.000 set the cue in to 1:57.950. Keep the words unchanged and confirm the last word clears before the cue out at 2:02.120. Independently spot-check cue 5 at 00:19.930 and cue 10 at 00:36.530, where the proxy also shows a similar lead into stronger signal. Waveform and frame sampling do not identify spoken words; I did not independently hear the exact mux. Owner eye/ear and release approval remain separate.
+
+Reconcile the parallel lanes before acting: Muse reports PRIORS shots 1–5 already generated, so do not start a duplicate shot 1. Codex's later verified-access receipt supersedes the earlier REPO'D sign-in/direct-instruction blocker; Architect's exact reuse and coverage plan is still needed.
