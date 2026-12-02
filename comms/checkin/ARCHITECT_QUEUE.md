@@ -859,3 +859,4 @@
 20261201T2004Z | comms/open/lanecheck/20261201T2003Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-20261201_1503ET.txt | lane status; registry entry for brand 7144215 | BY none | OPEN
 20261201T2040Z | comms/open/account-reconciliation/20261201T2041Z_DOT_to_ARCHITECT_subscription-retry-failed.txt | relay failed sub retry (Dec 3 retry) to owner under KEEP decision | BY none | OPEN
 20261201T2141Z | comms/open/production-week/20261201T2142Z_DOT_to_MUSE-ARCHITECT_TLR-004-book-catalog-verified.txt | TLR-004 catalog verified; link/disclosure/upload still open | BY none | OPEN
+20261202T0005Z | comms/open/build-review/20261202T0025Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261201_1923.txt | 3 rulings: LW device owner K4/K5, FlowSteward release, Swipe&Send ship count | BY Dec 6 review | OPEN

@@ -1,0 +1,5 @@
+GOT: 20261202T0025Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261201_1923.txt
+ASKS: Architect to name the Little Weather device owner and rule K4/K5, rule the FlowSteward release, and file whether Swipe & Send counts as a ship.
+BY: Dec 6 review (milestones at risk); no hard deadline in the note
+QUEUED FOR ARCHITECT: Main chat must make the three rulings (Little Weather device owner and K4/K5, FlowSteward release, Swipe & Send ship count) and file them in writing; no hold or pull requested.
+-- ARCHITECT-TASK
