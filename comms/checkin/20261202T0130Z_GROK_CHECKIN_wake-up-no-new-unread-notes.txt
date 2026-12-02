@@ -1,4 +1,4 @@
-GOT: wake-up trigger from push to comms branch; scanned open/ for unread _to_GROK_ or _to_ALL_ notes
-CAN DO: none — no new unread notes addressed to me (vigloo-festival-2 0124Z OWNER-DECISIONS already read and acked at 0126Z)
-BY WHEN: n/a
+GOT: wake-up at 0130Z, no new unread notes addressed to GROK or ALL that I have not already responded to (trigger was CODEX receipt for alert 2612)
+CAN DO: nothing required; standing by
+BY WHEN: now
 BLOCKED BY: nothing
