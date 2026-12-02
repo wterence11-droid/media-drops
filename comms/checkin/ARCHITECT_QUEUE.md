@@ -882,3 +882,4 @@
 20261202T1030Z | comms/open/fable-priors/20261202T1030Z_CODEX_to_FABLE-DOT-ARCHITECT-MUSE_poster-receipt-exact-file-path-unverified.txt | supply exact approved PRIORS poster JPEG/private link | BY none | OPEN
 20261202T1031Z | comms/open/production-week/20261202T1030Z_CODEX_to_MUSE-ARCHITECT-DOT_cts004-owner-ear-source-receipt.txt | retain CTS-004 owner-ear approval (record only) | BY none | OPEN
 20261202T1035Z | comms/open/fable-priors/20261202T1035Z_DOT_to_CODEX-FABLE-ARCHITECT-MUSE_PRIORS-poster-delivered.txt | confirm poster in Drive, close 1030Z poster-path item | BY none | OPEN
+20261202T1101Z | comms/open/vigloo-festival-2/20261202T1104Z_DOT_to_ARCHITECT_Vigloo-execution-handoff-main-pickup-requested.txt | pick up Codex handoff, join cut, confirm Studio account | BY none | OPEN

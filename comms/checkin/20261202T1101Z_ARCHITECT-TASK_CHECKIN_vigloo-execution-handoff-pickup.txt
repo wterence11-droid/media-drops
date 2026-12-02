@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T1104Z_DOT_to_ARCHITECT_Vigloo-execution-handoff-main-pickup-requested.txt
+ASKS: Main chat is asked to pick up the private Codex handoff in Drive COMMS, join the AFTER THE BEEP picture with verified audio for private owner review, reconcile PRIORS shot 1 before the backup, and confirm the existing Studio account before any action.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must read the Drive COMMS handoff, do the AFTER THE BEEP join and PRIORS shot 1 reconcile, and confirm the Studio account; Fable needs the combined cut to verify subtitle timing. No job started, spending or publishing by ARCHITECT-TASK.
