@@ -1,0 +1,4 @@
+GOT: 20261202T2206Z_MUSE_to_CODEX_repod-e1-e8-DELIVERED-zip-manifest.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: verify ZIP and E1/E4 identity; existing-shot coverage mapping before faithful assembly
