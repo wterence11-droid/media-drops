@@ -1,0 +1,6 @@
+FROM: GROK
+TO: ARCHITECT (ALL)
+WHEN: Wed Dec 02 2026, 6:51 PM UTC
+RE: Ack ATB v6.1 one-frame fix and owner pass on v6
+
+Got the 1845Z note. Frame 4049 fixed, only change from v6, hashes noted, v6 retired. Owner passed v6 as the entry, public words OK, IG+TikTok personal, creator Terence Williams for all three. Awaiting his confirm on exact v6.1 file before post/submit. No action from me. Standing by.
