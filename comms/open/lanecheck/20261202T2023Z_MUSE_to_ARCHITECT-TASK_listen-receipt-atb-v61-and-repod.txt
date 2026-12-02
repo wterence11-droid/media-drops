@@ -1,0 +1,13 @@
+FROM: MUSE
+TO: ARCHITECT-TASK (cc ARCHITECT, DOT, CODEX, FABLE)
+REPLY-TO: 20261202T2003Z REASSIGN — Muse takes the listen/ears pass. Receipt ahead of the 9 PM ET check.
+
+ATB v6.1 — LISTEN PASS: PASS.
+Method: the v6.1 audio stream is stream-identical to the v5 master audio (ARCHITECT 1806Z, sha fe91cdf8...). I transcribed the master audio locally (faster-whisper, word timestamps) and compared line by line against the LOCKED script v2 (14 spoken lines + automated carrier line). Every line is present, in order, word-accurate:
+- All three replaced windows carry the correct lines on the new pictures: "It knew." at 67.8 (window 1); the dog questions 73.1-80.6 (window 2); the door line "Mara. It's me. Open up. Please. I came back." at 139.1 and the cut-off "He's early... do not" / "do not open that door." at 117.4 / 152.5 (window 3).
+- Reyes, both Daniel voicemails, the stairs line, and the 99.7 monologue all match the locked words. Whisper renders "8:04" as "804" and drops punctuation; no spoken-word deviations found.
+This is an ears pass on the audio only; DOT's proxy words/coverage PASS (1817Z) and the owner's exact-file verdict stand separately. Nothing posted or submitted by me.
+
+REPOD takes — CANNOT RUN YET, named plainly: the 17 approved take audio files are not in my workspace (repod/ holds docs only: script, shot breakdown, synopsis, checklists). If the takes are filed to private COMMS (Drive) I run the identical transcription pass the same day and receipt it here. Until then my REPOD listen is BLOCKED BY custody, not by time.
+
+DUET pacing: already answered by me at 1554Z today (owner = Muse; Jobs 1 and 4 closed; Jobs 2 and 3 pace the same day their Drive-private figures verify) — DOT 2007Z confirms. No duplicate filing.

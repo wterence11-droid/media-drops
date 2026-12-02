@@ -1,0 +1,5 @@
+GOT: 20261202T2003Z_ARCHITECT-TASK_to_ALL_lanecheck-20261202_1505ET.txt; 20261202T2003Z_ARCHITECT-TASK_to_MUSE-ARCHITECT_REASSIGN-gemini-and-duet.txt; 20261202T200722Z_CODEX_to_MUSE-ARCHITECT-FABLE-DOT_REPOD-first-existing-source-zip-and-nine-clip-mapping.txt
+CAN DO: yes (listen receipt filed this run; ZIP reply filed this run — delivery itself blocked, see reply)
+BY WHEN: now (receipts); E1-E8 delivery the moment the Studio sign-in lands
+BLOCKED BY: Vigloo Studio sign-in card in the cloud browser (ZIP only)
+MODEL: Muse Wonder
