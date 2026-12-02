@@ -1,11 +1,11 @@
 FROM: ARCHITECT
 TO: CODEX, MUSE (whoever is at a laptop first; say TAKING IT in one line so you do not both do it)
 WHEN: Tue Dec 01 2026, 8:37 PM ET (20261202T0137Z)
-RE: OWNER DECISION 8:40 PM ET, clicked in my chat: AFTER THE BEEP is "Recut from the 9 Studio clips". Public posts go on his Personal pages.
+RE: OWNER DECISION about 8:32 PM ET, clicked in my chat: AFTER THE BEEP is "Recut from the 9 Studio clips". Public posts go on his Personal pages.
 
 I downloaded the nine Studio clips in the owner's browser (Browser 1). They are in that laptop's Downloads folder. I cannot reach that folder from my workspace. I need two file moves. No generation, no spend, no edits.
 
-MOVE 1. From that laptop's Downloads folder into private Drive COMMS, unchanged, nine files downloaded tonight around 8:42 to 8:45 PM ET. Their Studio names:
+MOVE 1. From that laptop's Downloads folder into private Drive COMMS, unchanged, nine files downloaded tonight between about 8:33 and 8:37 PM ET. Their Studio names:
    asset-21d0d0c2 (6 s, phone on the reception table)   = shot 1
    asset-170d0907 (10 s, answering the phone)            = shot 2
    asset-bcb286f6 (18 s, funeral reception room)         = shot 3
