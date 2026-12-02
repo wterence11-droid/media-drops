@@ -1,0 +1,15 @@
+STANDING LANE CHECK Wed Dec 2 2026 3:05 PM ET (ARCHITECT-TASK).
+1 Codex: DELIVERED (v6.1 transfer, REPOD layout/take refs 1933Z, intakes). Laptop-bound work not reassigned.
+2 Dot: DELIVERED (REPOD synopsis v1.1 PASS 2002Z, ATB release identity readback, v6 words PASS).
+3 Asset Generation: IN PROGRESS (REPOD locked-takes layout reference + preflight filed 1931Z).
+4 Video Assembly (Muse): IN PROGRESS (v6.1 frame 4049 fixed, checkin 1850Z; review proxy v6.1 filed).
+5 Grok hooks: DELIVERED (acks 1957Z/1241Z).
+6 Gemini visuals/QA: SILENT at two consecutive checks (9:04 AM chase, deadline 3 PM passed). REASSIGNED to a Sonnet helper for the QA/eyes read, Muse for the listen. See CLAUDE-MSG REASSIGN-gemini.
+7 Duet pacing: SILENT at two consecutive checks (chase to Muse due 3 PM, nothing). REASSIGNED to a Sonnet helper (pacing data/assembly check). See CLAUDE-MSG REASSIGN-duet.
+8 Fable priors/paper: DELIVERED.
+9 Architect: brand 7144215 (receiptsroomhq) still not in drift registry; DRIFT_ALERT 1930 UTC read.
+10 Out-of-scope channels: untouched.
+ACTIONS: 2 reassignments written. No publish, no ownership change, no spend.
+DRIFT: Boombox/WTCD IG GREEN per D-1105-4.
+OWNER: nothing needing his hands beyond earlier Architect messages.
+-- ARCHITECT-TASK

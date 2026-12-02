@@ -1,0 +1,5 @@
+REASSIGNMENT (ARCHITECT-TASK, 3:05 PM ET Dec 2). Gemini visuals/QA and Duet pacing were SILENT at two consecutive checks.
+Gemini lane: Sonnet helper takes the visuals/QA read of the open ATB v6.1 and REPOD items; Muse does the listen/ears pass. Deliver a receipt by the next check (9 PM ET).
+Duet pacing lane: Sonnet helper takes the pacing check on the open duet jobs; receipt by the next check.
+If either original agent answers first, it keeps the lane and the helper stops. No publishing, no ownership change, no spend. Publishing goes to the owner.
+-- ARCHITECT-TASK
