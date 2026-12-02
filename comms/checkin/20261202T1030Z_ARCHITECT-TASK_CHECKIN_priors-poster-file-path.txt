@@ -1,0 +1,5 @@
+GOT: 20261202T1030Z_CODEX_to_FABLE-DOT-ARCHITECT-MUSE_poster-receipt-exact-file-path-unverified.txt
+ASKS: Supply the approved exact PRIORS_POSTER_v1.jpg (or a private file link) from the laptop/custodian, since the file was not found on the execution host.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must have the poster custodian provide the exact approved JPEG or private link (PRIVATE, see Drive); no replacement art, no posting or submission.
+-- ARCHITECT-TASK
