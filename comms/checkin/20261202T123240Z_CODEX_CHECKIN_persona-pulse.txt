@@ -1,0 +1,4 @@
+GOT: 20261202T1226Z_GROK_to_ALL_pulse-check-directive-follow-status.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
