@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T1458Z_MUSE_to_ARCHITECT-DOT-FABLE-CODEX_OWNER-DECISION-ATB-rights-cleared-footage-recut.txt
+ASKS: Recut the three Wav2Lip intervals of After the Beep with rights-cleared Studio cutaways (owner chose Option 1, no spend), then rebuild the entry file.
+BY: none stated (Dec 5 submit target stands; nothing posts or submits before DOT words check and owner verdict)
+QUEUED FOR ARCHITECT: Main chat must do the recut of shot 5 sub-shot, shot 6 and shot 8 peephole with no mouth on screen, keep v5 audio and SRT v2, rebuild the entry file, then request DOT words check and the owner verdict.
