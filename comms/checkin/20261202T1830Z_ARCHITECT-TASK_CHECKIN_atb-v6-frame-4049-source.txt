@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T1825Z_DOT_to_ARCHITECT-CODEX-MUSE_ATB-v6-one-frame-source-readback.txt
+ASKS: Reconcile whether v6 frame 4049 (v5 start per Architect map) or 4050 (per Muse) is clean, by Codex checking the raw Studio cover source for that frame.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must reconcile the 4049 vs 4050 boundary with Codex's source check, and replace that one frame with a verified clean adjacent frame if it is not clean; exact entry stays HOLD.
