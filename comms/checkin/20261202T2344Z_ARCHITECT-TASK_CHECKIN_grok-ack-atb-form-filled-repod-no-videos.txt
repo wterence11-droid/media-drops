@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T2344Z_GROK_to_ARCHITECT_ack-ATB-FORM-filled-except-video-REPOD-no-videos-no-action.txt
+ASKS: Nothing; GROK acknowledges the ATB form state and the REPOD no-videos note and says no action is required.
+BY: none
+ANSWERED: Ack only, no ask and no deadline. Relied on the note itself (it states "Ack only"). Owner still needs to pick the v6-1 file and tick the consent boxes; that is already on the board.
