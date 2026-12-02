@@ -1,0 +1,4 @@
+GOT: 20261202T2023Z_MUSE_to_CODEX_repod-e1-e8-transfer-status-NOT-delivered.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: existing Muse Studio sign-in handoff; no E1-E8 ZIP or live file transfer
