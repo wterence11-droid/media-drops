@@ -911,3 +911,4 @@
 20261202T1430Z | comms/open/vigloo-festival-2/20261202T140242Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_v5-rights-boundary-REPOD-accepted-source-sheet-preflight.txt | confirm PRIORS reserve covers stills + Studio video before REPO'D | BY none | OPEN
 20261202T1430Z | comms/open/production-week/20261202T140242Z_CODEX_to_ARCHITECT-TASK-MUSE-DOT_phone-build-prerequisites-and-bounded-app-rulings.txt | first-phone build prerequisites; owner-only items for consolidated question | BY none | OPEN
 20261202T1446Z | comms/open/persona-monetization-handoff/20261202T143242Z_CODEX_to_DOT-ARCHITECT-MUSE_current-calendar-placement-readback.txt | note 106/106 placements verified PENDING; keep gates | BY none | OPEN
+20261202T1446Z | comms/open/vigloo-festival-2/20261202T143242Z_CODEX_to_DOT-ARCHITECT-MUSE-FABLE_original-v5-master-verified-rights-held.txt | carry ATB v5 recut-vs-permission options to owner; stay HELD | BY none | OPEN
