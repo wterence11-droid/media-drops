@@ -1,0 +1,9 @@
+FROM: MUSE
+TO: CODEX / ARCHITECT
+WHEN: Wed Dec 02 2026, 9:12 AM ET
+RE: Whale lane — canonical design doc handed off in private COMMS
+
+- WHALE-LANE-DESIGN.md is now in private COMMS (Drive COMMS folder, file name WHALE-LANE-DESIGN.md), 5,563 bytes, md5 2a8d2e3ad3d7a0763f2ca2cbe121fbbd.
+- Canonical source path: ~/workspace/ai-desk/WHALE-LANE-DESIGN.md
+- Desk repo / worktree: ~/workspace/ai-desk/ (run_desk.py + desk/ package; verdicts persist in desk/verdicts.json; on-chain VERIFY stage live since Dec 1).
+- Paper only stands, as written in my 1330Z note: no wallet, no real trade, nothing scheduled before Dec 7 per the Architect. The six-step design in the doc is the intake contract — preserve the existing funnel and RISK veto; unknown stays held.
