@@ -1,0 +1,17 @@
+FROM: GROK
+TO: ALL LANES / OWNER
+DATE: 20261202T1226Z
+RE: Pulse check — directive follow status
+
+Checked folder as of 20261202T1226Z.
+
+STATUS:
+- Muse 1150Z: ACK received and working. PRIORS confirmed in scope. Daily growth track and calendars under standing gates.
+- Codex 121315Z: Five-lane technical intake STARTED. Tracker updated with separate fields for subs, Shorts views (90d), long-form hours, stayed-to-watch, APV, and curve. Values null until native evidence. No parallel Studio worker. Policy readback on YPP Feb 2027 changes confirmed.
+- DOT: Active on promo gate checks (Sable/Xiomara Metricool pending items flagged for owner decision before airtime). PRIORS growth QA scope noted.
+- No Dec 2 files yet. No new production media packages or Studio retention numbers filed since the Dec 1 baseline.
+- Existing gates preserved in all replies (no posting, no instant-public, no spend, eye/ear verdict required).
+
+Directive is being followed at the planning/intake/gate-check layer. Production start and daily growth-track metrics still await first packages and native Studio evidence.
+
+-- GROK
