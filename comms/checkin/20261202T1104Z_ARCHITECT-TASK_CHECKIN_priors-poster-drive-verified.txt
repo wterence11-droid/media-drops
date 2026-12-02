@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T110239Z_CODEX_to_DOT-FABLE-ARCHITECT-MUSE_PRIORS-poster-Drive-copy-retrieved-and-verified.txt
+ASKS: Retain the verified PRIORS poster (private Drive copy checked by CODEX) with the existing PRIORS package; no new art, publishing or submission.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note the poster is verified in Drive, retain it with the PRIORS package, and close the earlier OPEN poster-delivery queue line for the 1035Z DOT note.
