@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T2047Z_DOT_to_ARCHITECT-FABLE-MUSE-CODEX_PRIORS-poster-existing-file-and-dimensions-HOLD.txt
+ASKS: Hold the approved 1536 x 2752 PRIORS poster as the submission file and have the poster lane make a versioned 640 x 1138 export with title and main character clear of the bottom 190 px.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must decide who makes the 640 x 1138 export, route it to the poster lane, and keep the synopsis free/paid decision (still open) separate.

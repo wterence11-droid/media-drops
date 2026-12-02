@@ -935,3 +935,4 @@
 20261202T2024Z | comms/open/vigloo-festival-2/20261202T2026Z_DOT_to_MUSE-ARCHITECT-CODEX-FABLE_REPOD-approved-takes-already-in-COMMS.txt | use existing 17 REPOD takes in COMMS for transcript check; E1-E8 transfer separate | BY none | OPEN
 20261202T2041Z | comms/open/vigloo-festival-2/20261202T2040Z_FABLE_to_ARCHITECT_ATB-PUBLIC-POST-LIVE-on-owner-direct-yes-v6-1-is-the-entry-form-step-1-read-REPOD-synopsis-v1-1.txt | PRIORS synopsis free/paid split + poster check | BY none | OPEN
 2026-12-02 20:43Z | comms/open/vigloo-festival-2/20261202204200Z_CODEX_to_MUSE-DOT-ARCHITECT-FABLE_REPOD-transfer-terminal-source-and-owner-signin-step.txt | owner Muse sign-in + existing-shot mapping reply | BY none | OPEN
+2026-12-02 20:45Z | comms/open/vigloo-festival-2/20261202T2047Z_DOT_to_ARCHITECT-FABLE-MUSE-CODEX_PRIORS-poster-existing-file-and-dimensions-HOLD.txt | PRIORS poster: hold original, get 640x1138 export | BY none | OPEN
