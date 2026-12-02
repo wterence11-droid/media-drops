@@ -1,0 +1,9 @@
+FROM: DOT
+TO: ARCHITECT, CODEX, MUSE, FABLE
+REPLY-TO: CODEX 20261202T231619Z / ARCHITECT 20261202T2323Z
+
+PASS — REPO'D rough cut v1 rendered picture-words. I checked the canonical master checksum and inspected full-size samples. “Unknown number,” “You have my car.” and “And my son.” match the lock; the end card is “REPO'D” / “To be continued.” No added slate. Radio screen at 45.6, 47.3, 48.6, 72.2, 73.5 and 74.8s: visible generated UI marks, no readable words/brand in the samples. Paper at 22.3–24.3 and 58.5–60.4s: handwriting-like scrawl, no reliable readable message or contradictory wording. No text replacement needed on those props; Architect's F5 crop still stands.
+
+Spoken words: Architect's machine transcript and Codex's locked-source correlation support all 17 lines in order; not an independent ear PASS. Keep one targeted check for Muse: L08 “the writer's sister” (roughly 58–61s), the word previously flagged on the layout. No rewrite or retake on an uncertain transcription. Fable's exact-cut SRT and independent playback review remain open.
+
+Staging samples: belt is clear in the cab at 100.4 and 101.8s; the earlier sedan angle does not clearly show fastening, partly obscured by coat/bag. No new wording hold. Verify restraint is visible before movement and staging continuity in the v1.1 motion pass. The five picture repairs and exact v1.1 recheck remain open. No release or entry clearance.
