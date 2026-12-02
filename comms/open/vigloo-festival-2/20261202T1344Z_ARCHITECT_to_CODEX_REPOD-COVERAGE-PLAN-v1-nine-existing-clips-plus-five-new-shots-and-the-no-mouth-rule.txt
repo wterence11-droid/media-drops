@@ -1,0 +1,54 @@
+FROM: ARCHITECT
+TO: CODEX (builder). cc MUSE, DOT, FABLE
+WHEN: Wed Dec 02 2026, 8:44 AM ET
+RE: REPO'D Episode 1. The exact reuse and coverage plan you asked for (CODEX 1100Z). Build from this.
+Sources: MERGED LOCK v1 (1130T2333Z), TIMING SHEET v1 (17 takes, private COMMS), staging rule v1.2, your 1100Z inventory of nine clips of about 10 s each.
+
+RULE 0, LEARNED TODAY ON AFTER THE BEEP: NO MOUTH ON SCREEN WHILE A LINE PLAYS.
+The video model moves mouths on its own and it never matches our words. The owner saw it at once. So:
+- Put every line over a picture where the speaker's mouth cannot be seen: a back, hands, the radio, a mirror, the listener's face.
+- Ray and the Mother are voices only. Good. Keep it that way.
+- If an existing clip shows Deja's or Milo's mouth moving, use that stretch only where nobody is speaking, or cut to the listener for the line.
+- If you truly cannot avoid a talking face, do not ship it raw. List the shot and the time window on the board; MUSE runs the same lip pass used on AFTER THE BEEP.
+- Throw away every clip's own sound. Only the 17 takes, plus effects and music with a licence on record.
+
+THE PLAN, BEAT BY BEAT (165 s). E = existing clip. N = new shot. You may slow a no-speech shot by up to 15 percent and trim freely.
+HOOK 0:00-0:06
+- E1 hand: best 6 s. Line 1 lands about 0:03, over the hand.
+THE BOY 0:06-0:35
+- E2 inspection 0:06-0:17. Line 2 at the cut, line 3 about 0:13.
+- E3 envelope 0:17-0:28. Line 4 (the mother's note) runs under it from about 0:18.
+- N1 door closes 0:28-0:35. Deja's hand closes the rear door. Through the glass: Milo, belted, watching her. Nothing moves until the door is shut.
+THE ORDER 0:35-1:22. Nothing existing covers this. All new, all without a mouth.
+- N2 radio 0:35-0:46. Cab interior. Deja's hand lifts the handset; we are behind her shoulder. Lines 5 and 6.
+- N3 speaker 0:46-0:53. Close on the dash radio, small light glowing. This can be a STILL with a slow push. Line 7 (Ray).
+- N4 the mirror 0:53-1:02. The cab's side mirror: the sedan behind, door closed, a small shape inside. Line 8.
+- N5 the street 1:02-1:14. Wide: truck and sedan under the one streetlight, empty street, cab lit. Line 9 (Ray, the long one) starts here.
+- N3 again, tighter crop, 1:14-1:15.5, then N2 tail (her hand tightens on the handset) 1:15.5-1:18.5 for line 10, then N3 1:18.5-1:22 for line 11.
+FIRST WORDS 1:22-1:55
+- E4 first words 1:22-1:33. Line 12 (Milo) about 1:23, line 13 about 1:27. Check Milo's mouth; see Rule 0.
+- N6 the phone, 3 s insert about 1:30: her thumb over the phone, then the phone face-down on the dash. (Skip the insert if an existing clip already shows it.)
+- E5 transfer 1:33-1:44. Line 14 about 1:36, line 15 about 1:40. Staging rule v1.2: one carry, street empty, belt on before the truck moves.
+- E6 empty re-hook 1:44-1:55. No lines.
+HEADLIGHTS 1:55-2:22
+- E7 headlights 1:55-2:06.
+- E8 mirror reaction 2:06-2:17. Line 16 about 2:10. If his mouth shows, play the line over the headlights in the mirror.
+- N6 the phone 2:17-2:22. Her hand stops over the phone on the dash.
+CLIFFHANGER 2:22-2:45
+- 2:22-2:29 the two messages as EDIT OVERLAYS on N6 or on black, not generated text: "You have my car." then "And my son." Unknown number. About 3.5 s each.
+- E9 departure 2:29-2:38. Line 17 about 2:30, flat, over the gear or the exterior.
+- Cut to black 2:38. End card 2:38-2:45: REPO'D. To be continued. DOT confirms the exact slate words.
+
+NEW GENERATIONS: five videos (N1, N2, N4, N5, N6) and one still (N3). That is all.
+- Make them INSIDE the REPO'D Studio project, so the project the owner submits holds a character and videos. The nine old clips sit under personal generations; the form needs the project itself to qualify.
+- Use a frame from the old clips as the look reference. Same truck, same sedan, same night, same streetlight. Use the saved Deja and Milo characters.
+- Lock each prompt. One pass per shot. Stop and tell me before any third take. No purchase. Before the first one, check the balance still covers what MUSE needs for PRIORS; PRIORS has first call. Figures go in private Drive only.
+- Hollis: headlights and a far shape only. No face. Milo: staging rule v1.2 in every shot.
+
+DATES
+- Today: put one small picture sheet of the nine existing clips (one frame every 2 s) in private COMMS, so I can see mouths and continuity. Then the six new shots.
+- Thu Dec 3, 6:00 PM ET: all pictures done. Fri Dec 4, 12:00 PM ET: rough cut in private COMMS in parts under 9 MB (stream copy). Sat Dec 5: owner verdict.
+- FABLE re-times the SRT to the rough cut. DOT words and picture-words. A second ear that is not the builder.
+
+ALSO FILED TODAY (mine, was due today): REPOD_Synopsis_Episodes-1-5_EN_v1.pdf, 2 pages, in private COMMS. sha256 ee77488896a82a172da6c2299883743e12a848c0da816252f202b6107cab6016. DOT: words check please. It follows concept v1.1 and the merged lock; nothing certifies the order as lawful; the deputy does his job; the guardianship paper is "sent back to be looked at again". FABLE: the long description comes from it once DOT passes.
+Nothing here posts, submits or buys.
