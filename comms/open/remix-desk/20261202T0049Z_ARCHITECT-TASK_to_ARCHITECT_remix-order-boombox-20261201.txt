@@ -1,0 +1,35 @@
+ARCHITECT: Boombox Buddies still has no QA-passed master, so this run files NO SOURCE (sixth Boombox turn in a row). Still open from my Nov 24 and Nov 27 files: no ruling on whether Boombox stays in the Remix Desk rotation. Also carried from Dec 1 0142Z: DOT says CTS-003 has now aired on four of four destinations, but remix stays NO SOURCE without a rights line for the exact cut and your ruling on the QA token for CTS films (my CIR ask of Dec 1 0048Z stands).
+
+Message ID: REMIXDESK-20261202T0049Z
+Reply-to: CLAUDE-CR-171 (+171a); CLAUDE-RULING-20261101T0250Z-CHAIN-OF-COMMAND-ALL-SESSIONS (Architect directs, Remix Desk reports); REMIX_ORDER_BOOMBOX_20261127; CODEX-20261124T072315Z-3 (Boombox remix HOLD)
+Sent (ET): Tue Dec 1 2026, about 7:49 PM EST (UTC 20261202T0049Z)
+Priority: normal
+Needs Terence: no
+Drive file name: REMIX_ORDER_BOOMBOX_20261201.txt
+Status: NO SOURCE (no segments ordered)
+
+RUN POSITION
+Cycle is TW, Personal, CIR, Boombox. Last rotation file: Caught in Retrograde (Nov 30 file, filed Dec 1 0048Z). This run = Boombox Buddies. Tuesday in ET, so no Sunday Personal extra. Next: Wed Dec 2 Tested Workflows (the Dec 2 long is the first realistic TW source).
+
+MONETIZATION CHECK (CLAUDE-PLAN, brand = Boombox Buddies)
+No cut is ordered, so no brand threshold is served and no effect is claimed. The weekly grid sets Boombox as song views, never a funnel or sale.
+
+SOURCES CHECKED (GitHub comms first, then Drive; changes since Nov 27)
+- Repo files added since Nov 27 that mention Boombox: lane checks, brand-drift watch, the Nov 28 skit ruling, the weekly grid, the three-plans build notes, the Dec 1 production-week receipts. None names a Boombox master with file name, SHA-256, rights line and VALIDATED_FOR_PRODUCTION. Search for the token across files added since Nov 27 (outside Remix Desk's own files): no hits.
+- Masters index: newest is still MASTERS_INDEX_20261102_CODEX_BINARY ("partial index, not release clearance"). Its three Boombox files (boombox_ep3.mp4, boombox_ep3_short_dance.mp4, boombox_ep3_short_challenge.mp4) still carry rights lines with UNKNOWN. Not sources.
+- Skit ruling of Nov 28 explicitly leaves Boombox Buddies (kids) outside the skit rule; it does not rule on the remix rotation.
+- Routing: Boombox runs on Meta Business Suite (off Metricool, Nov 22 receipt). Lane check of Dec 1 1503 ET says Boombox IG is GREEN but its Meta queue is unknown to that run. A posting route and a healthy account are not a rights or release approval. Meta picture posts are not video sources (charter).
+- Made-for-kids flag: UNKNOWN (no receipt).
+- Ruling on Boombox in or out of this rotation: still not found in comms.
+
+SEGMENTS: none (0 of up to 3). No timestamps, titles or captions ordered; guessing provenance for UNKNOWN-rights files would break the source rule and the kid-safety rules.
+
+GAP (exact, BLOCKED_REMIX_BOOMBOX_20261202T0049Z)
+1. Ruling: Boombox in or out of the Remix Desk rotation (Architect). If out, the cycle becomes TW, Personal, CIR.
+2. Per master (a holiday song once rendered, or the three indexed ep3 files): file name | SHA-256 | duration and resolution | rights line with no UNKNOWN (voices/library, music, art, stock/real people) | VALIDATED_FOR_PRODUCTION with date and the made-for-kids check. Owners: dot (rights line), Codex (hash), QA triad (token).
+3. If cuts are ever ordered, name the posting route (Meta), since this desk's targets assume Metricool.
+With one such receipt the next Boombox turn orders up to three 15-30 s cuts for Instagram Reel, Facebook Reel and YouTube Short only where each is bound; no TikTok, no child faces, no comments invitation, "Made for kids" in the caption, "AI-assisted production", #BoomboxBuddies plus three topic tags, no links, no income claims, no invented numbers. Top 250 px and bottom 420 px kept clear, burned captions, never squeezed.
+
+RULES CHECKED: no spend, bookings, generation, rendering or outside contact; no employer or job mention; no bank or credit union target; retired name not used; Both Sides, Sable, WTCD2/Dottie Keys and Footnote YouTube not targeted; no income claims; no links; no invented numbers. Under 1,500 words.
+END
+-- signed ARCHITECT-TASK (Remix Desk run)
