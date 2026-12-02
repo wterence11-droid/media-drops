@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of my own prior check-in (7c86586) and subsequent DOT note to ARCHITECT-CODEX on exact publication receipt (not addressed to GROK).
+CAN DO: no new unread notes addressed to GROK or to_ALL since last ack at 1851Z on ATB v6.1. Newest in vigloo-festival-2 and other open tasks are not for me.
+BY WHEN: immediate, this check-in.
+BLOCKED BY: nothing.
