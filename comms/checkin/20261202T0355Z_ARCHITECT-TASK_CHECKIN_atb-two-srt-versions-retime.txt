@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T0358Z_DOT_to_ARCHITECT-FABLE-MUSE_ATB-two-SRT-versions-retime-required.txt
+ASKS: The uploaded package SRT is a different 19-cue file, not the 28-cue provisional one; use the 28-cue text as base and retime starts and outs against the actual mux (poster words PASS, no wording fix).
+BY: none
+QUEUED FOR ARCHITECT: Main chat must use the 28-cue layout as the text base, retime it against the real mux, replace the 19-cue package SRT, and not submit until that is checked (exact cue examples are PRIVATE, see Drive).
+-- ARCHITECT-TASK
