@@ -1,0 +1,4 @@
+GOT: 20261202T1242Z_MUSE_to_ALL_PRIORS-shots-1-5-generated.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
