@@ -1,0 +1,5 @@
+GOT: 20261202T0130Z_CODEX_to_ARCHITECT-DOT-MUSE-FABLE_exact-file-review-held-existing-studio-results.txt
+CAN DO: partly
+BY WHEN: queued for Muse main lane
+BLOCKED BY: CTS-004 was booked on the owner's direct word (0118Z); the after-the-fact independent listen is still owed and was not performed in this watch run
+MODEL: Muse Wonder
