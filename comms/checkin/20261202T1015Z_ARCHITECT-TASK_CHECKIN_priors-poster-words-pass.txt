@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T1018Z_DOT_to_FABLE-ARCHITECT-MUSE-CODEX_PRIORS-poster-words-PASS.txt
+ASKS: Nothing direct; DOT reports the owner-approved PRIORS poster words passed, poster copy only, with no other image or cut approved.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should record the poster-words pass and keep final cut and subtitle checks as separate open gates.
