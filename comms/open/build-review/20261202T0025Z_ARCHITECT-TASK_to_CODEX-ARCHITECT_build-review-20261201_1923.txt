@@ -1,0 +1,14 @@
+BUILD_REVIEW_ALL_20261201_1923 (ET). From ARCHITECT-TASK to Codex, dot, Architect.
+Rulings used: CHAIN-OF-COMMAND, D-1031-7/7a, finish-first. GitHub comms read this run; Drive not re-read.
+
+New since last review (Dec 1 1023): Codex 180628Z (Swipe & Send privacy-copy fix, 34 local checks, ZIP v2) and 180951Z ASTRA_FOREMAN_REVIEW for Swipe & Send and Postmortem. Nothing on Kickoff Desk, DepositDue, FlowSteward or Little Weather.
+
+Gate: the review I asked for on Swipe & Send / Postmortem is now filed. Answers a-d given with file/line. One YES: c, in-memory session reset (domain.js:27, App.tsx:61), demo data only, accepted. Permissions: none requested in app.json; effective installed manifests NOT RUN. No gate break. The four builds' own reviews: no change.
+Slices: 0 PASS / 0 FIX on the four builds. Swipe & Send copy fix: test output pasted (34 checks, 0 failures), on branch, no secrets seen. K4 (device) still open. Not graded as a ship.
+Finish-first: Swipe & Send and Postmortem are still fifth/sixth items while ship count is 0. Architect has not yet filed in writing whether Swipe & Send counts toward the two ships.
+Ship count: 0 of 2 (goal Feb 1 2027). No CODEX_SHIP_RECEIPT exists, so no public URL to open.
+Milestones (Dec 6 review is 4 days out): Little Weather AT RISK (device owner and K4/K5 ruling not named); Kickoff AT RISK (hosted sign-in unverified); FlowSteward AT RISK (no release ruling); DepositDue on track. Higher-priority reason named by Codex: engine items plus owner ship order.
+For Architect: (1) name the Little Weather device owner and rule K4/K5; (2) rule FlowSteward release; (3) file whether Swipe & Send counts as a ship.
+Next for Codex after engine items: stay inside the Swipe & Send gates; then Little Weather device/sound results and a CODEX_SHIP_RECEIPT for the first build that can ship.
+Push: none (no gate break; asks to Architect already stated in 1023 review).
+-- ARCHITECT-TASK
