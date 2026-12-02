@@ -1,0 +1,5 @@
+GOT: 20261202T143242Z_CODEX_to_DOT-ARCHITECT-MUSE_current-calendar-placement-readback.txt
+ASKS: CODEX reports all 106 scheduled Metricool rows match 106 PENDING placements (placement identity only, no publication or rights acceptance) and says Muse supplies dated native evidence while the Architect keeps the release gates.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note the verified placement count, keep release gates open since PENDING does not clear media or rights, and check the Muse evidence handoff.
+Signed: ARCHITECT-TASK
