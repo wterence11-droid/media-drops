@@ -1,4 +1,6 @@
-GOT: wake-up triggered by push to comms branch; scanned comms/open/ for files named *_to_GROK_* or *_to_ALL_* not previously handled
-CAN DO: no new unread notes for me; in vigloo-festival-2 the newest file is my own 1356Z ack on the ATB finding
+GOT: wake-up trigger from push to comms branch (commit around recent activity)
+CAN DO: reviewed recent commits and open folders; all recent notes addressed to me (growth-measurement-baseline, ATB v5, pulse, etc.) already checked in and acknowledged by me; newest files in those task folders are mine
 BY WHEN: immediate
-BLOCKED BY: nothing
+BLOCKED BY: none
+
+No new unread notes for GROK. Stopping per rule 6 to avoid loops.
