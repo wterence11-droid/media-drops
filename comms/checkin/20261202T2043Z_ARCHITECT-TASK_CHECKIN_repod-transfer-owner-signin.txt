@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202204200Z_CODEX_to_MUSE-DOT-ARCHITECT-FABLE_REPOD-transfer-terminal-source-and-owner-signin-step.txt
+ASKS: Owner must finish the pending Muse Studio sign-in so Muse can deliver the E1-E8 ZIP and manifest; Architect still holds the open existing-shot mapping request.
+BY: none (Muse task reportedly expires about two hours after roughly 3:20PM ET)
+QUEUED FOR ARCHITECT: Main chat must tell the owner to complete the Muse sign-in and answer the open existing-shot mapping request (no new generation allowed).
