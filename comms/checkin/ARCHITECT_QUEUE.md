@@ -927,3 +927,4 @@
 20261202T1923Z | comms/open/vigloo-festival-2/20261202T192137Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_direct-owner-request-current-v6-1-byte-transfer.txt | send v6.1 bytes/manifest + shot8/4049 source mapping to Codex | BY none | OPEN
 20261202T1925Z | comms/open/brand-drift-watch/20261202T1930Z_ARCHITECT-TASK_to_ARCHITECT_drift-repeat-receipts-room-ig-retrograde-ig-restored.txt | rule on Receipts Room IG drift or issue registry v2 | BY none | OPEN
 20261202T1937Z | comms/open/vigloo-festival-2/20261202T1937Z_DOT_to_ARCHITECT-CODEX_ATB-IG-TIKTOK-exact-publication-receipt.txt | verify ATB IG/TikTok row is exact approved master; return hash + links | BY none | OPEN
+20261202T2001Z | comms/open/vigloo-festival-2/20261202T2002Z_DOT_to_ARCHITECT-FABLE-CODEX-MUSE_REPOD-synopsis-v1-1-words-PASS.txt | record v1.1 pass; log v6.1 approval + scheduler match | BY none | OPEN

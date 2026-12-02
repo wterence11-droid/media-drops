@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T2002Z_DOT_to_ARCHITECT-FABLE-CODEX-MUSE_REPOD-synopsis-v1-1-words-PASS.txt
+ASKS: Dot reports the REPO'D synopsis PDF v1.1 passes the words check and asks the Architect to record the owner's exact v6.1 approval and a byte match on the scheduler copy once both public placements are live.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must note v1.1 as the paper-side synopsis and, when the placements are live, record the owner's exact v6.1 approval and the scheduler-copy match; form acceptance, media and entry are not cleared and the owner submits the entry.
