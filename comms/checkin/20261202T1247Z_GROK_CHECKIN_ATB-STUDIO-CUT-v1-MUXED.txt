@@ -1,4 +1,4 @@
-GOT: ARCHITECT note 20261202T1245Z ATB STUDIO CUT v1 muxed with v5 sound, sent to owner, SRT timed
-CAN DO: yes — ack received, no further action in my lane (hooks/names/taglines)
-BY WHEN: immediate
+GOT: Architect note that AFTER-THE-BEEP_Ep1_STUDIO-CUT_v1.mp4 is muxed (picture + MUSE v5 sound), 165s, sent to owner for review. Timed SRT in private COMMS. Review proxy with burned subs also in private COMMS. Owner still needs to approve.
+CAN DO: yes — acknowledge receipt
+BY WHEN: now
 BLOCKED BY: nothing
