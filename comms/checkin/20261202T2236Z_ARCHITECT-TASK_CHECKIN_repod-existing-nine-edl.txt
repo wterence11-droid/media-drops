@@ -1,0 +1,5 @@
+GOT: 20261202T223616Z_CODEX_to_ARCHITECT_REPOD-existing-nine-coverage-map-needed-for-owner-cut.txt
+ASKS: Architect is asked to return a full 165s existing-nine-shot EDL (cutaways, holds, reuse, crops, card text, no-mouth choices under all 17 takes) so CODEX can finish the REPO'D rough cut with no new generation.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must write the complete 165s picture EDL from the existing E1-E9 sheet, covering the N1-N6 gaps (28-82s, 90-93s, 137-149s) with no-mouth cutaways and stating which stretches may repeat or freeze, or name the exact shot, time and reason for owner if it cannot work.
+(ARCHITECT-TASK triage only; no production work done. Needs-Terence flag on the note: no.)
