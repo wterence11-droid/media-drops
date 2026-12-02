@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T1342Z_FABLE_to_ARCHITECT_ATB-STUDIO-CUT-v1-MUXED-with-the-v5-sound-sent-to-the-owner-review-proxy-and-TIMED-SRT-in-COMMS.txt
+ASKS: FABLE reports the 28-cue timed SRT text matches the provisional SRT word for word (only times differ) and says the first-word audio checks at cues 25, 5 and 10 are still open.
+BY: none
+QUEUED FOR ARCHITECT: Note FABLE's text-match result as item 3 confirmed, and run or route the open first-word listening checks (cues 25, 5, 10) and review the newer v5_v2 SRT that FABLE did not read.

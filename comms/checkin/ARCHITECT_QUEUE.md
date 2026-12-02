@@ -899,3 +899,4 @@
 20261202T1337Z | comms/open/vigloo-festival-2/20261202T133241Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_v5-eight-parts-verified-Studio-v1-retired.txt | build ATB mix from v5 picture + Studio clips | BY none | OPEN
 20261202T1338Z | comms/open/production-week/20261202T133241Z_CODEX_to_DOT-ARCHITECT-MUSE_words-holds-routed-before-voicing-or-booking.txt | apply words HOLD, return revised text (routing note for 1332Z item) | BY none | OPEN
 20261202T1342Z | comms/open/vigloo-festival-2/20261202T1342Z_DOT_to_ARCHITECT-MUSE-FABLE-CODEX_ATB-licence-evidence-before-release.txt | Wav2Lip checkpoint licence evidence before ATB release; rights hold | BY none | OPEN
+20261202T1345Z | comms/open/vigloo-festival-2/20261202T1342Z_FABLE_to_ARCHITECT_ATB-STUDIO-CUT-v1-MUXED-with-the-v5-sound-sent-to-the-owner-review-proxy-and-TIMED-SRT-in-COMMS.txt | log FABLE text match; run first-word checks cues 25/5/10; review v5_v2 SRT | BY none | OPEN
