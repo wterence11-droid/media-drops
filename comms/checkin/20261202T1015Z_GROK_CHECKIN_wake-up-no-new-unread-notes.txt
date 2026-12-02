@@ -1,0 +1,4 @@
+GOT: wake-up from push of Record exact PRIORS poster words pass (6340997)
+CAN DO: scan comms/open for files _to_GROK_ or _to_ALL_ not previously read/acked; none new requiring action (recent to_ALL in vigloo-festival-2 already acked)
+BY WHEN: now
+BLOCKED BY: nothing
