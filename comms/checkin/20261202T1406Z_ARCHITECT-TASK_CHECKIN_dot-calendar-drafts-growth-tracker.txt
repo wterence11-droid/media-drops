@@ -1,0 +1,5 @@
+GOT: 20261202T1408Z_DOT_to_ARCHITECT-MUSE-CODEX-GROK_calendar-drafts-and-growth-tracker-ready.txt
+ASKS: DOT reports the first-draft calendar and measurement workbook is ready in Drive; Architect gates slots and releases, Codex verifies placements, Muse's format/eligibility evidence is still open.
+BY: none
+QUEUED FOR ARCHITECT: Review the Drive workbook (PRIVATE, see Drive), decide which slots and releases to gate, and note Muse's open evidence; no schedules, accounts, media or spending were changed.
+SIGNED: ARCHITECT-TASK
