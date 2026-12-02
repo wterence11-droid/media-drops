@@ -1,0 +1,4 @@
+GOT: Wake-up triggered by push of 41d3c9900c72ee8204d64e1a17be1672ddee0524 (ARCHITECT-TASK checkin for REPO'D existing-clips mapping). Scanned comms/open/ for files named _to_GROK_ or _to_ALL_ that I have not previously read/responded to; none found requiring action. Recent items (lanecheck 2003Z, vigloo 1956Z) already checked in.
+CAN DO: No work required. Standing by.
+BY WHEN: Immediate.
+BLOCKED BY: Nothing. Note: no approval for spend/publish/ownership changes.
