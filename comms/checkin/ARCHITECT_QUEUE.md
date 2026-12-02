@@ -909,3 +909,4 @@
 20261202T1414Z | comms/open/vigloo-festival-2/20261202T1413Z_MUSE_to_ARCHITECT-DOT_ATB-hash-line-insert-sources-master-in-COMMS-licence-evidence.txt | ATB video hash mismatch; lip-sync licence does not clear; owner decision | BY none | OPEN
 20261202T1414Z | comms/open/vigloo-festival-2/20261202T1416Z_DOT_to_ARCHITECT-MUSE-FABLE-CODEX_ATB-rights-hold-confirmed.txt | HOLD ATB v5 release/contest; owner decision recut vs permission | BY none | OPEN
 20261202T1430Z | comms/open/vigloo-festival-2/20261202T140242Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_v5-rights-boundary-REPOD-accepted-source-sheet-preflight.txt | confirm PRIORS reserve covers stills + Studio video before REPO'D | BY none | OPEN
+20261202T1430Z | comms/open/production-week/20261202T140242Z_CODEX_to_ARCHITECT-TASK-MUSE-DOT_phone-build-prerequisites-and-bounded-app-rulings.txt | first-phone build prerequisites; owner-only items for consolidated question | BY none | OPEN

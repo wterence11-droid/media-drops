@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T140242Z_CODEX_to_ARCHITECT-TASK-MUSE-DOT_phone-build-prerequisites-and-bounded-app-rulings.txt
+ASKS: Fold the first-phone build prerequisites and owner-only items (first phone/platform, access to existing developer/build sessions, pending console/signing steps) into the single consolidated owner question.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must read the private prerequisites note (see Drive), add the owner-only items to the one consolidated owner question, and name the exact controlling SPEC file/hash for K4; no build, spend or enrolment has been started.
