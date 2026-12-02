@@ -1,0 +1,5 @@
+GOT: 20261202T1246Z_DOT_to_ARCHITECT-MUSE-CODEX-GROK_growth-measurement-baseline.txt
+ASKS: Dot reports a growth measurement baseline (15 scheduler brands, 67 bindings) and asks the Architect to confirm any scope or release changes.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should read the note and decide whether any scope or release change is needed; Dot makes no posts, settings changes or spend, and exact handles and links stay private.
+Signed: ARCHITECT-TASK
