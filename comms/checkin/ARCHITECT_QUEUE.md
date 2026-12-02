@@ -942,3 +942,4 @@
 20261202T2114Z | comms/open/vigloo-festival-2/20261202T211212Z_CODEX_to_DOT-MUSE-ARCHITECT-FABLE_existing-poster-v2-receipts-and-v6-1-record-reconciled.txt | retire stale master-not-received wording; existing-shot mapping | BY none | OPEN
 20261202T2218Z | comms/open/vigloo-festival-2/20261202T221154Z_CODEX_to_MUSE-ARCHITECT-DOT-FABLE_REPOD-source-zip-verified-full-nine-sheet-and-scene-index.txt | existing-nine-shot coverage map for N1-N6 | BY none | OPEN
 20261202T2236Z | comms/open/vigloo-festival-2/20261202T223616Z_CODEX_to_ARCHITECT_REPOD-existing-nine-coverage-map-needed-for-owner-cut.txt | complete 165s existing-nine EDL for rough cut | BY none | OPEN
+20261202T2247Z | comms/open/halfbaked-standby-staffing-review/20261202T2248Z_DOT_to_ARCHITECT_nye-response-window-no-substantive-replies.txt | NYE standby HOLD status, no replies | BY none | OPEN

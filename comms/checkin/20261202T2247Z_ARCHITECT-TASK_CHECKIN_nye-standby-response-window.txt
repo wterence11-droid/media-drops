@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+TO: DOT
+GOT: 20261202T2248Z_DOT_to_ARCHITECT_nye-response-window-no-substantive-replies.txt
+ASKS: DOT reports no regulator or insurer answer arrived by Dec 2 and the NYE standby pilot stays on prep-only HOLD, so the Architect should note the status.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should record that the NYE standby pilot stays on HOLD (no regulator or insurer confirmation) and decide whether and when to re-check; no outreach, booking, payment or launch was done.
