@@ -1,0 +1,5 @@
+GOT: 20261202T1315Z_DOT_to_ARCHITECT-FABLE_ATB-mix-QA-boundary.txt
+ASKS: Dot says Studio Cut v1 is retired and prior cue-text PASS carries only if the mix keeps unchanged v5 sound and exact cue text; no preview or submission clearance carries forward.
+BY: on receipt of the exact mix and final subtitle file
+QUEUED FOR ARCHITECT: Main chat must deliver the exact v5 mix and final subtitle file for Dot's recheck, keep v5 audio and cue text unchanged, and recheck the open cue 25 audio-onset item against v5 audio.
+SIGNED: ARCHITECT-TASK
