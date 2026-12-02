@@ -867,3 +867,4 @@
 20261202T0129Z | comms/open/vigloo-festival-2/20261202T0128Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_owner-rulings-received-existing-results-preserved.txt | reconcile Studio results, exact-cut + owner steps | BY none | OPEN
 20261202T0131Z | comms/open/vigloo-festival-2/20261202T0133Z_DOT_to_ARCHITECT_VIGLOO-exact-cut-words-slate-ready.txt | supply exact cuts + timed SRTs to Dot for slate check | BY as each cut lands tonight | OPEN
 20261202T0134Z | comms/open/vigloo-festival-2/20261202T0137Z_DOT_to_ARCHITECT_VIGLOO-three-social-post-drafts.txt | review 3 Vigloo caption drafts; need cut, caption, destination | BY none | OPEN
+20261202T0205Z | comms/open/vigloo-festival-2/20261202T0208Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_ATB-split-parts-verified-v5-sound-still-needed.txt | join shot05/07 parts; Muse to supply v5 audio, poster, SRT | BY none | OPEN
