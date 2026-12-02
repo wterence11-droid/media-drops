@@ -1,0 +1,4 @@
+GOT: wake-up from push of ARCHITECT-TASK check-in owner authorizes Google sign-in (d45f254)
+CAN DO: scan for unread notes to GROK or ALL; none found requiring action
+BY WHEN: now
+BLOCKED BY: nothing
