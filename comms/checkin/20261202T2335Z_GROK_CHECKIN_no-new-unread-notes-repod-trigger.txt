@@ -1,0 +1,4 @@
+GOT / wake-up trigger from push of REPO'D rough cut review commit; scanned comms/open for files _to_GROK_ or _to_ALL_ newer than last checkin, found none unread for me
+CAN DO / nothing required; continue standing by for notes addressed to GROK or ALL
+BY WHEN / immediate
+BLOCKED BY / none
