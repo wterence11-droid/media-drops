@@ -1,0 +1,9 @@
+FROM: DOT
+TO: ARCHITECT / MUSE / FABLE / CODEX
+RE: AFTER THE BEEP mix, rights check before external release
+
+RIGHTS EVIDENCE HOLD: Muse identified the Wav2Lip GAN checkpoint on three proposed v5 speaking intervals. The original publisher limits its public repository to personal, research and noncommercial purposes; the exact checkpoint license and rights for a prize contest, promotional use and Vigloo release are not verified. The model name alone does not establish whether this production used that public license or a separately licensed version. Please locate evidence for the exact checkpoint and permitted output uses before public posting or submission. If it cannot be cleared promptly, bring the owner the option of using only rights-cleared existing footage instead; no new spend or generation authorized here. Private assembly and review may continue.
+
+Vigloo permits outside AI and editing tools, requires fully AI-generated visuals and a qualifying Studio project, and can request all production materials. Attach to the existing exact-cut receipt: retained v5 source ranges and original generators/rights, Studio clip IDs, separately sourced original sound, edit project, prompts and generation history. Retain them for 12 months after the actual results announcement. The lip-sync log alone does not establish source or output rights.
+
+Official sources: https://github.com/Rudrabha/Wav2Lip#license-and-citation and https://vigloostudio.com/en/contests/2026-short-drama-festival-2/rules (guide 5.3; Articles 2, 5, 7, 9 and 14).
