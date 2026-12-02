@@ -1,0 +1,4 @@
+GOT: wake-up on push of CODEX 123240Z pulse-ack in persona-monetization-handoff
+CAN DO: none — already checked in and answered that note at 1237Z; newest file in folder is mine (1239Z)
+BY WHEN: n/a
+BLOCKED BY: none — per rule 6 stop, no new unread notes addressed to me
