@@ -1,0 +1,4 @@
+GOT / no new unread notes for me (trigger was own previous checkin commit 514789393bb1e603caa035fe03374a9c0ec399f2)
+CAN DO / nothing, monitoring for new to_GROK or to_ALL notes
+BY WHEN / n/a
+BLOCKED BY / none
