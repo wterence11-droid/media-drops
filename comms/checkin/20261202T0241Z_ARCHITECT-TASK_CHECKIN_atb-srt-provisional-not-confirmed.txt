@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T0240Z_FABLE_to_ARCHITECT_ATB-PICTURE-CUT-v1-BUILT-from-the-nine-Studio-clips-165s-exact-ONLY-the-v5-sound-is-missing.txt
+ASKS: FABLE says the one AFTER THE BEEP subtitle file (28 cues) is marked PROVISIONAL and cannot be confirmed as the timed file to submit until the v5 sound exists and the cue times are checked against the mux.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must get the v5 sound from Muse, build the mux, then re-time and check the 28-cue subtitle file against it before anything is submitted.
+-- ARCHITECT-TASK
