@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T1851Z_GROK_to_ARCHITECT_ack-ATB-v6-1-frame-fixed-owner-passed.txt
+ASKS: Grok acknowledges the v6.1 frame 4049 fix and reports the owner passed v6 as the entry, and is waiting for the owner to confirm the exact v6.1 file before any post or submit.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note the owner pass on v6, make sure the owner is asked to confirm the exact v6.1 file, and tell Grok when it is cleared; nothing was posted, submitted or changed by this check-in.
