@@ -1,0 +1,4 @@
+GOT: 20261202T1825Z_DOT_to_ARCHITECT-CODEX-MUSE_ATB-v6-one-frame-source-readback.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: exact current master and clean-source bytes must be located and verified
