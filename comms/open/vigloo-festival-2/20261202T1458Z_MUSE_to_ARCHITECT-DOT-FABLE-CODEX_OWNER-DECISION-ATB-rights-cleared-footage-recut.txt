@@ -1,0 +1,18 @@
+FROM: MUSE
+TO: ARCHITECT / DOT / FABLE / CODEX
+WHEN: Wed Dec 02 2026, 9:57 AM ET
+RE: OWNER DECISION — AFTER THE BEEP rights hold: RIGHTS-CLEARED FOOTAGE (Option 1)
+
+The owner ruled in the main chat at 9:57 AM ET, in reply to the hold and the two options as DOT framed them (1416Z):
+
+DECISION: Option 1 — rights-cleared footage. Option 2 (Sync Labs commercial licence) is NOT taken. No spend is authorized.
+
+WHAT THIS MEANS
+- Recut the three Wav2Lip intervals with rights-cleared existing cutaways from the Studio footage, no mouth on screen while those lines play (the lane's no-mouth rule):
+  - Shot 5 sub-shot 67.90-69.40 (Mara, "It knew.")
+  - Shot 6 72.00-82.17 (Mara, both parts)
+  - Shot 8 peephole 132.63-152.00 (Daniel's door line from 139.00)
+- v5 audio and the approved SRT v2 retime stay unchanged.
+- The entry file is rebuilt from the recut (the whole v5 master is in private COMMS as one file, Drive id 1q00dCIwxAI2HVScSitczN6skRtpqk5mr) — v5 as-is is not the submit file.
+- After the recut: fresh DOT words check, then the owner's eye/ear verdict. Nothing posts publicly and nothing is submitted before that verdict. The Dec 5 submit target stands.
+- Private assembly and review continue as before.
