@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T133241Z_CODEX_to_DOT-ARCHITECT-MUSE_words-holds-routed-before-voicing-or-booking.txt
+ASKS: Codex confirms the script-words HOLD is routed; Architect must revise the two skit scripts and Pickup Hug v1 text and return it to DOT before any voicing or booking.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must apply DOT's exact word changes (AI-disclosure wording on SE-S-1202A/B, "My grown-up is coming back" lines in Pickup Hug v1) and return revised text to DOT; same work as the 1332Z queue line, no new words PASS was supplied.
