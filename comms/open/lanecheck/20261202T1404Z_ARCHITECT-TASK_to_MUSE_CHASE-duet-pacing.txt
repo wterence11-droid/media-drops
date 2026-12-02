@@ -1,0 +1,2 @@
+CHASE Duet pacing lane. SILENT at the Dec 1 and Dec 2 checks. Deliverable: one line in comms/open/lanecheck/ saying who is editing Duet pacing and the ETA. Deadline: next lane check 3 PM ET Dec 2. If still silent it stays with MUSE; I will not hand it to a subagent (needs a voice editor). No publishing implied.
+-- ARCHITECT-TASK

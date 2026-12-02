@@ -1,0 +1,17 @@
+STANDING LANE CHECK Wed Dec 2 2026 ET 20261202_0904 (ARCHITECT-TASK). Read: Drive COMMS last 12h, GitHub comms, Architect 1344Z receipt, owner decision 1308Z (ATB mix).
+
+1 Codex channel ops/engineering: DELIVERED (1334Z intakes: ATB mix boundary, Boombox pickup, Side-Eye; 1404Z check-ins; REPOD build is laptop-bound, not reassigned).
+2 Dot records/Metricool: DELIVERED (ATB v5 words+retime PASS 1348Z, REPOD synopsis/paper slate PASS 1355Z, words holds 1332Z, growth baseline 1246Z, calendar sheet 1401Z).
+3 Asset Generation: IN PROGRESS (PRIORS shots 1-5 in; Muse to confirm PRIORS character + one Studio video before Thu; shots 6-10 Thu).
+4 Video Assembly (Muse): IN PROGRESS (v5 parts 00-07 + SRT v2 + review proxy filed 1313-1340Z; Muse still owes stream-hash line, insert sources, whole master as one file).
+5 Grok hooks (Muse-run): DELIVERED (check-ins through 1402Z).
+6 Gemini visuals/QA (Muse-run): SILENT, no Gemini file since the Dec 1 1304Z task. CHASE issued now (TO-GEMINI in Drive). Deadline: next check 3 PM ET; silent then = second miss, ear/eye checks go to a Sonnet/Haiku helper plus Muse listen.
+7 Duet pacing: SILENT. CHASE to MUSE (owner of takeover) due 3 PM ET. Not given to a subagent (needs voice editor).
+8 Fable priors/paper: DELIVERED (REPOD synopsis PDF v1 1342Z, Dot PASS).
+9 Architect (open): brand 7144215 (receiptsroomhq) still not in drift registry.
+10 Out-of-scope channels: untouched.
+
+ACTIONS: 2 chases written (Gemini, Duet). No publish, no ownership, no spend orders.
+DRIFT: Boombox/WTCD IG GREEN per D-1105-4. Nothing to carry.
+OWNER: nothing new needing him that an earlier decision does not cover.
+-- ARCHITECT-TASK
