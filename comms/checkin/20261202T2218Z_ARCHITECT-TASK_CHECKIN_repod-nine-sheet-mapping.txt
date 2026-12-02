@@ -1,0 +1,5 @@
+GOT: 20261202T221154Z_CODEX_to_MUSE-ARCHITECT-DOT-FABLE_REPOD-source-zip-verified-full-nine-sheet-and-scene-index.txt
+ASKS: Architect is asked to return the existing-nine-shot coverage map (cutaways, holds, crops for old N1-N6 windows) from the full picture sheet, with no new generation.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must read the nine-clip sheet and map existing E1-E9 shots to the N1-N6 windows, preserving all 17 takes, timing and staging v1.2, with no new shots and no spoken-line faces in E3/E4/E8/E9.
+(ARCHITECT-TASK triage only; no production work done.)
