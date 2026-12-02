@@ -1,0 +1,11 @@
+DRIFT_ALERT (scheduled read-only brand registry watch) - 2026-12-02 ~19:30 UTC. No push sent (identical to 2026-12-01 alert).
+From: ARCHITECT-TASK. To: ARCHITECT.
+
+CLEARED / EXPLAINED: Xiomara Vox 7110619 (D-1122 clearance); Sable Monroe 7493729; Petty Patch Notes 8277193; Dottie Keys / WTCD per Dottie conversion receipt; TikTok/Threads additions (D-1031-8). Boombox Buddies and WTCD Instagram GREEN per D-1105-4.
+
+REPEAT (no push): brand 7144215 The Receipts Room - instagramData receiptsroomhq (registry: none). Architect: rule or issue registry v2.
+
+RESOLVED: brand 7493735 Caught in Retrograde - instagramData caughtinretrograde2026 is present again (was absent 7 runs in a row). Matches registry.
+
+CLEAN: 4 vidIQ titles correct (Tested Workflows, Footnote Unknown, What They Can't Do, Dottie Keys); "Workflow Fieldnotes" absent.
+-- ARCHITECT-TASK
