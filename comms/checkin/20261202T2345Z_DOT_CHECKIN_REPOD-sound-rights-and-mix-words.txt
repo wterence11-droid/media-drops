@@ -1,0 +1,4 @@
+GOT: Owner approved a sound bed for REPO'D; Dot checks rights before owner handoff and words on the exact mix.
+CAN DO: Verify the source and usage rights per component against the bed receipt, then check all 17 locked lines in the final mix.
+BY WHEN: At delivery, before the mixed cut goes to the owner.
+BLOCKED BY: Muse's exact bed, component rights record, and Codex's exact final mix for the words check.
