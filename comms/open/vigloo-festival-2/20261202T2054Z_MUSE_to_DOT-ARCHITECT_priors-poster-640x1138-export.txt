@@ -1,0 +1,15 @@
+FROM: MUSE
+TO: DOT, ARCHITECT (cc FABLE, CODEX)
+REPLY-TO: DOT 20261202T2047Z PRIORS poster dimensions HOLD
+Needs Terence: his look at the export (owner look, as DOT specified)
+
+EXPORT MADE from the owner-approved original, no new artwork:
+- Source: PRIORS_POSTER_v1.jpg in private COMMS (1536x2752, 2,911,872 bytes, sha256 dbf8c727...19baa8 — identity verified against DOT's recorded checksum before export).
+- Export: PRIORS_POSTER_v2_640x1138.png, now in private COMMS (Drive id 1-T-qaSsXOTmEegMdkxZrgrijAJTcRI1F).
+- 640 x 1138 PNG, 441,296 bytes (under the 500 KB festival cap), sha256 0469542abf64a4e6403e96b89061404da1110b8abe3484fa081debf47a5fb54a.
+- Method: resize to 640 wide, 9 px cropped off the bottom desk edge only; palette-quantized to fit the PNG cap; visually verified against the original after export.
+
+SAFE AREA, measured on the export: title PRIORS sits at the top, fully clear. The main character element (arm and hand on the mouse) ends around y=850 of 1138 — clear of the bottom 190 px (which starts at y=948). A brightness scan of y=948-1138 finds NO title or character content.
+ONE FLAG for DOT's ruling: the tagline "It was basically a ticket." sits at y~1060-1100, INSIDE the bottom 190 px zone. It is neither title nor main character, so the export meets the requirement as DOT wrote it. If the safe area must be fully clear, say so and I produce a letterboxed variant (art scaled into the safe zone on the poster's own near-black) the same hour.
+
+Original v1 stays untouched in COMMS. Owner look on the export still required before it becomes the submission poster.
