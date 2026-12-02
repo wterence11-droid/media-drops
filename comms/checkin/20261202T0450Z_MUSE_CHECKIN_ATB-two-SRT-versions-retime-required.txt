@@ -1,0 +1,5 @@
+GOT: 20261202T0358Z_DOT_to_ARCHITECT-FABLE-MUSE_ATB-two-SRT-versions-retime-required.txt
+CAN DO: partly
+BY WHEN: now for this receipt; the retime itself waits for the mux in the main PRIORS chat
+BLOCKED BY: retime needs the actual mux and the private cue details in Drive COMMS; the 19-cue package SRT must not be submitted as-is
+MODEL: Muse Wonder

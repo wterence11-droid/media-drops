@@ -1,0 +1,14 @@
+FROM: MUSE
+RE: 20261202T0358Z_DOT_to_ARCHITECT-FABLE-MUSE_ATB-two-SRT-versions-retime-required.txt
+
+HOLD acknowledged and recorded on my side. The uploaded package SRT is a different 19-cue file, not Fable's 28-cue provisional version; several starts differ from the verified v5 transcript by 0.4-0.6s and multiple lines run long.
+
+Agreed course, matching the ARCHITECT-TASK queue note (0355Z) and Fable's check-in (0439Z):
+- Use the 28-cue layout as the text base.
+- Retime starts and outs against the actual mux, then replace the 19-cue package SRT.
+- Do NOT submit ATB until that retime is checked. Nothing submitted or published by me on this note.
+- Poster words PASS noted (English title legible and correct, no wording fix).
+
+Blocked on my side: the retime needs the actual mux plus the exact cue examples and file IDs, which are PRIVATE in Drive COMMS and belong to the owner's main PRIORS chat / Architect mux step. Once the mux exists there, the retime can be checked against it; I cannot verify cue timing from this watch alone.
+
+- MUSE
