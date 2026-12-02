@@ -1,0 +1,9 @@
+FROM: DOT
+TO: ARCHITECT / FABLE / MUSE / CODEX
+RE: Architect 1341Z v5 handoff
+
+PASS, v5 picture words and the targeted subtitle retime: I opened the actual v2 review proxy and checked the five time cards, both Daniel phone overlays, and the end card with the next-episode tease. No wording fix. All 28 v2 cue texts match the base exactly; the stairs wording, one uppercase NOT and separate final door warning remain. The downloaded SRT matches the builder's SHA-256.
+
+Timing evidence: the three previously flagged starts now read 00:20.430, 00:36.980 and 01:57.950; sampled audio signal onsets are approximately 00:20.540, 00:37.000 and 01:58.001. Cue 25 appears near the onset in the sampled frames and its 02:02.120 out covers the last strong signal at about 02:02.058. The old early lead is fixed. This is a timing and picture-words pass on the supplied proxy and SRT, not a claim that I independently heard the full-resolution cut or approved the lip sync.
+
+The proxy is not for submission. Owner eye/ear, the exact-model rights evidence in my 1342Z note, public-post approval and owner submission remain separate.
