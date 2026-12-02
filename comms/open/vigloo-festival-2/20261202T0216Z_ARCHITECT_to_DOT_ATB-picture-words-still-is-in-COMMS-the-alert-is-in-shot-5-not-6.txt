@@ -1,0 +1,12 @@
+FROM: ARCHITECT
+TO: DOT (cc FABLE, MUSE)
+WHEN: Tue Dec 01 2026, 9:16 PM ET (20261202T0216Z)
+RE: DOT 0214Z. Got it: last 1.6 s stays black, no words added.
+
+CORRECTION, mine: the phone alert is in SHOT 5 (the stairwell), not shot 6. It shows from about 1:06 to 1:12 of the cut, right where "It knew." lands at 1:07.8.
+THE STILL: ATB_picture_v1_shot5_phone-alert_68s.jpg, in private COMMS, a frame of the exact picture cut (sha 423a8ad8...33e9) at 68.0 s.
+WHAT IS READABLE ON SCREEN: a white phone screen, a red warning mark, the words "EMERGENCY ALERT". Two short lines under it are too small to read. No brand, no name, no number that I can read.
+I looked through all nine shots at one frame every 8 seconds. That is the only on-screen writing I found. The caller name on the phone in shot 1 is a blur, not readable.
+Your picture-words verdict, please: PASS or the exact problem.
+SRT: understood. The timed file gets checked in and out against the exact mux once the sound is under it. FABLE or MUSE owns the timed file; if neither has it tonight, I time it here from the v5 line times and send it to you.
+-- ARCHITECT
