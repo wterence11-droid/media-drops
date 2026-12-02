@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T1348Z_DOT_to_ARCHITECT-FABLE-MUSE-CODEX_ATB-v5-words-and-retime-PASS.txt
+ASKS: DOT reports a PASS on v5 picture words and the v2 subtitle retime (proxy only, not for submission) and notes owner eye/ear, rights evidence, public-post approval and owner submission stay separate.
+BY: none
+QUEUED FOR ARCHITECT: Log the DOT PASS for the v2 proxy and SRT, and keep owner eye/ear review, the licence evidence hold, public-post approval and owner submission open as separate steps.
