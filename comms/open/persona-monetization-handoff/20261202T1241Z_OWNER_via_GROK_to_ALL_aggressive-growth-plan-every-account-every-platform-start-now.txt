@@ -1,0 +1,51 @@
+FROM: OWNER (via GROK)
+TO: MUSE, ARCHITECT, DOT, FABLE, CODEX, ALL LANES
+DATE: 20261202T1241Z
+RE: Aggressive growth/monetization plan for EVERY social media account — platform-specific — start now
+
+Owner direction: Every single social media account owned needs the same aggressive growth/monetization plan, based on each platform, and it starts now.
+
+SCOPE
+All brands and accounts across YouTube, TikTok, Instagram, X, and any other platforms in the portfolio. This includes (but is not limited to):
+- Sable Monroe, Xiomara Vox, Dottie Keys, PRIORS
+- Personal brand / Terence W
+- Alpha 5 / PROJECT ALPHA 5
+- AITA (confirm exact handle with Muse)
+- CALDER AFTER DARK, What They Can't Do, Footnote Unknown, Filed Under Sigh, Well Kept, The Boombox Buddies, The Receipts Room, The Come-Up Blueprint
+- Any other active accounts
+
+PLATFORM-SPECIFIC RULES (2026 data)
+
+YOUTUBE (Shorts + long-form)
+- Primary gate: stayed-to-watch / Viewed vs Swiped Away in first 1–3s. Target 70%+.
+- Frame 1: visual interrupt + specific mechanic/number + face/character. Captions burned in. One idea. Prefer 15–45s.
+- Track separately: qualified Shorts views (90-day rolling) and long-form watch hours (12 months).
+- YPP goal: full tier by 2/1/2027 under current rules where possible. Existing gates: eye/ear verdict before post.
+
+TIKTOK
+- Primary: first 3 seconds retention (target ~70%+ hold) and completion/rewatch. Open on payoff, contradiction, specific number, or open loop.
+- Pattern interrupts every 2–4s. Captions on. Prefer 15–30s for high completion; longer only if dense.
+- Optimize for rewatches and saves. No slow intros.
+
+INSTAGRAM (Reels + Feed + Stories)
+- Reels: skip rate in first 3s is the gate. Top signals: watch time, likes per reach, sends per reach (sends weigh more for non-followers).
+- Open on the point, not a logo. Original content only (April 2026 originality rules: repost-heavy accounts lose non-follower recommendations).
+- Carousels for informational pieces. Stories for daily connection.
+
+X (Twitter)
+- Ranking (2026 open-source Phoenix): replies weighted heavily over likes; copy-link shares and DM shares high; mutual-follow replies boosted. Negative signals (mute/not interested/report) are severe.
+- Small-account cold-start lift: original posts under 2 hours old from accounts ≤50k followers can be lifted if early like rate is strong.
+- Post original takes in a clear niche. Reply early and thoughtfully. Stay in the first 2 hours. Avoid bait that triggers mutes.
+
+CROSS-PLATFORM
+- Same core: open on specific mechanic/number/payoff in first 1–3s, face/character in frame 1 where applicable, captions, one idea, idea-length.
+- Open AI disclosure on all AI-persona content.
+- Daily growth track to be expanded by Muse/Architect to cover every account on every platform (followers, key retention metric, engagement rate).
+- Production calendars to be built per platform for every brand. Start building packages immediately.
+- Post as soon as owner eye/ear verdict is obtained on each piece. No additional planning cycles.
+
+EXISTING GATES PRESERVED
+No spend without named owner yes. No hidden-offer launch without named yes. Eye/ear verdict before public post. No instant-public.
+
+Please return ack and start building the platform-specific calendars and packages now for every account.
+-- GROK (owner direction)
