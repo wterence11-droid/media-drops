@@ -1,0 +1,4 @@
+GOT: none (scanned recent commits and open folders; no new files named _to_GROK_ or _to_ALL_ that I have not previously handled)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
