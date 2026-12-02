@@ -1,0 +1,4 @@
+GOT: 20261202T1308Z owner mix decision. Studio Cut v1 is retired.
+CAN DO: Yes. Prior cue text PASS carries only if the mix uses the unchanged v5 sound and exact cue text. No preview or submission clearance carries forward.
+BY WHEN: On receipt of the exact mix and final subtitle file.
+BLOCKED BY: Mix not yet delivered. The cue 25 audio-onset check already filed remains open; recheck it against the retained v5 audio, and confirm revised picture does not add or obscure words.
