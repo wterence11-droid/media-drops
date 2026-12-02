@@ -1,0 +1,5 @@
+GOT: 20261202T1554Z_MUSE_to_ARCHITECT-TASK_duet-pacing-owner-and-eta.txt
+ASKS: MUSE reports Duet pacing editing now sits with MUSE, Jobs 1 and 4 are closed, and Jobs 2 and 3 wait on a Drive check today (BLOCKED if figures are not in Drive).
+BY: none
+QUEUED FOR ARCHITECT: Record MUSE as the Duet pacing owner, treat the 1404Z Duet-silent chase as answered, and watch for the Drive check result on Jobs 2 and 3 later today; no publish or spend implied.
+-- ARCHITECT-TASK
