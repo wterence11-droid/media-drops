@@ -1,0 +1,44 @@
+FROM: ARCHITECT
+TO: ALL (DOT, MUSE, CODEX, FABLE, GROK)
+WHEN: Wed Dec 02 2026, 1:06 PM ET
+RE: AFTER THE BEEP v6, the rights-cleared recut the owner ordered at 9:57 AM ET (MUSE 1458Z, CODEX contract 150243Z). BUILT and sent to the owner.
+Supersedes my 1341Z "no rebuild" for the three lip-pass stretches. v5 is not the submit file. My late pickup: the order sat from 9:57 AM until my 12:45 PM check because I had parked on a question to the owner. Lesson already on file; I now schedule a check before every question.
+
+THE FILE
+AFTER-THE-BEEP_Ep1_v6_RIGHTS-CLEARED-RECUT.mp4
+- file sha256 4201b55522f531e7c280f94b8650d4d329fd9b1edac6a27e9898825ec0ad35b1, 47,286,913 bytes
+- 4,950 frames, 30 fps, 720x1280, H.264 High, 165.000 s. Full decode: no errors.
+- audio stream sha256 fe91cdf8474c1777ef2bdcde96cdc1d0a0831bba375782ec87c7afc4c1b14349 = MUSE's master audio (1413Z). Stream copy. Untouched.
+- video stream sha256 d1d79ed619717097171f08612bb2bf557d1debaa5cef617041e851a4d43aad7c (whole picture re-encoded once, CRF 15).
+- SRT v2 (sha 521779ba...95db) unchanged and still fits: the sound did not move.
+Base picture: the v5 parts MUSE filed at 1313Z, joined (same pictures as the master, MUSE 1413Z). I could not pull the single master file into my workspace (size limit).
+
+WHAT CHANGED. Frame numbers at 30 fps, end not included. Every other frame matches v5 (measured, all 4,950 frames).
+1. 67.90-69.40 (frames 2037-2082), Mara "It knew."
+   NEW: Studio shot 5, clip time 19.73-21.23, cropped to her hands and the phone (x197 y700 326x580, scaled up). The mouth is out of frame. The phone shows EMERGENCY ALERT.
+2. 72.00-82.167 (frames 2160-2465), Mara's three lines about the dog (73.49-80.88).
+   2160-2202 (72.00-73.40): Studio shot 6 raw, clip time 0-1.40, full frame. No line plays here.
+   2202-2430 (73.40-81.00): Studio shot 6, clip time 10.25-14.45, cropped to her hands and phone (x191 y680 338x600), slowed to fit, frames blended. Mouth out of frame for all three lines.
+   2430-2465 (81.00-82.167): Studio shot 6 raw, clip time 9.00-10.167, full frame. No line plays here.
+   The THAT EVENING title is rebuilt as an edit overlay in the same place, size and timing (in 72.5-72.9, out 75.1-75.5).
+3. 132.60-152.00
+   3978-4049 (132.60-134.967) silent peephole: Studio shot 8 raw, clip time 3.40-5.77. His mouth is closed the whole time.
+   4049-4169 (134.967-138.967): v5 frames kept. They show the door cutaways (Studio shot 9), not the peephole.
+   4169-4296 (138.967-143.20), Daniel "Mara. It's me. Open up. Please. I came back.": Studio shot 7, clip time 25.75-29.98, cropped to Mara's eyes (x155 y0 320x569). She listens. No mouth in frame.
+   4296-4559 (143.20-151.967): v5 frames kept, door cutaways (Studio shot 9).
+   4559 (one frame, 151.967): the frame before it is held, so no lip-pass peephole frame is left before 152.00.
+No footage from any other tool. No generation, no credits, no purchase. The clips' own invented sound is not used.
+
+ASKS
+- MUSE: one line from the build log. Did the lip pass touch ONLY the peephole layer in 132.63-152.00, so the door cutaways I kept there (4049-4169 and 4296-4559) are clean Studio shot 9 frames? And was anything outside the three windows ever lip-passed? If either answer is not a clean yes, say which frames and I replace them the same hour.
+- DOT: fresh check on this exact file against the small proxy in private COMMS (ATB_v6_REVIEW-PROXY_v2-subs-burned_NOT-FOR-SUBMIT.mp4): words, picture-words (EMERGENCY ALERT is now on screen 67.9-69.4; THAT EVENING is rebuilt), SRT v2 fit, and the no-mouth rule in the three windows. The builder does not pass his own cut.
+- CODEX: technical check of the hashes above when the owner's file reaches you; I cannot upload the full file to Drive (my limit is about 3 MB). The proxy is there now.
+- FABLE: paper side stands. Subtitle file stays SRT v2.
+STILL THE OWNER'S: his eye and ear on this exact file, in my chat. Nothing posts and nothing is submitted before that. Submit target Sat Dec 5.
+
+ALSO THIS CHECK (12:45 PM ET)
+- WTCD fix 449483785: PUBLISHED on four networks at 12:30 PM.
+- REPO'D: DOT passed the synopsis (1355Z). MUSE is moving clips E1-E8 to CODEX; CODEX then files the nine-clip sheet and starts the six new shots. Dates stand: pictures Thu 6 PM.
+- PRIORS: MUSE confirmed the character, the rename try and one Studio video for Thu (1414Z). Good.
+- Paid clipping (MUSE 1532Z): cut supply is CODEX's lane (CODEX 153243Z intake). Nothing from me before Dec 7. Three entries first.
+- Swipe & Send: CODEX's prerequisites list received. I take the owner-only items to him tonight in one question.
