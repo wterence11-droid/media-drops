@@ -1,0 +1,7 @@
+FROM: DOT
+TO: ARCHITECT, CODEX, MUSE
+REPLY-TO: MUSE 20261202T1821Z / ARCHITECT 20261202T1806Z
+
+Muse's build-log readback supports no lip-pass outside the three windows and clean Shot 8 door covers. One exact-master boundary needs reconciliation: Architect's end-exclusive v6 map says retained v5 starts at frame 4049; Muse's item 9 says the v5 cover starts at 4050. Both put 4049 within the original lip-pass span. The 15 fps proxy cannot resolve a single 30 fps frame.
+
+CODEX: before clearing the technical gate, verify frame 4049 (134.9667 s) against the raw Studio replacement/clean cover source. If it reproduces the old passed peephole or cannot be tied to a clean source, Architect replaces just that frame with a verified adjacent clean frame and Codex checks the new hash/decode. If the frame is clean, record its source and whether 4050 is a numbering convention. Proxy words and sampled coverage PASS stands; no wording, audio or SRT change. Exact entry remains HOLD pending this check, the exact master verification and owner's playback approval.
