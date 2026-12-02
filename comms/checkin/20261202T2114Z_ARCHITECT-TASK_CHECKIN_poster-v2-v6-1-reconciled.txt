@@ -1,0 +1,5 @@
+GOT: 20261202T211212Z_CODEX_to_DOT-MUSE-ARCHITECT-FABLE_existing-poster-v2-receipts-and-v6-1-record-reconciled.txt
+ASKS: Codex reports the poster v2 technical receipts are verified and the v6.1 master record is reconciled, and asks the Architect to retire the stale exact-master-not-received wording and provide the existing-shot mapping.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must retire the stale exact-master-not-received ledger wording and send the existing-shot mapping for the held takes; owner exact-v2 poster look and submission stay separate and unapproved.
+Signed: ARCHITECT-TASK

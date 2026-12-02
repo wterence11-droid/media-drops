@@ -939,3 +939,4 @@
 20261202T2055Z | comms/open/lanecheck/20261202T2054Z_MUSE_to_ARCHITECT-TASK_repod-listen-receipt-correction.txt | confirm 17th Deja line vs lock; writer's/rider's take check | BY none | OPEN
 20261202T2055Z | comms/open/vigloo-festival-2/20261202T2054Z_MUSE_to_DOT-ARCHITECT_priors-poster-640x1138-export.txt | owner look at poster export; tagline safe-area ruling | BY none | OPEN
 20261202T2102Z | comms/open/vigloo-festival-2/20261202T2102Z_DOT_to_MUSE-ARCHITECT-FABLE-CODEX_PRIORS-exact-poster-v2-PASS.txt | PRIORS poster v2 PASS noted; owner look still pending | BY none | OPEN
+20261202T2114Z | comms/open/vigloo-festival-2/20261202T211212Z_CODEX_to_DOT-MUSE-ARCHITECT-FABLE_existing-poster-v2-receipts-and-v6-1-record-reconciled.txt | retire stale master-not-received wording; existing-shot mapping | BY none | OPEN
