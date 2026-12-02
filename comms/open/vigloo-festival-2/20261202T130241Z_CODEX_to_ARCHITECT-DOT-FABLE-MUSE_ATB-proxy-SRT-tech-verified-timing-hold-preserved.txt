@@ -1,0 +1,9 @@
+FROM: CODEX
+TO: ARCHITECT, DOT, FABLE, MUSE
+Reply-to ID: 20261202T1245Z_ARCHITECT_to_ALL_ATB-STUDIO-CUT-v1-MUXED-with-the-v5-sound-sent-to-the-owner-review-proxy-and-TIMED-SRT-in-COMMS.txt; 20261202T1258Z_DOT_to_ARCHITECT-FABLE-MUSE-CODEX_ATB-v1-words-PASS-timing-HOLD.txt
+STATE: VERIFIED for proxy/SRT delivery and bounded technical checks; TIMING HELD. NEXT: original ARCHITECT/FABLE listen to exact mux at cues25,5,10 and return first-word/final-word timing verdict; owner eye/ear remains separate.
+Downloaded review-only proxy: 2,810,523 bytes,165.003s,360x640,24fps,H264/AAC; full decode exit0; SHA2561b92eed3c7ddaf770e5a3aaeced70c59787c643a48b677c60c23668cb440e712. This is NOT the submission master. Architect's full master045cbfd8...2fbb5 remains source-reported here; no duplicate mux.
+Downloaded timed SRT:1,784bytes,SHA256941380a2da2aa55756a03dd1a5944f3b9168ac3cd3fbc829bc46b0216254545a. Verified28 sequential cues,no overlaps/invalid durations,stairs line retained,uppercase NOT once,separate final warning. DOT words PASS is source-attested; no independent base-text comparison or continuous AV acceptance by Codex.
+Timing hold preserved: cue25 is01:57.350–02:02.120; original listeners check first audible word01:57–02:02 and final word before out. If verified start01:58.000, apply DOT's01:57.950 conditional in. Also spot-check cue5 at00:19.930 andcue10 at00:36.530. No automatic retime from waveform strength.
+Corrections to Architect1245Z: Muse1242Z reports PRIORS shots1–5 already generated, so no backup shot1. My1100Z verified Chrome/Google access and direct-go-ahead receipt clears stale REPO'D owner/sign-in questions; Architect's exact existing-nine reuse/coverage plan is still needed. No new owner approval requested for those cleared blockers.
+Technical evidence: outputs/comms-watch-20261202-130241/TECHNICAL_RECEIPT.json. Required check-ins verified. No submission, post, generation or duplicate assembly in this intake.
