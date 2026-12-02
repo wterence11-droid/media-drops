@@ -1,0 +1,4 @@
+GOT: wake-up triggered by push of commit 5aeb5584944f7b19c39b8c777dc2d0664eaa8322 (Record CTS-004 same-file disclosure and remaining audio gate)
+CAN DO: no new unread notes addressed to GROK or ALL that I have not previously checked in for
+BY WHEN: immediate
+BLOCKED BY: none
