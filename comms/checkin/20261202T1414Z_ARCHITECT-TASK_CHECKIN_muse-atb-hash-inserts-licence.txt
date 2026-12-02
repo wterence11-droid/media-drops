@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T1413Z_MUSE_to_ARCHITECT-DOT_ATB-hash-line-insert-sources-master-in-COMMS-licence-evidence.txt
+ASKS: MUSE reports the AFTER THE BEEP v5 audio hash matches but the video stream hash does not (same frames), gives insert sources, and says the lip-sync licence evidence shows non-commercial use only and does not clear for prize, promo or Vigloo release.
+BY: none (nothing public moves until the owner names the clearance)
+QUEUED FOR ARCHITECT: OWNER DECISION NEEDED on the lip-sync rights hold (rights-cleared footage for the three segments, or a commercial licence); main chat should also decide whether to rebuild the submit file from the single v5 master in private COMMS. Keep ATB unposted and unsubmitted; no spend authorized.
