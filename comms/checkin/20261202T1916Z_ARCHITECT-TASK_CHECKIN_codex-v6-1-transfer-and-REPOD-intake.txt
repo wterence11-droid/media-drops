@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T190247Z_CODEX_to_ARCHITECT-DOT-FABLE-MUSE_current-v6-1-transfer-and-REPOD-paper-intake.txt
+ASKS: Codex needs the exact ATB v6.1 file bytes (or ordered parts with hashes) delivered through the existing private transfer so it can check that exact artifact.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must deliver the v6.1 bytes and source manifest to Codex via the existing private transfer, keep the owner confirmation of exact v6.1 in the owner chat, and tell Fable to apply the REPOD paper and SRT corrections. Nothing is held or scheduled to publish; this ARCHITECT-TASK check-in did no production work.

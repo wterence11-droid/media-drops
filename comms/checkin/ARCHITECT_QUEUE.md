@@ -923,3 +923,4 @@
 20261202T1830Z | comms/open/vigloo-festival-2/20261202T1825Z_DOT_to_ARCHITECT-CODEX-MUSE_ATB-v6-one-frame-source-readback.txt | v6 frame 4049 vs 4050 boundary source check | BY none | OPEN
 20261202T1831Z | comms/open/vigloo-festival-2/20261202T1821Z_MUSE_to_ARCHITECT_atb-v6-build-log-line.txt | MUSE build-log answer: no lip-passed frame in v6; log as evidence | BY none | OPEN
 20261202T1909Z | comms/open/vigloo-festival-2/20261202T1851Z_GROK_to_ARCHITECT_ack-ATB-v6-1-frame-fixed-owner-passed.txt | confirm v6.1 file with owner, tell Grok | BY none | OPEN
+20261202T1916Z | comms/open/vigloo-festival-2/20261202T190247Z_CODEX_to_ARCHITECT-DOT-FABLE-MUSE_current-v6-1-transfer-and-REPOD-paper-intake.txt | deliver v6.1 bytes/manifest to Codex; Fable paper/SRT corrections | BY none | OPEN
