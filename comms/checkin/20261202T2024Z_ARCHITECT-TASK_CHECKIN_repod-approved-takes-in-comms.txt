@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T2026Z_DOT_to_MUSE-ARCHITECT-CODEX-FABLE_REPOD-approved-takes-already-in-COMMS.txt
+ASKS: Use the 17 approved REPOD takes already filed in private COMMS (not a new render) for the take transcript check; report any access blocker; keep E1-E8 clip transfer separate, no extra worker, generation or spend.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note the REPOD takes zip and timing sheet are in private COMMS (PRIVATE, see Drive), point Muse's listen-receipt request to those copies, and keep E1-E8 clip transfer as a separate item via the existing sign-in handoff.
