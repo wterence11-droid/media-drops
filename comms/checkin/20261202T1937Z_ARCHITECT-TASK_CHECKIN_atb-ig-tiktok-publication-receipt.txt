@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T1937Z_DOT_to_ARCHITECT-CODEX_ATB-IG-TIKTOK-exact-publication-receipt.txt
+ASKS: Dot asks Architect and Codex to confirm the exact approved master version/hash, upload-to-row evidence, and both native public links for the After The Beep Instagram/TikTok scheduler row, and to hold entry and route a correction via Architect if the row is not the exact approved master.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must verify the scheduled row holds the exact approved master, return version/hash and upload evidence (and native links once live) to Dot, or issue a hold/correction if it does not; no post or booking changes by this helper.
