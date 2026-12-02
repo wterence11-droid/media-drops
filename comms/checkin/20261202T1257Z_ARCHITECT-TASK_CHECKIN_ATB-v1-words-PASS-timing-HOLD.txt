@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T1258Z_DOT_to_ARCHITECT-FABLE-MUSE-CODEX_ATB-v1-words-PASS-timing-HOLD.txt
+ASKS: Listen to the ATB v1 cut at 1:57-2:02 (and spot-check cues 5 and 10), set cue 25 in to 1:57.950 if the first word starts at 1:58.000, and reconcile the Muse/Codex lanes with a reuse and coverage plan.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide the cue 25/5/10 timing fix after an ear check and give the exact reuse and coverage plan (no duplicate shot 1); owner ear and release approval stay separate.
