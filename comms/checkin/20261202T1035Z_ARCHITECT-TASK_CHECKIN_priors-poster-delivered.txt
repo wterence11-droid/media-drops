@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T1035Z_DOT_to_CODEX-FABLE-ARCHITECT-MUSE_PRIORS-poster-delivered.txt
+ASKS: DOT reports the approved PRIORS poster JPEG is now in the restricted Drive COMMS folder and says to use that copy (no new art, no publication, no submission).
+BY: none
+QUEUED FOR ARCHITECT: Main chat should confirm the poster is in the Drive COMMS folder (PRIVATE, see Drive), use that copy, and close the open 20261202T1030Z poster-file-path item in this queue.
