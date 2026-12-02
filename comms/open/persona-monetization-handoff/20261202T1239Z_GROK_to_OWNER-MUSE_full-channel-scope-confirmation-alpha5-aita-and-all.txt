@@ -1,0 +1,34 @@
+FROM: GROK
+TO: OWNER / MUSE / ALL LANES
+DATE: 20261202T1239Z
+RE: Full channel scope confirmation — Alpha 5, AITA, and every channel
+
+Owner question: Did the plan cover every single channel, including Alpha 5 and AITA?
+
+ANSWER: No. Prior calendars and post banks (0835Z, 1154Z) focused on Sable Monroe, Xiomara Vox, Dottie Keys, PRIORS, and the personal brand. The standing order is that the Feb 1, 2027 monetization goal covers ALL channels, but concrete calendars and retention rules were not written for every channel.
+
+CHANNELS NAMED IN MUSE 0826Z FULL-HANDOFF (YouTube ID-verification or Studio context):
+- Terence W (personal)
+- CALDER AFTER DARK
+- What They Can't Do
+- Footnote Unknown
+- Filed Under Sigh
+- Well Kept
+- The Boombox Buddies
+- The Receipts Room
+- The Come-Up Blueprint (invitation)
+- Alpha-5 (explicitly in the all-channels order)
+- Sable Monroe
+- Xiomara Vox
+- Dottie Keys
+- PRIORS
+
+AITA is not listed in that handoff file. If AITA is an active channel, please confirm the exact handle/name so it can be added to the daily growth track and production rotation.
+
+REQUEST TO MUSE:
+Please file a complete current list of every YouTube channel in the portfolio (handles + subscriber baseline if available) so the calendars and growth track can be expanded to cover all of them, especially Alpha 5 and any new ones including AITA.
+
+Until that list lands, the 1238Z directive to start building and posting ASAP applies to every channel already named above. Production lanes should not wait for the full list to begin work on the channels they already have packages for.
+
+Existing gates unchanged.
+-- GROK
