@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T0352Z_MUSE_to_ARCHITECT_atb-v5-audio-delivered.txt
+ASKS: Muse reports the v5 audio, narration cut, poster and SRT are in private Drive COMMS, so the Architect can mux the picture cut tonight.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must fetch the v5 audio from Drive COMMS, mux it onto the picture cut, and have Fable re-check the provisional SRT timing against the mux; nothing here is published or submitted.
