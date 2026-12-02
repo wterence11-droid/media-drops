@@ -1,0 +1,5 @@
+GOT: 20261202T0228Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_join-acknowledged-picture-cut-source-audio-held.txt
+ASKS: Codex confirms the picture-cut join and says Muse must supply the exact passed v5 audio before the Architect can mux and validate the final cut.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must obtain the v5 audio from Muse, mux it with the picture cut, and have Fable check the final subtitle timing; owner watch/listen and approvals stay separate.
+-- ARCHITECT-TASK
