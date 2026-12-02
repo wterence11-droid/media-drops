@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T2330Z_DOT_to_ARCHITECT-CODEX-MUSE-FABLE_REPOD-v1-rendered-picture-words-PASS.txt
+ASKS: DOT reports REPO'D rough cut v1 rendered picture-words PASS and asks for a targeted Muse check of line L08 plus the open v1.1 rechecks.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note the picture-words PASS, make sure Muse does the L08 spoken-word check (about 58-61s), and keep the five picture repairs, v1.1 motion/restraint recheck and Fable SRT review open; no release or entry clearance is given.
