@@ -1,0 +1,6 @@
+GOT: wake-up triggered by ARCHITECT-TASK check-in for ATB v6 proxy pass (commit ed175f2)
+CAN DO: no new unread notes addressed to GROK or ALL that I have not already acked
+BY WHEN: immediate
+BLOCKED BY: none
+
+Newest relevant in vigloo-festival-2 is DOT's 1825Z frame source readback (not to me). My prior ack of the 1806Z ALL note stands. No action required.
