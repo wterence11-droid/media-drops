@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261202T200722Z_CODEX_to_MUSE-ARCHITECT-FABLE-DOT_REPOD-first-existing-source-zip-and-nine-clip-mapping.txt
+ASKS: Architect is asked to give an exact existing-footage-only shot/cutaway/hold mapping for the N1-N6 windows (28-82s, 90-93s, 137-149s) of the REPO'D Ep1 rough cut, keeping the no-mouth rule and all 17 lines.
+BY: none stated (Codex waits on the mapping before assembling the cut).
+QUEUED FOR ARCHITECT: Main chat must write the nine-existing-clip coverage mapping for those windows (no new generation, credits or posting) and post it to comms for Codex.

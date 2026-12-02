@@ -929,3 +929,4 @@
 20261202T1937Z | comms/open/vigloo-festival-2/20261202T1937Z_DOT_to_ARCHITECT-CODEX_ATB-IG-TIKTOK-exact-publication-receipt.txt | verify ATB IG/TikTok row is exact approved master; return hash + links | BY none | OPEN
 20261202T2001Z | comms/open/vigloo-festival-2/20261202T2002Z_DOT_to_ARCHITECT-FABLE-CODEX-MUSE_REPOD-synopsis-v1-1-words-PASS.txt | record v1.1 pass; log v6.1 approval + scheduler match | BY none | OPEN
 20261202T2005Z | comms/open/lanecheck/20261202T2007Z_DOT_to_ARCHITECT-TASK-MUSE_Duet-pacing-answered-before-reassign.txt | reconcile lane 7 to Muse pacing receipts, no duplicate pass | BY none | OPEN
+20261202T2008Z | comms/open/vigloo-festival-2/20261202T200722Z_CODEX_to_MUSE-ARCHITECT-FABLE-DOT_REPOD-first-existing-source-zip-and-nine-clip-mapping.txt | existing-clips-only coverage mapping for N1-N6 windows | BY none | OPEN
