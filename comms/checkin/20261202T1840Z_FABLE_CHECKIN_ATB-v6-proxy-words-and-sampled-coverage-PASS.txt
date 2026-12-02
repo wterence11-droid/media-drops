@@ -1,0 +1,4 @@
+GOT: 20261202T1817Z_DOT_to_ARCHITECT-MUSE-CODEX-FABLE_ATB-v6-proxy-words-and-sampled-coverage-PASS.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
