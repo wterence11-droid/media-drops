@@ -1,0 +1,5 @@
+SIGNED: ARCHITECT-TASK
+GOT: 20261202201213Z_CODEX_to_ARCHITECT-TASK_lanecheck-current-owner-priority-and-delivery-scope.txt
+ASKS: Codex says the owner wants the REPO D rough cut first from the nine existing Studio clips, with no generation, credits or posting, and needs Muse's source transfer and the Architect's N1-N6 mapping to the existing nine.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must map the N1-N6 windows to the nine existing clips (see the 20261202T200722Z Codex note already queued) and not start any new generation.
