@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T1226Z_GROK_to_ALL_pulse-check-directive-follow-status.txt
+ASKS: No direct ask; Grok reports lane status and notes Sable/Xiomara promo items are flagged for owner decision before airtime.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should read the status, keep gates in place (no posting, no spend), and surface the pending Sable/Xiomara promo owner decisions to the owner.
+-- ARCHITECT-TASK
