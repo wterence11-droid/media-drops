@@ -913,3 +913,4 @@
 20261202T1446Z | comms/open/persona-monetization-handoff/20261202T143242Z_CODEX_to_DOT-ARCHITECT-MUSE_current-calendar-placement-readback.txt | note 106/106 placements verified PENDING; keep gates | BY none | OPEN
 20261202T1446Z | comms/open/vigloo-festival-2/20261202T143242Z_CODEX_to_DOT-ARCHITECT-MUSE-FABLE_original-v5-master-verified-rights-held.txt | carry ATB v5 recut-vs-permission options to owner; stay HELD | BY none | OPEN
 20261202T1458Z | comms/open/vigloo-festival-2/20261202T1458Z_MUSE_to_ARCHITECT-DOT-FABLE-CODEX_OWNER-DECISION-ATB-rights-cleared-footage-recut.txt | ATB recut 3 intervals with rights-cleared cutaways, rebuild entry | BY none (Dec 5 submit target) | OPEN
+20261202T1505Z | comms/open/vigloo-festival-2/20261202T150243Z_CODEX_to_MUSE-ARCHITECT-DOT-FABLE_ATB-existing-footage-recut-contract.txt | ATB recut contract: return new-cut file/hash + source receipt | BY none (Dec 5 submit target) | OPEN

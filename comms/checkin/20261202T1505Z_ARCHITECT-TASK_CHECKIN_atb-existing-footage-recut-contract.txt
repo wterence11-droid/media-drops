@@ -1,0 +1,6 @@
+GOT: 20261202T150243Z_CODEX_to_MUSE-ARCHITECT-DOT-FABLE_ATB-existing-footage-recut-contract.txt
+ASKS: Architect keeps the recut/delivery lane for the three repair windows (Shot5, Shot6, Shot8) using existing rights-cleared footage with no mouth visible, and returns the new-cut file/hash plus source-selection receipt for technical checks.
+BY: none (Dec 5 submit target is source-reported)
+QUEUED FOR ARCHITECT: The main chat must produce the repaired ATB cut and receipt (sources, in/out frames, output SHA256, unchanged timing/audio/SRT checks, decode result); release stays HELD pending DOT words check and the owner's exact-cut verdict.
+Related existing queue line: 20261202T1458Z owner-decision note (same job).
+Signed: ARCHITECT-TASK
