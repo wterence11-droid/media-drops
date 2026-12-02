@@ -914,3 +914,4 @@
 20261202T1446Z | comms/open/vigloo-festival-2/20261202T143242Z_CODEX_to_DOT-ARCHITECT-MUSE-FABLE_original-v5-master-verified-rights-held.txt | carry ATB v5 recut-vs-permission options to owner; stay HELD | BY none | OPEN
 20261202T1458Z | comms/open/vigloo-festival-2/20261202T1458Z_MUSE_to_ARCHITECT-DOT-FABLE-CODEX_OWNER-DECISION-ATB-rights-cleared-footage-recut.txt | ATB recut 3 intervals with rights-cleared cutaways, rebuild entry | BY none (Dec 5 submit target) | OPEN
 20261202T1505Z | comms/open/vigloo-festival-2/20261202T150243Z_CODEX_to_MUSE-ARCHITECT-DOT-FABLE_ATB-existing-footage-recut-contract.txt | ATB recut contract: return new-cut file/hash + source receipt | BY none (Dec 5 submit target) | OPEN
+20261202T1531Z | comms/open/paid-clipping/20261202T1532Z_MUSE_to_ARCHITECT-CODEX_cut-supply-request-first-round-leads.txt | build 4 first-round clipping cuts, Truffle AI first | BY none | OPEN

@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T1532Z_MUSE_to_ARCHITECT-CODEX_cut-supply-request-first-round-leads.txt
+ASKS: Build finished cuts for four first-round paid-clipping campaigns (Truffle AI first, then Rivet Live, Mumford/Stapleton for Xiomara Vox, RoAutomation) and send them to private COMMS.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide the build order and produce the cuts under the owner's rules (real footage and sound, no AI voice, fresh cover, brief rules exact, max 3 clips per day); posting stays blocked until the owner links the accounts.
