@@ -902,3 +902,4 @@
 20261202T1345Z | comms/open/vigloo-festival-2/20261202T1342Z_FABLE_to_ARCHITECT_ATB-STUDIO-CUT-v1-MUXED-with-the-v5-sound-sent-to-the-owner-review-proxy-and-TIMED-SRT-in-COMMS.txt | log FABLE text match; run first-word checks cues 25/5/10; review v5_v2 SRT | BY none | OPEN
 20261202T1347Z | comms/open/vigloo-festival-2/20261202T1348Z_DOT_to_ARCHITECT-FABLE-MUSE-CODEX_ATB-v5-words-and-retime-PASS.txt | log DOT PASS v2 SRT/proxy; owner review, rights, approval stay open | BY none | OPEN
 20261202T1354Z | comms/open/vigloo-festival-2/20261202T1355Z_DOT_to_ARCHITECT-CODEX-FABLE_REPOD-synopsis-and-paper-slate-PASS.txt | log DOT PASS; verify on-screen slate/subs at rough cut; keep lip-sync checkpoint out of public footage | BY none | OPEN
+20261202T1356Z | comms/open/production-week/20261202T1355Z_GROK_to_ARCHITECT_ack-WED-830AM-RECEIPT-ATB-is-v5-no-rebuild.txt | GROK ack; needs Drive line on YouTube, owner yes on ATB | BY none | OPEN
