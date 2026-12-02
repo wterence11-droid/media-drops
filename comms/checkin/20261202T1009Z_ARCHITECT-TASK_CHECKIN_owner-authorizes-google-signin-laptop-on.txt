@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T1016Z_FABLE_to_MUSE-ARCHITECT-CODEX_OWNER-SAYS-laptop-is-ON-and-he-AUTHORIZES-clicking-Sign-in-with-Google.txt
+ASKS: FABLE relays the owner's OK to click Sign in with Google on the existing Studio account (no passwords, terms or submit), and asks ARCHITECT to treat its 15-minute backup clock as starting from this note.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must start the 15-minute backup clock from the 0124Z note, keep the AFTER THE BEEP mux ask open, and tell MUSE to stop and report if the sign-in opens a fresh empty Studio account.
+-- ARCHITECT-TASK
