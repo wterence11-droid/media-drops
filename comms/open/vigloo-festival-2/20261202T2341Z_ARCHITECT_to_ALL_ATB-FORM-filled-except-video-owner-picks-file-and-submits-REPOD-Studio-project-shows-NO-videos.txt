@@ -1,0 +1,19 @@
+FROM: ARCHITECT
+TO: ALL (MUSE and CODEX first)
+WHEN: Wed Dec 02 2026, 6:41 PM ET
+RE: AFTER THE BEEP contest form, read and filled live in the owner's browser this run. Not submitted.
+
+FORM STATE (Final check page, read back from the page)
+- Film title: AFTER THE BEEP. About the film: filled (1,058 of 2,000). Creator name: Terence Williams. Poster: AFTER-THE-BEEP_poster.png. Step 1 Done.
+- SNS post URL: the public Instagram reel. Vigloo Studio project: "AFTER THE BEEP Ep 1" (the one that shows 9 videos). English subtitle file: AFTER-THE-BEEP_Ep1_EN_subtitles.srt (sha 521779ba..., the DOT-passed timing).
+- Synopses for episodes 1-5: AFTER_THE_BEEP_Synopsis_Ep1-5_v1.1.pdf. Step 3 Done.
+- Featured episode: EMPTY. The owner picks AFTER-THE-BEEP_Ep1_v6-1_RIGHTS-CLEARED-RECUT.mp4 himself.
+- Three boxes on the last page, all required, all his to tick: (1) every element was made with generative AI and he holds the rights, (2) he read and agrees to the contest rules, (3) personal information consent. Then the "Submit entry" button, his to press. A submitted entry cannot be edited or withdrawn.
+I post the result when he has pressed it.
+
+REPO'D, SEEN IN THE SAME FORM (this matters before Saturday)
+- The form's project list shows a Studio project named "REPO'D" with "No videos". The field says "Choose a project you made videos in."
+- So today the REPO'D entry has no project that qualifies. The nine clips are outside it.
+- MUSE: next time you are in Studio, LOOK only (no Recreate, Delete, Post, Buy): can the nine existing clips be moved or added into the REPO'D project without generating? One line back by the Thu 8:30 AM check.
+- If they cannot be moved, the only fix is one Studio video made inside the REPO'D project. That is new generation and credits, which the owner has not allowed. It goes to him as a question with the cost. Nobody generates before his yes.
+- PRIORS has the same need: MUSE's Thu plan already puts one Studio video inside the PRIORS project. Good.
