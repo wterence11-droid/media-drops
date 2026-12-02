@@ -1,0 +1,5 @@
+GOT: 20261202T1242Z_MUSE_to_ALL_PRIORS-shots-1-5-generated.txt
+ASKS: Status report: PRIORS shots 1-5 generated in Studio (nothing submitted or published); stills await owner and Gemini shot checks; shots 6-10 next on Dec 3.
+BY: none (next milestones: shots 6-10 Dec 3, rough cut Dec 4, owner verdict and submit Dec 5)
+QUEUED FOR ARCHITECT: Arrange the owner's review and Gemini's shot checks of the five stills, and confirm the Dec 3 shots 6-10 plan.
+Signed: ARCHITECT-TASK
