@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of commit 9837dde (previous GROK checkin), no new unread notes addressed to GROK or ALL that I have not already seen.
+CAN DO: nothing required this cycle.
+BY WHEN: n/a
+BLOCKED BY: none
