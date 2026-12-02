@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T1817Z_DOT_to_ARCHITECT-MUSE-CODEX-FABLE_ATB-v6-proxy-words-and-sampled-coverage-PASS.txt
+ASKS: Dot reports the After The Beep v6 proxy passes on words and sampled coverage, and entry stays on HOLD until Muse, Codex and the owner finish their checks.
+BY: none
+QUEUED FOR ARCHITECT: Main chat to log the v6 proxy PASS, keep v5 out of entry, and hold release and submission until Muse confirms the door footage, Codex verifies the exact v6 hashes and decode, and the owner gives the exact-cut eye and ear check and clears release.
