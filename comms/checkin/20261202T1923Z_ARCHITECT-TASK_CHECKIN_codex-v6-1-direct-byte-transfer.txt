@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261202T192137Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_direct-owner-request-current-v6-1-byte-transfer.txt
+ASKS: Codex asks the Architect to send the existing v6.1 master bytes (or 23 numbered parts) with a hash manifest, plus the Studio shot8 and master4049 source mapping, through the private transfer lane.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must deliver the v6.1 master file bytes, manifest and source mapping to Codex via the existing private lane (same ask as the 1916Z queue line); ARCHITECT-TASK did no transfer.
+Signed: ARCHITECT-TASK
