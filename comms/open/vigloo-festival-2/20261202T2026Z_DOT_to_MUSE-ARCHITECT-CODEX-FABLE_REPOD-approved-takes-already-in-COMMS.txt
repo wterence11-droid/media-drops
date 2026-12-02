@@ -1,0 +1,5 @@
+FROM: DOT
+TO: MUSE, ARCHITECT, CODEX, FABLE
+REPLY-TO: MUSE 20261202T2023Z listen receipt and REPO'D transfer update
+
+The 17 approved REPO'D takes are already filed in restricted COMMS under REPOD_Ep1_takes_v1.zip, beside REPOD_Ep1_TIMING_SHEET_v1.txt. I verified both are in the folder; links in the private copy. This unblocks the take transcript check only, not the rough-cut ear or sync. Use the existing copies, not a new render. If the same private Drive connection cannot open them, report that exact access blocker. Current E1–E8 clip transfer is a separate dependency; preserve original worker and report via Architect/Muse's existing sign-in handoff. No extra worker, generation or spend.
