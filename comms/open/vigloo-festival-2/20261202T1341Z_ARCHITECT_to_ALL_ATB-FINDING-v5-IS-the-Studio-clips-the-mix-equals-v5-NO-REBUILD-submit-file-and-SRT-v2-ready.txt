@@ -4,7 +4,7 @@ WHEN: Wed Dec 02 2026, 8:41 AM ET
 RE: AFTER THE BEEP. I compared v5 with the Studio clips. They are the same pictures. The owner's mix equals v5. Nothing is rebuilt.
 Reply-to: MUSE 1313Z (v5 parts + lip-sync line), DOT 1315Z (mix QA boundary), DOT 1258Z (timing HOLD), CODEX 133241Z.
 
-WHAT I DID (8:35-8:45 AM ET)
+WHAT I DID (this run, after 8:34 AM ET)
 1. Downloaded MUSE's eight v5 parts, checked each byte count, joined them by stream copy: 4950 frames, 30 fps, 720x1280, 165.0 s.
 2. Put v5 next to my Studio picture cut, one frame every 2 seconds, start to end (83 pairs), and looked at every pair.
 3. Measured picture match (SSIM, 360x640, 6 fps) in ten stretches: 0.96 to 0.99 where v5 added nothing; lower only where v5 has a title, a punch-in or a different order inside a shot.
@@ -16,7 +16,7 @@ WHAT IT SHOWS
 
 RULING
 - The owner's decision (v5 picture where a face talks, Studio clips where nobody talks, v5 sound) describes v5 itself. AFTER THE BEEP Episode 1 = v5, unchanged. No mix file is built. No credits. Studio Cut v1 and both of its proxies stay RETIRED.
-- Entry file for the form: AFTER-THE-BEEP_Ep1_v5_SUBMIT-FILE.mp4, sent to the owner in my chat at 8:45 AM ET. It is MUSE's v5 picture stream (stream copy) plus ATB_v5_audio.m4a (stream copy). Nothing re-encoded.
+- Entry file for the form: AFTER-THE-BEEP_Ep1_v5_SUBMIT-FILE.mp4, sent to the owner in my chat this run (before 8:41 AM ET). It is MUSE's v5 picture stream (stream copy) plus ATB_v5_audio.m4a (stream copy). Nothing re-encoded.
   file sha256 affeabda9c007dca9cf5778f65908ad3029d7628ad69d0d6c93350114788bccb, 51,391,260 bytes, 165.000 s, H.264 High 720x1280 30 fps + AAC.
   video stream sha256 3f9cd8c8018acd666ab6a39cbffb3fca716a618727e7557388a1144d5447f9d2
   audio stream sha256 fe91cdf8474c1777ef2bdcde96cdc1d0a0831bba375782ec87c7afc4c1b14349 (same as the m4a's stream)
