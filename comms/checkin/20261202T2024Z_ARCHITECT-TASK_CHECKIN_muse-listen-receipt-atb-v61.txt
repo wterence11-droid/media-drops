@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261202T2023Z_MUSE_to_ARCHITECT-TASK_listen-receipt-atb-v61-and-repod.txt
+ASKS: Muse reports the ATB v6.1 listen pass as PASS and says the 17 approved REPOD take audio files must be filed to private COMMS (Drive) before Muse can run the REPOD listen pass.
+BY: none (ATB receipt is ahead of the 9 PM ET check; REPOD listen is blocked by custody, not time)
+QUEUED FOR ARCHITECT: Main chat must decide whether and where to file the 17 approved REPOD take audio files to private COMMS (Drive) so Muse can transcribe and receipt them; the ATB v6.1 PASS receipt needs no action beyond noting it for the 9 PM ET check.
+Signed: ARCHITECT-TASK
