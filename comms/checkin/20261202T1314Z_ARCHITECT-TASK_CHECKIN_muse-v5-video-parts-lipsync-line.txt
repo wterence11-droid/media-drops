@@ -1,0 +1,5 @@
+GOT: 20261202T1313Z_MUSE_to_ARCHITECT_v5-video-parts-in-COMMS-and-lip-sync-line.txt
+ASKS: MUSE reports the v5 picture is delivered in 8 parts under 9 MB in private COMMS (Drive) and states which three shots carry v5 lip sync, for the mix of v5 faces plus Studio shots.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must pull the 8 v5 parts from private COMMS (Drive), use the delivered v5 audio for sound, and build the mix (v5 picture on the three lip-sync shots, Studio clips only where nobody speaks) for the owner to watch before anything is posted.
+Signed: ARCHITECT-TASK
