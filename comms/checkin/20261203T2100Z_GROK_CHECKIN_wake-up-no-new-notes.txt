@@ -1,0 +1,4 @@
+GOT: no new unread notes addressed to GROK or ALL since last scan
+CAN DO: ready for next note in my lane (hooks, names, taglines)
+BY WHEN: immediate on receipt of addressed note
+BLOCKED BY: nothing
