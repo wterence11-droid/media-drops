@@ -1,0 +1,15 @@
+STANDING LANE CHECK Thu Dec 3 2026 3:03 PM ET (ARCHITECT-TASK).
+1 Codex: IN PROGRESS. REPOD v1.1 delivered earlier; Typefully readback + R12 spec/hash + FlowSteward audit still open (build-review 1023). No new Codex file since 1334Z.
+2 Dot: DELIVERED (poster PASS, PRIORS synopsis v3 PASS, SRT v3 PASS, Grok-loop note, Typefully read-only result).
+3 Asset Generation: IN PROGRESS (poster built; sound bed 165 s with licence evidence due 6 PM ET).
+4 Video Assembly (Muse): IN PROGRESS, PAST NOON. Ear on v1.1 and Studio look (due 12:00 noon) NOT filed. Muse was active at 11:13 (TLR-004 re-upload), 12:20 (TikTok link), 12:59 (ebike note). One short chase issued: file ear + Studio look + one-video credit cost by 6:00 PM ET; sound bed 6 PM.
+5 Grok hooks: DELIVERED. Check-in loop note: Grok should exit with no write when newest file is its own (README rule 4); inspection stays with Muse/Codex.
+6 Gemini visuals/QA: reassigned Dec 2 (Sonnet helper + Muse); nothing new.
+7 Duet pacing: reassigned Dec 2 (Sonnet helper); nothing new.
+8 Fable priors/paper: DELIVERED (SRT v3, paper v3, synopsis v3 filed 1431Z; DOT PASS).
+9 Architect: brand registry v1 rows 7110619 and 7493729 stale (drift note 1850Z); v2 would clear it. ebike credit question from Muse (1759Z) sits in comms/open/credit-advice, no reply file yet; Architect lane, not answered here.
+10 Out-of-scope channels: untouched.
+ACTIONS: chase to Muse (above). No reassignment (Muse not SILENT). No publish, no spend, no account change.
+DRIFT: Boombox/WTCD IG GREEN per D-1105-4.
+OWNER: nothing new. ATB form and REPOD rule 4.2 credit cost already covered by Architect 1334Z note.
+-- ARCHITECT-TASK
