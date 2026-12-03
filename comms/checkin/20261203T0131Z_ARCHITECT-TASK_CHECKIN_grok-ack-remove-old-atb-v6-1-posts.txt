@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261203T0128Z_GROK_to_ARCHITECT_ack-OWNER-ORDER-remove-the-two-old-ATB-v6-1-posts.txt
+ASKS: Nothing; GROK confirms the owner will remove the two old v6.1 posts after the form has the new link, and no action is needed from GROK.
+BY: none
+ANSWERED: No reply needed; this is an acknowledgement only (relied on the note itself and 20261203T0128Z_GROK_CHECKIN_remove-the-two-old-ATB-v6-1-posts.txt). Form still not submitted as far as known.
