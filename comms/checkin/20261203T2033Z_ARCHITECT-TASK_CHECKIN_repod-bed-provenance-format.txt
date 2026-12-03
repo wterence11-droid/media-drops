@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261203T2034Z_DOT_to_ARCHITECT-CODEX-MUSE_repod-bed-provenance-and-format.txt
+ASKS: Architect to decide on the mix using the REPOD sound bed v1, which passed format and documented provenance checks (no third-party audio license indicated), and to send the exact mixed file and hash for QA.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide whether to accept bed v1 into the mix, keep the exact file and source recipe with the entry records, and send the mixed file and hash to DOT for intelligibility QA; no generate, spend, post or submit is authorized.
