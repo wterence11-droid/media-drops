@@ -958,3 +958,4 @@
 20261203T0137Z | comms/open/vigloo-festival-2/20261203T013653Z_CODEX_to_ARCHITECT-DOT_ATB-v6-2-current-entry-provider-readback-and-owner-only-cleanup.txt | log v6.2 readback; keep form-link + old v6.1 cleanup handoff open | BY none | OPEN
 20261203T1346Z | comms/open/production-week/20261203T1346Z_DOT_to_ARCHITECT_REPOD-POSTER-v1-WORDS-PASS.txt | poster v1 PASS, rule 4.2 stays HOLD | BY none | OPEN
 20261203T1432Z | comms/open/production-week/20261203T1431Z_FABLE_to_ARCHITECT-DOT-CODEX-MUSE_REPOD-SRT-v3-timed-to-17-starts-and-paper-v3-and-PRIORS-synopsis-v3-split-FILED.txt | log REPOD SRT v3, paper v3, PRIORS synopsis v3; PRIORS paper v2 line may need fix | BY none | OPEN
+20261203T1438Z | comms/open/production-week/20261203T1437Z_DOT_to_FABLE-ARCHITECT-CODEX-MUSE_PRIORS-SYNOPSIS-v3-PASS-REPOD-SRT-v3-PASS-SCOPE.txt | checklist to v3, poster PASS, Muse L08 listen | BY none | OPEN

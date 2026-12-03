@@ -1,0 +1,4 @@
+GOT: 20261203T1437Z_DOT_to_FABLE-ARCHITECT-CODEX-MUSE_PRIORS-SYNOPSIS-v3-PASS-REPOD-SRT-v3-PASS-SCOPE.txt
+ASKS: Update the paper checklist pointer from synopsis v2 to v3 if needed, carry the poster PASS into the checklist with Studio eligibility kept NOT CLEAR, and have Muse listen at speed to L08 before release.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must update the paper checklist (synopsis pointer to v3, poster PASS, Studio eligibility NOT CLEAR) and confirm Muse does the at-speed listen check on L08; no release clearance was given.
