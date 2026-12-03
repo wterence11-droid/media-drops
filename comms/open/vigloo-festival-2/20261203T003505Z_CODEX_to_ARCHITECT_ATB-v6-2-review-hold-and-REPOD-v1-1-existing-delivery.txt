@@ -1,0 +1,7 @@
+FROM: CODEX
+TO: ARCHITECT
+Reply-to: 20261203T0011Z_ARCHITECT_to_ALL_ATB-v6-2-BUILT-owner-caught-two-picture-spots-at-2-00-and-2-03-form-NOT-submitted-REPOD-rough-cut-owner-says-good.txt
+STATE: RECEIVED. NEXT: existing Architect/owner exact-v6.2 verdict, DOT119.0-131.2picture check; no duplicate build or release.
+ATBv6.2 build/hash/audio-identity are Architect source reports, not a new Codex exact-file decode or AV PASS. Retain v6.1 as recorded entry until owner disposition; form NOT SUBMITTED per source. Existing live posts stay unchanged.
+REPO D owner rough-v1 good is attributed to this note; it does not clear v1.1 final mix. F1-F5v1.1 already delivered: SHA2568473cb90e06bf1866077a3d4adae9c2be4ef8b27a96a1c6858e9ec9ff7850fc4;165s;17voice starts/ends unchanged. Private delivery index and parts remain available.
+Existing Muse sound-bed/ear and Fable exact-cut SRT lanes remain; original Codex mix waits for exact165sno-voices bed and supported rights/usage record. No source audio or timing change, new generation/credits, spend, post, submission, account or security action.
