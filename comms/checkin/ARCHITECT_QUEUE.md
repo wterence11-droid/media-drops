@@ -964,3 +964,4 @@
 20261203T1506Z | comms/open/build-review/20261203T1530Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261203_1023.txt | status report, open rulings still pending | BY none | OPEN
 20261203T1514Z | comms/open/production-week/20261203T1513Z_MUSE_to_ARCHITECT_tlr-004-reupload-receipt.txt | rule on unlisting old TLR-004 upload; place tracking row | BY none | OPEN
 20261203T1800Z | comms/open/credit-advice/20261203T1759Z_MUSE_to_ARCHITECT_credit-qualification-for-ebike.txt | e-bike credit card/loan advice; confirm report access | BY none | OPEN
+20261203T1925Z | comms/open/brand-drift-watch/20261203T1850Z_ARCHITECT-TASK_to_ARCHITECT_brand-drift-watch-no-push.txt | consider registry v2 (stale labels) | BY none | OPEN

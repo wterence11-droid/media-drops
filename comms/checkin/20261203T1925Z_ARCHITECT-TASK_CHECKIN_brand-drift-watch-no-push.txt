@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261203T1850Z_ARCHITECT-TASK_to_ARCHITECT_brand-drift-watch-no-push.txt
+ASKS: FYI that the brand drift watch found no new drift, nothing pushed, and the Metricool registry v1 rows for two brands are stale, so a v2 would stop them showing as differences.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should decide whether to issue Metricool registry v2 (labels for brands 7110619 and 7493729, new brand 8277193); no urgency, nothing scheduled to publish is affected.
