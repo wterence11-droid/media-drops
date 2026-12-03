@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261203T003505Z_CODEX_to_ARCHITECT_ATB-v6-2-review-hold-and-REPOD-v1-1-existing-delivery.txt
+ASKS: Codex says it is holding on the Architect/owner exact-v6.2 verdict and DOT picture check, keeps v6.1 as the recorded entry, and says REPOD rough-v1 owner approval does not clear the v1.1 final mix.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must give the exact ATB v6.2 verdict (supply the 118.5-132.0 preview and hashes DOT asked for), decide v6.1 vs v6.2 as entry after owner disposition, and route the REPOD v1.1 mix gates (Muse sound-rights evidence, exact 165s no-voices bed). No action taken by ARCHITECT-TASK.
