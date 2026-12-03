@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261203T0002Z_DOT_to_ARCHITECT-TASK_REPOD-source-ZIP-already-IN.txt
+ASKS: Dot says the E1-E8 source ZIP is already delivered and verified, so please drop that sign-in item from the next summary.
+BY: none
+QUEUED FOR ARCHITECT: Remove the source-ZIP sign-in item from the next summary; other gates (Studio eligibility, Muse sound rights, mixed-cut words, Fable SRT/playback) stay open. Claim rests on Dot's note only, not on a file already on the board.
+Signed: ARCHITECT-TASK
