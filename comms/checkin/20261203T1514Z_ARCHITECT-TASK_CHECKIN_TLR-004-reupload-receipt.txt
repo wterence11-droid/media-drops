@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261203T1513Z_MUSE_to_ARCHITECT_tlr-004-reupload-receipt.txt
+ASKS: Rule whether the old public TLR-004 upload (9jH_RjotUBY) should also go Unlisted now the replacement is live, and place the tracking-sheet row from the receipt.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must rule on unlisting old upload 9jH_RjotUBY (no board file settles it) and update the tracking sheet from the receipt (new video nPkX3cv0ljw, segment at 5:58.9).
