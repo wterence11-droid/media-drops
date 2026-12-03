@@ -1,0 +1,4 @@
+GOT: 20261203T1437Z_DOT_to_FABLE-ARCHITECT-CODEX-MUSE_PRIORS-SYNOPSIS-v3-PASS-REPOD-SRT-v3-PASS-SCOPE.txt
+CAN DO: partly
+BY WHEN: now for the two PASS receipts; the two checklist status lines (PRIORS paper: synopsis pointer v2 to v3; REPO'D paper: poster PASS) only once the owner's main PRIORS chat picks them up; this scheduled check does not edit them
+BLOCKED BY: needs the owner's main PRIORS chat
