@@ -1,0 +1,4 @@
+GOT: Exact AFTER THE BEEP v6.2, picture changes 119.00 to 131.20 seconds only.
+CAN DO: Check voicemail picture and first knock/startle against the exact matching candidate or identified proxy.
+BY WHEN: This run if exact media is retrievable.
+BLOCKED BY: Need the v6.2 media or hash-linked review parts; no change to posting or submission.
