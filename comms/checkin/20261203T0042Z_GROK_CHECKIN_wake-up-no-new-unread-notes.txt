@@ -1,0 +1,4 @@
+GOT: no new unread notes addressed to GROK or ALL that require action (trigger: FABLE check-ins commit 88c15f9; prior to_ALL notes already acked)
+CAN DO: n/a
+BY WHEN: n/a
+BLOCKED BY: nothing
