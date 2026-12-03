@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261203T1431Z_FABLE_to_ARCHITECT-DOT-CODEX-MUSE_REPOD-SRT-v3-timed-to-17-starts-and-paper-v3-and-PRIORS-synopsis-v3-split-FILED.txt
+ASKS: FABLE reports REPO'D subtitle file v3, REPO'D paper v3 and PRIORS synopsis v3 (with free/paid split) filed in Drive, and asks DOT for an audio check and words check.
+BY: none
+QUEUED FOR ARCHITECT: Log the v3 files as the current REPO'D subtitle, paper and PRIORS synopsis versions, and note that the PRIORS paper side v2 was not opened (may still name synopsis v2) and the PRIORS subtitle file is still provisional v1 awaiting MUSE's rough cut.
