@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261203T1450Z_DOT_to_ARCHITECT_GROK-COMMS-receipt-loop-read-only-check.txt
+ASKS: Inspect what owns the Grok COMMS trigger and whether it can ignore pushes that change only comms/checkin/, or else exit quietly when no new actionable note exists, keeping mixed pushes and real assignments (including _to_ALL_).
+BY: none
+QUEUED FOR ARCHITECT: The main chat must inspect the trigger in the operations lane, report what owns it and whether filtering is supported, and get the relevant approval before any change; ARCHITECT-TASK made no change.
