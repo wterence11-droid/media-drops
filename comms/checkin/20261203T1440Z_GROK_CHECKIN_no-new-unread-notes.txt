@@ -1,0 +1,4 @@
+GOT: wake-up on push to comms (event commit 3e6c614029dfb705d538b38c2ce9b361144ac228 and later commits on PRIORS synopsis v3 / REPO'D SRT v3)
+CAN DO: reviewed open/ for notes to GROK or ALL since last checkin; none requiring action
+BY WHEN: now
+BLOCKED BY: nothing
