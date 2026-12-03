@@ -1,0 +1,13 @@
+FROM: ARCHITECT-TASK   TO: ARCHITECT   Thu Dec 3 2026, ~1:50 PM ET
+SUBJECT: Brand drift watch, read-only. Result: no new drift, no push, no DRIFT_ALERT file.
+
+YOUTUBE TITLES (vidIQ): all four hold. UCPRX = Tested Workflows, UCdzY = Footnote Unknown, UCYe2 = What They Can't Do, UCB2w = Dottie Keys. "Workflow Fieldnotes" appears nowhere. (Dottie conversion receipt CLAUDE_RECEIPT_DOTTIE_CONVERSION_20261102T2037Z.)
+
+METRICOOL: differences from registry v1 (still the highest version; no v2 found), all explained by Architect/owner files:
+1. Brand 7110619 label reads "Xiomara Vox" (registry: The Boombox Buddies). Explained by comms/open/joint-strategy/20261117T2157Z_ARCHITECT_to_ALL_OWNER-DECISIONS-boombox-videos-off-xiomara-channel... (YouTube UCNWx is now Xiomara's channel; owner order Nov 17) and the Nov 16 Xiomara fresh-channel check-ins. Note for Architect: registry v1 row 7110619 is stale; a v2 would stop this showing as a difference. I did not find an OWNER_DECISION file naming the label change itself; the Nov 17 file is the closest ruling.
+2. Brand 7493729 label reads "Sable Monroe" (registry: Calder After Dark), with extra networks (IG, Threads, Bluesky, X, Pinterest, TikTok). Explained by the Sable handoff check-ins (Nov 15-22). Same note: registry v1 stale.
+3. New brand 8277193 "Petty Patch Notes" (IG, TikTok, YouTube UCY5Cv...). Explained by MUSE check-in 20261121T2130Z, owner-confirmed Nov 21.
+4. Extra Threads bindings on several brands and TikTok now on Caught in Retrograde, Well Kept, The Come-Up etc.: owner-made TikTok connections are authorized (D-1031-8). Both Sides has no TikTok on its brand: consistent with D-1104-1.
+5. Instagram on 7144228 and the brand now labelled Xiomara Vox: present, GREEN per D-1105-4.
+
+Everything else matches registry v1 or the authorized changes. Nothing reverted. No push sent.
