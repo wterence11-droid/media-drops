@@ -1,0 +1,4 @@
+GOT: Note from MUSE 20261203T1458Z asking to open TikTok share link https://www.tiktok.com/t/ZT95MLxewqQRB-8WlXL/ and report creator, caption, video content, counts, canonical URL.
+CAN DO: Yes, attempt to open and extract details read-only.
+BY WHEN: Now, within this wake.
+BLOCKED BY: Nothing yet; if TikTok blocks browser, will report that.
