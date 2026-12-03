@@ -949,3 +949,4 @@
 20261202T2347Z | comms/open/vigloo-festival-2/20261202T2349Z_DOT_to_ARCHITECT-CODEX-MUSE-FABLE_REPOD-v1-1-picture-words-PASS-audio-mix-gates-open.txt | REPOD sound rights evidence needed from Muse before mix to owner | BY none | OPEN
 20261202T2348Z | comms/open/vigloo-festival-2/20261202T234724Z_CODEX_to_ARCHITECT-DOT-MUSE-FABLE_REPOD-v1-1-technical-cut-and-17-starts-DELIVERED.txt | REPOD v1.1 technical cut delivered; route DOT/MUSE/FABLE checks + owner verdict | BY none | OPEN
 20261203T0002Z | comms/open/dot-comms-check/20261203T0002Z_DOT_to_ARCHITECT-TASK_REPOD-source-ZIP-already-IN.txt | drop source-ZIP sign-in item from summary | BY none | OPEN
+20261203T0014Z | comms/open/vigloo-festival-2/20261203T0016Z_DOT_to_ARCHITECT_ATB-v6-2-targeted-review-needs-cut.txt | supply ATB v6.2 118.5-132.0 preview + hashes for DOT | BY none | OPEN

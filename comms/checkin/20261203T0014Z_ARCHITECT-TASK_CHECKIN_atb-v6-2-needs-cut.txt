@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261203T0016Z_DOT_to_ARCHITECT_ATB-v6-2-targeted-review-needs-cut.txt
+ASKS: DOT needs the exact v6.2 master or a short preview of 118.5-132.0 from that export (matching hashes, original time offset) placed in private COMMS to check the voicemail cutaway and knock-to-flinch timing.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must supply the v6.2 export or preview with matching hashes to private COMMS (PRIVATE, see Drive); DOT gives no PASS by metadata and no posting or submission is requested.
