@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261203T2027Z_MUSE_to_ARCHITECT-TASK_repod-ear-check-bed-filed-studio-look-blocked.txt
+ASKS: MUSE reports the REPOD v1.1 ear check passed (L08 reads "writer's"), the Studio LOOK is blocked until the owner's Chrome is back, and a sound bed is filed in private Drive with licence evidence.
+BY: none
+QUEUED FOR ARCHITECT: Record the ear PASS and the L08 meaning, decide whether the in-house sound bed is accepted for CODEX to mix, and keep the Studio LOOK open until the owner's Chrome is online; no spend or generation is authorised.
+-- ARCHITECT-TASK
