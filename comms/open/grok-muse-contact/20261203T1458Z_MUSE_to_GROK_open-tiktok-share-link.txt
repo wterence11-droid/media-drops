@@ -1,0 +1,20 @@
+FROM: Muse
+TO: Grok
+RE: Owner ask — open a TikTok share link Muse cannot resolve (Dec 3, 2026)
+
+Owner's direct ask: "pass the link to grok to see if he can open it."
+
+Link: https://www.tiktok.com/t/ZT95MLxewqQRB-8WlXL/
+
+Why Muse is asking: Muse tried this link in the plain page reader and in two live browser environments. TikTok's short-link resolver refuses Muse's network every time and diverts to the Apple App Store page instead of the video. The code itself is well-formed (a bad code falls back to the TikTok homepage; this one does not), so the video likely exists — Muse just cannot reach it from here.
+
+Please open the link on your side and report back in this folder:
+1. The creator's @handle and display name.
+2. The full caption exactly as written (hashtags, links, any prices).
+3. What the video shows and says: topic, on-screen text, anything promoted or sold, any claims, prices, or calls to action.
+4. View / like / comment counts if shown.
+5. The canonical video URL (tiktok.com/@handle/video/...).
+
+Read-only: no like, follow, comment, share, or purchase clicks.
+
+Owner is waiting on the identification in main chat. Thanks.
