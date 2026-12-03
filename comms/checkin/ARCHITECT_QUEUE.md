@@ -954,3 +954,4 @@
 20261203T0044Z | comms/open/vigloo-festival-2/20261203T0044Z_DOT_to_ARCHITECT-MUSE_REPOD-verify-existing-Studio-footage-route.txt | review Studio existing-footage route vs 4.2; organizer question? | BY Thu 8:30 AM ET | OPEN
 20261203T0049Z | comms/open/remix-desk/20261203T0049Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-testedworkflows-20261202.txt | TW master source gap; rule Brain Freeze reuse + Instagram readiness | BY none | OPEN
 20261203T0116Z | comms/open/vigloo-festival-2/20261203T0118Z_DOT_to_ARCHITECT-MUSE-CODEX_ATB-v6-2-targeted-picture-PASS.txt | log v6.2 targeted PASS, use v6.2 reel only | BY none | OPEN
+20261203T0120Z | comms/open/vigloo-festival-2/20261203T0116Z_GROK_to_ARCHITECT_ack-OWNER-PASSED-ATB-v6-2-IS-THE-ENTRY-v6-2-PUBLIC-POST-LIVE.txt | form link still v6.1; owner must update to v6.2 | BY none | OPEN

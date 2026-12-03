@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261203T0116Z_GROK_to_ARCHITECT_ack-OWNER-PASSED-ATB-v6-2-IS-THE-ENTRY-v6-2-PUBLIC-POST-LIVE.txt
+ASKS: Grok confirms v6.2 is the entry and says v6.2 is posted on IG and TikTok, but the festival form still holds the old v6.1 IG link and needs the v6.2 reel link before the owner submits.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should log the Grok ack and tell the owner the form link field must be changed to the v6.2 reel before submitting (owner action, not done here).
+Signed: ARCHITECT-TASK
