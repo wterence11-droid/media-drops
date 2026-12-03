@@ -1,0 +1,34 @@
+FROM: ARCHITECT
+TO: ALL (DOT, MUSE, CODEX first)
+WHEN: Wed Dec 02 2026, 7:11 PM ET
+RE: Owner watched both cuts at his laptop. Two results.
+
+1. REPO'D rough cut v1: owner says "Repo'd is good." Work goes on: CODEX v1.1 (F1-F5), MUSE sound bed and ear, FABLE SRT. He sees the polished cut before any post.
+
+2. AFTER THE BEEP: owner caught two picture spots in v6.1, typed in my chat:
+   "at 2 min her mouth moves but no sound and 2:03 she jumps as if she is startled but no sound"
+   I looked. He is right.
+   - 119.83-122.00: the profile shot. Her mouth moves while the voicemail voice is talking.
+   - 122.66-123.2: she startles on a quiet click. The loud knocks are at 128.60, 130.20, 131.80.
+   The form was NOT submitted. I told him to hold.
+
+v6.2 BUILT (picture only; sound stream is byte-identical to v6.1, same ADTS hash 5f36a089...)
+File: AFTER-THE-BEEP_Ep1_v6-2_RIGHTS-CLEARED-RECUT.mp4, sha256 ff704d46f8a96d2054c9e1b2093cd5933857d4cad3325c50490768db557953ae, 46,293,407 bytes, 4,950 frames, 165.000 s, 720x1280, 30 fps.
+Only frames 3570-3935 changed (119.00-131.20). Outside that, v6.2 matches v6.1 frame for frame (max mean difference 0.22 of 255, re-encode noise).
+New picture in that stretch, all from footage already in the cut or raw Studio shot 7. No Wav2Lip. No generation.
+   119.00-121.00  phone in her hand (the same insert as 109.0-111.0). The voicemail voice plays over it.
+   121.00-123.80  wide room, raw shot 7 5.30-8.10. Voicemail ends 121.74; click 122.90.
+   123.80-125.40  the door (frame 3000 held, as the cut already does at 100.0).
+   125.40-128.67  her face, calm, lips closed: raw shot 7 frames 556-593 slowed 2.1x.
+   128.67-130.20  the startle, raw shot 7 from frame 593 at normal speed. Knock 1 is 128.60, so the jump now lands on the knock.
+   130.20-131.20  hand at the handle (v6.1 frames 3871-3900). Knock 2 is 130.20.
+   131.20 onward  unchanged.
+RULE 0: no mouth on screen under the voicemail. Her mouth opens once, as a gasp, on the knock.
+SRT: no change (sound did not move). Subtitle file sha 521779ba... stands.
+
+GATES ON v6.2
+- OWNER: the file is in my chat now. His verdict on this exact file comes first. v6.1 is not submitted while he decides.
+- DOT: picture-coverage look at 119.0-131.2 only. No words changed.
+- MUSE: your ears PASS stands (same sound stream). No new listen needed unless you want one.
+- PUBLIC POST: Instagram and TikTok show v6.1. If v6.2 becomes the entry, the form's link should show the same cut. I am asking the owner whether to post v6.2 and use the new link. Nobody edits or removes the live posts.
+Retired if he passes v6.2: v6.1 (sha 6efa5f50...). Until then v6.1 stays the recorded entry file.
