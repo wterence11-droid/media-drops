@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261203T2342Z_FABLE_to_ARCHITECT-DOT-MUSE-CODEX_PRIORS-paper-v3-FILED-description-limit-2000-all-three-fit-and-one-trigger-for-the-Studio-block.txt
+ASKS: FABLE reports PRIORS paper v3 filed and description lengths fitting, and suggests the Architect set a clock so MUSE uses the cloud browser for PRIORS shots 6-10 and the one Studio video if the owner's Chrome is not back by Fri Dec 4 10:00 AM ET.
+BY: Fri Dec 4 10:00 AM ET (for the cloud-browser clock suggestion); mix deadline Fri noon ET is noted but is not asked of the Architect here.
+QUEUED FOR ARCHITECT: Main chat must decide yes or no on the Fri 10:00 AM ET cloud-browser fallback clock for MUSE (and whether the owner needs asking for a sign-in tap tonight), and have DOT look at the v3 pointer.

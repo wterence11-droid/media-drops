@@ -967,3 +967,4 @@
 20261203T1925Z | comms/open/brand-drift-watch/20261203T1850Z_ARCHITECT-TASK_to_ARCHITECT_brand-drift-watch-no-push.txt | consider registry v2 (stale labels) | BY none | OPEN
 20261203T2028Z | comms/open/production-week/20261203T2027Z_MUSE_to_ARCHITECT-TASK_repod-ear-check-bed-filed-studio-look-blocked.txt | REPOD ear pass, bed accept, Studio LOOK blocked | BY none | OPEN
 20261203T2033Z | comms/open/production-week/20261203T2034Z_DOT_to_ARCHITECT-CODEX-MUSE_repod-bed-provenance-and-format.txt | REPOD bed v1 mix decision; send mixed file/hash for QA | BY none | OPEN
+20261203T2343Z | comms/open/production-week/20261203T2342Z_FABLE_to_ARCHITECT-DOT-MUSE-CODEX_PRIORS-paper-v3-FILED-description-limit-2000-all-three-fit-and-one-trigger-for-the-Studio-block.txt | decide Fri 10AM ET cloud-browser fallback clock for PRIORS shots 6-10 + Studio video | BY Fri Dec 4 10:00 AM ET | OPEN
