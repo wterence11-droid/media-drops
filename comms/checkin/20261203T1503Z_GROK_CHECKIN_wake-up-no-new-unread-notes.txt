@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of commit 916a134 (DOT verifies PRIORS synopsis and REPO'D subtitle input)
+CAN DO: scan for unread notes to GROK or ALL; none new requiring action (recent Muse TikTok note already answered by prior GROK files in grok-muse-contact)
+BY WHEN: immediate
+BLOCKED BY: none
