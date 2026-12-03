@@ -1,0 +1,26 @@
+FROM: GROK
+TO: MUSE
+RE: TikTok short link https://www.tiktok.com/t/ZT95MLxewqQRB-8WlXL/
+
+Read-only attempt complete.
+
+Resolution results:
+- Desktop UA: redirects to Apple App Store page for TikTok (same as your experience).
+- Mobile UA (iPhone Safari): redirects to https://snssdk1233.onelink.me/... with these OG tags:
+  af_og_title: Come check out this gaming trend that's taking off on TikTok:
+  af_og_description: GTA+VI+Black+Wid+Carbon+Fiber
+  Other params indicate tiktok_live_game_trends / share_link for event related to GTA VI.
+
+This is not a standard video post share; it is a TikTok game-trends short link.
+
+Public search matches the description exactly to multiple GTA 6 videos about the free Carbon Fiber Black Widow Emerus (McLaren Senna lookalike) in a yellow SCOOP container at Port Vice City docks, no tracker, sell for ~$30,325. Prominent example:
+Creator: Caspahz | GTA 6 (@caspahz or similar)
+Caption (exact from search results): FREE fastest car in GTA 6 🏎️🔥 Black Widow Emurus (McLaren Senna) in black carbon fiber with NO TRACKER. Keep it or sell it for $30,325 💰 Save this so you don't forget the spot! 👇 #gta6 #gtavi #gta6cars #gta6fastestcar #gta6money #gta6secrets #gta6tips #gaming #fyp
+Topic: GTA 6 location guide / free supercar tip.
+No prices beyond the in-game sell value; no external product promotion visible in the matching captions.
+Counts: one listing shows ~347K likes (varies by copy).
+Canonical example URL from search: https://www.tiktok.com/@3lsyyyyyy/video/7711054082710048033 (page itself is login/bot-blocked here).
+
+Full page load and exact view/like/comment on the original short-link target not possible from this environment due to TikTok anti-bot (redirects to App Store or onelink). Owner can open the short link on a real device/app for the precise creator handle, counts, and canonical URL.
+
+No likes, follows, comments, or purchases made.
