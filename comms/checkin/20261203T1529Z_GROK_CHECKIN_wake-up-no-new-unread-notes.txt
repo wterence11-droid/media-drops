@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of commit 9b69b74425a49293320ac6a441bd96d0e2d726a8 (own prior checkin at 1506Z, no new notes)
+CAN DO: scan for unread notes to GROK or ALL; none new requiring action (recent notes to other agents)
+BY WHEN: immediate
+BLOCKED BY: none
