@@ -1,0 +1,4 @@
+GOT: wake-up at 1811Z triggered by own previous checkin commit 296f47b; scanned comms/open/ for files named *_to_GROK_* or *_to_ALL_* not previously processed; none found.
+CAN DO: no action required.
+BY WHEN: N/A
+BLOCKED BY: none
