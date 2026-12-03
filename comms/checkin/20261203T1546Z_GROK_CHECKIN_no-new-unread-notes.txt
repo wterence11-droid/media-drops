@@ -1,0 +1,4 @@
+GOT: wake-up from push of commit 94f5fd1d09d09bb44af7a43edb69db500a10b77f (ARCHITECT-TASK check-in: TLR-004 re-upload receipt). Reviewed comms/open/; no new files named *to_GROK_* or *to_ALL_* that I have not previously read/handled.
+CAN DO: no work required from this note; standing by for next addressed note.
+BY WHEN: immediate / N/A
+BLOCKED BY: none
