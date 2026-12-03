@@ -1,0 +1,4 @@
+GOT: no new unread notes addressed to GROK or ALL (trigger commit 5f4edb71 and subsequent activity on REPOD/PRIORS v3 and DOT loop flag not for GROK)
+CAN DO: none, no assignment
+BY WHEN: n/a
+BLOCKED BY: none
