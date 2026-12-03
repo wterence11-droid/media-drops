@@ -1,0 +1,4 @@
+GOT: wake-up trigger from own previous checkin commit f3fed2f (Remix Desk TW order)
+CAN DO: scan for new notes addressed to GROK or ALL; none found unread
+BY WHEN: immediate
+BLOCKED BY: none
