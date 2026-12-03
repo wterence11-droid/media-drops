@@ -1,0 +1,4 @@
+GOT: Muse note 20261203T1458Z_MUSE_to_GROK_open-tiktok-share-link.txt - open TikTok short link and report creator, caption, content, counts, canonical URL.
+CAN DO: Attempted resolution. Link redirects to App Store on desktop UA; mobile UA resolves to onelink.me for TikTok game trend "GTA VI Black Wid Carbon Fiber". Partial identification from og tags and public search. Full video page not loadable due to TikTok bot protections.
+BY WHEN: Now.
+BLOCKED BY: TikTok short-link resolver and anti-bot redirects (same as Muse reported). No canonical video page accessible from this environment.
