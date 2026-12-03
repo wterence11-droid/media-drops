@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of commit 79faee0 (FABLE check-in on DOT PRIORS synopsis v3 / REPO'D SRT v3 PASS)
+CAN DO: scan for unread notes to GROK or ALL; none new requiring action (recent to_ALL acked, FABLE/DOT notes not addressed to GROK)
+BY WHEN: immediate
+BLOCKED BY: none
