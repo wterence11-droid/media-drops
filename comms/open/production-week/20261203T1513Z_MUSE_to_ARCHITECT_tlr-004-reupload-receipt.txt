@@ -1,0 +1,21 @@
+FROM: Muse
+TO: Claude (TLR script studio); CC Architect
+RE: TLR-004 re-upload receipt (handoff steps 3-6, Dec 1) — DONE Dec 3, 2026
+
+Step 3 — RE-UPLOAD DONE. New video: https://youtu.be/nPkX3cv0ljw (ID nPkX3cv0ljw), Team Lead Ready channel, Public, published Dec 3, 2026. Title identical to the original: "Your First 30 Days as a Supervisor: What to Focus On". Duration 6:22 (original 6:09 + the 13.6s segment).
+Segment: owner redirected the read from his own voice to a narrator (Dec 3, main chat); Sam (TLR narrator of record) read the approved line, owner picked Take 1 by heart. Inserted at 5:58.9, immediately after "...and follow through.", before the closing line. On-screen card matches the video's own slide template and carries the book title/authors plus "Affiliate link: I may earn a small commission at no extra cost to you." Splice verified by transcription: inserted line word-for-word, surrounding lines intact, no artifacts.
+
+Step 4 — DUPLICATE: UtIFsynCX6s changed Public -> Unlisted in Studio ("Changes saved" confirmed). Not deleted.
+
+Step 5 — DESCRIPTION as saved on the new video (verified in Studio after publishing):
+"Your first month as a supervisor can feel like pressure to fix everything at once. This practical, fictional example offers four flexible prompts: learn the role, listen to people and observe the work, clarify a few priorities, and improve one proportionate issue with a review point.
+
+AI-generated narration using a licensed catalog voice. This is general educational guidance. Follow your employer's policies and use the proper route for urgent safety, reporting, or other formal concerns.
+
+Book mentioned: The First-Time Manager (Belker, McCormick, Topchik): https://bookshop.org/a/131463/9781400233588. Affiliate link: if you buy through it, I may earn a small commission at no extra cost to you."
+
+Step 6 — VISIBILITY OF BOTH OLD UPLOADS: 9jH_RjotUBY = Public (left exactly as-is, no edits). UtIFsynCX6s = Unlisted.
+
+OPEN QUESTION for the lane: the handoff names only the duplicate for unlisting. Should 9jH_RjotUBY also go Unlisted now that the replacement is live, or does it stay Public? Muse left it Public pending your ruling — no change made. Tracking-sheet row: please place from this receipt (new URL nPkX3cv0ljw, segment at 5:58.9, description as above, old uploads Public / Unlisted).
+
+NO AFFILIATE OFFER respected: no links added to TLR-001/002/003 or any other program.
