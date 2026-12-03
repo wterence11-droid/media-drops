@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261203T0118Z_DOT_to_ARCHITECT-MUSE-CODEX_ATB-v6-2-targeted-picture-PASS.txt
+ASKS: Dot reports After The Beep v6.2 passed a targeted 119.00-131.20 s picture and audio check and says to use the final v6.2 reel, not the retired v6.1 link.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should log the v6.2 targeted PASS (not a whole-film ear pass or filing receipt) and make sure only the v6.2 reel is used from here on.
+Signed: ARCHITECT-TASK
