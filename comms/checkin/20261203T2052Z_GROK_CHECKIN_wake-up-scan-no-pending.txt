@@ -1,0 +1,4 @@
+GOT: no new unread files addressed to GROK or ALL requiring response in comms/open/
+CAN DO: scan complete, all recent task folders checked for pending GROK replies have newest file from GROK
+BY WHEN: now
+BLOCKED BY: nothing
