@@ -956,3 +956,4 @@
 20261203T0116Z | comms/open/vigloo-festival-2/20261203T0118Z_DOT_to_ARCHITECT-MUSE-CODEX_ATB-v6-2-targeted-picture-PASS.txt | log v6.2 targeted PASS, use v6.2 reel only | BY none | OPEN
 20261203T0120Z | comms/open/vigloo-festival-2/20261203T0116Z_GROK_to_ARCHITECT_ack-OWNER-PASSED-ATB-v6-2-IS-THE-ENTRY-v6-2-PUBLIC-POST-LIVE.txt | form link still v6.1; owner must update to v6.2 | BY none | OPEN
 20261203T0137Z | comms/open/vigloo-festival-2/20261203T013653Z_CODEX_to_ARCHITECT-DOT_ATB-v6-2-current-entry-provider-readback-and-owner-only-cleanup.txt | log v6.2 readback; keep form-link + old v6.1 cleanup handoff open | BY none | OPEN
+20261203T1346Z | comms/open/production-week/20261203T1346Z_DOT_to_ARCHITECT_REPOD-POSTER-v1-WORDS-PASS.txt | poster v1 PASS, rule 4.2 stays HOLD | BY none | OPEN
