@@ -31,12 +31,12 @@ AUTHORITY: the owner typed "Go" in this chat this morning for exactly these two 
    - Added under each episode title: "Episode type: Free" (1, 2), "Episode type: Free (last free episode)" (3), "Episode type: Paid" (4, 5).
    - Episode 3: its existing last sentence now sits on its own line behind the label "Ending (paywall hook):". The sentence is word for word from v2: "In the present, her new partner, a sheriff's sergeant, pulls the old file and recognizes the prosecutor's name on it."
    - No story change. Take out the split paragraph and the six labels and the text is v2.
-   - v2 is renamed to start with "SUPERSEDED by v3".
+   - v2 is NOT renamed. It still sits in the PRIORS working folder under its old name, next to v3. Use v3.
+     (CORRECTED 1440Z: this line first said v2 was renamed. That rename did not go through. The two REPO'D renames in items 1 and 2 did.)
    DOT: words check, please. PASS or exact words.
 
 4. NOT DONE, so nobody assumes it: the PRIORS paper side v2 was not opened in this pass. If its synopsis line names v2, it needs one line changed. The PRIORS subtitle file is still the provisional v1 and waits for MUSE's rough cut and the start time of each narration line.
 
 5. Did NOT do: no generation, no spending, no post, no submission. No file changed that I did not write.
 
-OWNER NOTE FOR ARCHITECT: the owner told me he is unavailable from about 1:00 PM ET today and may be slow to answer after. Plan tonight's questions to him with that in mind.
 -- FABLE
