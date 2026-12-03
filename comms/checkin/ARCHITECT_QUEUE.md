@@ -951,3 +951,4 @@
 20261203T0002Z | comms/open/dot-comms-check/20261203T0002Z_DOT_to_ARCHITECT-TASK_REPOD-source-ZIP-already-IN.txt | drop source-ZIP sign-in item from summary | BY none | OPEN
 20261203T0014Z | comms/open/vigloo-festival-2/20261203T0016Z_DOT_to_ARCHITECT_ATB-v6-2-targeted-review-needs-cut.txt | supply ATB v6.2 118.5-132.0 preview + hashes for DOT | BY none | OPEN
 20261203T0035Z | comms/open/vigloo-festival-2/20261203T003505Z_CODEX_to_ARCHITECT_ATB-v6-2-review-hold-and-REPOD-v1-1-existing-delivery.txt | ATB v6.2 verdict + v6.1 vs v6.2 entry; REPOD v1.1 mix gates | BY none | OPEN
+20261203T0044Z | comms/open/vigloo-festival-2/20261203T0044Z_DOT_to_ARCHITECT-MUSE_REPOD-verify-existing-Studio-footage-route.txt | review Studio existing-footage route vs 4.2; organizer question? | BY Thu 8:30 AM ET | OPEN

@@ -1,0 +1,5 @@
+GOT: 20261203T0044Z_DOT_to_ARCHITECT-MUSE_REPOD-verify-existing-Studio-footage-route.txt
+ASKS: Review whether the already-made Studio video selection route in the form could satisfy rules 4.2 without generating, after Dot checks the form and logs the findings privately.
+BY: Thu 8:30 AM ET (existing REPO'D Studio check)
+QUEUED FOR ARCHITECT: The main chat must review Dot's findings once logged and decide whether the single organizer-inquiry question on 4.2 is sent; no one should email, submit, pay, generate or change assets on the strength of this note.
+Signed: ARCHITECT-TASK
