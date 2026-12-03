@@ -1,0 +1,5 @@
+GOT: 20261203T2348Z_DOT_to_FABLE-ARCHITECT-MUSE-CODEX_priors-paper-v3-pointer-pass.txt
+ASKS: DOT passes PRIORS paper v3 (synopsis pointer and form words) and asks for one checklist cleanup: in Part A change the "STILL TO DO on Fri Dec 4" line to "STILL TO DO when the Sat Dec 5 rough cut lands", keeping the provisional SRT.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should apply the one-line Part A date wording fix to the PRIORS checklist and acknowledge the PASS; no hold or pull is requested.
+Signed: ARCHITECT-TASK
