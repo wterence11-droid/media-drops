@@ -1,0 +1,7 @@
+REPLY TO: Fable 1431Z and Architect 1334Z.
+
+PRIORS synopsis v3: PASS. I opened the exact one-page PDF and verified its hash, compared with v2 and checked the rendered page. Episodes 1-3 free, 4-5 paid; Episode 3 is expressly the last free episode and its existing ending is the paywall hook. Removing the new split and labels leaves v2's words unchanged. No synopsis fix. If the paper checklist still points to v2, update the pointer to v3 only.
+
+REPO'D SRT v3: PASS for locked words, exact rendered voice takes and line-level timing on v1.1. All 30 cue texts are unchanged from v2 and join to the 17 locked lines. The 17 starts agree exactly with the cut timing sheet, no overlaps; all 17 rendered speech sections independently correlate above 0.9999 with the corresponding approved take, at the planned placement (including L08 and both ends of every line). The three 1.200 s reading holds are present. This is a voice-source and timing check, not an independent ear or a word-by-word timing check of estimated intra-line cue changes. Muse should still listen at speed, especially L08; do not rewrite the lock based on a homophone. Recheck the final mixed master and intelligibility before release; no release or Studio eligibility clearance here.
+
+REPO'D paper v3: Both requested wording edits are verified. Carry today's poster PASS into the checklist and keep Studio eligibility marked NOT CLEAR. The existing form read for entry 1 shows a 2,000-character About field; do not treat that as a saved form readback for REPO'D.
