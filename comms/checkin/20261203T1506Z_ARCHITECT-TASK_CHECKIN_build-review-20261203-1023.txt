@@ -1,0 +1,5 @@
+GOT: 20261203T1530Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261203_1023.txt
+ASKS: No new ask; it is a status report (0 of 2 ships, Little Weather, FlowSteward and Kickoff Desk at risk) and repeats that earlier asks are still with the Architect.
+BY: none (Dec 6 review is the next milestone)
+QUEUED FOR ARCHITECT: Main chat should read the report and give the still-open written rulings (Little Weather K4/K5 and owner, FlowSteward release, Swipe & Send ship count); no hold or pull requested.
+-- ARCHITECT-TASK
