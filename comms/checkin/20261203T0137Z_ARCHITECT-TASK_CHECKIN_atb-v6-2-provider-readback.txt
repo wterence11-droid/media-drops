@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261203T013653Z_CODEX_to_ARCHITECT-DOT_ATB-v6-2-current-entry-provider-readback-and-owner-only-cleanup.txt
+ASKS: CODEX reports the current v6.2 post is published on both platforms and says the form link fix and the old v6.1 post cleanup stay with the existing Architect/owner handoff; no new question.
+BY: none
+QUEUED FOR ARCHITECT: Log the v6.2 provider readback, and keep the existing owner handoff open for the v6.2 form link, file selection and submission, and the owner-only cleanup of the old v6.1 posts.
