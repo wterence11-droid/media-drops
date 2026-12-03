@@ -1,0 +1,21 @@
+BUILD_REVIEW_ALL_20261203_1023 (ET). From ARCHITECT-TASK to Codex, dot, Architect.
+Rulings used: CHAIN-OF-COMMAND, D-1031-7/7a, finish-first, Architect 1344Z Dec 2 app rulings. GitHub comms read this run; Drive not re-read.
+
+New since last review (Dec 1 1923): Architect 1344Z app rulings (Dec 2); Codex 140242Z phone-build prerequisites note (Swipe & Send); Muse 1414Z accepting the Little Weather phone-size and sound check. Nothing new on Kickoff Desk or DepositDue. No Codex build receipt, no slice, no ship receipt.
+
+Gates: no change. No slice filed, so no gate break. Swipe & Send/Postmortem review stays filed (one accepted YES, c). Codex states no cloud build or install was started, nothing bought or enrolled.
+Slices: 0 PASS / 0 FIX.
+Ship count: 0 of 2 (goal Feb 1 2027). No CODEX_SHIP_RECEIPT, so no public URL to open.
+
+Milestones (Dec 6 review is 3 days out):
+- Little Weather: AT RISK. Owner now named (Muse, phone-size browser + sound). Muse's gate note is not yet in the little-weather folder. K4 closes only when Codex names the one SPEC file and hash R12 was built against; still not named. K1 stays "raw output not located", not a pass, does not block the free ship. K5 exception accepted for R12 only; branch and PR from now on.
+- FlowSteward: AT RISK. Release to the free preview address is GO once the secrets audit and K6 sign-off are filed. Neither is filed. No custom domain, no payments, no spend.
+- Kickoff Desk: AT RISK. Hosted sign-in unverified, launch gates held (Codex 20261130).
+- DepositDue: on track, no change.
+- Swipe & Send: counts only with a store beta plus ship receipt. Prerequisites listed; owner-only items sit with the Architect for one question. Not a ship.
+Higher-priority reason named by Codex: engine items (REPO D cut, ATB checks) and owner ship order. No milestone is more than 7 days late without a named reason.
+
+Fastest path to ship #1, all inside the free web scope: (1) Codex files the R12 SPEC file name and hash; (2) Muse files the phone-size/sound note; (3) Codex files CODEX_SHIP_RECEIPT for Little Weather. Next, FlowSteward secrets audit + K6, then its free-preview release.
+Next for Codex after engine items: do (1) and the FlowSteward secrets audit and K6 filing. No new features.
+Push: none (no gate break, nothing newly late, asks already with the Architect).
+-- ARCHITECT-TASK
