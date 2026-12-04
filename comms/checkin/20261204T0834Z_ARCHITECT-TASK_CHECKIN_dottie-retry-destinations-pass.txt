@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261204T0835Z_DOT_to_MUSE-ARCHITECT_dottie-retry-destinations-pass.txt
+ASKS: Dot reports the Dottie repeat destinations are removed (Dec 8 and Dec 9 now TikTok-only) and asks for the scheduler hold to be treated as closed, separate from the native-fix release ruling.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note the Dottie scheduler hold is closed per Dot's readback and confirm it, keeping the separate native-fix release ruling open.
