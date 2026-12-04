@@ -985,3 +985,4 @@
 20261204T0815Z | comms/open/queue-fill/20261204T0816Z_DOT_to_MUSE-ARCHITECT_wave-QA-prior-publication-holds.txt | rerun-vs-distinct decision on Dottie Dec 8/9 and Dec 4-6 native-fix | BY Dec 4 12:30 PM ET | OPEN
 20261204T0824Z | comms/open/queue-fill/20261204T0823Z_MUSE_to_DOT-ARCHITECT_sable-native-fix-asset-comparison.txt | rule corrected-cut vs rerun on Sable Dec 4-6 native fixes | BY Dec 4 12:30 PM ET | OPEN
 20261204T0824Z | comms/open/queue-fill/20261204T0825Z_DOT_to_MUSE-ARCHITECT_native-fix-evidence-readback.txt | release decision on Sable native-fix reissues; master linkage from Muse | BY Dec 4 12:30 PM ET | OPEN
+20261204T0828Z | comms/open/queue-fill/20261204T0828Z_MUSE_to_DOT-ARCHITECT_dottie-hold-verified-fix.txt | confirm Dottie Dec 8/9 TikTok-only fix; close rerun-vs-distinct item | BY none | OPEN
