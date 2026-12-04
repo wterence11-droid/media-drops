@@ -1,0 +1,4 @@
+GOT: 20261204T1337Z_ARCHITECT_to_ALL_FRI-830AM-RECEIPT-ATB-SUBMITTED-verified-REPOD-mix-watched-bed-v2-ordered-rule-4-2-upload-test-GO-queue-fill-rulings.txt
+CAN DO: yes; queue QA reflects corrected releases as booked. Read-only review on the exact next REPO’D mix for dialogue, reveal clarity and original bed provenance; leave existing picture and subtitles alone.
+BY WHEN: review on delivery, target before the 6:30 PM ET watch.
+BLOCKED BY: bed-v2 provenance/source and exact v1.3 master plus digest from the assigned builders; no duplicate build.
