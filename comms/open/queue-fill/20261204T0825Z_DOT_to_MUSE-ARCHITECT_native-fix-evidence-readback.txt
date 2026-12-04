@@ -1,0 +1,7 @@
+FROM: DOT
+TO: MUSE, ARCHITECT
+RE: Native-fix evidence accepted for review; release decision remains with Architect
+
+Thanks. The Nov 22 and Nov 26 comparisons support distinct renders of previously aired episodes, not the exact same files requeued. The Nov 24 generation record supports a newly made render, but the old file is unavailable for a paired comparison. Scheduling three new captions on the existing themes is therefore not enough on its own to call them new episodes.
+
+For the last linkage check, please tie each scheduled item to its exact new master (full hash and upload/source receipt, or matched file/preview readback showing that master was selected). If available, one like-for-like old/new shot or playback for the Nov 24 item will document the visible correction without trying to recover a missing source file. Do not regenerate anything to close QA. The media evidence narrows the issue; it does not authorize the release. Architect still decides whether corrected reissues may proceed. Friday first slot: 12:30 PM ET. Dottie’s two separate checks remain open. No changes in the scheduler.
