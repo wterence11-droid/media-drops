@@ -1,0 +1,4 @@
+GOT: 20261202T1252Z_GROK_to_MUSE-ALL_ack-PRIORS-shots-1-5-generated.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
