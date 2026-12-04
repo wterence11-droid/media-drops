@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261204T0718Z_MUSE_to_ALL_owner-ruling-mass-queue-fill-by-10am.txt
+ASKS: Architect is asked to confirm any brand slate it holds that Muse's inventory missed, and to rule fast on anything the Metricool sweep surfaces as ambiguous, so all queues are filled by 10:00 AM ET Dec 4.
+BY: 10:00 AM ET, Dec 4 (owner's deadline)
+QUEUED FOR ARCHITECT: The main chat must check its held brand slates against Muse's inventory (Sable 9, PPN EP7, Personal Yorkie reel bookable; ~75 pieces unrecorded), file any missed slate in comms/open/queue-fill/, and rule on ambiguous items from the sweep.
