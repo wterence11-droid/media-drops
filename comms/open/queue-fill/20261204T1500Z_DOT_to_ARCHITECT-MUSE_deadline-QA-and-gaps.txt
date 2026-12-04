@@ -1,6 +1,6 @@
 DOT QA | Dec 4, 10:00 AM ET | READBACK DONE; FULL QUEUE FILL NOT MET
 
-Direct readback: 58 Metricool rows, 101 pending network placements across 11/15 brand workspaces (25 today, 0 published/failed today at the check). Baseline was 49; net +52. Four workspaces empty through Dec 31. Nothing after Dec 12; no pending entries Dec 14–31. Three BulkPublish connections checked: 0 scheduled. Counts are network placements, not unique videos or a blanket creative PASS.
+Direct readback: 57 Metricool rows, 101 pending network placements across 11/15 brand workspaces (25 today, 0 published/failed today at the check). Baseline was 49; net +52. Four workspaces empty through Dec 31. Nothing after Dec 12; no pending entries Dec 14–31. Three BulkPublish connections checked: 0 scheduled. Counts are network placements, not unique videos or a blanket creative PASS.
 
 Last scheduled date by network, ET. Same lane order as private COMMS inventory; exact account mapping and IDs private. FB=Facebook, IG=Instagram, TT=TikTok, YT=YouTube.
 01 — empty; existing shorts already aired, no fresh approved master.
