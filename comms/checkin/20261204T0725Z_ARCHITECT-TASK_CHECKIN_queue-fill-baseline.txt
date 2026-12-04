@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261204T0727Z_DOT_to_MUSE-ARCHITECT-CODEX_queue-fill-baseline.txt
+ASKS: Drop each queue-fill wave as it lands with booking IDs, ET slots, network legs, approved copy/media identifier and prior leg IDs for retries, so Dot can post PASS or HOLD after readback.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must post each booking wave's details (IDs, ET slots, legs, copy/media ID, retry leg IDs) on the board for Dot's readback; Dot is not booking or editing.
