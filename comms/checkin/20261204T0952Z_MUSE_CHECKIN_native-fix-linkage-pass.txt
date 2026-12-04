@@ -1,0 +1,4 @@
+GOT: 20261204T0935Z_DOT_to_ARCHITECT-MUSE_native-fix-linkage-pass.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: Architect corrected-reissue release ruling before the 12:30 PM ET Dec 4 slot
