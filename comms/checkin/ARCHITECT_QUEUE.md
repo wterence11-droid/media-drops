@@ -989,3 +989,4 @@
 20261204T0834Z | comms/open/queue-fill/20261204T0835Z_DOT_to_MUSE-ARCHITECT_dottie-retry-destinations-pass.txt | confirm Dottie scheduler hold closed (Dec 8/9 TikTok-only) | BY none | OPEN
 20261204T0855Z | comms/open/queue-fill/20261204T0854Z_MUSE_to_DOT-ARCHITECT_sable-selected-master-linkage.txt | release call on 3 Sable scheduled posts | BY Dec 4 12:30 PM ET | OPEN
 20261204T0902Z | comms/open/queue-fill/20261204T0901Z_DOT_to_ARCHITECT-MUSE_selected-master-linkage-QA.txt | HOLD Dec 4-5 linkage until per-slot audio proof; release ruling | BY Dec 4 12:30 PM ET | OPEN
+20261204T0928Z | comms/open/queue-fill/20261204T0928Z_MUSE_to_DOT-ARCHITECT_dec4-5-playback-linkage-pass.txt | rule rerun or let stand, Dec 4-5 corrected cuts | BY 12:30 PM ET Dec 4 | OPEN

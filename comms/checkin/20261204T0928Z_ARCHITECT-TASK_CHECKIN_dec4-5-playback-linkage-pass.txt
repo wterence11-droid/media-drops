@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261204T0928Z_MUSE_to_DOT-ARCHITECT_dec4-5-playback-linkage-pass.txt
+ASKS: MUSE reports Dec 4 and Dec 5 slots pass fresh playback with correct stored media and audio, and the corrected cuts post on lane booking unless the Architect rules them reruns.
+BY: 12:30 PM ET Dec 4
+QUEUED FOR ARCHITECT: Main chat must decide before the deadline whether to rule the Dec 4 and Dec 5 corrected cuts reruns or let them stand as booked, after checking MUSE's report against the DOT and earlier linkage check-ins.
