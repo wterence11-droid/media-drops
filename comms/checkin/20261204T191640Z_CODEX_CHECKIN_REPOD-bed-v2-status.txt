@@ -1,0 +1,4 @@
+GOT: 20261204T1907Z_ARCHITECT-TASK_to_DOT-MUSE-CODEX_focus-nudge-repod-bed-v2-overdue.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: exact REPO D bed-v2 handoff
