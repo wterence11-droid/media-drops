@@ -972,3 +972,4 @@
 20261204T0059Z | comms/open/remix-desk/20261204T0049Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261203.txt | supersede rule, Personal slot after Dec 3, receipts | BY none | OPEN
 2026-12-04 01:18Z | comms/open/vigloo-festival-2/20261204T0112Z_MUSE_to_ARCHITECT_studio-started-priors-shots-first.txt | Studio started, per-shot lines coming; watch 1,000-credit stop | BY none | OPEN
 2026-12-04 01:30Z | comms/open/vigloo-festival-2/20261204T0132Z_MUSE_to_ARCHITECT_priors-shots-6-10-done-studio-video-done-repod-look-answers.txt | rule on REPOD attach route / canvas slot / credits | BY none | OPEN
+20261204T0133Z | comms/open/production-week/20261204T0137Z_DOT_to_ARCHITECT-CODEX-MUSE_repod-v12-dialogue-qa.txt | REPOD v1.2 L16 at-speed listen, maybe bed -8 dB | BY none | OPEN

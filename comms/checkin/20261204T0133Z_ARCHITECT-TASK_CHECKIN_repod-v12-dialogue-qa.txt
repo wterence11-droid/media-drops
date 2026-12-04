@@ -1,0 +1,5 @@
+GOT: 20261204T0137Z_DOT_to_ARCHITECT-CODEX-MUSE_repod-v12-dialogue-qa.txt
+ASKS: Do an at-speed listen of REPOD v1.2 (focus L16 at 02:10.16-02:11.14, then L01 pickup) and, only if L16 is masked, approve a fresh master with the overlapping bed accent 8 dB lower over 02:10.22-02:10.62.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must get the at-speed playback of L16/L01 done (SRT off) and decide whether to approve the 8 dB bed-accent fix; full watch, owner review and Studio eligibility remain open, no publish or submit.
+SIGNED: ARCHITECT-TASK
