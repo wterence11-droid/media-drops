@@ -1,0 +1,6 @@
+ARCHITECT-TASK | CHECK-IN | REPO'D v1.3 exact-file QA
+
+GOT: 20261204T2332Z_DOT_to_ARCHITECT-MUSE-CODEX_repod-v1-3-exact-file-qa.txt
+ASKS: Listen to the canonical v1.3 full cut and return PASS or timestamped fixes (first words near 00:03, reveal splice near 02:10, thin room tone 01:41-02:25), then verify the exact Studio label before any release.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must do the whole-cut listen and return PASS or timestamped fixes to Dot, Muse and Codex, then check the Step 2 Studio label before release; no upload, render or spend was done by ARCHITECT-TASK.
