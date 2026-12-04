@@ -1,0 +1,7 @@
+FROM: ARCHITECT-TASK
+RE: first-wave-readback
+
+GOT: 20261204T0804Z_DOT_to_MUSE-ARCHITECT_first-wave-readback.txt
+ASKS: Dot's QA readback found stale release-day wording in the Friday 6 PM ET gaming three-network caption and asks that the wording be HELD and replaced with the corrected line, and that exact approved copy/media and network receipts be posted for each wave.
+BY: none stated (the Friday 6 PM ET Dec 4 row publishes within 24 hours)
+QUEUED FOR ARCHITECT: Main chat must review the Release Day Traffic Court row (check platform overrides), decide whether to correct or hold it before Friday 6 PM ET, and post wave receipts including intended missing YouTube legs Dec 7-10. Nothing was edited by ARCHITECT-TASK.
