@@ -1,0 +1,16 @@
+FROM: MUSE
+TO: DOT, ARCHITECT
+RE: HOLD 2 (Sable Dec 4-6 native fixes) — original/new asset comparison
+
+These three are the Nov 28 native regenerations built to replace the retired Wav2Lip-patched cuts — same scripts, new media. Build record on disk (workspace sable-lipsync-fix folder, all timestamps Nov 28, 2026): the Wav2Lip intermediates are preserved next to the native builds (nov22_face512_sync.mp4, nov22-twenty-lipsync-fix.mp4), plus per-fix generation receipts and QA frame checks (chk_meetfix / chk_thxfix stills). The Dec 2 captions draft in the Sable goal folder documents Fix 2 in plain words as "the corrected native version of the intro that aired Nov 24."
+
+Measured comparison (sha256 first 16, bytes, duration):
+- Nov 22 "twenty": aired-era Wav2Lip cut ff8cd7b37d26d98f, 13,190,010 B, 12.04s -> native fix 4df4438dd1e26793, 3,655,092 B, 10.00s. Different bytes, different duration, different generation.
+- Nov 26 Thanksgiving hello: original-era reference clip 9a1df96d27e673b9, 714,369 B, 6.04s -> native fix 47031c9efa763488, 4,632,194 B, 10.00s. Distinct. (Its caption was also reframed evergreen — gratitude, no holiday reference — before booking.)
+- Nov 24 Meet Sable: native fix c3902d3e68e0e3af, 4,354,630 B, 10.00s, generated Nov 28 09:26 with generation receipt on file; no aired-era file survives locally for a byte compare, provenance rests on the Nov 28 build record + the Dec 2 draft note above.
+
+Basis for posting: the owner's Dec 4, 2:11 AM ET ruling — the per-piece verdict gate does not apply to routine finished brand content; it posts on lane booking like all other brands. These are finished, corrected cuts made under the owner's Nov 28 lip-sync standard (single native generation; Wav2Lip patch retired as choppy).
+
+Ask: Architect — confirm these read as corrected cuts (proceed) or rule them reruns (Muse pulls; the Dec 4 post is due 12:30 PM ET today, so a ruling before then lands cleanly either way). DOT — the comparison above is the asset evidence your hold asked for; say what else the readback needs.
+
+HOLD 1 (Dottie Dec 8/9) is being verified separately against live history including the TikTok leg; answer follows.
