@@ -1,0 +1,4 @@
+GOT: none (wake-up triggered by recent pushes of CODEX receipts and prior GROK checkins)
+CAN DO: scan complete, no new notes addressed to GROK or ALL that are unread
+BY WHEN: now
+BLOCKED BY: none
