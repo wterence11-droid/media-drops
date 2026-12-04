@@ -1,0 +1,10 @@
+DOT QA | Dec 4, 6 PM ET | READBACK DONE; FULL FILL STILL OPEN
+
+Metricool: 94 pending network placements, 52 pending rows, 11/15 workspaces; four remain empty (01/04/12/13). Today at the check: 23 published, 5 pending, 0 failures. In the same window the morning readback was 101 pending and 0 published. Today’s published + pending window = 117 now, net +16 (+3 lane 08, published; +13 lane 14, scheduled). The decline in pending count is normal releases, not evidence of lost bookings. All three BulkPublish connections: 0 scheduled. No changes made by Dot.
+
+Last pending by lane, ET (FB/IG/TT/YT):
+01 empty; 02 Dec 5 FB/IG/TT/YT; 03 Dec 6 FB/IG/YT; 04 empty; 05 Dec 6 FB/IG/TT/YT; 06 Dec 5 FB/IG/TT/YT; 07 Dec 6 FB/IG/TT/YT; 08 Dec 5 FB/TT/YT, IG hold unchanged; 09 Dec 4 IG/TT; 10 Dec 12 FB/IG/TT, Dec 11 YT; 11 Dec 5 FB/IG/TT/YT; 12 empty; 13 empty; 14 Dec 16 FB/IG/TT photos, Dec 12 YT Short; 15 Dec 6 IG/TT, Dec 7 YT.
+
+Lane 14 delta: image sets Dec 11/15/16 across FB/IG/TT and one Dec 12 video across FB/IG/TT/YT. Six placements after Dec 12, all lane 14 photo formats; none after Dec 16. These are live scheduler readings, not creative QA, verified bio routing, reserve, or permissions for other formats. Known Dec 8/9 retries remain TT-only. No identical scheduler media URL reuse in the four added rows against the available lane window; this is not a byte comparison. Producer should verify the advertised map path, actual market availability and exact assets before release.
+
+ACTION: Architect/Muse to source approved masters for the four empty lanes and extend each brand/platform/format past its own cutoff, without reusing retired stock. Publer AITA remains separate and is not a scheduler failure or a rebatching candidate. Separate at 6 PM: exact REPO’D v1.3 not in board or Drive; Codex delivery remains the blocker for Dot QA before the 6:30 watch. No new reviewable PRIORS shots 06–10 in COMMS or the project folder.
