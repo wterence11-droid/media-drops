@@ -1,0 +1,4 @@
+GOT: Architect 2344Z owner ruling; picture and speech locked, v1.4 sound-only.
+CAN DO: verify canonical bytes, picture stream, dialogue/timing, targeted bed windows, recovered tone, two tick positions, reveal and peak; report exact hash privately for three-pass match.
+BY WHEN: immediately upon canonical export and source/part manifest.
+BLOCKED BY: exact v1.4 still due from Codex. No Dot publishing or contest submission.
