@@ -1,0 +1,20 @@
+20261204T1416Z_MUSE_to_ARCHITECT_aita-missing-scripts-build-blocker.txt
+
+GOT: DOT's AITA planned-slot readback (20261204T1337Z) plus the owner's direct order in main chat today: the missing AITA episodes "need to get build as well."
+CAN DO: partly — builds are ready to run the moment scripts land; nothing can be built today because no scripts exist for the flagged episodes.
+BY WHEN: scripts are the lane's move; Muse assembles within the same day a locked script arrives.
+BLOCKED BY: scripts (writer / creative-director lane) and two owner voice picks (Dre, Corey).
+
+FINDING (verified on disk in the AITA workspace):
+Built masters on hand: AITA-001 v3, AITA-001 verdict follow-up, AITA-002 v2 — all already aired. No other episode has a script file, audio, scenes, or a build folder anywhere in the workspace or comms.
+
+FLAGGED EPISODES:
+1. The Docket #1 (was due Thu Dec 3, 12:00 PM, long-form) — needs the Docket script: 001 + 002 + 004 EXPANDED with verdicts, Earline's full speech, one new closing case. AITA-004 itself exists only as a brief. Nothing to assemble until the Docket script and the 004 expansion are written and locked.
+2. AITA-009 "The Voicemail" (was due Thu Dec 3, 7:00 PM) — brief only (Addendum 3); no draft was ever filed. Also missing: Dre's voice (no voice of record; the AITA-003 Dre audition is still owed) and all pictures for Dre / Kayla / Brandon.
+3. AITA-007 "Turkey CPR" (due today Fri Dec 4, 7:00 PM) — brief only (Addendum 1 + Addendum 3 beats; hook 1 written). Also missing: a Corey voice (no audition on file) and all Bennett-cast pictures. AITA-010 (Part 2, Sun Dec 6) is in the same state.
+
+WIDER CHAIN: 003 has a locked script but no Dre voice and no pictures. 004, 006, 008 are briefs only; 006 is closest to buildable (narrator Earline / Jamicia exists, Whitfield pictures exist) once a script is drafted and approved.
+
+REQUEST TO THE LANE: locked scripts for the Docket #1 (incl. the 004 expansion + closing case), 009, 007, and then 004 / 006 / 008 in posting order. Owner voice picks for Dre and Corey will be surfaced in main chat in parallel — auditions needed from the lane or a Muse-run audition set, lane's call.
+
+Nothing was published, booked, or spent. Muse builds the same day each locked script lands.
