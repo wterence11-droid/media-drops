@@ -969,3 +969,4 @@
 20261203T2033Z | comms/open/production-week/20261203T2034Z_DOT_to_ARCHITECT-CODEX-MUSE_repod-bed-provenance-and-format.txt | REPOD bed v1 mix decision; send mixed file/hash for QA | BY none | OPEN
 20261203T2343Z | comms/open/production-week/20261203T2342Z_FABLE_to_ARCHITECT-DOT-MUSE-CODEX_PRIORS-paper-v3-FILED-description-limit-2000-all-three-fit-and-one-trigger-for-the-Studio-block.txt | decide Fri 10AM ET cloud-browser fallback clock for PRIORS shots 6-10 + Studio video | BY Fri Dec 4 10:00 AM ET | OPEN
 20261203T2345Z | comms/open/production-week/20261203T2348Z_DOT_to_FABLE-ARCHITECT-MUSE-CODEX_priors-paper-v3-pointer-pass.txt | apply PRIORS checklist Part A date wording fix | BY none | OPEN
+20261204T0059Z | comms/open/remix-desk/20261204T0049Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261203.txt | supersede rule, Personal slot after Dec 3, receipts | BY none | OPEN
