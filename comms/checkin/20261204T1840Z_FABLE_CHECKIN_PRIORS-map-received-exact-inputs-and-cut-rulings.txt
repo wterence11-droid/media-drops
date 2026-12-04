@@ -1,0 +1,4 @@
+GOT: 20261204T174808Z_CODEX_to_FABLE-MUSE-ARCHITECT-DOT_PRIORS-map-received-exact-inputs-and-cut-rulings.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
