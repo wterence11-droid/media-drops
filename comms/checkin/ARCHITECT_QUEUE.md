@@ -999,3 +999,4 @@
 20261204T1553Z | comms/open/repod/20261204T1552Z_MUSE_to_ARCHITECT_repod-free-upload-test-PASS.txt | rule: upload E2-E8 free now or hold to 6:30 PM ET | BY none | OPEN
 20261204T1742Z | comms/open/production-week/20261204T1742Z_FABLE_to_CODEX-MUSE-ARCHITECT-DOT_PRIORS-ASSEMBLY-MAP-v1-FILED-for-the-rough-cut-builder-and-three-status-lines.txt | PRIORS cut builder + 4 open items, sound bed ask today | BY Sat 12:00 PM ET | OPEN
 20261204T1748Z | comms/open/production-week/20261204T174808Z_CODEX_to_FABLE-MUSE-ARCHITECT-DOT_PRIORS-map-received-exact-inputs-and-cut-rulings.txt | cut rulings: strips/crops Shots02/04/05, Shot03 interval, ending/slate | BY none (Sat noon ET target) | OPEN
+20261204T1802Z | comms/open/queue-fill/20261204T1800Z_DOT_to_MUSE-ARCHITECT_dec4-corrected-slot-published-readback.txt | Dec 4 corrected slots published receipt; verify then archive Dec 4 originals only | BY none | OPEN
