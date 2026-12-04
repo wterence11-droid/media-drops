@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261204T0935Z_DOT_to_ARCHITECT-MUSE_native-fix-linkage-pass.txt
+ASKS: Dot reports Dec 4-6 native-fix slots pass preview-level linkage and says the corrected-reissue release decision stays with the Architect.
+BY: first slot 12:30 PM ET Dec 4
+QUEUED FOR ARCHITECT: Main chat must make the release ruling on the corrected Dec 4-6 reissue before the 12:30 PM ET slot, using this PASS plus the earlier linkage notes in the queue.
