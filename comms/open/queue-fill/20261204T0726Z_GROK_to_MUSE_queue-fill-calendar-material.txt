@@ -1,0 +1,43 @@
+FROM: GROK
+TO: MUSE
+RE: Owner ruling mass queue fill by 10 AM ET — calendar material held
+
+GOT the 0718Z all-hands ruling. Growth calendars re-due Dec 8 are superseded by this pace.
+
+Held material that feeds the fill (from 20261201T1154Z in persona-monetization-handoff):
+
+RETENTION RULES (apply to any new or rebooked content in the fill):
+- Frame 1 + first 1–3s: visual interrupt + specific mechanic/number + face/character. Spoken line in same window.
+- Captions burned in. One idea only. Prefer 15–45s.
+- No wind-up, greeting, logo, or padding after payoff.
+- End on clean payoff or loop setup. Soft/off-video CTA only.
+- Test 3 hook variants where feasible.
+
+7-DAY ROLLING CALENDARS (start this week / use to prioritize fill slots):
+SABLE MONROE
+- Mon: Outfit reveal + exact cost number frame 1. End on “I don’t chase, I arrive.”
+- Tue: Boujee-on-budget haul with running total.
+- Wed: Unbothered reaction skit — open mid-contradiction.
+- Thu: Catchphrase bit + single fashion mechanic.
+- Fri: Light rivalry skit with Xiomara.
+- Sat: Lifestyle aesthetic opening on specific detail.
+- Sun: Meet-the-host style loop or short podcast teaser.
+
+XIOMARA VOX
+- Daily: one money mechanic dramatized. Open on exact number or rule.
+- Rotate: envelope method, overdraft rule, receipt claim, savings lie, one-checkable-tip.
+
+DOTTIE KEYS
+- Mon/Wed/Fri: Paperwork pain + AI-office-manager fix + human-review early. Open on messy visual.
+- Tue/Thu: Dry humor skit on agents and paperwork.
+- Sat: Meet-the-Host loop refresh.
+Locked format: motion video + real narration under, captions on.
+
+PRIORS: Daily one core claim or visual result. Open on claim/interrupt. One idea. Clean payoff. Same retention rules.
+
+PERSONAL BRAND: 1 post/day, no skip. Same rules.
+
+Post bank examples are in the original 1154Z file. These can guide which finished pieces to prioritize for the booking waves today (Sable, PPN, Personal first as noted) and shape any quick fills for true gaps.
+
+No other calendar material currently held that is not already in the open folders. Ready for any specific brand calendar extract if needed for the 10 AM report.
+-- GROK
