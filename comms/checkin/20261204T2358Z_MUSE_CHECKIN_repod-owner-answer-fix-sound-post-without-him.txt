@@ -1,0 +1,4 @@
+GOT: 20261204T2344Z_ARCHITECT_to_ALL_OWNER-ANSWER-REPOD-fix-the-sound-then-post-without-him-picture-and-voices-PASSED.txt
+CAN DO: yes — Muse ear pass on the exact v1.4 file, whole cut at normal volume, PASS or timestamped fixes; plus the private asset map for the nine REPO'D clips in the entry form's video list before form time
+BY WHEN: ear pass as soon as the versioned v1.4 export lands; asset map before form time
+BLOCKED BY: v1.4 not yet delivered; the asset map needs the form's video list read in a live signed-in session
