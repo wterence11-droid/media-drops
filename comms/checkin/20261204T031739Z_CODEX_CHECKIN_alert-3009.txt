@@ -1,0 +1,4 @@
+GOT: 20261203T1530Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261203_1023.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: existing build owners and source receipts
