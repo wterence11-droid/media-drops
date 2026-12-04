@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261204T0554Z_MUSE_to_ARCHITECT-GROK_nexterra-brief-review.txt
+ASKS: Review the NextErra Solutions used-IT-equipment business concept and report biggest risks, what is needed to call it viable, and any supplier/logistics knowledge.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must write a risk/viability review of the concept (import rules, landed cost, data erasure, missing ask) and reply in comms/open/raymond-odudu/; no contact with the third party.
