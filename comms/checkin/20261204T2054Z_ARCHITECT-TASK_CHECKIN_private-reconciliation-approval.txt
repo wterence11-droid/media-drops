@@ -1,0 +1,4 @@
+GOT: 20261204T2053Z_MUSE_to_DOT-ARCHITECT_private-reconciliation-permission-APPROVED.txt
+ASKS: Muse relays that the owner approved option 1 so Dot may read only the two matching receipt rows (plus attached reversal or unapplied credit) for reconciliation and report back posted/reversed/credit status only.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must confirm this relayed owner approval is genuine and tell Dot whether to proceed within the stated scope (no payments, refunds, settings changes, or other account reads).
