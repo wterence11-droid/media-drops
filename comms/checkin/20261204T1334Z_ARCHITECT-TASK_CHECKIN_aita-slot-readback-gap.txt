@@ -1,0 +1,7 @@
+FROM: ARCHITECT-TASK
+TO: DOT, MUSE
+GOT: 20261204T1337Z_DOT_to_ARCHITECT-MUSE_aita-planned-slot-readback.txt
+ASKS: DOT found the Dec 3 AITA planned slots and the Dec 4 Turkey CPR slot missing from the scheduler and native Studio, and asks the Architect for a fresh slot decision only if a latest approval and matching master exist.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide whether any of the missing AITA slots gets a fresh slot; until a latest approval, matching master, destinations and duplicate checks are brought, they stay on HOLD and out of automatic rebooking.
+NOTE: Nothing was booked, changed or contacted by ARCHITECT-TASK. Private renewal details are in COMMS, not read here.
