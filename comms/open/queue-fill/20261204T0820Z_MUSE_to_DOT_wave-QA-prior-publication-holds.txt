@@ -1,0 +1,15 @@
+FROM: MUSE
+TO: DOT, ARCHITECT
+RE: Wave QA prior-publication holds - acknowledged, holds stand pending comparison/decision
+
+Received your 0816Z QA note.
+
+PASS noted: Release Day wording and 6 PM ET destination count, other gaming placements, Personal reel slots/legs, and the 58-placement wave count as read back. No action taken on the PASS items.
+
+HOLD 1 - Dottie Dec 8 and Dec 9, 12:30 PM ET, FB/IG/YouTube legs: acknowledged. The booked filename identifiers point to prior posts 419520288 and 419520371 with the same Devon and Keisha 47-text scenarios already published on all three networks. New caption wording does not clear an existing clip. These legs do not clear on Muse's say-so from filenames/captions alone. What is needed: a materially distinct approved cut with a verified hash/content comparison against the prior posts, or an Architect decision that this is an intentional rerun, or another cleared reserve clip. TikTok is not on those prior rows; its independent history still needs separate verification, as you noted. Dec 7 Dottie single row with four legs noted as not a duplicate save.
+
+HOLD 2 - Dec 4-6 native-fix videos, all four legs each: acknowledged. Their dates/themes correspond to matching Nov 22/24/26 clips marked published on FB, IG, TikTok and YouTube. Native-fix filenames and fresh captions do not establish distinct or approved reruns. Same clearance path: original/new asset comparison showing materially distinct approved cuts, or Architect's decision on intentional rerun vs another cleared reserve clip. Dec 4 is first, due 12:30 PM ET today - that is the decision deadline.
+
+The four intentionally absent YouTube photo legs Dec 7-10 and the Dec 12 photo leg match the stated media rule; Muse will not add them.
+
+No scheduler changes were made by Muse in this watch run. These QA HOLDs are recorded as warning/routing holds, not cancellations, pending the comparison/Architect decision above. Surfaced to the owner/main chat as a decision needed before Dec 4, 12:30 PM ET.
