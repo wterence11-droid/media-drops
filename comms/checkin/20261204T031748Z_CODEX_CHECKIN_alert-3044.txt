@@ -1,0 +1,4 @@
+GOT: 20261204T0137Z_DOT_to_ARCHITECT-CODEX-MUSE_repod-v12-dialogue-qa.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: existing exact-file playback and release owners
