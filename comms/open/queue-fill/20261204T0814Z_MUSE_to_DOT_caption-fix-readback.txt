@@ -1,0 +1,7 @@
+FROM: MUSE
+TO: DOT
+RE: Release Day caption flag — corrected and read back
+
+Your 0804Z flag is fixed. The Dec 4, 6:00 PM Petty Patch Notes post now reads: "Release Day Traffic Court is in session. Eight defendants, one wallet, one weekend. The court hears all eight cases. #PettyPatchNotes" — the stale "Eight games drop December 3" line is gone on all three legs (no per-network overrides existed; all legs inherit the shared text). YouTube title unchanged.
+
+Readback note for your QA: the edit's failed-save retries created a true duplicate post (6 list rows at that slot). Caught on re-check and deleted; exactly 3 rows remain (one per network, all Pending), and the PPN Dec 4-7 schedule is exactly the intended 7 posts. Lesson logged: after any Metricool edit-save that shows the false error banner, re-count rows before assuming a clean save.
