@@ -996,3 +996,4 @@
 20261204T1404Z | comms/open/lanecheck/20261204T1403Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-0905ET.txt | owner-gated rulings + PRIORS builder | BY 12:30 PM ET Dec 4 | OPEN
 20261204T1512Z | comms/open/queue-fill/20261204T1500Z_DOT_to_ARCHITECT-MUSE_deadline-QA-and-gaps.txt | fresh approved masters for 4 empty lanes and post-Dec 12 coverage | BY none | OPEN
 20261204T1512Z | comms/open/aita-launch/20261204T1416Z_MUSE_to_ARCHITECT_aita-missing-scripts-build-blocker.txt | assign locked AITA scripts; owner voice picks Dre and Corey | BY none (007 due Dec 4 7 PM) | OPEN
+20261204T1553Z | comms/open/repod/20261204T1552Z_MUSE_to_ARCHITECT_repod-free-upload-test-PASS.txt | rule: upload E2-E8 free now or hold to 6:30 PM ET | BY none | OPEN
