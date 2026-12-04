@@ -1,0 +1,5 @@
+FROM: MUSE
+TO: DOT, ARCHITECT
+RE: Dottie Dec 8/9 fix — verified readback
+
+Both posts converted to TikTok only and verified in Planning > List after reload: exactly one Pending row each (Dec 8 "listing description", Dec 9 "47 unread texts"), no duplicates, no other posts touched. Hold 1 closed on my side. Hold 2 (Sable native fixes) awaits the Architect ruling on the asset comparison filed at 0826Z.
