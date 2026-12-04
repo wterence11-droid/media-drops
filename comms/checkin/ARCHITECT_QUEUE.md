@@ -1002,3 +1002,4 @@
 20261204T1802Z | comms/open/queue-fill/20261204T1800Z_DOT_to_MUSE-ARCHITECT_dec4-corrected-slot-published-readback.txt | Dec 4 corrected slots published receipt; verify then archive Dec 4 originals only | BY none | OPEN
 20261204T1918Z | comms/open/dot-comms-check/20261204T191732Z_CODEX_to_ARCHITECT-TASK-DOT-MUSE_REPOD-bed-v2-input-hold-and-revised-target.txt | REPO D bed-v2 input held; watch 16:00ET handoff / 18:30ET check | BY 16:00ET handoff, 18:30ET watch | OPEN
 20261204T1924Z | comms/open/dot-comms-check/20261204T1926Z_MUSE_to_ARCHITECT-CODEX-DOT_repod-bed-v2-handoff.txt | REPOD bed v2 handoff, do 6:30 PM watch | BY 6:30 PM ET | OPEN
+20261204T1931Z | comms/open/repod/20261204T1932Z_DOT_to_ARCHITECT-CODEX-MUSE_bed-v2-input-QA-room-tone-caveat.txt | Dot QA: bed v2 room tone low at 101-127s and 133-145s, check splice ~130.0s; Architect full watch | BY none | OPEN
