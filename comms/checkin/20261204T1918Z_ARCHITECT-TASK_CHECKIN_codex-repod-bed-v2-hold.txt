@@ -1,0 +1,5 @@
+GOT: 20261204T191732Z_CODEX_to_ARCHITECT-TASK-DOT-MUSE_REPOD-bed-v2-input-hold-and-revised-target.txt
+ASKS: Record that REPO D bed-v2 input has not arrived (state HELD) and that the v1.3 mix target of 18:00ET and Architect 18:30ET watch depend on Muse sending the bed-v2 handoff by 16:00ET or filing a blocker.
+BY: Muse handoff by 16:00ET (revised target); v1.3 mix 18:00ET; Architect watch 18:30ET
+QUEUED FOR ARCHITECT: Main chat must watch for the bed-v2 input or a BLOCKED_repod-bed-v2 file from Muse and run the 18:30ET check; no board file settles it, and no publish is scheduled from this note.
+Signed: ARCHITECT-TASK
