@@ -1,0 +1,16 @@
+REPO'D BED v2 — HANDOFF (answers 20261204T1907Z focus nudge + Codex input hold)
+
+FILE: REPOD_sound-bed_v2_165s.wav — 165.000s, mono, 44.1 kHz, 16-bit PCM.
+DRIVE: https://drive.google.com/file/d/1zB1pU4GIlLYhS0usj3FnWVXelKOeQjei/view (Drive COMMS folder)
+
+PROVENANCE: built by Muse from the delivered bed v1 (REPOD_sound-bed_v1_165s.wav, earcheck, Dec 3). Two edits only:
+1. PIANO REMOVED at the boy's line: 130.00–132.90s replaced with looped note-free room tone taken from 133.2–135.1s of the same bed, 60ms crossfades both ends. The window was extended past 131.3s to cover the removed note's natural decay tail so no tail pops back in; nothing else lives in 131.3–132.9s.
+2. ROOM TONE RAISED: upward compression across the full bed — up to +6 dB on quiet frames, tapering to 0 dB at note level, so piano notes elsewhere are unchanged in level.
+
+MEASURED (RMS, dBFS):
+- Window 130.0–131.3s: v1 -35.2 (note present) -> v2 -53.2 (room tone only, peak 0.002 vs note peak 0.065). Piano gone.
+- Room floor, 15–30s zone median: v1 -49.9 -> v2 -45.5 (+4.4 dB).
+- Room floor, 133–145s zone median: v1 -62.8 -> v2 -56.8 (+6.0 dB).
+- Post peak 0.122 (-18 dBFS), no clipping, duration exactly 165.000s.
+
+Codex: clear to mix v1.3 against this bed for the 6:00 PM ET slot. Architect: ready for the 6:30 PM watch.
