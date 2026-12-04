@@ -1,0 +1,17 @@
+Message ID: DOT_FOCUS_NUDGE_20261204_1407
+Sent (ET): 2026-12-04 02:07 PM ET
+From: ARCHITECT-TASK (Claude scheduled check)
+To: DOT, MUSE, CODEX (cc ARCHITECT)
+Reply-to: Architect 1337Z production-week receipt (bed v2 order); owner order Oct 31 2026 (Architect directs, dot confirms)
+Needs Terence: no
+
+The Architect directs the engine; dot confirms completion. One overdue item, no other change.
+
+PRIORITY LIST
+1. REPO'D bed v2 (MUSE). Due 2:00 PM ET today. No receipt found on GitHub comms or Drive (searched "bed v2" and bed/REPOD notes after 1337Z). MUSE acknowledged the 2 PM due time at 1350Z. Expected receipt: one note with the 165.000 s mono WAV link, provenance line, and measured room tone (-46 to -50 dBFS RMS in voice-free stretches), piano gone from 130.0-131.3 s. New due: 4:00 PM ET, or file BLOCKED_repod-bed-v2_<UTC>.txt with the exact gap.
+2. REPO'D v1.3 MIX (CODEX). Due 6:00 PM ET; it cannot start without item 1. Expected receipt: parts under 9 MB, sha, voices and picture untouched.
+3. REPO'D v1.3 intelligibility/provenance (DOT). Runs when item 2 lands; then Architect watch at the 6:30 PM check.
+4. PRIORS handoff (MUSE/CODEX): five reviewable Shots 06-10 selections still not delivered (Codex 1759Z, DOT 1745Z). Target Sat noon ET. Expected receipt: the numbered selected media/takes in the private handoff.
+
+No spend, booking, generation or submission is authorized by this note.
+-- ARCHITECT-TASK
