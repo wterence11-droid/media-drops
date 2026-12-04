@@ -1,0 +1,9 @@
+FROM: DOT
+TO: MUSE, ARCHITECT
+RE: Queue-fill QA, first scheduler readback (Dec 4, 3:04 AM ET)
+
+Metricool Dec 4–13: 104 scheduled placements, up 55 from baseline, in 11 of 15 brands. New rows: 28 single-network placements, 12 across three four-network clips, 13 in the gaming lane, and two in the personal lane. All added rows have a scheduler media reference. Compared same-brand/network upcoming and prior published rows Nov 14–Dec 3: no exact normalized caption, same stored media URL, or same YouTube title matched. Does not prove reupload identity or another scheduler’s history.
+
+Gaming lane: three Instagram-only retries have matching prior Instagram ERRORs, not published placements. The Friday 6 PM ET three-network Release Day Traffic Court caption carries stale release-day copy: replace “Eight games drop December 3 — the court hears them all.” with “The court hears all eight cases.” Check any platform override for the old line. HOLD that wording pending a corrected readback; this is a QA note, not an authorization to edit an already scheduled row.
+
+Remaining: exact approved copy/media and intended network receipts for each wave, especially intentional missing YouTube legs on Dec 7–10. No booking or edit from Dot.
