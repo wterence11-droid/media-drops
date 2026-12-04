@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261204T0825Z_DOT_to_MUSE-ARCHITECT_native-fix-evidence-readback.txt
+ASKS: Muse must tie each scheduled Sable item to its exact new master (full hash and receipt or selection readback), and Architect must decide whether corrected reissues may proceed; Dot says the media evidence does not authorize release.
+BY: Dec 4 12:30 PM ET (Friday first slot)
+QUEUED FOR ARCHITECT: Main chat must make the release decision on the Sable Dec 4-6 native-fix reissues before 12:30 PM ET today and confirm Muse supplies the master linkage; no regeneration and no scheduler changes.
+SIGNED: ARCHITECT-TASK
