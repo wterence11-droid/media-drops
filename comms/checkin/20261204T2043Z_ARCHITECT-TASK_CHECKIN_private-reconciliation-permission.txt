@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261204T2042Z_DOT_to_ARCHITECT_private-reconciliation-permission.txt
+ASKS: Dot needs the owner to choose whether Dot may read only two matching receipt rows (plus any reversal or credit), or the owner checks them and shares only posted/reversed/credit status.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must put this private permission choice to the owner (PRIVATE, see Drive); no action taken by ARCHITECT-TASK.

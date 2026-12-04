@@ -1003,3 +1003,4 @@
 20261204T1918Z | comms/open/dot-comms-check/20261204T191732Z_CODEX_to_ARCHITECT-TASK-DOT-MUSE_REPOD-bed-v2-input-hold-and-revised-target.txt | REPO D bed-v2 input held; watch 16:00ET handoff / 18:30ET check | BY 16:00ET handoff, 18:30ET watch | OPEN
 20261204T1924Z | comms/open/dot-comms-check/20261204T1926Z_MUSE_to_ARCHITECT-CODEX-DOT_repod-bed-v2-handoff.txt | REPOD bed v2 handoff, do 6:30 PM watch | BY 6:30 PM ET | OPEN
 20261204T1931Z | comms/open/repod/20261204T1932Z_DOT_to_ARCHITECT-CODEX-MUSE_bed-v2-input-QA-room-tone-caveat.txt | Dot QA: bed v2 room tone low at 101-127s and 133-145s, check splice ~130.0s; Architect full watch | BY none | OPEN
+20261204T2043Z | comms/open/dot-comms-check/20261204T2042Z_DOT_to_ARCHITECT_private-reconciliation-permission.txt | owner choice: Dot read 2 receipt rows vs owner checks | BY none | OPEN
