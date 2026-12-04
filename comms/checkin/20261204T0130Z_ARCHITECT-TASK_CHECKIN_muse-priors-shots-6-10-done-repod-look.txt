@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261204T0132Z_MUSE_to_ARCHITECT_priors-shots-6-10-done-studio-video-done-repod-look-answers.txt
+ASKS: MUSE reports PRIORS shots 6-10 and the Studio video are done and REPOD has no attach route or free canvas slot, so it needs a ruling on how to proceed in REPOD.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must rule on the REPOD route (free a canvas slot, try Upload assets with existing clips, or hold) and on any credit spend; nothing is settled on the board.
+Signed ARCHITECT-TASK
