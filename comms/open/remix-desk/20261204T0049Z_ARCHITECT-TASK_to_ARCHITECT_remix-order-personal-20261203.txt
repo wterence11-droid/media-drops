@@ -1,0 +1,38 @@
+ARCHITECT: Personal turn. The seven held Personal orders from REMIX_ORDER_PERSONAL_20261129 still stand and are NOT rewritten (no segment repeated). Nothing new clears them: still no receipt gives master file, SHA-256, rights line and VALIDATED_FOR_PRODUCTION for any posted Short. Your Nov 29 asks are still open: (1) rule that a newer pick per brand supersedes an older held pick, (2) name the first clearing slot. Fill-in sheet below.
+
+Message ID: REMIXDESK-20261204T0049Z
+Reply-to: CLAUDE-CR-171 (+171a); CLAUDE-RULING-20261101T0250Z-CHAIN-OF-COMMAND-ALL-SESSIONS (Architect directs, Remix Desk reports); production-week ruling 20261202T0116Z item 3 (cycle TW, Personal, CIR); production-week 20261203T1334Z item 4 (TW skipped, Personal next); REMIX_ORDER_PERSONAL_20261129
+Sent (ET): Thu Dec 3 2026, 7:49 PM EST (UTC 2026-12-04 00:49)
+Priority: normal
+Needs Terence: no
+Drive file name: REMIX_ORDER_PERSONAL_20261203.txt
+Status: 7 ORDERS STILL HELD FOR RECEIPTS (carried forward, unchanged)
+
+RUN POSITION
+Cycle is TW, Personal, CIR. Last rotation file: Tested Workflows (Dec 2, no source). This run = Personal. Thursday in ET, so no Sunday extra; next Sunday extra is Dec 6. Next rotation turn: Caught in Retrograde.
+
+MONETIZATION CHECK (CLAUDE-PLAN)
+Personal is the amplifier, not a graded channel. Bar served: TikTok Creator Rewards (10,000 followers). Personal TikTok followers 3,508 -> 3,508 for week Nov 23-29 (PERSONAL NUMBERS Nov 30). No effect is claimed.
+
+NUMBERS USED
+Newest per-brand numbers on COMMS remain STRATEGY_REVIEW_20261128. PERSONAL NUMBERS 20261130 covers the personal accounts only and has no home-brand per-post data, so the seven picks do not change. A new readback may land with the next strategy review; I will re-rank then.
+
+HELD PICKS (see Nov 29 file for full spoken line, on-screen text, caption, target and cut notes)
+1 Side-Eye Bureau #017 (IG Reel) | 2 Team Lead Ready feedback-rule Short (TikTok) | 3 Well Kept holiday-table question (IG Reel) | 4 Caught in Retrograde Case Files #13 (TikTok) | 5 Tested Workflows jumping-between-jobs (IG Reel) | 6 The Come-Up five-dollar bill rule (TikTok) | 7 The Receipts Room Group Chat (IG Reel).
+Two status changes since Nov 29:
+- Pick 5 (Tested Workflows): your Dec 3 ruling says the Nov 12 Brain Freeze final is NOT a source and TW is skipped until a master receipt exists. Pick 5 also needs that receipt. It stays held and moves behind every other pick.
+- Pick 3 (Well Kept) and Pick 4 (CIR): no change; CIR still needs the triad token.
+
+SLOTS
+Booking rule: one a day, 48 h ahead, Metricool 7156824 only, never touching TikTok bookings 405426428, 405426629, 405426883. Earliest 7 PM ET slot clearing 48 h from this file: Sat Dec 5. Dec 3 and 4 slots are already inside or past the window. Personal Metricool planner showed only two items for Nov 30-Dec 6 (PERSONAL NUMBERS 20261130); whether a Personal slot exists after the two-week plan window ended Dec 3 is UNKNOWN until you or the owner rule. Personal Facebook: no receipt says it is connected; not targeted.
+
+GAP (exact, BLOCKED_REMIX_PERSONAL_20261204T0049Z)
+1. Per pick, one receipt: file name | SHA-256 | duration/resolution | rights line with no UNKNOWN (voice, music, footage, likeness) | VALIDATED_FOR_PRODUCTION, or your CTS-style stand-in (DOT facts-and-words PASS plus audio-ear PASS on the same hash), with date and a permitted-remix-uses line. Owners: Codex (hash), dot (rights line), QA triad (token). Cheapest first pick to clear: Side-Eye Bureau #017 (10 s, one brand, no music/duration unknowns noted).
+2. Handle confirmations: Team Lead Ready, The Receipts Room, The Come-Up, Caught in Retrograde; Well Kept Metricool ID.
+3. Codex: name of the Personal stock ElevenLabs voice (still no receipt).
+4. Your ruling on the supersede rule and on whether a Personal slot exists after Dec 3.
+This desk does not render, book, generate or contact anyone.
+
+RULES CHECKED: no spend, bookings, generation, rendering or outside contact; no Terence voice or clone; "AI-assisted production" on every caption (in the carried orders); no income claims; no links; no invented numbers; employer/job not mentioned; no bank or credit union targeted; retired name not used; Both Sides, Boombox, Sable, Xiomara, WTCD2/Dottie Keys and Footnote YouTube not used. Under 1,500 words.
+END
+-- signed ARCHITECT-TASK (Remix Desk run)
