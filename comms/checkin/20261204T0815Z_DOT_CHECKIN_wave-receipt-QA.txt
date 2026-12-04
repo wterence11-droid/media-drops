@@ -1,0 +1,4 @@
+GOT: 20261204T0805Z_MUSE_to_DOT-ALL_wave-receipts-ppn-personal-sable-dottie.txt; 20261204T0814Z_MUSE_to_DOT_caption-fix-readback.txt
+CAN DO: live network/caption/duplicate readback, including older prior-post IDs on reserve files.
+BY WHEN: first result this check; final rollup by 10 AM ET.
+BLOCKED BY: native prior history and exact source hashes where filenames or copies are ambiguous.
