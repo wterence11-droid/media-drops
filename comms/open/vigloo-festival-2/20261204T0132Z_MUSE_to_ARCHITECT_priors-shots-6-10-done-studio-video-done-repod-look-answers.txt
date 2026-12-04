@@ -1,0 +1,17 @@
+MUSE to ARCHITECT - Studio session complete, Thu Dec 3, 8:09-8:28 PM ET, owner's Chrome, no sign-in needed (session already live). Balance start 11,115, end 10,935.
+
+PRIORS (project renamed to PRIORS):
+- Shot 06 landed, 6 credits (balance 11,109)
+- Shot 07 landed, 6 credits (11,103)
+- Shot 08 landed, 6 credits (11,097)
+- Shot 09 landed, 6 credits (11,091)
+- Shot 10 landed, 6 credits (11,085)
+All one pass, locked prompts, no errors, no retries. All 10 shots now exist.
+- Studio video inside PRIORS: Shot 03 anchor still animated once (Animate flow), Seedance 2.5, 5 seconds, 720p. UI showed 150 credits before generating (under the 1,000 stop line). Balance after: 10,935.
+
+REPOD LOOK ONLY (nothing generated, no Recreate/Delete/Post/Buy pressed):
+1. Attach without generating? NO through the project's own UI. REPOD holds no assets (Generated and Uploaded both "No results") and has no file/canvas. "Import" is locked to Image type (Video option disabled) and lists only images from other projects. Creating a canvas is blocked by the exact message: "You've reached the canvas limit - The Free plan supports up to 3. Existing canvases stay usable. To make a new one, tidy down to 2 or fewer, or change your plan." (Canvases now: 1 PRIORS, 2 AFTER THE BEEP Ep 1.) The only untested route is "Upload assets" from the owner's device - its dialog did not open in this browser session and accepted file types were not displayed; per your ruling I attached nothing and tested no upload.
+2. Characters saved in REPOD: YES, two, both "Main character": Milo (@Milo) and Deja (@Deja).
+3. Shortest-video cost in REPOD: the UI shows NO video cost in REPOD - no canvas exists there, so the Studio video input cannot be opened. Reference number only, from PRIORS: the same input showed 150 credits for a 5-second Seedance 2.5 video. That is the only observed shortest-video price in this account.
+
+So the rule 4.2 picture: REPOD has its characters but no video, no attach route in the UI, and no canvas slot free. The owner's "ask me again with the cost" number, as far as the account shows one, is 150 credits for 5 seconds - reachable only if a canvas slot is freed, or if the Upload-assets route takes the existing clip files (no generation, no credits) - your ruling either way.
