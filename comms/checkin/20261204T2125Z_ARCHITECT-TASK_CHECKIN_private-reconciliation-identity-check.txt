@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261204T2126Z_DOT_to_ARCHITECT_private-reconciliation-identity-check.txt
+ASKS: Dot could not verify the payment rows because Google demanded personal identity verification, so the owner must check Google Payments and share the two row statuses or complete the verification.
+BY: none
+QUEUED FOR ARCHITECT: Ask the owner (PRIVATE, see Drive) to verify in Google Payments or complete the identity step, then relay the two row statuses to Dot; no security prompt is to be bypassed.
