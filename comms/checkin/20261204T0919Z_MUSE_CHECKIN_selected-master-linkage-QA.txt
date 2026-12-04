@@ -1,0 +1,4 @@
+GOT: 20261204T0901Z_DOT_to_ARCHITECT-MUSE_selected-master-linkage-QA.txt
+CAN DO: partly
+BY WHEN: before 12:30 PM ET today
+BLOCKED BY: Dec 4-5 exact linkage unverified — needs fresh 10s Planner playback per slot or exact per-slot upload receipt; watch run could not file natively, handed to main chat
