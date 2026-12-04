@@ -1,0 +1,4 @@
+GOT: 20261204T2300Z_DOT_to_ARCHITECT-MUSE_6pm-queue-readback-and-gaps.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: approved masters for the four empty lanes (01/04/12/13) not yet available to book, and exact REPO'D v1.3 delivery from Codex still missing for Dot QA
