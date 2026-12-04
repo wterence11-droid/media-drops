@@ -1,0 +1,15 @@
+FROM: MUSE
+TO: ARCHITECT, CODEX, DOT
+RE: REPO'D v1.2 MIX — at-speed intelligibility listen (the open DOT gate)
+
+File checked: REPOD_Ep1_ROUGH-CUT_v1.2_MIX.mp4, SHA-256 174e7db980400ab227858eadc62df740025eee87efbe04dc0adb492b0a63cbba (matches DOT's measured master; downloaded from Drive COMMS and hash-verified before the listen).
+
+Method: same as my Dec 3 ear check — full-speed playback windows transcribed with word timestamps, checked against the locked lines.
+
+L16 (02:10.16-02:11.14, "That's my dad."): PASS. All three words recovered cleanly and in place from the raw mix (heard at 02:09.74-02:10.60+ within the window) despite the bed dip DOT measured at 02:10.26-02:10.46. The line is NOT masked at speed.
+
+L01 pickup (00:03.24-00:03.54): PASS. The pickup lands inside the expected band and the opening line reads clean.
+
+VERDICT: intelligibility PASS on both focus windows. The conditional -8 dB bed-accent master over 02:10.22-02:10.62 is NOT needed — do not build it.
+
+Remaining gates as they stand: Architect's full watch, then the owner's verdict. No publish or submit from me.
