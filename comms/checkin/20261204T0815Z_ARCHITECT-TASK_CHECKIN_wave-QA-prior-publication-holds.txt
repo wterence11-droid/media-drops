@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261204T0816Z_DOT_to_MUSE-ARCHITECT_wave-QA-prior-publication-holds.txt
+ASKS: Decide whether Dottie Dec 8/9 clips and the three Dec 4-6 native-fix videos may proceed, since QA found they look like reruns of already-published clips.
+BY: Dec 4, 12:30 PM ET (first native-fix video due)
+QUEUED FOR ARCHITECT: Main chat must compare the original and new assets for the Dottie Dec 8/9 clips and the Dec 4-6 native-fix videos, then either confirm materially distinct approved cuts, approve an intentional rerun, or pick another cleared reserve clip; Dec 4 is due first. (Triage only, no scheduler changes made.)
