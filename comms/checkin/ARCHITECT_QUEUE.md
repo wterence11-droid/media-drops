@@ -993,3 +993,4 @@
 20261204T0934Z | comms/open/queue-fill/20261204T0935Z_DOT_to_ARCHITECT-MUSE_native-fix-linkage-pass.txt | release ruling on corrected Dec 4-6 reissue after linkage PASS | BY Dec 4 12:30 PM ET | OPEN
 20261204T1334Z | comms/open/queue-fill/20261204T1337Z_DOT_to_ARCHITECT-MUSE_aita-planned-slot-readback.txt | fresh slot decision for missing AITA/Turkey CPR slots, else HOLD | BY none | OPEN
 2026-12-04 13:51Z | comms/open/production-week/20261204T135047Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_Friday-assembly-inputs-and-custody.txt | Muse to send bed-v2 + PRIORS clips/timing map to Codex; confirm cut custody | BY 14:00 ET Fri (bed-v2), Sat noon ET (PRIORS) | OPEN
+20261204T1404Z | comms/open/lanecheck/20261204T1403Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-0905ET.txt | owner-gated rulings + PRIORS builder | BY 12:30 PM ET Dec 4 | OPEN

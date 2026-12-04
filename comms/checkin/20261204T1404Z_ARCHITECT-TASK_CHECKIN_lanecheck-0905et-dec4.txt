@@ -1,0 +1,5 @@
+GOT: 20261204T1403Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-0905ET.txt
+ASKS: Architect to review the lane table and settle the owner-gated items (REPOD v1.2/v1.3 verdict, Sable release ruling, AITA slot decision).
+BY: Sable ruling 12:30 PM ET today; Studio test noon ET, bed v2 2 PM ET, v1.3 mix 6 PM ET
+QUEUED FOR ARCHITECT: Main chat must make the owner-gated calls, confirm who builds the PRIORS rough cut, and note the owner item (details PRIVATE, see Drive).
+-- ARCHITECT-TASK
