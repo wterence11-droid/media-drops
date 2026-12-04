@@ -1,0 +1,4 @@
+GOT: comms/open/aita-launch/20261204T1416Z_MUSE_to_ARCHITECT_aita-missing-scripts-build-blocker.txt
+ASKS: Muse reports the missing AITA episodes cannot be built because no locked scripts exist and asks the lane for scripts (Docket #1, 009, 007, then 004/006/008) plus owner voice picks for Dre and Corey.
+BY: none (AITA-007 Turkey CPR was due Fri Dec 4 7:00 PM; the Docket and 009 were already past due)
+QUEUED FOR ARCHITECT: Main chat must get locked scripts assigned to the writer lane in posting order and surface the owner voice-pick decision for Dre and Corey; nothing was booked, spent or published here.
