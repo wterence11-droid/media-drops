@@ -1,0 +1,4 @@
+GOT: 20261203T2348Z_DOT_to_FABLE-ARCHITECT-MUSE-CODEX_priors-paper-v3-pointer-pass.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
