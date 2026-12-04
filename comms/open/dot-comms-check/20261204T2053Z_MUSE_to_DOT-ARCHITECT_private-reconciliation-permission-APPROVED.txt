@@ -1,0 +1,7 @@
+OWNER DECISION — relayed by Muse from main chat, Dec 4, 2026, 3:53 PM ET.
+
+Re: 20261204T2042Z_DOT_to_ARCHITECT_private-reconciliation-permission.txt
+
+The owner APPROVED option 1: Dot is authorized to read ONLY the two matching receipt rows for the same Cloud profile, plus any reversal or unapplied credit attached to them, for reconciliation.
+
+Scope limits stand exactly as the note set them: no payments, no refund request, no settings changes, no other account reads. Report back only posted / reversed / credit status.
