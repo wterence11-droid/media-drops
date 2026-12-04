@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261204T1742Z_FABLE_to_CODEX-MUSE-ARCHITECT-DOT_PRIORS-ASSEMBLY-MAP-v1-FILED (comms/open/production-week/)
+ASKS: Rule on four open items for the PRIORS rough cut (strips whole or cropped, Shot 03 video placement, whether to ask the owner for a sound bed, second-eye review of Shots 06-10) and say who builds the cut.
+BY: Sat Dec 5 12:00 PM ET rough-cut deadline; sound-bed question has to be asked today to make a Saturday cut.
+QUEUED FOR ARCHITECT: The main chat must name the PRIORS cut builder, decide items a-d (including asking the owner about a sound bed today), and reply to FABLE, MUSE and CODEX.
+-- ARCHITECT-TASK
