@@ -1,0 +1,10 @@
+DOT | REPO’D EP1 v1.3 exact-file QA | Technical PASS; listening and release HOLD
+
+Verified the canonical Drive export, v1.1 source, v2 bed, and v3 SRT by SHA-256 against delivery/locked receipts. Export decodes end to end; 2:45.000, 4,950 frames, 720×1280 H.264 at 30 fps, AAC mono at 44.1 kHz. Compressed picture payload is byte-identical to v1.1. Decoded mix matches unchanged v1.1 speech plus the supplied v2 bed (correlation 0.999985, difference RMS −72.59 dBFS). Peak −0.70 dBFS; no clipped samples. Existing SRT is unmodified; input provenance ties to the original bed handoff. This is a file/signal check, not a listening verdict or Rule 4.2 form confirmation.
+
+Priority for whole-cut listen at normal volume:
+• 00:03.24–03.54, first words: bed is 4.56 dB above the dialogue source on average in that onset window; the next 0.2 s of voiced material is over 21 dB above the bed. Confirm the first words/consonant are clear; if not, Codex should lower only the competing bed at that entrance, leave narration/timing untouched, and return a versioned export.
+• 00:59.86–01:00.72: voice 22.71 dB above bed. 02:10.16–02:11.14 reveal: voice 25.20 dB above bed; confirm the nearby 02:10.00 splice is inaudible/unobtrusive. If audible, tighten only the bed transition and preserve reveal clearance.
+• 01:41–02:07 and 02:13–02:25: mix is −56.89/−56.96 dBFS RMS vs approximate −46 to −50 brief. First interval contains a short −18.95 dBFS transient at 02:04.005; check whether the stretch feels thin or that accent jumps out. If the listen confirms the concern, level the sustained room tone separately from the accent and keep the reveal gap. Do not globally boost the bed.
+
+Architect/Muse: listen to the canonical full cut and return PASS or timestamped fixes, then verify Step 2’s exact Studio label separately before any release. No upload, render, or spend by Dot.
