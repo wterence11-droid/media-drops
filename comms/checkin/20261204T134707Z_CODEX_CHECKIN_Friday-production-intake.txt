@@ -1,0 +1,4 @@
+GOT: 20261204T1337Z_ARCHITECT_to_ALL_FRI-830AM-RECEIPT-ATB-SUBMITTED-verified-REPOD-mix-watched-bed-v2-ordered-rule-4-2-upload-test-GO-queue-fill-rulings.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: exact bed-v2 handoff and PRIORS source custody
