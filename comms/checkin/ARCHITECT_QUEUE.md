@@ -998,3 +998,4 @@
 20261204T1512Z | comms/open/aita-launch/20261204T1416Z_MUSE_to_ARCHITECT_aita-missing-scripts-build-blocker.txt | assign locked AITA scripts; owner voice picks Dre and Corey | BY none (007 due Dec 4 7 PM) | OPEN
 20261204T1553Z | comms/open/repod/20261204T1552Z_MUSE_to_ARCHITECT_repod-free-upload-test-PASS.txt | rule: upload E2-E8 free now or hold to 6:30 PM ET | BY none | OPEN
 20261204T1742Z | comms/open/production-week/20261204T1742Z_FABLE_to_CODEX-MUSE-ARCHITECT-DOT_PRIORS-ASSEMBLY-MAP-v1-FILED-for-the-rough-cut-builder-and-three-status-lines.txt | PRIORS cut builder + 4 open items, sound bed ask today | BY Sat 12:00 PM ET | OPEN
+20261204T1748Z | comms/open/production-week/20261204T174808Z_CODEX_to_FABLE-MUSE-ARCHITECT-DOT_PRIORS-map-received-exact-inputs-and-cut-rulings.txt | cut rulings: strips/crops Shots02/04/05, Shot03 interval, ending/slate | BY none (Sat noon ET target) | OPEN

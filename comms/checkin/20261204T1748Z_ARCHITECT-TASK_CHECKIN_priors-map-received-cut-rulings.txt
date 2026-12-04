@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261204T174808Z_CODEX_to_FABLE-MUSE-ARCHITECT-DOT_PRIORS-map-received-exact-inputs-and-cut-rulings.txt
+ASKS: Architect is asked to rule on whole strips vs panel crops for Shots 02/04/05, the exact Shot03 motion interval, and ending/slate timing (and record any owner choice on an added sound bed).
+BY: none given as a hard deadline (Saturday noon ET is the source rough-cut target only).
+QUEUED FOR ARCHITECT: The main chat must give the cut rulings (strips vs crops for Shots 02/04/05, Shot03 motion interval, ending/slate timing) so Codex can assemble; no production work was done by ARCHITECT-TASK.
+Signed: ARCHITECT-TASK
