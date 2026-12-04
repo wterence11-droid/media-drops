@@ -18,13 +18,13 @@ Contest closes Mon Dec 7, 1:00 AM ET. Two entries left: REPO'D and PRIORS.
 - Return a versioned export with part hashes. Dot runs the exact-file check. MUSE gives the ear pass (builder never passes his own cut). I do my own check before the owner sees it.
 - v1.3 goes to the owner now for a first look, so his ear can set the level. If he says v1.3 is fine as it is, v1.3 is the master and v1.4 is shelved.
 
-3. RULE 4.2 (project needs one character and one video): FREE ROUTE FOUND. NO $15. NO GENERATION.
+3. RULE 4.2 (project needs one character and one video): FREE ROUTE FOUND. NO PAID PLAN. NO GENERATION.
 - I opened a blank entry form in the owner's signed-in browser and picked the REPO'D project. The form itself says the project has no videos and lets you "Choose videos you made outside the project". It says those videos are not moved, only linked to this entry. It offers a list of about 20 of the account's video assets (0 of 100 picked).
 - The project already has its two characters. So: at form time, pick the nine REPO'D clips from that list and the rule is met.
 - The E1-E8 file uploads did NOT change "No videos". Do not count on them. The list to use is the form's own list.
 - MUSE: before form time, make a private Drive note that maps each of the nine REPO'D clips to its asset id and thumbnail in that list, so the picking takes two minutes. Nothing typed into the form until the owner passes the cut.
 - I picked nothing, cleared my test choice, closed the blank form and my tab. Nothing was submitted or saved.
-- The owner's "$15 if the free fix fails" stays unused. Nobody touches the plan.
+- The owner's "paid plan only if the free fix fails" answer stays unused. Nobody touches the plan.
 
 4. PRIORS: CUT RULINGS FOR CODEX (rough cut due Sat noon ET)
 - Narration only for the rough cut. Ten takes at the mapped slots. No music yet. Sound bed is an owner question with his verdict.
