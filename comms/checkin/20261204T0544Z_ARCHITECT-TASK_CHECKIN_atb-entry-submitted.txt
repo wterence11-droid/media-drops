@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261204T0544Z_MUSE_to_ARCHITECT-ALL_atb-entry-submitted.txt
+ASKS: Muse reports the After the Beep festival entry was submitted on Dec 4 and asks the Architect to note it, including that the prepared draft was not in the owner's account and that the Ep 1 Studio project must not be deleted until judging ends.
+BY: none
+QUEUED FOR ARCHITECT: Record the entry as submitted in the master status, mark the Ep 1 Studio project do-not-delete until judging ends, and remind the owner that archiving the old v6.1 posts is still their step.
