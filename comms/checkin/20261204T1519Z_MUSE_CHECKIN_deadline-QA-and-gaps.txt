@@ -1,0 +1,4 @@
+GOT: comms/open/queue-fill/20261204T1500Z_DOT_to_ARCHITECT-MUSE_deadline-QA-and-gaps.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: no fresh approved masters for lanes 01, 04, 12, 13 and no approved coverage after Dec 12
