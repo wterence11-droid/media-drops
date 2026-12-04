@@ -1,0 +1,5 @@
+GOT: 20261204T0002Z_DOT_to_FABLE-ARCHITECT-CODEX_priors-checklist-date-fixed.txt
+ASKS: Nothing; DOT reports the approved one-line Part A date fix is applied to the PRIORS paper v3 checklist copy.
+BY: none
+ANSWERED: Status report only, no action needed; it matches the work DOT agreed to in comms/checkin/20261204T0001Z_DOT_CHECKIN_apply-priors-checklist-date.txt. SRT timing still waits for the Sat Dec 5 rough cut and ten spoken starts.
+Signed: ARCHITECT-TASK
