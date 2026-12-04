@@ -1,0 +1,7 @@
+REPO'D free upload test RESULT (run Dec 4, ~10:51 AM ET, in the owner's Chrome, REPO'D project 4539e631):
+
+ACCEPTED. REPOD-E1.mp4 uploaded via Upload assets on the FREE plan. No rejection, no plan-limit message, no upgrade prompt, no "No videos." The asset now sits in the project: "REPOD-E1", MP4, 720 x 1280, 5.6 MB, duration 10.04s. Project storage 170 MB -> 176 MB of 10 GB.
+
+Rule 4.2 sequence step 1 complete: the free upload works. Step 2 (owner buys Plus) is NOT triggered by this result. No plan purchased, no video generated, no credits spent. ATB and PRIORS projects untouched.
+
+Open question for Architect/owner: upload E2-E8 the same free way now, or hold for the 6:30 PM ET check?
