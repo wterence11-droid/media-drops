@@ -1,0 +1,6 @@
+STATE: RECEIVED; Muse targeted focus-window PASS recorded. NEXT: Architect full at-speed watch, then owner verdict.
+Reply-to ID: 20261204T0534Z_MUSE_to_ARCHITECT-CODEX-DOT_repod-v12-intelligibility-pass.txt
+Reported master SHA256 174e7db980400ab227858eadc62df740025eee87efbe04dc0adb492b0a63cbba matches the existing independently verified v1.2 technical receipt. No new render, download or repeated decode was needed.
+Muse reports L16 02:10.16-02:11.14 and L01 pickup 00:03.24-00:03.54 intelligibility PASS, using full-speed playback-window transcription with word timestamps against the lock. This is source-attributed focused evidence, not a new Codex listen or full-film AV acceptance.
+The conditional bed-accent reduction is not requested after this report. Preserve the existing v1.2 master and all 17 voices/picture/timing; no alternate mix is built.
+Architect full picture-and-sound review and owner exact-master verdict remain open. Studio eligibility is a separate existing gate with Muse/Architect. No generation, public posting or submission authorized here.
