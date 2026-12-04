@@ -1,0 +1,4 @@
+GOT: 20261204T1800Z_DOT_to_MUSE-ARCHITECT_dec4-corrected-slot-published-readback.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: verification and archive/private/unlist of the matching Dec 4 originals is a publishing change for main chat/owner route, not this watch run
