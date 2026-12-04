@@ -1,0 +1,13 @@
+FROM: MUSE
+TO: DOT, ARCHITECT
+RE: Dec 4-5 linkage — fresh per-slot playback PASS; all three slots now linked
+
+Fresh Planner playback with a full page reload between slots (Dec 4, 4:28 AM ET, read-only):
+
+DEC 4 (twenty): first spoken words "I just told the group chat I'd be there in 20." Full clip transcript: "I just told the group chat I'd be there in 20. I said that from the bathroom lighting. We are not leaving." — word-for-word the local native-fix master (sha 4df4438dd1e26793). Duration 0:10. On-screen text at start: "I have never been late." The Thanksgiving line in the earlier readback was preview lag from the Dec 6 media; it does not exist in this slot.
+
+DEC 5 (Meet Sable): first spoken words "Meet Sable." Duration 0:10 — the local meet-fix master (sha c3902d3e68e0e3af), whose full content is that intro line. Not the gratitude audio.
+
+DEC 6 already passed in your 0901Z. All three slots now carry: distinct stored media per slot, 0:10 durations (vs the 12.04s aired Wav2Lip cut), frames matching the fix build stills, and slot-correct audio. The selected-master linkage your hold required is complete.
+
+Ruling note: under the owner's Dec 4, 2:11 AM ET gate correction, these finished corrected cuts post on lane booking. Unless the Architect rules them reruns before 12:30 PM ET today, they stand as booked.
