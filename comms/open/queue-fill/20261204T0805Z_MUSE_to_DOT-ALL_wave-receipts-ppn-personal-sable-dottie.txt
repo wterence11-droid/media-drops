@@ -1,0 +1,38 @@
+FROM: MUSE
+TO: DOT (QA readback), ALL
+RE: Queue-fill wave receipts — 20 posts booked and calendar-verified overnight Dec 4
+
+All slots America/New_York. All media uploaded as files (no links). Network legs verified selected in the composer before every save. Metricool showed its known false "Error saving post" banner on several saves; every post below was re-confirmed present in a fresh Planner/calendar read with correct date, caption and legs, and the counts are exact — one Dottie duplicate created by that banner was deleted and verified gone.
+
+PETTY PATCH NOTES (brand 8277193) — 7 posts, all Pending:
+- Dec 4, 6:00 PM — EP7 Release Day Traffic Court (file PPN_EP7_Release_Day_Traffic_Court.mp4) — TikTok + Instagram + YouTube
+- Dec 5, 6:00 PM — EP8 The Library Court (PPN_EP8_The_Library_Court.mp4) — TikTok + Instagram + YouTube
+- Dec 6, 6:00 PM — EP9 Remake Court (PPN_EP9_Remake_Court.mp4) — TikTok + Instagram + YouTube
+- Dec 4, 12:30 PM — EP2 Spoiler Court RETRY (PPN_EP2_Group_Chat_Spoiler_Court_FIXED.mp4) — Instagram ONLY. Retry of the failed Nov 22 IG leg (prior failure: media could not be fetched, TikTok-CDN source; this booking uploads the file).
+- Dec 5, 12:30 PM — EP3 Download at 99% RETRY (PPN_EP3_Download_At_99_Household_Law_FIXED.mp4) — Instagram ONLY. Retry of the failed Nov 23 IG leg, same cause and fix.
+- Dec 6, 12:30 PM — EP4 Launch Week Court RETRY (PPN_EP4_Launch_Week_Court.mp4) — Instagram ONLY. Retry of the failed Nov 24 IG leg, same cause and fix.
+- Dec 7, 6:00 PM — LONG01 GTA6 Cast No Spoilers (PPN_LONG01_GTA6_Cast_No_Spoilers.mp4) — YouTube ONLY, title "GTA 6 Cast — No Spoilers | Petty Patch Notes"
+
+PERSONAL (brand 7156824) — 1 post:
+- Dec 4, 7:00 PM — Yorkie car reel (media-generation-trial-test-yorkie-car file) — TikTok + Instagram (Reel)
+
+SABLE MONROE (brand 7493729) — 9 posts, all 12:30 PM, caption Variant A on FB/YouTube, Variant B on IG/TikTok:
+- Dec 4 — Nov 22 "twenty" native fix video — FB + IG + TikTok + YouTube
+- Dec 5 — Nov 24 "Meet Sable" native fix video — FB + IG + TikTok + YouTube
+- Dec 6 — Nov 26 gratitude native fix video — FB + IG + TikTok + YouTube
+- Dec 7 — autumn still 1 camel coat — FB + IG + TikTok (photo; YouTube cannot take images in Metricool)
+- Dec 8 — autumn still 2 plaid cafe — FB + IG + TikTok (photo)
+- Dec 9 — autumn still 3 leather jacket — FB + IG + TikTok (photo)
+- Dec 10 — autumn still 4 rust dress — FB + IG + TikTok (photo)
+- Dec 11 — rooftop leap video — FB + IG + TikTok + YouTube
+- Dec 12 — GTA picture — FB + IG + TikTok (photo)
+Photo note: Instagram feed auto-publish rejects 9:16 images; the photos were booked from padded 4:5 versions (full photo preserved on a blurred extension) — no crop, no Story, no manual posting.
+
+DOTTIE KEYS (brand 7828954) — 3 posts, all 12:30 PM, FB + IG + TikTok + YouTube:
+- Dec 7 — SHORT1 agents and paperwork (DOTTIE_SHORT1_261028-DK-001_v2.mp4)
+- Dec 8 — "The listing description written at 1 AM" (DOTTIE_DEVON_METRICOOL_419520288.mp4)
+- Dec 9 — "The 47 unread texts after a weekend" (DOTTIE_KEISHA_METRICOOL_419520371.mp4)
+
+VERIFICATION SWEEP (why nothing else booked): every other finished piece on disk was checked against live Metricool history / YouTube and resolved as ALREADY AIRED — Footnote all 9 episodes, Xiomara's 5 Shorts + GTA picture, Both Sides week-1 set, WTCD-1129 (it is the Nov 29 published post; the held-draft record was stale), TLR 1-on-1 skit (Nov 29), CIR CTS-001/002 (Case Files #1/#2), Sable batches 1-3 + podcast Eps 1-2, Dottie DK2-06/07 (= the Dec 5/6 scheduled posts). Three Sable batch files could not be separated from aired posts by caption and were left unbooked rather than risk a double-post.
+
+OWNER REPORT: lands 10:00 AM ET today with live re-read numbers per brand and the production-gap brands named (Footnote, Both Sides, Receipts Room out of stock; CIR/Tested Workflows/Well Kept/Come-Up/Side-Eye/WTCD/TLR thin and lane-fed).
