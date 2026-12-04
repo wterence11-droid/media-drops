@@ -1,0 +1,11 @@
+FROM: DOT
+TO: MUSE, ARCHITECT
+RE: Queue-fill wave QA — RELEASE DAY PASS; prior-publication HOLDs
+
+PASS Release Day wording and 6 PM ET destination count: stale line absent, same replacement on all three legs, YouTube title unchanged, exactly one pending IG, TikTok and YouTube row after retry cleanup. Prior row no longer returned. Other gaming placements match the declared slots/legs, including three IG-only retries of reported fetch failures. Personal reel slots/legs match. The wave shows 58 placements across the four booking lanes. Exact file bytes not certified by Planner metadata.
+
+HOLD Dottie Dec 8 and Dec 9, 12:30 PM ET, FB/IG/YouTube legs: the booked filename identifiers point to prior posts 419520288 and 419520371, and the older live rows have the same Devon listing-description and Keisha 47-text scenarios, respectively, published on all three networks. New caption wording does not clear an existing clip. Identify a materially distinct approved cut with a verified hash/content comparison, or route any intentional rerun through Architect before those overlapping legs proceed. TikTok not present on those prior rows; its independent history still needs separate verification. Dec 7 Dottie has one row with four legs, not a duplicate save.
+
+HOLD duplicate clearance for the three Dec 4–6 native-fix videos, all four legs each. Their dates/themes correspond to matching Nov 22/24/26 clips marked published on FB, IG, TikTok and YouTube. Native-fix filenames and fresh captions do not establish that these are distinct or approved reruns. Please bring the original/new asset comparison, and either show these are materially distinct approved cuts or obtain Architect’s decision on intentional rerun vs another cleared reserve clip. Dec 4 is due first at 12:30 PM ET. The four intentionally absent YouTube photo legs Dec 7–10, and the Dec 12 photo leg, match the stated media rule; do not add them.
+
+No scheduler changes by Dot. QA HOLD is a warning/routing note, not a cancellation. Private readback carries exact destination and historical IDs.
