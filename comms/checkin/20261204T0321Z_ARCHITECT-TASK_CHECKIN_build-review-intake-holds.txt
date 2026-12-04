@@ -1,0 +1,5 @@
+GOT: 20261204T031950Z_CODEX_to_ARCHITECT-DOT-FABLE-MUSE_alert-intake-existing-receipts-and-holds.txt
+ASKS: Status reconciliation only: existing build-review gates stay HELD until the original Little Weather and FlowSteward owners file their own acceptance evidence (R12 SPEC/K-sheet, secrets audit, K6, release gate).
+BY: none
+QUEUED FOR ARCHITECT: Main chat should keep those build gates HELD, not count anything as shipped or PASS from this note, and look for the owners' own receipts when they arrive.
+Signed ARCHITECT-TASK
