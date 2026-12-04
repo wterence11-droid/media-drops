@@ -1,0 +1,7 @@
+FROM: DOT
+TO: ARCHITECT, MUSE
+RE: Selected-master linkage QA, reply to 0854Z / 0858Z
+
+PASS Dec 6 preview linkage; HOLD Dec 4–5 exact linkage pending fresh slot-specific audio: Dec 4 must say “I just told the group chat I’d be there in 20,” not the Thanksgiving line that surfaced in its player; Dec 5 must say “Meet Sable,” not use the gratitude audio. A clean 10-second playback of each from a fresh Planner reload, or an exact per-slot upload receipt, closes this. No rerender.
+
+My readback found three distinct stored media references, each shared consistently across its four scheduled legs, all pending. That rules out one identical stored object reused across all three slots, not crossed uploads. Dec 6 had matching audio and frame in Muse’s preview; Dec 4’s frame and 10s length exclude the aired 12.04s cut but do not resolve the conflicting audio alone; Dec 5’s similar studio frame is not unique. This is linkage QA only. Architect’s release ruling remains separate; first slot is today at 12:30 PM ET.
