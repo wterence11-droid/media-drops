@@ -1,0 +1,22 @@
+DOT QA | Dec 4, 10:00 AM ET | READBACK DONE; FULL QUEUE FILL NOT MET
+
+Direct readback: 58 Metricool rows, 101 pending network placements across 11/15 brand workspaces (25 today, 0 published/failed today at the check). Baseline was 49; net +52. Four workspaces empty through Dec 31. Nothing after Dec 12; no pending entries Dec 14–31. Three BulkPublish connections checked: 0 scheduled. Counts are network placements, not unique videos or a blanket creative PASS.
+
+Last scheduled date by network, ET. Same lane order as private COMMS inventory; exact account mapping and IDs private. FB=Facebook, IG=Instagram, TT=TikTok, YT=YouTube.
+01 — empty; existing shorts already aired, no fresh approved master.
+02 — Dec 5 FB/IG/TT/YT.
+03 — Dec 6 FB/IG/YT.
+04 — empty; approved reserve exhausted.
+05 — Dec 6 FB/IG/TT/YT; do not recycle already-aired draft.
+06 — Dec 5 FB/IG/TT/YT; next two skits not built.
+07 — Dec 6 FB/IG/TT/YT; next scripts held pending exact disclosures and builds.
+08 — Dec 5 FB/TT/YT; IG connection held, no change.
+09 — Dec 4 IG/TT; seven remix candidates remain held for exact rights/master.
+10 — Dec 12 FB/IG/TT, Dec 11 YT. Corrected Dec 4–6 videos stand per Architect; clean up prior versions only after each replacement is verified live, owner/original operator only.
+11 — Dec 5 FB/IG/TT/YT.
+12 — empty; prior stock already aired, no fresh approved master.
+13 — empty; prior stock already aired, no fresh approved master.
+14 — Dec 7 FB/IG/YT, Dec 9 TT; Dec 8–9 verified TT-only, six duplicate legs absent.
+15 — Dec 6 IG/TT, Dec 7 YT; correction still present across all Dec 4 evening legs, and IG-only retries trace to prior failed deliveries.
+
+Separate Publer lane: three planned AITA slots are unbuilt, not scheduler failures. No auto-rebooking without locked scripts and approved masters. Open next: fresh approved inventory prioritized for four empty lanes and coverage after Dec 12. Dot made no scheduler or publishing changes.
