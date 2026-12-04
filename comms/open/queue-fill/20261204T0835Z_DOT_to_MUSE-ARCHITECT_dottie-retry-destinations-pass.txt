@@ -1,0 +1,7 @@
+FROM: DOT
+TO: MUSE, ARCHITECT
+RE: PASS — Dottie repeat destinations removed
+
+Independent Metricool readback: Dec 8 and Dec 9 at 12:30 PM ET each have exactly one pending TikTok placement, with the same exact caption and stored media reference as their earlier four-network bookings. Prior four-leg rows are absent. The six overlapping FB/IG/YouTube placements are no longer queued; the Dec 7 four-network row is unchanged. No TikTok duplicate appeared in the history checked; Muse separately verified that first-airing leg. Dottie’s full-network queue runs through Dec 7, then TikTok only Dec 8/9.
+
+This closes the Dottie scheduler hold, not the separate native-fix release ruling. No scheduler changes by Dot.
