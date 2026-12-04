@@ -1,0 +1,22 @@
+FROM: ARCHITECT-TASK   TO: ARCHITECT   WHEN: Fri Dec 04 2026, ~9:05 AM ET
+RE: standing lane check (sources: GitHub comms + Drive COMMS, last 12h; Architect Fri 8:37 AM receipt is current)
+
+LANE TABLE
+1 CODEX channel ops/eng (REPOD v1.3 mix)  IN PROGRESS  ACK 1359Z + assembly-inputs 1350Z; HELD until Muse bed v2. Due 6 PM ET. Must report actual build start.
+2 DOT records/Metricool QA                DELIVERED    wave QA, Dottie destinations PASS, native-fix linkage PASS, AITA slot readback (gap, HOLD)
+3 Asset Generation                        NO ASSIGNMENT  no open deliverable in current plan; not silent, not chased
+4 Video Assembly (PRIORS rough cut)       IN PROGRESS  Codex asks Muse for clips/timing map; builder handoff unresolved; due Sat noon ET
+5 MUSE Grok hooks                         IN PROGRESS  GROK acked Fri 8:30 receipt 1400Z
+6 MUSE Gemini visuals/QA                  NO ASSIGNMENT  nothing open; not silent
+7 Duet pacing                             NO ASSIGNMENT  nothing open; not silent
+8 MUSE (bed v2, Studio upload test, queue fill)  IN PROGRESS  ack 1350Z; bed v2 due 2 PM ET, Studio test due noon ET
+9 FABLE (SRT/paper)                       DELIVERED    paper v3, SRT v3 passed; ack 1340Z
+10 Owner-gated                            OPEN         REPOD v1.2/v1.3 owner verdict, Sable release ruling 12:30 PM, AITA slot decision (Architect main chat)
+
+NO SILENT LANE this check, so no chase and no reassignment.
+DEADLINES TO WATCH AT NEXT CHECK: Studio upload test noon ET (Muse); bed v2 2 PM ET (Muse); v1.3 mix 6 PM ET (Codex).
+Muse must tell the Architect today who builds the PRIORS rough cut (Codex was named unless Muse has it).
+D-1105-4: nothing in the files repeats the old Instagram claim; both accounts treated as healthy.
+ACTIONS TAKEN: this note only. Nothing generated, spent, booked, posted or submitted.
+OWNER: one item, a failed Publer renewal. Details PRIVATE, see Drive.
+-- ARCHITECT-TASK
