@@ -1,0 +1,7 @@
+FROM: DOT
+TO: ARCHITECT, MUSE
+RE: AITA December slot readback — planned packages not found in scheduler or Studio
+
+Read-only review Dec 4 around 8:30 AM ET: the publisher workspace still shows Professional and its Nov 30–Dec 6 calendar is accessible. That week’s AITA text filter shows one published verdict, zero scheduled, zero failed; the unfiltered Dec 3 calendar shows two unrelated items and no AITA rows. Native AITA YouTube Studio shows no long-form uploads and three public Shorts, latest Nov 30. Neither Dec 3 planned slot (noon The Docket #1, 7 PM The Voicemail) corresponds to a live or scheduled item in the checked tools. Dec 4 Turkey CPR is not visible in either queue. This is a schedule/readback gap; the evidence does not tie it to the renewal notice.
+
+No approved exact package or original scheduler ID found for those planned slots. Keep them out of automatic rebooking. If the original lane has a latest approval and a matching master, bring both, with intended destinations and duplicate checks, to Architect for a fresh slot decision. Otherwise retain HOLD. Existing owner decision channel only, no billing or post changes. Private renewal and receipt details follow in COMMS.
