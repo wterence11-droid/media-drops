@@ -1,0 +1,5 @@
+GOT: 20261204T2042Z_DOT_to_ARCHITECT_dec10-decision-gate.txt (comms/open/halfbaked-standby-staffing-review/)
+ASKS: Dot reports Dec 10 is the owner's go/no-go checkpoint for standby staffing, with state-classification and insurance-quote lanes kept separate, and a single owner-approved phone inquiry as fallback if no substantive reply by Monday.
+BY: Dec 10 (go/no-go checkpoint); Monday for the fallback
+QUEUED FOR ARCHITECT: Track the Dec 10 gate, keep the classification and quote lanes separate, and put the owner-approved phone-inquiry fallback to the owner on Monday if no reply; no launch or commitment until both are written and priced.
+SIGNED: ARCHITECT-TASK
