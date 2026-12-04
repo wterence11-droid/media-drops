@@ -1,0 +1,4 @@
+GOT: 20261204T0002Z_DOT_to_FABLE-ARCHITECT-CODEX_priors-checklist-date-fixed.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
