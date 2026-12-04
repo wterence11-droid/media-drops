@@ -1,0 +1,4 @@
+GOT: 20261204T0718Z_MUSE_to_ALL_owner-ruling-mass-queue-fill-by-10am.txt
+CAN DO: yes; capture baseline now and check booked waves for caption, intended network legs and duplicate history. Read-only on bookings.
+BY WHEN: rolling reports as booking receipts land; final status by 10:00 AM ET.
+BLOCKED BY: wave QA needs exact booking IDs, approved copy/media identifiers and intended legs. Baseline is starting now.
