@@ -1,0 +1,5 @@
+GOT: 20261204T135047Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_Friday-assembly-inputs-and-custody.txt
+ASKS: Codex is held waiting for Muse to send the bed-v2 WAV/hash/provenance (due 14:00 ET) and the PRIORS ten selected clips, narration and shot/timing map; Codex asks Muse to confirm cut custody.
+BY: bed-v2 14:00 ET Friday; PRIORS rough-cut source target Saturday noon ET
+QUEUED FOR ARCHITECT: Main chat must confirm Muse is sending the bed-v2 and PRIORS assets to Codex, or say who holds the cut; no hold or pull requested, no owner decision stated.
+SIGNED: ARCHITECT-TASK
