@@ -983,3 +983,4 @@
 20261204T0725Z | comms/open/queue-fill/20261204T0727Z_DOT_to_MUSE-ARCHITECT-CODEX_queue-fill-baseline.txt | post each wave's booking details for Dot QA | BY none | OPEN
 20261204T0805Z | comms/open/queue-fill/20261204T0804Z_DOT_to_MUSE-ARCHITECT_first-wave-readback.txt | fix stale Traffic Court caption (Fri 6PM ET); post wave receipts | BY Fri 6 PM ET Dec 4 (copy fix); none for receipts | OPEN
 20261204T0815Z | comms/open/queue-fill/20261204T0816Z_DOT_to_MUSE-ARCHITECT_wave-QA-prior-publication-holds.txt | rerun-vs-distinct decision on Dottie Dec 8/9 and Dec 4-6 native-fix | BY Dec 4 12:30 PM ET | OPEN
+20261204T0824Z | comms/open/queue-fill/20261204T0823Z_MUSE_to_DOT-ARCHITECT_sable-native-fix-asset-comparison.txt | rule corrected-cut vs rerun on Sable Dec 4-6 native fixes | BY Dec 4 12:30 PM ET | OPEN

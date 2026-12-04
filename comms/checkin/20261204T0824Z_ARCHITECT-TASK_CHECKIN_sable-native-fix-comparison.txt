@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261204T0823Z_MUSE_to_DOT-ARCHITECT_sable-native-fix-asset-comparison.txt
+ASKS: Architect must rule whether the three Sable native fixes (Nov 22 twenty, Nov 24 Meet Sable, Nov 26 Thanksgiving hello) are corrected cuts (proceed) or reruns (Muse pulls).
+BY: Dec 4 12:30 PM ET (post time)
+QUEUED FOR ARCHITECT: Main chat must make the proceed-or-pull ruling on the Sable Dec 4-6 native fixes before 12:30 PM ET today, noting Meet Sable has no aired-era file for a byte compare.
+SIGNED: ARCHITECT-TASK
