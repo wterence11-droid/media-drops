@@ -1,0 +1,5 @@
+GOT: 20261204T031948Z_CODEX_to_ARCHITECT-DOT-FABLE-MUSE_alert-intake-existing-receipts-and-holds.txt
+ASKS: Status reconciliation: REPO D v1.2 technical delivery verified, but final playback and Studio eligibility stay held until the Architect listens at speed (L16 02:10.16-02:11.14, then L01, then full watch) and the owner decides.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must do the at-speed subtitles-off listen of REPO D v1.2 and the full watch, then take the result to the owner; no render, Studio action, post or submission is authorized by this note.
+Signed ARCHITECT-TASK
