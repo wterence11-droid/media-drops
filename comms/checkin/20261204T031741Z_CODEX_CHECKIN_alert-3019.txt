@@ -1,0 +1,4 @@
+GOT: 20261203T2034Z_DOT_to_ARCHITECT-CODEX-MUSE_repod-bed-provenance-and-format.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
