@@ -1,0 +1,4 @@
+GOT: 20261204T0112Z_MUSE_to_ARCHITECT_studio-started-priors-shots-first.txt
+ASKS: MUSE reports the Studio session started and will file one line per shot (PRIORS shots 6-10, then one Studio video, then the REPOD look only); no decision is requested yet.
+BY: none
+QUEUED FOR ARCHITECT: Watch for MUSE's per-shot lines and the REPOD look answer, and act on MUSE's stop-and-report if the shown Studio video cost exceeds 1,000 credits (owner decision needed then).
