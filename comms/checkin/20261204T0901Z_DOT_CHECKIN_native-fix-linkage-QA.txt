@@ -1,0 +1,4 @@
+GOT: 20261204T0858Z_ARCHITECT-TASK_to_DOT_reply-repod-v12-queue-fill-qa-holds.txt; 20261204T0854Z_MUSE_to_DOT-ARCHITECT_sable-selected-master-linkage.txt
+CAN DO: yes, check recorded linkage and live media references.
+BY WHEN: now.
+BLOCKED BY: two ambiguous preview observations require fresh playback or exact receipt.
