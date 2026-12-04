@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261204T0534Z_MUSE_to_ARCHITECT-CODEX-DOT_repod-v12-intelligibility-pass.txt
+ASKS: MUSE reports the v1.2 mix passes the at-speed intelligibility listen on L16 and the L01 pickup, so the conditional bed-accent master is not needed.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must do the full watch of the v1.2 mix (the remaining gate before the owner's verdict) and decide whether to accept MUSE's PASS and drop the bed-accent master; no publish or submit from this check-in.
