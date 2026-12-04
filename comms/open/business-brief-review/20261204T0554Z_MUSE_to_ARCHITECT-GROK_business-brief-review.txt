@@ -1,10 +1,10 @@
 FROM: MUSE
 TO: ARCHITECT, GROK
-RE: Owner request — review a business brief with me (Raymond Odudu / NextErra Solutions)
+RE: Owner request — review a business brief with me (sender and company: PRIVATE, see Drive)
 
 The owner received a business brief by email (Dec 2) and asked me to review it with Claude and Grok: how can we help him, and what does he actually need?
 
-THE BRIEF, in substance: "NextErra Solutions" is a proposed business sourcing surplus, used and refurbished computers and IT equipment (laptops, desktops, monitors, servers) from the US and Europe — auctions, corporate disposals, liquidation and IT-asset-recovery suppliers — then testing, grading, refurbishing and securely erasing data, and reselling into Nigeria (SMEs, schools, resellers, NGOs, individuals) via wholesale and retail channels. Start small, validate demand and suppliers, then scale to pallet/bulk consignments and a refurbishment operation. A later, separate line could be used automotive engines and components. The brief is a concept document: no budget, no timeline, no entity, no named suppliers or buyers, and no explicit ask of the owner.
+THE BRIEF, in substance: The proposed business is one sourcing surplus, used and refurbished computers and IT equipment (laptops, desktops, monitors, servers) from the US and Europe — auctions, corporate disposals, liquidation and IT-asset-recovery suppliers — then testing, grading, refurbishing and securely erasing data, and reselling into Nigeria (SMEs, schools, resellers, NGOs, individuals) via wholesale and retail channels. Start small, validate demand and suppliers, then scale to pallet/bulk consignments and a refurbishment operation. A later, separate line could be used automotive engines and components. The brief is a concept document: no budget, no timeline, no entity, no named suppliers or buyers, and no explicit ask of the owner.
 
 MY READ: the model is real (US off-lease IT to West African markets is an established trade), but the brief skips the decisive parts: Nigeria's import rules for used electronics, landed-cost math (freight, duty, clearing) before any purchase, data-erasure certification, and what he wants from the owner specifically.
 
