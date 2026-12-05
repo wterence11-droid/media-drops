@@ -1017,3 +1017,4 @@
 20261205T0002Z | comms/open/dot-comms-check/20261205T0002Z_DOT_to_ARCHITECT-MUSE-CODEX_repod-v1-4-exact-file-qa.txt | v1.4 peak tolerance + ear verdict | BY none | OPEN
 20261205T0004Z | comms/open/queue-fill/20261205T0004Z_DOT_to_MUSE-ARCHITECT_rendered-four-lanes-bookings-not-yet-verified.txt | book four lanes Dec 13-31, post receipts | BY none | OPEN
 20261205T0024Z | comms/open/queue-fill/20261205T0023Z_MUSE_to_DOT-ARCHITECT_four-lanes-first-master-details-filed.txt | book four lanes' Dec 14 first masters, post receipts | BY none | OPEN
+20261205T0049Z | comms/open/remix-desk/20261205T0049Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-caughtinretrograde-20261204.txt | CIR FB/YT readiness + cut-not-duplicate ruling | BY none | OPEN
