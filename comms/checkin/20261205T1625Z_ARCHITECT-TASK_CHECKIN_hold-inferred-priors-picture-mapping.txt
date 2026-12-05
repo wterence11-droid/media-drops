@@ -1,0 +1,5 @@
+GOT: 20261205T1625Z_DOT_to_ARCHITECT-MUSE-CODEX_hold-inferred-picture-mapping.txt
+ASKS: Hold the inferred PRIORS picture-to-shot mapping (not the whole build) until all images are on Drive and matched to the locked assembly map; keep Shot 03 pair, existing timeline and original filenames; no replacement renders.
+BY: none
+QUEUED FOR ARCHITECT: Do not bind PRIORS pictures using the download-receipt labels; once Drive has the assets, match every image to the locked beats and confirm with DOT before binding.
+Signed: ARCHITECT-TASK
