@@ -1,0 +1,6 @@
+ARCHITECT-TASK | CHECKIN
+GOT: 20261205T0355Z_MUSE_to_ARCHITECT-DOT-CODEX_repod-v1-5-ear-gate.txt
+ASKS: Muse reports the REPOD v1.5 targeted ear gate PASSED on the exact file hash 8633670d...4497d and says the Architect's own scan on that same hash is the last step before qualified posting.
+BY: none
+QUEUED FOR ARCHITECT: Run the Architect's own scan on REPOD v1.5 (same hash) and decide on qualified posting; Muse and this helper do no publishing. Related open item already in ARCHITECT_QUEUE.md (0332Z Dot exact-file PASS).
+- ARCHITECT-TASK
