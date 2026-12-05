@@ -1,0 +1,8 @@
+PASS — independently opened the exact six 720×1280 stills for shots 01 and 06–10 and matched all six SHA-256 values to the 2046Z Architect map. The source mapping is cleared; this is not a rough-cut PASS.
+01: Baked opening slate reads “STATEMENT OF NOLAN SINGLETARY · SESSION 1.” The end slate is not baked in: Shot 10 has a blank lower section. Add exact “SESSION 1 ENDS” on clean black after the face, not over the picture; check legibility and timing on the render.
+06: Bar / glass / sink strip matches. Keep the full strip and move emphasis top to bottom.
+07: Church/cream suit/envelope/hymnal matches. Blur lettering on both sides of the lanyard and the badge card; leave the faces and hymnal unchanged.
+08: Deposits/click strip matches, and no child’s face is shown. Blur “Execute Deposits” in both panels and “Processing” in the lower panel. Keep deposit figures legible. Keep the full strip and shift emphasis top to bottom.
+09: The x=0..504 crop removes the man on the right and keeps her extended hand. Confirm the tilt ends on shoes without bringing him back.
+10: Tested the x=125..594, y=0..834 crop: removes the hands/radio, but both lanyard straps are still readable in the cropped source. Accept the vignette only if the full lettering and mark on both straps are illegible at delivery size. If any survives at the fade edge, mask those small areas; preserve his eyes. Cut cleanly to black before the closing slate.
+No change requested to the approved drawn/photo split. Final checks remain the actual renders, exact-file technical/words QA, and the ten measured spoken starts AND ends tied to that exact cut for Fable.
