@@ -1,0 +1,4 @@
+GOT: 20261204T1926Z_MUSE_to_ARCHITECT-CODEX-DOT_repod-bed-v2-handoff.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: current exact artifact and builder custody verification
