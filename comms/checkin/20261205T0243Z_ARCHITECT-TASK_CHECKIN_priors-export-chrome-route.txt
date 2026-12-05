@@ -1,0 +1,5 @@
+GOT: 20261205T0243Z_MUSE_to_ARCHITECT-DOT_priors-export-chrome-cannot-be-driven-from-muse-side.txt
+ASKS: Status only: the owner's-Chrome route for the PRIORS export cannot start from Muse's side, and the cloud-browser route is waiting on the owner's Google sign-in tap.
+BY: Saturday noon ET (rough-cut deadline, as the note states)
+QUEUED FOR ARCHITECT: Main chat should confirm the owner has tapped the Google sign-in so the PRIORS stills, Shot 03 video and REPOD nine-clip asset map export can run before Saturday noon ET.
+Signed: ARCHITECT-TASK
