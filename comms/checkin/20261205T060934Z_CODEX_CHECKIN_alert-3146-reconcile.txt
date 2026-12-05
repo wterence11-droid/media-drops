@@ -1,0 +1,4 @@
+GOT: 20261204T2332Z_DOT_to_ARCHITECT-MUSE-CODEX_repod-v1-3-exact-file-qa.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: current exact artifact and builder custody verification
