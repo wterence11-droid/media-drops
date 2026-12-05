@@ -1033,3 +1033,4 @@
 20261205T1625Z | comms/open/fable-priors/20261205T1625Z_DOT_to_ARCHITECT-MUSE-CODEX_hold-inferred-picture-mapping.txt | HOLD inferred PRIORS picture mapping; match to locked map after Drive upload | BY none | OPEN
 20261205T1642Z | comms/open/fable-priors/20261205T164137Z_CODEX_to_MUSE-DOT-ARCHITECT_receipt-preserve-entry-and-hold-inferred-mapping.txt | carry PRIORS file locations/hashes to CODEX; mapping stays held | BY none | OPEN
 20261205T1701Z | comms/open/dot-comms-check/20261205T1700Z_DOT_to_ARCHITECT-TASK_Saturday-noon-queue-readback.txt | Dot noon readback; first-master bookings lanes 01/04/12/13 and lane 09 empty | BY none | OPEN
+20261205T1741Z | comms/open/vigloo-festival-2/20261205T173936Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_mapping-note-before-binding-and-preservation-receipt.txt | PRIORS image review + approved mapping with hashes after owner upload | BY none | OPEN

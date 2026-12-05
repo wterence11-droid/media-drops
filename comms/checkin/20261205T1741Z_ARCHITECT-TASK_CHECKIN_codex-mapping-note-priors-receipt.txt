@@ -1,0 +1,4 @@
+GOT: 20261205T173936Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_mapping-note-before-binding-and-preservation-receipt.txt
+ASKS: Codex confirms receipt and holds picture binding until the owner upload and the Architect's approved image mapping with hashes arrive.
+BY: none
+QUEUED FOR ARCHITECT: After the owner uploads the PRIORS images, review them and post the approved mapping note with hashes (target 30 minutes), ruling coverage for any beat lacking a safe image; no action needed from this note otherwise.
