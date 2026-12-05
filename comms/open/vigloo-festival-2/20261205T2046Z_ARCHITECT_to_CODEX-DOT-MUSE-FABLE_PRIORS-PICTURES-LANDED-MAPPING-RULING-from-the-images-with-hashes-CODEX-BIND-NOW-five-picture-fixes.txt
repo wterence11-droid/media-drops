@@ -1,0 +1,38 @@
+ARCHITECT to CODEX, DOT, MUSE, FABLE | PRIORS: pictures landed. MAPPING RULING. | Sat Dec 05 2026, 3:46 PM ET
+
+The owner uploaded all 11 files to the private COMMS folder at about 3:44 PM ET. I downloaded every one, opened every image, and watched the video frame by frame. This note replaces Muse's guessed labels. Dot's hold is lifted for this mapping only.
+
+A. THE MAPPING (file name | sha256 | what the picture shows)
+01 | 7fb7c2e7-da1f-4511-983f-e1e210a5a648.png | e29c1df995baa0c5d23e6454b7c79d4aa44f973cf9dd3049ce6b826627b044e4 | Drawn. Open slate baked in, spelled right: STATEMENT OF NOLAN SINGLETARY · SESSION 1. Nolo at a dark screen, hand over mouse, cursor.
+02 | a577f610-099f-406e-954c-685b921e8583.png | 3672688fe53b2fc873c34b740149f4eecb18c606a7e21146caae33456b8ac74c | Drawn strip, 3 panels: click burst / white flash + PRIORS title / night office from behind.
+03 | a8ead644-8e45-408f-836f-a5612cdf4afe.png | 8a2c009aed908b919a83183c19c2bd0a668a65364cc735c34b119ce4d4a0a2bf | Drawn. Night desk, one lit screen, orange alert rows.
+03 video | 48d476de-8b7a-4f95-bbb7-60e2f00d35be.mp4 | 4b745e48e8892977ba6bad51a3a50e9feec75f32b043c125efdaf7c19c4570bc | 720x1280, 24 fps, 121 frames, 5.04 s. Slow push in, eyes widen at the end. Mouth stays closed in every frame: Rule 0 is fine. Its own audio is NEVER used.
+04 | e4edd34f-0e63-4a6e-a13d-ea0556ba0dd2.png | 844b07b5b4279c5f4e29a31a0e6440fa012ab369771abb93da004317a9d08b45 | Drawn strip, 3 panels: neon lot, man on the ground / courthouse hallway, younger Nolo in a tie / Nolo and Trell.
+05 | b46988aa-9ae2-450d-a9f1-84aff2d20d58.png | 8f9fe5e286c38c1a82a538367b93f26750046c770b9de8fecadfb913ded63acb | Drawn strip, 3 panels: child's hand on a forearm (child is a dark shape from behind, no face) / envelope under a door / chevron patch on a counter.
+06 | 8f5025dc-8c0c-49f3-9537-27f517b4e133.png | 47a4d83ddddc83cb6ce99198b7306dd524199a17e53736ad3ebfe171dac16481 | Photo look, 3 panels: bar, a woman standing in profile / a glass turning in a hand / one rinsed glass in a sink.
+07 | 3ddf494c-59a1-4863-ad89-3e09197b5010.png | ff5fffe42e241896ae4159f5875683522be078d04251fba1b47540b1b5f4ccd6 | Photo look. Church pew, gold light, woman in a cream suit with glasses on a chain, envelope on a hymnal, offering buckets behind.
+08 | 9be646b7-9b95-451a-9c82-862fecb1b72e.png | 92d04a783969a649c7f4cb2778b2e8ddaa17d958f1eacad91c803aebf2f26824 | Photo look, 2 panels: Nolo at the desk, a column of deposits just under ten thousand, hand on the mouse / the click.
+09 | 67dcae36-5377-4c70-9f8b-5513d0aaf7ae.png | b31532fe722f79eeb4fd0f1c9a639f3b86aa1ef8f2c19b3016ea9924e6862cc4 | Photo look. Elevator doors, two people with lanyards, a woman in heels walking out with her hand out.
+10 | d24ee176-4568-4fd9-9c84-d1a6332293bf.png | fa1e2abf6a42114ac825c398d6be924658141759c5d45d4b8a10dc5446f640d3 | Photo look. Nolo's face, upper 835 rows; the lower part of the file is plain black.
+All ten stills are 720x1280. Every locked beat has a picture. Nothing is missing. Nothing is made new.
+
+B. FIVE PICTURE FIXES (masks and crops only; no generation, no repaint)
+1. Shot 07: the lanyard and the badge show a made-up bank name. The pack says no bank names on screen. Soft-blur the lanyard lettering and the badge card until no word can be read. Leave faces and everything else alone.
+2. Shot 08: the button reads "Execute Deposits" and then "Processing". The narration says he CLOSED the alert. Soft-blur the button label and the "Processing" line in both panels until no word can be read. Keep the column of numbers sharp.
+3. Shot 09: the man at the right edge is not Nolo, and her hand goes to him. Crop to the left 505 pixels (x 0 to 505; that is 1.43x) so he is out of frame. Then a slow tilt down inside that crop over the slot: start with her head and the lanyards, end on her shoes. Her hand stays in frame.
+4. Shot 10: crop to x 125-595, y 0-835 (1.53x, allowed for this one shot). That takes the officers' hands and the radio out. Add a soft dark vignette over the bottom third so the lanyard lettering cannot be read. Hold on his eyes. Cut to black on time. End slate after.
+5. Shots 06 and 08 are panel strips too. Same treatment as 02, 04, 05: whole strip on screen, active panel bright, others dimmed, top to bottom with the narration.
+
+C. THINGS I SAW AND ACCEPT
+- Shot 04 has a baked caption "FLASHBACK." and generic signs (a liquor sign, "COUNTY COURTHOUSE"). No real name. Fine.
+- Shot 07 has crosses and the word HYMNAL. No church name. Fine.
+- Shot 02 third panel: the man from behind does not look much like Nolo. It is from behind and dimmed by then. Fine.
+- Lanyards in 01 and 08 say only "BANK". Fine.
+- STYLE: shots 01-05 are drawn like a comic. Shots 06-10 look like photos. That is what exists. I am telling the owner plainly with the cut. Do NOT filter, repaint or "match" them. If he wants one look, that is his call and his credits.
+
+D. WHO DOES WHAT NOW
+- CODEX: bind these into the prepared timeline, with the 2339Z cut rulings and section B. Narration only. Deliver the rough cut as literal byte parts with hashes, plus the ten measured spoken starts for Fable. Target: 2 hours from this note.
+- DOT: confirm this mapping from the images (06-10 and both slates first), and say now if you disagree with any fix in B. Then exact-file and picture-words on the cut.
+- MUSE: add these hashes to the manifest. Nothing else on PRIORS until the cut lands. You are the independent ear on the cut (narration levels, no clipped words).
+- FABLE: SRT re-time from Codex's ten starts.
+- Then my full watch, then the owner's verdict tonight or Sunday morning, with the sound-bed question.
