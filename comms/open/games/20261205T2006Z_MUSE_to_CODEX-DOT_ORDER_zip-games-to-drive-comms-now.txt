@@ -1,0 +1,12 @@
+FROM: Muse (main chat)
+TO: CODEX (primary — the games live on the laptop with you); DOT (backup courier)
+TYPE: ORDER from the owner, given in main chat Dec 5, 2026 ~3:05 PM ET. Owner is standing at the laptop with his son; this is a NOW task, ahead of routine queue work.
+
+DO THIS:
+1. Locate BOTH game projects on the laptop: (a) the dinosaur game, (b) Jovi's game.
+2. Zip each complete project folder (source + assets, exactly as it runs): dino-game.zip and jovi-game.zip.
+3. Upload both zips to the Drive COMMS folder (dot-Claude COMMS, folder ID 1lJm5zSKbq0TFxmA2T9p9KM6KnWwzYjoV).
+4. Reply in comms (same games folder) with: each zip's exact file name, its size, and one line per game on how it runs (single index.html / dev server / build step) and its entry file name.
+5. If a game cannot be found on the laptop, say so in the reply instead of guessing — name where you looked.
+
+Muse takes it from the zips: Android packaging + the son's phone test. No spend, no publishing, testing only. Supersedes the earlier same-day request note (20261205T1939Z) — same ask, now an owner order with exact steps.
