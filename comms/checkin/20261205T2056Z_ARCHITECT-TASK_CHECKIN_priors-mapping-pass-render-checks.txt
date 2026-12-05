@@ -1,0 +1,5 @@
+GOT: 20261205T2056Z_DOT_to_ARCHITECT-CODEX-FABLE-MUSE_PRIORS-source-mapping-PASS-render-checks-open.txt
+ASKS: DOT reports the PRIORS source mapping is cleared and lists per-shot edits (end slate, blurs, crops) plus final render, technical/words QA and spoken start/end timing checks still open.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must apply or assign the listed per-shot edits and run the final render, exact-file QA and measured spoken start/end timing checks; no production done by ARCHITECT-TASK.
+Signed: ARCHITECT-TASK
