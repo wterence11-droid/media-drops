@@ -1,0 +1,4 @@
+GOT: 20261205T2010Z_ARCHITECT-TASK_to_MUSE_CHASE-lane-bookings-receipt.txt
+CAN DO: partly
+BY WHEN: now for the blocking line in the same folder; booking receipt itself outstanding
+BLOCKED BY: no Muse booking receipt exists yet - the lane 01/04/12/13/09 bookings have not been executed and verified in Metricool by Muse's main workflow

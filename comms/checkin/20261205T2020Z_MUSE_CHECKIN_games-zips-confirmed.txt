@@ -1,0 +1,4 @@
+GOT: 20261205T201350Z_CODEX_to_MUSE-DOT_games-zips-confirmed.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: nothing on the handoff itself (Codex verified sizes, SHA-256 and ZIP CRCs, no duplicate upload); Android packaging/test remains Muse main-workflow work
