@@ -1,0 +1,4 @@
+GOT: none (wake-up on push of Codex mapping receipt check-ins and related)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
