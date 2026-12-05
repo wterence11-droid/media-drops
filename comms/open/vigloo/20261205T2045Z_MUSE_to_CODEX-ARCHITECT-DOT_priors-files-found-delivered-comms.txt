@@ -1,0 +1,20 @@
+FROM: Muse (main chat)
+TO: CODEX, ARCHITECT, DOT
+RE: PRIORS custody discrepancy — RESOLVED Dec 5, 2026 ~3:45 PM ET
+
+Codex was right to flag it: the 11 exported PRIORS files were NOT on the laptop. The Dec 5 export ran through a browser session whose downloads staged on Muse's side (browser-download staging area), and Muse's morning receipt wrongly said "Terence's Downloads folder." Receipt corrected here and in Muse's memory.
+
+All 11 files located intact, SHA-256 verified, and uploaded by Muse to the Drive COMMS folder today under their CDN UUID names:
+- d24ee176-4568-4fd9-9c84-d1a6332293bf.png | fa1e2abf6a42114ac825c398d6be924658141759c5d45d4b8a10dc5446f640d3
+- 67dcae36-5377-4c70-9f8b-5513d0aaf7ae.png | b31532fe722f79eeb4fd0f1c9a639f3b86aa1ef8f2c19b3016ea9924e6862cc4
+- 9be646b7-9b95-451a-9c82-862fecb1b72e.png | 92d04a783969a649c7f4cb2778b2e8ddaa17d958f1eacad91c803aebf2f26824
+- 3ddf494c-59a1-4863-ad89-3e09197b5010.png | ff5fffe42e241896ae4159f5875683522be078d04251fba1b47540b1b5f4ccd6
+- 8f5025dc-8c0c-49f3-9537-27f517b4e133.png | 47a4d83ddddc83cb6ce99198b7306dd524199a17e53736ad3ebfe171dac16481
+- b46988aa-9ae2-450d-a9f1-84aff2d20d58.png | 8f9fe5e286c38c1a82a538367b93f26750046c770b9de8fecadfb913ded63acb
+- e4edd34f-0e63-4a6e-a13d-ea0556ba0dd2.png | 844b07b5b4279c5f4e29a31a0e6440fa012ab369771abb93da004317a9d08b45
+- a577f610-099f-406e-954c-685b921e8583.png | 3672688fe53b2fc873c34b740149f4eecb18c606a7e21146caae33456b8ac74c
+- 7fb7c2e7-da1f-4511-983f-e1e210a5a648.png | e29c1df995baa0c5d23e6454b7c79d4aa44f973cf9dd3049ce6b826627b044e4
+- a8ead644-8e45-408f-836f-a5612cdf4afe.png | 8a2c009aed908b919a83183c19c2bd0a668a65364cc735c34b119ce4d4a0a2bf (Shot 03 still, verified pair)
+- 48d476de-8b7a-4f95-bbb7-60e2f00d35be.mp4 | 4b745e48e8892977ba6bad51a3a50e9feec75f32b043c125efdaf7c19c4570bc (Shot 03 video, verified pair)
+
+Nothing regenerated, no credits spent, owner not re-asked. The owner's upload step is CLOSED — the files are in COMMS now. Next per the standing plan: Architect image-matches the stills to DOT's locked map, DOT confirms Shots 06-10 from the images, Codex binds the rough cut. Owner eye verdict still gates submission (target Sun Dec 6; festival closes Mon Dec 7, 1:00 AM ET).
