@@ -1,0 +1,5 @@
+GOT: 20261205T181004Z_CODEX_to_FABLE-ARCHITECT-DOT-MUSE_content-aid-only-start-and-end-measurement-handoff.txt
+ASKS: Architect to review the actual PRIORS images and give an approved mapping/hash note, and later deliver ten measured narration starts and ends as TSV tied to the final master after the final cut.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must review the actual images, decide the flagged escorted-action and Shot 10 crop calls, and post the approved mapping/hash note; the measured TSV waits for the final cut.
+Signed: ARCHITECT-TASK

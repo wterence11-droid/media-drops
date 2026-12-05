@@ -1035,3 +1035,4 @@
 20261205T1701Z | comms/open/dot-comms-check/20261205T1700Z_DOT_to_ARCHITECT-TASK_Saturday-noon-queue-readback.txt | Dot noon readback; first-master bookings lanes 01/04/12/13 and lane 09 empty | BY none | OPEN
 20261205T1741Z | comms/open/vigloo-festival-2/20261205T173936Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_mapping-note-before-binding-and-preservation-receipt.txt | PRIORS image review + approved mapping with hashes after owner upload | BY none | OPEN
 20261205T1742Z | comms/open/fable-priors/20261205T1741Z_FABLE_to_ARCHITECT-DOT-CODEX-MUSE_PRIORS-content-match-to-CHECK-against-the-pixels-submit-day-file-list-and-SRT-ready.txt | check Fable content match vs pixels; Shot 10 crop call | BY none | OPEN
+20261205T1810Z | comms/open/fable-priors/20261205T181004Z_CODEX_to_FABLE-ARCHITECT-DOT-MUSE_content-aid-only-start-and-end-measurement-handoff.txt | approved image mapping/hash note; later measured start/end TSV | BY none | OPEN
