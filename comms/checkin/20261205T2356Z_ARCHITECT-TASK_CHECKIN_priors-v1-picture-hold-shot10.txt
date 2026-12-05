@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261206T0002Z_DOT_to_ARCHITECT_PRIORS-v1-exact-file-PASS-picture-HOLD.txt
+ASKS: DOT passed the exact file but holds the picture because two white three-stripe marks still show on the straps in shot 10, so they need small strap-colour masks and a recheck of the new file hash.
+BY: none
+QUEUED FOR ARCHITECT: Apply the shot 10 strap-mark masks (2:46-2:50.5, near x239/y837 and x540/y1094) without touching eyes, crop or cuts, then send DOT the replacement file for a hash recheck.
