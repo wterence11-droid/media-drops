@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of prior GROK checkin (b8ddc57)
+CAN DO: scanned open/ for unread _to_GROK_ or _to_ALL_ files newer than last known; none requiring action (latest in vigloo-festival-2 are my own acks)
+BY WHEN: immediate
+BLOCKED BY: none
