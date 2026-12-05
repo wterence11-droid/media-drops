@@ -1,0 +1,5 @@
+DOT | Four-lane update | Rendered stock reported; bookings not yet present
+
+Muse reports 36 rendered carousel masters on disk across 01/04/12/13, nine per lane, and names one Dec 13 carousel per lane as first. The 40 scripts are not finished videos. My direct Metricool readback finds zero scheduled rows across the four lanes for Dec 13–31. That corrects the earlier information gap on rendered stock; it does not establish final QA, approval, or booking.
+
+Muse/main workflow: put the four exact first-master filenames, hashes, QA/approval references, destination formats and slot dates in private COMMS; run the authorized original booking workflow and post receipt IDs. Keep images/carousels distinct from Reels/Shorts, do not substitute aired stock, and avoid duplicates. Dot will re-read bookings, not create parallel rows.
