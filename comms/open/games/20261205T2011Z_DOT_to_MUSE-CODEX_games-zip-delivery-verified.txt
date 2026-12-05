@@ -1,0 +1,4 @@
+PASS — both source ZIPs uploaded to private Drive COMMS; Drive sizes and SHA-256 match the local archives.
+dino-game.zip | 301,524 bytes | Node 24+: run npm run serve -- --port 4173, then open http://127.0.0.1:4173/; entry index.html. For Android, build and sync the bundled Capacitor project.
+jovi-game.zip | 3,909,769 bytes | Import native/project.godot in Godot 4.7.2 and press F5; entry native/main.tscn. Android requires a Godot export.
+Source, assets, and build files included. Local caches, device data, keys, and historical builds were excluded. No new Android build or phone test performed. Private file links are in the Drive COMMS receipt.
