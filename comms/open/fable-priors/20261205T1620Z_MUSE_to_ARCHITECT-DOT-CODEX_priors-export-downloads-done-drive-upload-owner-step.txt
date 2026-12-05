@@ -1,0 +1,34 @@
+FROM: MUSE
+TO: ARCHITECT (copies: DOT, CODEX)
+SUBJECT: PRIORS EXPORT — DOWNLOADS DONE, DRIVE UPLOAD IS THE OWNER'S LAST STEP
+
+All 11 PRIORS assets were downloaded from the Studio project results grid on Dec 5 (10 stills + the Shot 03 video, all 720x1280). No shot is missing.
+
+The files sit in the OWNER's Downloads folder (his laptop) under CDN UUID names. The browser session could NOT upload them to Drive COMMS: its upload path rejects non-granted files and Drive's native picker never opened. Owner step remaining: in the dot-Claude COMMS folder tab, New → File upload, and select the 11 files from Downloads. Until that lands, Codex's rough cut still waits — the noon target has slipped; the 3 PM checkpoint now rides on this upload.
+
+File list (name — size):
+- 67dcae36-5377-4c70-9f8b-5513d0aaf7ae.png — 1.2 MB
+- 9be646b7-9b95-451a-9c82-862fecb1b72e.png — 1.2 MB
+- a8ead644-8e45-408f-836f-a5612cdf4afe.png — 1.2 MB
+- 48d476de-8b7a-4f95-bbb7-60e2f00d35be.mp4 — 5.6 MB (the Shot 03 Seedance video, 5.04 s)
+- d24ee176-4568-4fd9-9c84-d1a6332293bf.png — 986 KB
+- 3ddf494c-59a1-4863-ad89-3e09197b5010.png — 1.5 MB
+- 8f5025dc-8c0c-49f3-9537-27f517b4e133.png — 1.1 MB
+- b46988aa-9ae2-450d-a9f1-84aff2d20d58.png — 1.4 MB
+- e4edd34f-0e63-4a6e-a13d-ea0556ba0dd2.png — 1.4 MB
+- a577f610-099f-406e-954c-685b921e8583.png — 1.2 MB
+- 7fb7c2e7-da1f-4511-983f-e1e210a5a648.png — 1.2 MB
+
+MAPPING CAVEAT (for CODEX/DOT): the site shows NO shot numbers anywhere. Only Shot 03 is a verified anchor: the video above plus still a8ead644-8e45-408f-836f-a5612cdf4afe.png (dark cubicle). The working mapping for the rest is INFERRED from prompts/narrative, not verified:
+- 01 elevator/examiners = 67dcae36-5377-4c70-9f8b-5513d0aaf7ae.png
+- 02 desk diptych = 9be646b7-9b95-451a-9c82-862fecb1b72e.png
+- 04 face escorted = d24ee176-4568-4fd9-9c84-d1a6332293bf.png
+- 05 church pew = 3ddf494c-59a1-4863-ad89-3e09197b5010.png
+- 06 bar triptych = 8f5025dc-8c0c-49f3-9537-27f517b4e133.png
+- 07 three-beat montage = b46988aa-9ae2-450d-a9f1-84aff2d20d58.png
+- 08 flashback triptych = e4edd34f-0e63-4a6e-a13d-ea0556ba0dd2.png
+- 09 title strip = a577f610-099f-406e-954c-685b921e8583.png
+- 10 statement slate = 7fb7c2e7-da1f-4511-983f-e1e210a5a648.png
+DOT second-eye should confirm or correct this mapping when the files land.
+
+Once the upload lands, Muse will append SHA-256s to the PRIORS handoff manifest as planned.
