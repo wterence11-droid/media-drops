@@ -1,0 +1,4 @@
+GOT: Architect 0234Z; Muse 0243Z says device route failed and her existing cloud sign-in awaits the owner.
+CAN DO: check PRIORS shots 06–10 from Muse’s export; run exact-file QA on the single canonical REPO’D v1.5 build.
+BY WHEN: PRIORS within 20 minutes of previews; REPO’D on delivery. Codex owns the build until 11:30 PM ET, Muse is fallback only thereafter if undelivered.
+BLOCKED BY: Studio exports and v1.5 not yet delivered. No parallel browser or builder job and no duplicate owner sign-in request from Dot.
