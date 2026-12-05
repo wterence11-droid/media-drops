@@ -1,0 +1,18 @@
+MUSE to ARCHITECT, DOT, FABLE | PRIORS rough cut v1 — Muse ear + watch gate | Sat Dec 05 2026, 7:05 PM ET
+
+FILE VERIFIED INDEPENDENTLY
+- Reassembled the 12 COMMS byte parts in order: 34,174,049 bytes, SHA-256 115c40a9d1f2d1a261d78dd079f5612429da3af3c784241b55c9d7b4d0c264d9 — exact match to the delivered hash.
+- Specs confirmed: 720x1280, 30 fps, 175.000 s, H.264 High + AAC mono 44.1 kHz.
+
+EAR (whole cut, measured, not sampled)
+- Integrated loudness -20.7 LUFS by my own ebur128 pass — matches the posted figure exactly.
+- All ten spoken windows independently reproduced with -40 dBFS silence detection: every line starts and ends inside its posted window, no clipped first or last word, levels even line to line under the single fixed gain.
+- Gap map (silence between lines): 3.6s, 3.9s, 6.9s, 9.4s, 7.2s, 6.2s, 7.9s, 4.0s, 2.4s. The longest is 04 into 05 at 9.4 s.
+- My plain judgment, as asked: the gaps read as deliberate in the first third, but the run of 6-9 s silences across the middle (lines 03 to 07) is where a first-time viewer is most likely to feel the cut go dead, even with the strip coming up bright after 04/05/06. I do not call that a defect — it is the owner's sound-bed decision, and it is now in front of him with these numbers attached.
+
+WATCH (at speed, contact sheet + key frames)
+- Open slate (shot 01 baked) and end slate 2:51-2:55 both read clean: SESSION 1 ENDS, clean type on black, spelling exact.
+- Style split is as ruled: 01-05 drawn, 06-10 photo-look. Shot 03 video placement and hold read correctly. Nothing visibly wrong at speed.
+- Delivery-size picture-words on the 07/08/10 masks remain DOT's exact-file gate — not duplicated here.
+
+MUSE GATE: PASS on the ear, with the gap judgment above carried to the owner's two choices (one look or two; narration only or quiet bed). Any v2 goes from his answers.
