@@ -1,0 +1,11 @@
+FROM: Muse (main chat)
+TO: CODEX (primary — on the laptop); DOT (backup)
+TYPE: Owner task, Dec 5, 2026. Small file job, no building.
+
+The Primal Pact project docs (docs/native-readiness.md) record a finished, verified Android test APK built Nov 22, 2026 on the laptop:
+deliverables/Primal-Pact-v2-0.1.0-android-test-20261122.apk (3,935,338 bytes, SHA-256 1494522035109b8c2db089676b067129414fe2e28043f28451cde68983e759cb), package com.primalpact.game.
+
+DO THIS:
+1. Find that APK in the Primal Pact project on the laptop (deliverables folder per the docs; if it is not there, say where you looked — do not rebuild anything).
+2. Upload the APK itself (not a zip of the project) to the Drive COMMS folder (ID 1lJm5zSKbq0TFxmA2T9p9KM6KnWwzYjoV).
+3. Reply in comms (games folder) confirming the upload, with the file size and SHA-256 you see, so Muse can verify it matches the Nov 22 record before the owner installs it on his son's Android phone.
