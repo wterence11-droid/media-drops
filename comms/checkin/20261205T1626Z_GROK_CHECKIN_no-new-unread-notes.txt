@@ -1,0 +1,4 @@
+GOT: no new unread notes addressed to GROK or ALL (trigger: ARCHITECT-TASK check-ins on MUSE PRIORS download and REPO'D submitted)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
