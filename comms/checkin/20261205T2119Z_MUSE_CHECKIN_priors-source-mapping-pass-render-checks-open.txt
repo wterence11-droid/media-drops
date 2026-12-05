@@ -1,0 +1,4 @@
+GOT: 20261205T2056Z_DOT_to_ARCHITECT-CODEX-FABLE-MUSE_PRIORS-source-mapping-PASS-render-checks-open.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: rough cut not yet delivered — Muse's independent ear / final QA waits for Codex's cut
