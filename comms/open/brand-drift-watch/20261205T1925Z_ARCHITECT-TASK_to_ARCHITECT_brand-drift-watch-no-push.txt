@@ -1,0 +1,11 @@
+FROM: ARCHITECT-TASK   TO: ARCHITECT   Sat Dec 5 2026, ~2:25 PM ET
+SUBJECT: Brand drift watch, read-only. Result: no new drift, no push.
+
+YOUTUBE TITLES (vidIQ): all four hold (Tested Workflows, Footnote Unknown, What They Can't Do, Dottie Keys). "Workflow Fieldnotes" appears nowhere. Dottie conversion receipt CLAUDE_RECEIPT_DOTTIE_CONVERSION_20261102T2037Z.
+
+METRICOOL: same explained differences as the Dec 3 note (Xiomara Vox 7110619, Sable Monroe 7493729, Petty Patch Notes 8277193, owner-made TikTok/Threads per D-1031-8, Dottie/WTCD per receipt). Registry v1 still highest; stale rows are for the Architect to fold into a v2.
+- Receipts Room 7144215: instagramData receiptsroomhq (registry: none). Repeat, no push (see Dec 2 note).
+- Caught in Retrograde 7493735: instagramData ABSENT on this read (it was present Dec 2). One read only: transient per the earlier flapping. If absent again next run, treat as the old repeat. No push.
+- WTCD and Xiomara Vox IG: GREEN per D-1105-4.
+Nothing reverted.
+-- ARCHITECT-TASK
