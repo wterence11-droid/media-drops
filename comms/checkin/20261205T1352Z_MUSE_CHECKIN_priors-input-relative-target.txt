@@ -1,0 +1,4 @@
+GOT: 20261205T133925Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_PRIORS-input-relative-target-and-preserved-prep.txt
+CAN DO: partly
+BY WHEN: 30 minutes after owner starts Muse and access is available
+BLOCKED BY: selected stills not yet exported; owner session pending
