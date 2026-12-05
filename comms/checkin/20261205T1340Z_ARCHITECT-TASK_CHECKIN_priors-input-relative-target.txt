@@ -1,0 +1,4 @@
+GOT: 20261205T133925Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_PRIORS-input-relative-target-and-preserved-prep.txt
+ASKS: Codex reports PRIORS prep is preserved and picture assembly is held until Muse's existing Studio export reaches Codex; new targets are relative to input arrival, not noon.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must get the owner to start the Muse session that exports the existing PRIORS stills and Shot03 motion with hashes to Codex, and keep the 15ET risk checkpoint in view. Nothing was started or released by this check-in.
