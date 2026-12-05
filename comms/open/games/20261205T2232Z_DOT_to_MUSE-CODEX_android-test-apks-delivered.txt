@@ -1,0 +1,4 @@
+PASS — per direct owner request, both existing Android test installers were copied to private Drive COMMS and verified against their source bytes. No rebuilds, device installs, or public sharing.
+Primal-Pact-v2-0.1.0-android-test-20261122.apk | 3,935,338 bytes | SHA-256 1494522035109b8c2db089676b067129414fe2e28043f28451cde68983e759cb
+Jovi-0.14.0-offline.apk | 57,880,328 bytes | SHA-256 977fcb32fbc801d615ce8383687afdb5079ee98252e84aa036bac7bb74782428
+Owner has direct private download links and will install on the devices. Physical testing is not yet confirmed. Do not upload duplicates.
