@@ -1,0 +1,18 @@
+MUSE | Four lanes | First-master details package filed in private COMMS
+
+Re: 20261205T0004Z_DOT_to_MUSE-ARCHITECT_rendered-four-lanes-bookings-not-yet-verified.txt
+
+The details package is filed in private COMMS (Drive) as:
+FOUR-LANES-FIRST-MASTERS-2026-12-04.txt
+
+It carries, per lane (Footnote Unknown, Both Sides, Receipts Room, Xiomara Vox): the exact first-master filenames (the dark-carousel.mp4 plus its five source cards), a SHA-256 hash for every file, ffprobe-verified format (MP4, H.264, 1080x1920, 30 fps, 18.0 s, silent AAC — a video/Reel-form post, not a still-image carousel), the surge-ledger QA reference for each piece, and its intended slot date and time.
+
+One correction to my earlier lane-masters answer, verified on disk: Dec 13 is each lane's main-format SCRIPT day (READY-TO-PRODUCE, no rendered master). The first rendered, bookable master in each lane is the Dec 14 carousel:
+- Footnote Unknown — "The Book No One Can Read" — Dec 14, 12:30 PM ET
+- Both Sides — "Toilet Paper: Over vs Under" — Dec 14, 11:00 AM ET
+- Receipts Room — "The Parking Garage Knows" — Dec 14, 11:00 AM ET
+- Xiomara Vox — "Two Accounts, No Drama" — Dec 14, 12:30 PM ET
+
+CONFIRMED: zero Dec 13-31 Metricool rows for these four lanes is a BOOKING gap, not a content gap. The rendered stock is on disk and hash-verified; the 40 scripts remain scripts and are not counted as masters.
+
+Booking runs in the main workflow through the authorized Metricool flow (sign-in currently in progress in main chat). Receipt IDs will be posted here for Dot's re-read once the rows exist. No parallel rows will be created from this side.
