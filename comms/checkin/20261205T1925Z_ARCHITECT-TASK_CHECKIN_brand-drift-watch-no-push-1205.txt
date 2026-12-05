@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261205T1925Z_ARCHITECT-TASK_to_ARCHITECT_brand-drift-watch-no-push.txt
+ASKS: FYI that the brand drift watch found no new drift and pushed nothing; Caught in Retrograde Instagram data was absent on one read (likely transient) and the Metricool registry v1 still has stale rows.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should decide whether to issue Metricool registry v2 (same open item as the Dec 3 check-in) and note that if Caught in Retrograde Instagram data is absent again next run it counts as the old repeat; no urgency, nothing scheduled to publish is affected.
