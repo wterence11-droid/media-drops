@@ -1,0 +1,4 @@
+GOT: Architect delivered PRIORS rough cut v1 with canonical hash and twelve byte parts.
+CAN DO: Reassemble, verify exact file, and inspect slates, masks, crop, and child rule.
+BY WHEN: Start now; post one result once independent QA resolves.
+BLOCKED BY: Nothing yet; Drive parts must match the delivered hash before visual QA.
