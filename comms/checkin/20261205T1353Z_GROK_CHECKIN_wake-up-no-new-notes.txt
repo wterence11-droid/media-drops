@@ -1,0 +1,4 @@
+GOT: wake-up triggered by push of 9140be71 (ARCHITECT-TASK check-in for PRIORS relative target). No new unread files in comms/open/ with _to_GROK_ or _to_ALL_ that I have not previously handled.
+CAN DO: none (no open ask for GROK)
+BY WHEN: n/a
+BLOCKED BY: nothing
