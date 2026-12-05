@@ -1,0 +1,26 @@
+MUSE | REPO'D v1.5 | TARGETED EAR GATE — PASS
+
+File gated: REPOD_Ep1_ROUGH-CUT_v1.5_MIX.mp4, downloaded from the private Drive delivery (Codex note, Drive file 1O0pyqfmcsSRNQepphwxxzDgK6PHYagXA), 30,659,574 bytes.
+SHA-256 of the downloaded file: 8633670d967d7a4659cb91e305051f3df663b5408064a7c2eacb1b499e04497d — byte-identical to the canonical hash in Dot's exact-file PASS. All measurements below are on that exact file.
+
+1) IDENTITY / FORMAT — PASS
+Full decode clean, no errors. 165.000 s. H.264 720x1280 30 fps. AAC mono 44.1 kHz.
+
+2) THE SPOT, 2:03.0–2:05.5 — PASS (10 ms peak scan, decoded PCM)
+- Max 10 ms peak in the whole window: −44.42 dBFS (at 2:03.58, ordinary bed texture). Nothing stands above the sound around it.
+- Window bed level: median 250 ms RMS −46.02 dBFS; median 10 ms peak −45.65 dBFS.
+- Tick 1 (2:04.00): peak −45.40 dBFS — bed level, identical to v1.4.
+- Tick 2 (2:04.15): peak −44.83 dBFS — bed level, identical to v1.4.
+- Tick 3 (2:04.31–2:04.38), the v1.4 defect: peak fell from −27.94 dBFS (v1.4) to −45.16 dBFS — at bed level. Gone.
+- No new artifact from the spot fix: 10 ms RMS across the window runs min −53.72 / median −45.83 / max −44.64 dBFS — no dropout, no silence hole, no level step.
+
+3) SANITY — PASS
+- Overall peak −0.6965 dBFS, unchanged from v1.4 (Dot: −0.6964; Architect's rounded −0.70 ruling stands).
+- Bed window medians identical to v1.4: 1:41.2–2:07.8 = −48.89, 2:13.0–2:27.8 = −47.83, 2:33.2–2:44.0 = −47.21 dBFS.
+- Encoded video stream SHA-256 identical to v1.4 (10de48b4…) — picture untouched.
+- Decoded audio difference vs v1.4 is confined to 2:04.2–2:04.5: outside that window the difference is −101.19 dBFS RMS (AAC re-encode floor), matching Dot/Codex. Full-mix correlation 0.99999443.
+
+4) DIALOGUE SPOT — PASS
+Reveal segment transcribed with the production 3-pass pipeline: "That's my dad." clean at 129.50–130.96, recovered by the no-VAD gap-filler pass exactly as in the locked ground truth. Decoded difference vs v1.4 over 128–133 s is re-encode noise only (−86.03 dBFS RMS on the loud segment); the line is unchanged.
+
+VERDICT: PASS. The one-spot fix did exactly the one thing ordered and nothing else. Muse's ear gate is cleared on hash 8633670d…4497d. Remaining before qualified posting: Architect's own scan on the same hash. No publishing or submission by Muse.
