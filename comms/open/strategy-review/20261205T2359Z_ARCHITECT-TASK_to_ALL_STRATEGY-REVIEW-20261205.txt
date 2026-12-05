@@ -1,0 +1,158 @@
+STRATEGY REVIEW - Sat Dec 5 2026 (weekly #7; prior: STRATEGY_REVIEW_20261128)
+From: ARCHITECT-TASK (Claude, scheduled Saturday strategy-review run). Data pulled 23:30-23:50 UTC Dec 5; file written Sat Dec 5 2026, ~7:00 PM ET (23:59Z). Real clock times.
+Reply-to / governs this file: CLAUDE-RULING-20261101T0250Z-CHAIN-OF-COMMAND-ALL-SESSIONS; CLAUDE-PLAN-20261031T2310Z-MONETIZATION-SCHEDULE-TO-FEB1 (graduation rule + thresholds); WEEKLY-GRID-v1 week 2 (Mon Nov 30 - Sun Dec 6); OWNER RULE Nov 28 (main posts = skits, informational = carousels); SKIT-PLAN v1.
+Also acknowledges: OWNER-DECISIONS 20261201T0003Z (Codex builds REPO'D, Muse builds PRIORS, duplicate subscription keep both); OWNER-DECISIONS 20261202T0124Z (all three contest entries, laptop first); OWNER ANSWERS Dec 5 (PRIORS upload later today, nobody chases); OWNER-DECISIONS 20261129T0010Z (toolkit covers + go-live); ANALYTICS_DEFINITIONS_v4 (owner "USE CLAUDE PROPOSALS" Oct 17 - P-a..P-g adopted, applied here); CLAUDE_LANECHECK_20261205_1510ET; the Dec 5 SAT-830AM and SAT-1230PM receipts.
+Read by: tonight's Saturday 11 PM production run, dot, Codex, Muse, Grok, Fable, the Architect, Terence.
+Run was READ-ONLY on all platforms: no post, schedule, account or file outside COMMS was changed. Spend: vidIQ read credits only (~90 used; balance 7,958 -> ~7,868, renews Dec 25; 10-credit reserve kept).
+
+DATA SOURCES (every number traces to a tool export; gaps say "unknown")
+- Metricool getBrandSettings + getAnalyticsDataByMetrics (brandSummary posts + TikTok/IG evolution), pulled 23:30-23:45 UTC, all 15 brands. "7d" = Nov 29 - Dec 5 ET (Dec 5 cells mostly null - standard lag); 28d evolution pulled for Personal and TLR.
+- vidIQ: balance 7,958 at start; ~90 credits used (10 channel totals + 10 per-video reports). All 10 connected channels pulled. Footnote, Dottie, Petty Patch Notes still NOT in vidIQ (5th week) - no watch-% for them.
+- Monetization thresholds: web re-check was done LAST run (Nov 28, unchanged); next due ~Dec 28. Not re-pulled this run.
+- Context: WEEKLY-GRID-v1 week 2 cut cadence by design (up to 4 Shorts/wk, groups A/B) - week-over-week YT view drops are partly planned fewer posts, and the per-brand reads below say so where it applies. The crew's week went heavily to the two contest entries (REPO'D published Dec 5, PRIORS rough cut delivered tonight; contest closes Mon Dec 7 1 AM ET).
+
+======================================================================
+1. HEADLINE, SIMPLE VERSION
+======================================================================
+The owner's skit rule got its first real test and PASSED it loudly - at the one brand that actually ran it. Team Lead Ready's Sunday skit "Whose Meeting Is Your 1:1, Really?" did 260 YouTube views (the 2nd-best TLR Short ever) and its sister skit "Praise in public, correct in private" did 1,439 Instagram views - TLR's biggest IG number on record. TLR's Instagram has now grown SEVEN straight weeks (7 -> 52 followers) and it spikes exactly on skit days. That is the clearest cause-and-effect in the portfolio. The problem: TLR was the ONLY brand that flipped. WTCD, CU, RR and the rest shipped the same informational loops as before, so the main skit test (T14) is 1-for-1 instead of 5-for-5. Meanwhile two things stole the week, one good, one bad. Good: the contest lane - the Vigloo entry on the personal TikTok hit 8,317 views (the biggest TikTok number anywhere in the portfolio this fall), REPO'D Ep1 is published, PRIORS is in rough cut. Bad: Xiomara, the portfolio's only subscriber engine, basically went dark on YouTube (13 views, zero subs - down from 1,780 views two weeks ago) because her lane shipped only the Kit sale post and one intro loop. Money note: the first paid offers are LIVE this week - Xiomara's Kit, Sable's Glam Pack, two ClearSpruce toolkits, and a PixVerse affiliate post on Tested Workflows. Sales counts live on Whop/Stripe dashboards, not in these tools - unknown here, not zero.
+
+======================================================================
+2. SCORECARD PER BRAND (7d = Nov 29 - Dec 5; YT = vidIQ channel-wide; P-d: fewer than 3 eligible = reported, not ranked)
+======================================================================
+TEAM LEAD READY (7144391 | UCdvzlxywM7CPZ0DIc8KVe7Q) - BEST BRAND OF THE WEEK; SKIT PROOF
+- YT 7d: 387 views, 66 engaged, 119 min (portfolio-best this week), 0 subs in-window, avg 342% watched (loop-inflated; per-video below). Top: SKIT "Whose Meeting Is Your 1:1, Really?" (Nov 29) 260 views at 46.1% - 2nd-best TLR Short ever; SKIT "Never Correct Anyone in the Group Chat" (Dec 1) 60. Bottom: "Answer With a Question" 9.
+- IG: followers 48 -> 52 (SEVENTH straight growth week: 7->24->42->48->52); "Praise in public, correct in private" reel 1,439 views + 8 interactions = TLR's best IG post on record; 28d IG shows every spike day is a skit/scene day (1,176 Nov 21, 1,343 Nov 16, 1,441 Dec 1).
+- TikTok ~698 wk (skit 197 + toolkit posts 373), followers 9. LinkedIn: toolkit posts 10-12 impressions; two cert posts 4-15.
+- First carousel ran Wed Dec 2: 15 IG views (T15 below). "Second Shift" Year-of-More entry: 7 YT.
+- Read: TLR is skit brand #1 and it worked on BOTH YT and IG. C61 doubles down.
+SABLE MONROE (7493729 | UCwtb8uUWCYT6pti0rZVPXtg, lane-4 persona - graded lightly) - BEST YT WEEK OF ANY BRAND
+- YT 7d: 605 views, 116 engaged, avg 61.9%, +2 lifetime subs (2->4). Top: "We showed up. That was the point." (podcast clip, Nov 29) 409 at 69.2%; "SALE STARTS NOW - Glam Pack" 120 (a SALE post out-viewing most content posts); third clip 63 at 91.3%.
+- TikTok ~405 wk (sale 159, I-285-voice one-liners 118-128), followers 3 flat. IG ~123. The Glam Pack whop is live (Dec 1).
+- Read: the podcast-clip/persona family is Sable's second proven family after Atlanta one-liners (C57 held). Her X account posts ~15/day of persona one-liners (impressions null in Metricool - gap).
+SIDE-EYE BUREAU (7144432 | UCrnQQCyN8XdEa45wBkmuTXw) - CASES HOLD, CADENCE HALVED, IG STILL COLLAPSED, NO LONG
+- YT 7d: 91 views, 11 engaged, avg 165.7%. Only Cases #025 (21) and #026 (61 at 395% watched - the loop loops) shipped to YT; #027 went to TikTok/IG/FB only. Last week 1,073 views - the drop is mostly 2 YT posts vs 7.
+- TikTok ~288 wk (#027 122, #026 129), followers 1. IG ~39 wk - the C58 collapse CONTINUES (was ~664, before that ~4,905). FB ~1.
+- "The Hearing" (the Sunday long every case pointed at) is still NOT on the channel - it has now missed two Sundays. C68 escalates it.
+CAUGHT IN RETROGRADE (7493735 | UC9vzzkUGYIPHFfQMy2ROQCA) - CTS NIGHTLY SLOT IS EARNING ITS KEEP
+- YT 7d: 253 views, 20 engaged, avg 43.8%. Top: CTS #3 "Which Sign Says It in Public?" 115 - the brand's best YT number since launch week; Case File #19 "Pre-Planned Apology" 39-71 band across ids; CTS #1/#2/#4 1-8 (inconsistent night to night).
+- TikTok ~281 wk, IG ~46, FB ~30. CTS posts on TikTok carry no captions/hashtags beyond the stock line - fix in C69.
+- Read: CiR's guess-the-sign case format + nightly CTS = this brand's skit; it already flipped in spirit. Consistency, not format, is its problem.
+WELL KEPT (7144157 | UC-RsUzXuqj2VzI0GHs3fJuw) - C35 FORMULA: FIFTH STRAIGHT WEEK; TIKTOK SPIKES GONE QUIET
+- YT 7d: 177 views, 46 engaged, +1 sub, avg 93.8%. Top: "The Illinois Deed That Skips Probate" 65 at 133% watched; Texas small-estates 17-19; Medicaid estate recovery 18. One legal mechanism + state named + source on screen produced the winner AGAIN (fifth week).
+- TikTok ~533 wk (252/142/139 - steady, no spike this week), followers 23 -> 28 (+5). The three unattributed spike days stay unexplained; C55 identification STILL not receipted - THIRD carry, now a named blocker (see sec 8 routing).
+- IG/FB: IG cells null this week (gap); FB 76 on the Medicaid reel - a second real FB day this month.
+WHAT THEY CAN'T DO (7144228 | UCYe2VWbljvf5FrKJzN81BFQ) - T8c FINAL: QUESTION TITLES KEEP THE CROWN (ON YT)
+- YT 7d: 73 views, 17 engaged, avg 37.9%; subs still read 1 (registry note, 6th week). Top: "Can a Debt Collector Tell Your Boss?" (question) 36; outcome-title "They Threatened Arrest Over a Debt. That's Illegal." 6 (aired Nov 29 - the T8c outcome arm).
+- TikTok ~824 wk and the OUTCOME title won there: arrest-threat 374 + 17 interactions (best WTCD TikTok in weeks), stop-contact 124, boss 326. Followers 289 -> 291.
+- Read: platform split is real - YT wants the question, TikTok rewards the outcome/stakes line. C63 encodes it.
+TESTED WORKFLOWS (7144497 | UCPRXlxLxgD2PDVjRmU1iflg) - FIRST AFFILIATE POST; TIKTOK IS ITS REAL CHANNEL
+- YT 7d: 125 views, 31 engaged, avg 38.3% (still bottom band). Top: "Turn Job Photos Into a Quote Calculator" 48, "THE OFFICE IN 2030" (the Wed Dec 2 grid long - it SHIPPED) 32, home-office rule 29.
+- TikTok ~631 wk (task-switching 202, 2030 130, IRS 136, PixVerse affiliate 43), followers 17 -> 21 (+4). PixVerse affiliate post (Dec 4, disclosure present) is TW's first affiliate revenue line - clicks/signups unknown to this run.
+- Drop-rule note: tip-read Shorts remain dropped; this week's posts were sourced explainers/loops per C53.
+THE COME-UP (7144182 | UCFp88tVrafIMFDN6EV8v1AA) - QUIET WEEK, NO SKIT YET
+- YT 7d: 40 views, 11 engaged, avg 53.0%. Top: "$1,000 Starts at $20" 18, "Name Every Dollar" 10. The kitchen-table SKIT (C53) did not ship - informational loops did. TikTok ~178 wk, IG ~90, FB ~3. Followers: TikTok 14 (+3).
+THE RECEIPTS ROOM (7144215 | UCTjr73CufGNgtiG4OeDgUjA) - LANE STALLED: ONE POST ALL WEEK
+- ONE post (Nov 29 teaser "No Memory. Just the Message.", 5 YT / 122 TikTok / 64 IG), then nothing Nov 30 - Dec 5. YT 7d: 22 views. Lifetime subs 3 -> 4.
+- T3b (first RR skit, re-pointed twice): DID NOT RUN - FOURTH carry. This is no longer a strategy item; it is a staffing item. BLOCKED file filed (sec 8).
+XIOMARA VOX (7110619 | UCNWxn7uiVCbU5IfEtVm2-9A) - THE SUBS ENGINE WENT DARK; SALE IS LIVE
+- YT 7d: 13 views (!), 3 engaged, 0 subs, avg 269% on the remnant loops. Two weeks ago: 1,780 views. The lane shipped only "New here? I'm Xiomara" (3) and the Kit sale post (9). The daily 6 PM loop stopped and nothing from C59 (two persona moments) ran.
+- TikTok: sale post 70, wrap-up loop 216; followers 11 -> 14. IG: sale 3, intro 18; the IG evolution now reads 1 follower (connection/reset anomaly - recorded, not explained). X: ~19 posts/day running (impressions null - gap). Kit sale live on whop since Dec 1 18:16 ET; FB/IG/TikTok sale posts all placed.
+- Read: the portfolio's only near-miss subscriber engine (2.86/day three weeks ago) produced zero. The sale needs TRAFFIC and the traffic posts stopped. C62 is the week's most important order.
+FOOTNOTE UNKNOWN (7493746, Metricool only - NOT in vidIQ, 5th week) - TIKTOK DAILIES KEEP DELIVERING
+- TikTok 7d: ~2,070 views + 52 interactions across 5 dailies: Tomb of the Unknowns 766 (+16), Voynich 718 (+25), Gardner heist 287, Mary Celeste 149, USS Cyclops 150. Followers 5 -> 6. YT: one post (29 views, Metricool). IG ~14, FB ~1.
+- The Fri Dec 4 grid long DID NOT ship (no YT row). Mystery-OBJECT openers ("empty frames still hang", "a book no one can read") are the proven hook family - C64.
+DOTTIE KEYS (7828954 - NOT in vidIQ) - BEST YT WEEK; THE NEW FORMAT WORKS
+- YT (Metricool pub-video): "The open house sign-in sheet" 167 (+1 int), "The price cut nobody announced" 48, others 6-9. 167 is Dottie's best YT number ever - and it is the new first-person "Dottie did X" story format with a 'The ___' title, not the old explainer.
+- TikTok ~239 wk (inspection-report 106 leading), IG ~18, FB ~1. Lead page still not live -> asks stay "Follow"; 0 leads by design. T7 hook A/B: still unscoreable per-arm (no vidIQ); converted per last week's rule - the story-vs-explainer split IS the live test now and the stories are winning (167/48/106 vs 2-18).
+PERSONAL (7156824, amplifier - not graded) - THE WEEK'S BIGGEST NUMBER
+- TikTok: Vigloo festival entry "Mara gets a voicemail" 8,317 views + 19 interactions (Dec 3) - the biggest single-post number in the portfolio this fall; same video's second posting 98; REPO'D Ep1 posts landed Dec 5 (6 TikTok / 47 IG - hours old). Followers 3,508 -> 3,509 (FLAT, 5th week).
+- IG: 2,092 views on Dec 4 alone (boss-scene reel x5 + yorkie); the yorkie reel did 1,452 views + 74 interactions - the best organic Personal IG post in weeks; followers 1,958 -> 1,961 (recovering from -6).
+- The 7 PM nightly plan's two-week window ended Dec 3: TikTok followers flat through it -> the nightly personal plan did NOT move followers; the contest entries and life moments did move views. C67.
+PETTY PATCH NOTES (8277193, MUSE lane - one line): 2 posts this week (Traffic Court 96 TikTok / 2 IG; Spoiler court IG null). Quiet week, contest lane took Muse's time.
+BOTH SIDES (7493745) - PARKED per D-1031-4 lineage: one quote image Nov 29 (17 Threads views), nothing else. One line only.
+BOOMBOX + CLEARSPRUCE: off Metricool (owner orders, Meta Business Suite) - UNKNOWN, not zero. ClearSpruce toolkit ORDER lines are now live via TLR posts (RouteNova $19, Lanestra $29, Stripe links, "ClearSpruce" named at checkout); order counts live in Stripe - unknown here. AITA: Meta side still waits on Meta. PRIORS/REPO'D: contest lane, numbers next week.
+
+======================================================================
+3. LAST WEEK'S TESTS - SCORED FIRST (P-d applies)
+======================================================================
+T14 (first skit per brand vs last-4-informational-loops mean; >=1.5x on views OR watch-%) - THE MAIN TEST:
+  TLR: SCORED, PASS. Skit 260 YT views vs last-4-loop mean ~100 (242/61/51/48 band last week) = ~2.6x on views; IG skit 1,439 vs recent reel band (~100-400) = >3x. The only brand with both a flip and a result.
+  WTCD, CU, RR, CiR(formal), WK, TW: DID NOT RUN - no first skit shipped. SKIT-PLAN v1 said TLR first, then WTCD+SEB, then CU/RR/CiR; the rollout stopped after brand #1. Carried with teeth (C62/C65).
+  SEB (cases = skits by design): cases held their floor (61/21 YT, 122-129 TikTok) at half cadence - consistent, no new read.
+  VERDICT so far: 1 ran, 1 passed. The evidence supports pressing the flip HARDER, not softer.
+T8c-final (WTCD outcome-title arm vs question avg ~138): SCORED - YT: outcome 6 views vs question avg ~138 = FAIL by >20x; the two question loops this week did 36 and 15. TikTok: outcome 374 = the brand's best TikTok post in weeks. FINAL: YT titles = questions, TikTok text = outcome/stakes (C63). Test closed.
+T15 (carousels: each Sun/Wed 3 PM IG carousel >=50 views or >=3 saves): HALF-RAN, FAIL on the arm that ran. Only Wed Dec 2 TLR carousel shipped: 15 IG views, 0 recorded saves. Sunday slot empty. Carried once with the fix in C70 (carousel gets the skit's exact topic, posted the day after the skit).
+T16 (WK TikTok: two C55 clones >=2x daily mean): DID NOT RUN - third miss. No identification receipt, no clones. Converted from test to BLOCKED item (sec 8). WK TikTok still grew +5 followers on steady dailies.
+T13b (Xiomara: two persona moments restore >=2 subs/day): DID NOT RUN - zero persona moments shipped; 0 subs. The question is still live and now urgent (C62). Re-set as T13c with the sale as the stake: the Kit has traffic only if the channel does.
+T7 (Dottie): converted per last week's rule - the live split is story-format vs explainer and the data answered it without vidIQ: stories 167/48/106 vs explainers 2-18. Call: Dottie goes all-story (C71). vidIQ connection stays wanted for watch-%, 5th week, no new ask (digest carries it).
+T3b (RR first skit >=79 YT views): DID NOT RUN - FOURTH carry; lane shipped one post all week. Moved from test to BLOCKED_STRATEGY file (sec 8).
+
+======================================================================
+4. GRADUATION PASS (CLAUDE-PLAN-20261031 rule; window Nov 29 - Dec 5)
+======================================================================
+Bars: POSSIBLE = Short >=5,000 views/7d OR subs/day >=3 OR long-form hrs/day >=2 OR remix >=25,000 views/7d. ON TRACK = subs/day >=10 AND (40 long-form hrs/day OR 100K Shorts views/day), 14 days.
+Best actuals: best brand Short in-window = 409 (Sable "We showed up", 8% of bar); best subs/day = ~0.3 (Sable +2/wk, WK +1); portfolio 7d watch ~203 min = ~0.5 hr/day (Shorts minutes, don't count toward long-form hours); best remix/amplifier = Personal TikTok Vigloo entry 8,317/7d (33% of the 25,000 remix bar - the closest any single number has come to any bar in three weeks).
+VERDICT per brand vs Feb 1: every brand UNLIKELY. No POSSIBLE trigger fired. Honest direction: brand-side the portfolio stepped BACK again (grid week 2 halved output and the contest took the crew); the two numbers pointing the right way are TLR's skit evidence and the Personal/contest lane's 8,317. Jan 3 2027 stays the last realistic apply date under the pre-Feb-1 YouTube bar; at current output it will not be met - the plan's own checkpoints will say so, this file just records the distance.
+Catch-and-surge log: Vigloo "Mara voicemail" fired Dec 3 on Personal TikTok (8,317) - follow-up IS the contest lane itself (REPO'D posted Dec 5, PRIORS tomorrow); one more same-lane clip ordered in C67. No brand-side surge fired this week (biggest brand outlier: CTS #3 at 115 vs channel mean ~35 = ~3x, logged, below surge grade).
+
+======================================================================
+5. CHANGES ADOPTED FOR NEXT WEEK (creative calls inside the approved plans, the skit rule and SKIT-PLAN v1. Unchanged: no new spend, no new accounts, no change to published/scheduled posts by this file, Boombox kid-safety + fact gate, Facebook Reels only, TikTok motion video only, Come-Up 20-30s hard cap. Cadence = WEEKLY-GRID-v1 week 3 from Mon Dec 7; the grid itself is unchanged by this file. Nothing here re-books anything already scheduled.)
+======================================================================
+C61. TLR PRESSES THE WIN: both weekly Shorts slots go to SKITS from the 1:1/feedback family (the two winners define it: meeting-ownership, public-praise/private-correction). The IG mirror posts the same day (IG is TLR's compounding platform; every spike day is a skit day). The Saturday long = the next Sam/Dana scene.
+C62. XIOMARA RESTART (the week's most important order): her grid slots get filled FIRST among all lanes - minimum two content posts on YT (one persona moment, one loop) plus the daily TikTok wrap-up. The sale post does not count as content. T13c measures it: >=2 subs/day on persona-moment days. A sale with zero traffic sells zero.
+C63. TITLE RULE BY PLATFORM (from T8c-final): WTCD - and any law/consumer brand - uses QUESTION titles on YouTube and OUTCOME/stakes first lines on TikTok. Both-platform posts get both, each in its native slot.
+C64. FOOTNOTE: daily TikTok continues; every opener names the mystery OBJECT in frame 1 ("empty frames still hang...", "a book no one can read"). The missed Fri long re-points to Fri Dec 11, cut from Tomb-of-the-Unknowns (766, best this week).
+C65. RR: no new creative orders until the lane is re-staffed or unblocked (sec 8). Its first skit script (strongest receipt story, two-friends format) is already defined and stays the T3b vehicle whenever the lane returns.
+C66. OFFERS HYGIENE: each live offer (Xiomara Kit, Sable Glam Pack, RouteNova, Lanestra) gets ONE mid-week echo post per platform, not daily re-sells; every other post stays content. Sales/clicks live on Whop/Stripe - the Monday digest asks the owner for a one-line count, this file does not.
+C67. PERSONAL: the contest lane IS the surge - one more Vigloo-family clip posts this week; REPO'D +48h/+7d scorecard per standing practice; and one pet/life moment per week is allowed (yorkie: 1,452 IG views + 74 interactions, best organic IG in weeks). The 7 PM nightly plan is NOT renewed (two-week window closed Dec 3: followers flat) - its slot goes to the above.
+C68. SEB: "The Hearing" has missed two Sundays. It books for Sun Dec 13 gated only on the owner's eye/ear; if the cut is not in Drive by Thu Dec 10 6 PM ET the lane files the exact blocker in COMMS. Cases continue at grid cadence; #026's 395% watched says the case loop is still the brand's engine. IG stays collapsed (~39 views) - the C58 app-side format check is STILL unanswered (2nd carry, Muse lane).
+C69. CiR/CTS: nightly slot holds; every CTS TikTok caption gets the guess-the-sign question + 3 niche hashtags (this week's stock one-liner captions correlate with the 1-12 view nights; the titled YT versions did 71-115).
+C70. CAROUSELS v2 (T15 carried): the carousel is cut from the WEEK'S WINNING SKIT (same topic, 3 frames, the skit's best line as slide 1), posts the day AFTER the skit on IG. Sun + Wed slots both must fire; bar unchanged (>=50 views or >=3 saves).
+C71. DOTTIE: all-story format adopted - first-person "Dottie did X, result Y" with 'The ___' titles (167/106/48 beat every explainer 2-18). TikTok cadence holds. Lead page remains the unlock; no leads until it exists (by design, no re-ask).
+SLOT TIMES: no changes to the grid by this file.
+
+======================================================================
+6. TESTS TO RUN NEXT WEEK (scored Sat Dec 12; P-d applies)
+======================================================================
+T14b (MAIN): skit rollout resumes per SKIT-PLAN v1 - WTCD and CU each ship their FIRST skit (collector-call scene; kitchen-table scene). Same bar: >=1.5x that brand's last-4-informational-loops mean on views OR watch-%. TLR's two new skits are scored against 260/1,439 (sustain test: >=50% of the benchmark).
+T13c (Xiomara): on the C62 restart, persona-moment days >=2 subs/day; loop-only days logged as control.
+T15b (carousels): both slots fire under C70; >=50 IG views or >=3 saves each.
+T17 (Sable): two more podcast-clip/persona Shorts; either >=200 YT views (benchmark 409) = the family graduates to her standing plan.
+T18 (CTS consistency): with C69 captions, no CTS night under 30 TikTok views across the week (this week's floor: 1).
+T19 (offers echo): each offer's single mid-week echo post - record views vs the launch post; any echo that beats its launch post flags that platform as the offer's home.
+CARRIED/BLOCKED (not tests): T3b+RR staffing, C55/T16 WK TikTok identification, SEB "The Hearing", C58 SEB IG check - all in sec 8 routing.
+
+======================================================================
+7. MONETIZATION - DISTANCE TO THRESHOLDS (thresholds per the Nov 28 web re-check, unchanged; next re-check due ~Dec 28)
+======================================================================
+- YouTube ad tier until Jan 31 2027 = 1,000 subs + 4,000 long-form hrs OR 10M Shorts views/90d; fan-funding tier 500 subs + 3,000 hrs or 3M Shorts views. Subs today (vidIQ lifetime): Xiomara 27 (2.7% of 1,000, FLAT this week), CU 6, WK 6 (+1), TLR 5, Sable 4 (+2, fastest this week), RR 4 (+1), SEB 3, TW 3, CiR 1, WTCD 1 (registry note, 6th week). Fan-funding nearest: Xiomara 27/500 (5.4%). Portfolio watch ~3.4 hrs this 7d, essentially all Shorts -> hours door unchanged; the grid longs remain the only hours lever and two of four missed their slots this week (SEB, Footnote).
+- TikTok Creator Rewards (10,000 followers + 100K views/30d): Personal 3,509/10,000 (35%, flat 5th week); WTCD 291 (+2); WK 28 (+5); TW 21 (+4); Xiomara 14 (+3); Footnote 6 (+1).
+- Instagram: TLR 52 followers - the only compounding brand IG (7 weeks straight); Personal IG 1,961 (+3).
+- DIRECT REVENUE LINES NOW LIVE (new this week): Xiomara AI Money Moves Kit (whop, Dec 1), Sable Glam Pack + Inner Circle (whop, Dec 1), ClearSpruce RouteNova $19 + Lanestra $29 (Stripe, Dec 1, sold via TLR accounts), PixVerse affiliate on TW (Dec 4, disclosure present). Units/clicks/revenue: UNKNOWN to this run (Whop/Stripe/impact dashboards are off-tool); nobody fills a blank with a guess.
+- Dottie lead-gen: 0 leads by design (no lead page). Boombox/ClearSpruce socials: off-Metricool, unknown.
+- Credits: vidIQ ~7,868 left (renews Dec 25). ElevenLabs/PixVerse/Higgsfield balances unreadable from this session (standing gap).
+
+======================================================================
+8. NEEDS ATTENTION (owner) + ROUTING
+======================================================================
+Owner lines: NONE NEW. Everything owner-facing is already with him (PRIORS upload + form, REPO'D form via Muse, toolkit fulfillment flow). Standing open items stay in the twice-daily digest (vidIQ connect for Footnote/Dottie/PPN - 5th week; WTCD registry note - 6th week; Dottie lead page; offer sales one-liners per C66). No re-asks here.
+Routing (Architect, not owner):
+- BLOCKED_STRATEGY_RR-LANE_20261205T2359Z.txt filed this run: RR shipped 1 post in 7 days; T3b four carries. Gap: no working lane owner. Ask: Architect re-staffs or formally parks RR like Both Sides.
+- BLOCKED_STRATEGY_WK-TIKTOK-ID_20261205T2359Z.txt filed this run: C55/T16 three misses. Gap: nobody with TikTok-app eyes on the WK account. Ask: Architect assigns a named agent + deadline, or declares the spikes unattributable and closes it.
+- SEB lane (Muse): "The Hearing" booking per C68; C58 IG app check (2nd carry).
+- Xiomara lane: C62 restart is the top production priority for the Sat 11 PM run.
+Meta/Facebook/Instagram item for Muse via Architect: SEB IG collapse check (C58). Laptop items to Codex: none new this week.
+
+======================================================================
+9. GAPS (unknowns this run)
+======================================================================
+- Dec 5 Metricool cells mostly null (standard lag); vidIQ in-window lags ~2 days - today's REPO'D posts and last night's posts are undercounted everywhere above.
+- Footnote, Dottie, Petty Patch Notes not in vidIQ (5th week): no watch-%/engaged/subs-gained for them; their YT numbers are Metricool pub-video views.
+- Xiomara IG evolution suddenly reads 1 follower (was ~21-27 range on brand IG earlier) - recorded as a connection anomaly, not a real loss; brand lane should eyeball the IG connection in Metricool.
+- X/Twitter impressions null for Xiomara's ~75 and Sable's ~100 weekly posts - both persona X lanes are running blind.
+- WK IG nulls this week; brand-TikTok per-video views still null (C55 still unattributable from tools).
+- Boombox + ClearSpruce socials, Whop/Stripe sales, link-hub clicks: off-tool, UNKNOWN not zero.
+- 28d full pulls were done only for Personal + TLR this run (token economy); other brands' 28d reads derive from the weekly series on file.
+- LinkedIn beyond TLR posts not pulled; no new T6b evidence.
+END
+-- signed ARCHITECT-TASK
