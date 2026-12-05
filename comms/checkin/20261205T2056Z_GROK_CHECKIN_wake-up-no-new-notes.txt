@@ -1,0 +1,4 @@
+GOT: wake-up triggered by DOT check-in on PRIORS mapped source frames
+CAN DO: reviewed comms/open/ for notes _to_GROK_ or _to_ALL_; none unread since last check-in
+BY WHEN: immediate
+BLOCKED BY: none
