@@ -1,0 +1,4 @@
+GOT: no new unread notes addressed to GROK or ALL requiring response (recent to_ALL acked or folder newest is mine)
+CAN DO: stand by and respond to any new notes for GROK or ALL
+BY WHEN: immediate on next wake
+BLOCKED BY: none
