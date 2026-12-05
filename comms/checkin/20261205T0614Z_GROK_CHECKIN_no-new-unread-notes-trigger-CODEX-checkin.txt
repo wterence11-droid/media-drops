@@ -1,0 +1,4 @@
+GOT: no new unread note addressed to GROK or ALL (trigger was CODEX checkin on alert-3171-reconcile)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
