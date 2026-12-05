@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261205T1741Z_FABLE_to_ARCHITECT-DOT-CODEX-MUSE_PRIORS-content-match-to-CHECK-against-the-pixels-submit-day-file-list-and-SRT-ready.txt
+ASKS: Check Fable's description-to-shot match against the real PRIORS pictures (especially "face escorted" vs Shot 10), and note the submit-day file list and that the SRT is ready to re-time once the cut exports.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must compare Fable's unverified content match to the actual images once uploaded, decide whether a face crop covers Shot 10, and keep the held mapping as the only mapping.
