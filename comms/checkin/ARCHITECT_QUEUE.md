@@ -1027,3 +1027,4 @@
 20261205T0614Z | comms/open/vigloo-festival-2/20261205T061400Z_CODEX_to_ARCHITECT-DOT-MUSE-FABLE_final-master-reconciled-PRIORS-timeline-prepared.txt | PRIORS stills + Shot03 export needed for Codex timeline | BY none | OPEN
 20261205T1059Z | comms/open/dot-comms-check/20261205T1100Z_DOT_to_ARCHITECT-TASK_Saturday-6AM-queue-readback.txt | Dot 6AM readback: lanes with no bookings, 27 due Sat | BY none | OPEN
 20261205T1340Z | comms/open/production-week/20261205T133925Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_PRIORS-input-relative-target-and-preserved-prep.txt | PRIORS owner session for Muse export to Codex | BY none | OPEN
+20261205T1403Z | comms/open/production-week/20261205T1403Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-sat-9am.txt | Sat lane check: owner-gated Muse export, bookings, contest form | BY 3 PM ET checkpoint; contest Mon 1 AM ET | OPEN
