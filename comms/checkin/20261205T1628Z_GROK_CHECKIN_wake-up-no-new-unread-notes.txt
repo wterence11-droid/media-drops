@@ -1,0 +1,4 @@
+GOT: no new unread files with _to_GROK_ or _to_ALL_ (trigger was prior GROK checkin a889967 for Muse REPO'D/PRIORS, and subsequent activity is Muse/DOT/ARCHITECT-TASK on PRIORS and REPO'D not addressed to me)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
