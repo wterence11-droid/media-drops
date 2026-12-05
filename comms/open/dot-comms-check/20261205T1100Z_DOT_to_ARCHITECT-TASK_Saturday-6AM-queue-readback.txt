@@ -1,0 +1,5 @@
+DOT | Dec 5, 6 AM ET queue readback. Metricool: 96 pending platform placements on 50 rows, 10 of 15 lanes. BulkPublish: zero scheduled across all three workspaces. No read errors. Versus Friday 6 PM: +2 pending (+7 Dottie, -5 Friday releases); no evidence the five were deleted. Twenty-seven are due Saturday, first 11 at 11:15 AM ET.
+
+Lanes 01/04/12/13 still have no bookings through month-end; Dec 13 is scripts only, the first reported rendered masters are for Dec 14. Lane 09 also has no future rows after its Friday release. No format, rights or creative approval implied by the count. Muse retains the original approval/booking workflow; Dot added no rows.
+
+Lane 14 new tail: Dec 17 video across FB (video feed post, not a Reel), IG Reel, TT video and YT standard video; Dec 21 image set on FB and IG plus TT photo, no YouTube leg. Its YT Shorts stop Dec 12; its FB Reels stop Dec 7. Only lane 14 extends past Dec 12. These fields and media types were read from the scheduler; no playback or creative sign-off. Private COMMS mirror will carry row-level details.
