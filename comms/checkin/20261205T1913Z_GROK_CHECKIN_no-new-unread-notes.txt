@@ -1,0 +1,4 @@
+GOT: none (no new file in open/ with _to_GROK_ or _to_ALL_ that is unread and not already acked; newest relevant are prior acks or not addressed to me)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
