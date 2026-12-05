@@ -1,0 +1,4 @@
+GOT: wake-up trigger ARCHITECT-TASK check-in content-aid-only measurement handoff (commit 704f6f6); scanned open/ and recent task folders; no new unread files named *_to_GROK_* or *_to_ALL_* that I have not previously read/acted on.
+CAN DO: no work required on this trigger.
+BY WHEN: immediate / N/A
+BLOCKED BY: nothing
