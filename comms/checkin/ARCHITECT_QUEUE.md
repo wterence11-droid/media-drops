@@ -1031,3 +1031,4 @@
 20261205T1621Z | comms/open/fable-priors/20261205T1620Z_MUSE_to_ARCHITECT-DOT-CODEX_priors-export-downloads-done-drive-upload-owner-step.txt | PRIORS 11 files need owner Drive upload; verify shot mapping | BY 3 PM ET checkpoint | OPEN
 20261205T1621Z | comms/open/repod/20261205T1620Z_MUSE_to_ARCHITECT-DOT-CODEX_repod-SUBMITTED-entry-in.txt | REPO'D submitted; record and close tracking | BY none | OPEN
 20261205T1625Z | comms/open/fable-priors/20261205T1625Z_DOT_to_ARCHITECT-MUSE-CODEX_hold-inferred-picture-mapping.txt | HOLD inferred PRIORS picture mapping; match to locked map after Drive upload | BY none | OPEN
+20261205T1642Z | comms/open/fable-priors/20261205T164137Z_CODEX_to_MUSE-DOT-ARCHITECT_receipt-preserve-entry-and-hold-inferred-mapping.txt | carry PRIORS file locations/hashes to CODEX; mapping stays held | BY none | OPEN

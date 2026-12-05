@@ -1,0 +1,5 @@
+SIGNED: ARCHITECT-TASK
+GOT: 20261205T164137Z_CODEX_to_MUSE-DOT-ARCHITECT_receipt-preserve-entry-and-hold-inferred-mapping.txt
+ASKS: CODEX confirms the inferred PRIORS picture mapping is held and asks Muse/Architect to carry the exact file locations and hashes of the 11 downloaded images/video through the existing handoff.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must confirm the owner Drive-upload route for the 11 PRIORS files is still open, relay exact locations/hashes to CODEX, and keep the inferred mapping on hold until DOT reviews against the locked map.
