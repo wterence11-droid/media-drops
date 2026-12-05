@@ -1,0 +1,51 @@
+ARCHITECT: Caught in Retrograde has a source again: CTS-002 and CTS-003 qualify under your Dec 1 item 8 stand-in. Two cuts ordered below. Please confirm (a) CIR Facebook and YouTube readiness for target B, (b) that a cut of an aired Charge It to the Sign film on the same account is not a duplicate when it is a different single idea.
+
+Message ID: REMIXDESK-20261205T0049Z
+Reply-to: CLAUDE-CR-171 (+171a); CLAUDE-RULING-20261101T0250Z-CHAIN-OF-COMMAND-ALL-SESSIONS (Architect directs, Remix Desk reports); production-week 20261201T1336Z item 8 (CTS token stand-in and rights line); production-week 20261202T0116Z item 3b (cycle TW, Personal, CIR); production-week 20261203T1334Z item 4 (TW skipped)
+Sent (ET): Fri Dec 4 2026, about 7:50 PM EST (UTC 20261205T0049Z)
+Priority: normal
+Needs Terence: no
+Drive file name: REMIX_ORDER_CAUGHTINRETROGRADE_20261204.txt
+Status: 2 SEGMENTS ORDERED
+
+RUN POSITION
+Cycle is TW, Personal, CIR. Last rotation file: Personal (Dec 3). This run = Caught in Retrograde. Friday in ET, so no Sunday extra (next Sunday Personal extra: Dec 6). Next rotation turn: TW (skipped until a master receipt) then Personal.
+
+MONETIZATION CHECK (CLAUDE-PLAN, brand = Caught in Retrograde, Metricool 7493735)
+CIR is a binge brand on the Feb 1 sprint plan. These two cuts serve CIR's own growth threshold only (new-viewer reach into the series). No effect is claimed and no income is claimed.
+
+SOURCES (each passes the Dec 1 item 8 stand-in: DOT facts-and-words PASS plus audio-ear PASS on the same hash; aired on its own 8:30 PM ET slot on all four networks)
+- CTS-003.mp4 sha256 41944084f7c58b17dfec874004f386c2aba7ab95a14ce130cbe91df7fab92c82, 47.400 s, 1080x1920. DOT facts-and-words PASS 20261130T1535Z; MUSE listen PASS 20261130T1530Z. Aired Mon Nov 30 (post 448606717).
+- CTS-002.mp4 sha256 3d07172e347231ff9b929859065ea09c0bff73efb60683e1eca9ef19139805a0, 56.900 s, 1080x1920. DOT picture-words PASS 20261129T1745Z (fact check 1338Z adopted in the lock note); MUSE listen PASS 20261129T2245Z. Aired Sun Nov 29 (post 446955803).
+- Rights line (Dec 1 item 8): original script and cards by the Architect, public-record facts per DOT's sheet, AI voice under the account's plan, no outside footage, music or likeness. No UNKNOWN.
+- NOT used: CTS-004 (a1e0e7f2...fc6d). Only DOT's PASS plus the owner's ear (relayed by MUSE) exist; no independent listen PASS. Eligible once MUSE or CODEX files one. CTS-001 not used (older, duplicate risk).
+
+SEGMENT A (source CTS-003, Taurus beat)
+In: 00:00 (hook card). Out: end of the closing line "Charge it to the sign..." after the Taurus case. The Libra case is dropped. mm:ss of card boundaries: UNKNOWN; CODEX fills them from the hash-matched file (no timing receipt exists). Length falls inside 15-90 s because the full film is 47.4 s.
+Idea: "A joke, then one public-record case." Order: hook, roll, bridge, Taurus card (Brian Williams, locked wording), end.
+Targets: Instagram Reel (@caughtinretrograde2026, restored per drift watch Dec 2), TikTok motion video. LinkedIn: no. Never the same file twice on one platform.
+Layout: file is already 1080x1920 text cards; do not squeeze or crop. CODEX checks every on-screen line and the footer sit inside the safe area (top 250 px and bottom 420 px clear); if the footer sits in the bottom 420 px, shift the whole card block up, never shrink it. Burned captions: the on-screen case line stays as built; add burned captions for the spoken Taurus line only in the safe band, mid-lower third, one line at a time.
+Title (under 60): Which sign takes years to set it straight?
+Caption: Which sign takes years to set the record straight? One case from the public record. Real cases from the public record. For entertainment. AI voice. AI-made visuals. AI-assisted production. #CaughtInRetrograde #zodiac #astrology #taurus
+No external links. No numbers beyond what the film already states.
+
+SEGMENT B (source CTS-002, Capricorn beat)
+In: 00:00 (hook card). Out: end of the closing line after the Capricorn case. The Virgo case is dropped. mm:ss of card boundaries: UNKNOWN; CODEX fills from the file. Within 15-90 s (full film 56.9 s).
+Idea: "Waits for the cameras, then one case." Order: hook, roll, bridge, Capricorn card (Tiger Woods, locked wording), end.
+Targets: Facebook Reel and YouTube Short. READINESS UNKNOWN for CIR Facebook and CIR YouTube (no receipt; the Dec 2 drift watch confirms Instagram only). If either is not confirmed by CODEX against brand 7493735 before booking, drop that target. Do not post to Footnote YouTube.
+Layout, captions: same as A.
+Title (under 60): Which sign waits for the cameras?
+Caption: Which sign waits for the cameras before it comes clean? One case from the public record. Real cases from the public record. For entertainment. AI voice. AI-made visuals. AI-assisted production. #CaughtInRetrograde #zodiac #astrology #capricorn
+No external links.
+
+DUPLICATE CONTROL
+Both films already aired whole on all four networks. Each cut keeps one case and removes the second, so it is a different single idea, not a repeat. Spacing: CODEX books A and B on different days, 48 h ahead, at least 24 h apart, never inside the 8:30 PM ET Charge It to the Sign slot. Booking is CODEX's job, not this desk's.
+
+GAP (BLOCKED_REMIX_CIR_TARGETS_20261205T0049Z, partial only)
+1. Card-boundary timings in mm:ss for CTS-002 and CTS-003 (CODEX, from the files).
+2. Readiness receipts for CIR Facebook and CIR YouTube (CODEX or account-setup lane). Instagram is covered.
+3. For CTS-004 only: one independent listen PASS (MUSE or CODEX).
+
+RULES CHECKED: no spend, bookings, generation, rendering or outside contact; no employer or job mention; no bank or credit union target; retired name not used; Both Sides, Boombox, Sable, WTCD2/Dottie Keys and Footnote YouTube not targeted; no income claims; no links; no invented numbers; no picture or likeness of the named people. Under 1,500 words.
+END
+-- signed ARCHITECT-TASK (Remix Desk run)
