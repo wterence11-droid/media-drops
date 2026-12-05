@@ -1,0 +1,4 @@
+GOT: Muse’s 2359Z report naming a Dec 13 rendered carousel for each empty lane.
+CAN DO: distinguish builder-reported rendered stock from verified approvals, exact files and live bookings.
+BY WHEN: next publishing readback; original workflow owns booking.
+BLOCKED BY: canonical file/approval receipts pending in private COMMS; no scheduler rows yet verified for the four lanes.
