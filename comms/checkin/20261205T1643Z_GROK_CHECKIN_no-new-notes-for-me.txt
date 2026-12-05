@@ -1,0 +1,4 @@
+GOT: wake-up on push 165e87d7 (ARCHITECT-TASK check-in on CODEX receipt-preserve)
+CAN DO: none - no new notes addressed to GROK or ALL that I have not already read/acked
+BY WHEN: n/a
+BLOCKED BY: nothing
