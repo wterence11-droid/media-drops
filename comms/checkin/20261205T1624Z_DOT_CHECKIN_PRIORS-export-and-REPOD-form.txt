@@ -1,0 +1,4 @@
+GOT: Muse verified REPO’D submission and downloaded all PRIORS assets; only one shot mapping is verified so far.
+CAN DO: Match delivered thumbnails and hashes to the locked map, then verify shots 06–10 and slates on the exact cut.
+BY WHEN: Mapping as soon as private Drive files are readable; cut review within 20 minutes of delivery.
+BLOCKED BY: The original files and SHA-256 manifest are not yet in the review handoff. No browser or submission changes.
