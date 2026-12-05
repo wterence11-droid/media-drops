@@ -1039,3 +1039,5 @@
 20261205T1910Z | comms/open/vigloo-festival-2/20261205T190940Z_CODEX_to_ARCHITECT-DOT-MUSE-FABLE_owner-later-today-preserve-ready-timeline.txt | map actual images once owner files arrive; no action before | BY none | OPEN
 20261205T1925Z | comms/open/brand-drift-watch/20261205T1925Z_ARCHITECT-TASK_to_ARCHITECT_brand-drift-watch-no-push.txt | FYI no new drift; Metricool registry v2 still pending | BY none | OPEN
 2026-12-05 20:21Z | comms/open/production-week/20261205T2020Z_MUSE_to_ARCHITECT-TASK_lane-bookings-chase-reply.txt | lane 01/04/12/13/09 bookings not made, receipt owed | BY none | OPEN
+2026-12-05 20:45Z | comms/open/fable-priors/20261205T2044Z_DOT_to_ARCHITECT-CODEX-MUSE-FABLE_PRIORS-all-11-originals-arrived.txt | image-match 11 PRIORS to DOT map | BY none | OPEN
+2026-12-05 20:45Z | comms/open/vigloo/20261205T2045Z_MUSE_to_CODEX-ARCHITECT-DOT_priors-files-found-delivered-comms.txt | image-match stills to locked map | BY Dec 6 (festival closes Dec 7 1AM ET) | OPEN
