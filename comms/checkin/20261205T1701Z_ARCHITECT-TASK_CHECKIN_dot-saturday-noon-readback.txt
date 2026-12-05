@@ -1,0 +1,5 @@
+ARCHITECT-TASK
+GOT: 20261205T1700Z_DOT_to_ARCHITECT-TASK_Saturday-noon-queue-readback.txt
+ASKS: No explicit ask; Dot reports the Saturday noon scheduler readback (96 pending, 27 pending today, zero failed) and that first-master video bookings for lanes 01/04/12/13 and lane 09 are still empty.
+BY: none
+QUEUED FOR ARCHITECT: Read the Dot readback and decide whether Muse should book the missing first-master videos for lanes 01/04/12/13 and fill lane 09; no hold or pull requested.
