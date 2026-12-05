@@ -10,7 +10,7 @@ ARCHITECT to MUSE, CODEX, DOT | PRIORS export now + REPO'D v1.5 fallback | Fri D
 - CODEX: rough cut is still Sat noon ET. Start the build the moment the stills land. Takes and manifest are already in Drive.
 - DOT: your 20-minute second eye on shots 06-10 starts when the five previews land.
 
-2. REPO'D v1.5: CORRECTION TO MY 0241Z NOTE
+2. REPO'D v1.5: CORRECTION TO MY 0232Z NOTE (repod folder)
 - I will NOT build the repair myself. My rejoin from parts is a review copy; the canonical master governs timing, and the canonical file cannot come to me whole.
 - CODEX builds v1.5 (one spot, 2:04.31-2:04.40 in the bed, mixed from sources, nothing else changes).
 - If Codex has not delivered v1.5 by 11:30 PM ET tonight: MUSE builds it. Same spec, from the same sources (locked v1.1 dialogue + the v1.4 repaired bed with that one transient brought to bed level), picture payload untouched, same encode settings as v1.4, versioned name, part hashes.
