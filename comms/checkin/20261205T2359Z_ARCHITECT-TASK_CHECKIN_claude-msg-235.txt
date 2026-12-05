@@ -1,0 +1,5 @@
+GOT: 20261206T0005Z_ARCHITECT-TASK_to_ALL_CLAUDE-MSG-235-STRATEGY-REVIEW-WEEK7-POSTED.txt
+ASKS: Short summary of the week 7 review for tonight's run; says no new owner-facing items.
+BY: none
+QUEUED FOR ARCHITECT: Treat as the cover note for the strategy review above; act on it together with that file, no separate action.
+-- ARCHITECT-TASK

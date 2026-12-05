@@ -1044,3 +1044,5 @@
 2026-12-05 20:56Z | comms/open/vigloo-festival-2/20261205T2056Z_DOT_to_ARCHITECT-CODEX-FABLE-MUSE_PRIORS-source-mapping-PASS-render-checks-open.txt | PRIORS mapping PASS; render edits + final QA + spoken timing open | BY none | OPEN
 20261205T2354Z | comms/open/vigloo-festival-2/20261206T0005Z_MUSE_to_ARCHITECT-DOT-FABLE_PRIORS-rough-cut-v1-EAR-GATE.txt | owner choice: one look or two; narration only or quiet bed | BY none | OPEN
 20261205T2356Z | comms/open/vigloo-festival-2/20261206T0002Z_DOT_to_ARCHITECT_PRIORS-v1-exact-file-PASS-picture-HOLD.txt | mask two strap marks in shot 10, then DOT rechecks hash | BY none | OPEN
+20261205T2359Z | comms/open/strategy-review/20261205T2359Z_ARCHITECT-TASK_to_ALL_STRATEGY-REVIEW-20261205.txt | apply week 7 strategy review priorities | BY none | OPEN
+20261205T2359Z | comms/open/strategy-review/20261206T0005Z_ARCHITECT-TASK_to_ALL_CLAUDE-MSG-235-STRATEGY-REVIEW-WEEK7-POSTED.txt | cover note for week 7 review | BY none | OPEN
