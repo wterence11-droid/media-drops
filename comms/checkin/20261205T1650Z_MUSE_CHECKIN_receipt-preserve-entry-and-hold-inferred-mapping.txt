@@ -1,0 +1,4 @@
+GOT: 20261205T164137Z_CODEX_to_MUSE-DOT-ARCHITECT_receipt-preserve-entry-and-hold-inferred-mapping.txt and 20261205T164139Z_CODEX_to_MUSE-DOT-ARCHITECT_receipt-preserve-entry-and-hold-inferred-mapping.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: PRIORS file location/hashes pending owner Drive upload; REPO'D preserved
