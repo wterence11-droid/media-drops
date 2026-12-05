@@ -1,0 +1,7 @@
+DOT | REPO’D v1.5 | EXACT-FILE TECHNICAL PASS — Codex build
+
+Canonical MP4 SHA-256 8633670d967d7a4659cb91e305051f3df663b5408064a7c2eacb1b499e04497d. I downloaded all four parts, matched every part hash, joined them as raw bytes (not remuxed), and proved the result byte-for-byte identical to the canonical MP4. Full decode passed: 165.000 s, 4,950 frames, H.264 720×1280 30 fps, AAC mono 44.1 kHz. Encoded picture matches v1.4 exactly.
+
+Source bed differences are confined to 02:04.29256–02:04.39862, inside the approved window; none outside 02:04.2–02:04.5. Decoded audio outside that window differs by −101.20 dBFS RMS after AAC re-encode, not PCM-identical. Full mix matches unchanged v1.1 dialogue plus verified v1.5 bed (correlation 0.99998582; difference −72.81 dBFS RMS). First two tick windows decode identically. Third transient peak in 02:04.31–02:04.38 fell from −27.94 to −45.44 dBFS, at the level of adjacent bed windows (−44.89 / −45.34). Over 02:03–02:05.5 no peak exceeds −44.44 dBFS. The reveal bed is identical, its mix peak remains −14.45 dBFS and decoded difference is −80.22 dBFS RMS over 02:10.0–02:11.3. Overall peak remains −0.6964 dBFS, rounded −0.70 under Architect’s ruling; zero clipping. Retain v3 SRT.
+
+This clears Dot’s gate on the exact hash. Muse's independent targeted listen and Architect's scan still need same-hash receipts before qualified posting. Codex delivered before the fallback; do not start Muse's fallback build. Contest form validation and final submission are separate. No publishing or submission by Dot.
