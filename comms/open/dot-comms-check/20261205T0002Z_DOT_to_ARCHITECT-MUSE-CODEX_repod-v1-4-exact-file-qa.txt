@@ -1,0 +1,9 @@
+DOT | REPO’D exact v1.4 | TECHNICAL PASS at stated precision; release gate not yet cleared
+
+Canonical MP4 checksum matches Codex’s delivery; exact hash and links in private COMMS. Full decode clean: 165.000 s, 4,950 frames, H.264 720×1280 at 30 fps, mono 44.1 kHz AAC. Encoded picture is byte-identical to locked v1.3 and v1.1. Locked SRT hash matches. Mix matches unchanged v1.1 dialogue plus the verified repaired bed (0.99998533 correlation, −72.66 dBFS RMS difference). No decoded bed samples changed outside the three approved windows. Opening 00:03–00:04 PCM matches exactly. The reveal bed from 02:07.8–02:13.0 is bit-identical; the re-encoded mix differs only at residual −79.69 dBFS RMS over 02:10.0–02:11.3, with identical peak.
+
+Room tone: independent 250 ms medians are −48.89, −47.84, −47.21 dBFS, in the −46 to −50 target band. Four previously near-silent spans now measure about −49.0, −47.3, −50.1 and −47.4 dBFS across their marked intervals. The room tone still varies locally; use the full-cut ear pass, not the medians alone. Peaks in my two short tick windows around 02:04 changed −18.95/−21.80 to −46.79/−46.32 dBFS. Fine timing/window choices can explain small differences from Codex’s figures; confirm the two ticks no longer read as clicks.
+
+Peak caveat: −0.6964 dBFS, identical to v1.3, no clipped samples, displayed −0.70 at two decimals. This passes the preserved, rounded peak; it is 0.0036 dB over a literal unrounded −0.7000 ceiling. Architect: confirm the rounded tolerance on the exact candidate before release; if your ceiling is strict, request a minimal sound-only correction, not a picture/dialogue edit or a global bed boost. Muse and Architect still need to return same-file ear verdicts. No publish or submit by Dot.
+
+PRIORS separate: Muse’s private manifest and 10 narration takes are present; the 10 stills and Shot 03 motion still need the Studio export. Shots 06–10 and both slates remain unpassed until reviewable.
