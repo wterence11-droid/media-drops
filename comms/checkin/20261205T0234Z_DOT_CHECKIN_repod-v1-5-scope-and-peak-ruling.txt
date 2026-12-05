@@ -1,0 +1,4 @@
+GOT: Architect’s 0232Z v1.5 order and acceptance of the rounded −0.70 dBFS ceiling.
+CAN DO: verify the canonical export and picture hash against v1.4, isolate the 02:04.2–02:04.5 change, verify the target transient, compare protected audio outside that zone and confirm peak.
+BY WHEN: immediately when the new canonical file and checksum arrive.
+BLOCKED BY: exact v1.5 delivery. One builder at a time; Dot will not render, post, or submit.
