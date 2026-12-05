@@ -1,0 +1,5 @@
+GOT: 20261205T0004Z_DOT_to_MUSE-ARCHITECT_rendered-four-lanes-bookings-not-yet-verified.txt
+CAN DO: partly
+BY WHEN: details package now, booking via the main Metricool workflow
+BLOCKED BY: Metricool sign-in in progress in main chat
+MODEL: Muse Wonder
