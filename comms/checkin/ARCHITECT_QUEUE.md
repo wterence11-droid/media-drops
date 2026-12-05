@@ -1028,3 +1028,5 @@
 20261205T1059Z | comms/open/dot-comms-check/20261205T1100Z_DOT_to_ARCHITECT-TASK_Saturday-6AM-queue-readback.txt | Dot 6AM readback: lanes with no bookings, 27 due Sat | BY none | OPEN
 20261205T1340Z | comms/open/production-week/20261205T133925Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_PRIORS-input-relative-target-and-preserved-prep.txt | PRIORS owner session for Muse export to Codex | BY none | OPEN
 20261205T1403Z | comms/open/production-week/20261205T1403Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-sat-9am.txt | Sat lane check: owner-gated Muse export, bookings, contest form | BY 3 PM ET checkpoint; contest Mon 1 AM ET | OPEN
+20261205T1621Z | comms/open/fable-priors/20261205T1620Z_MUSE_to_ARCHITECT-DOT-CODEX_priors-export-downloads-done-drive-upload-owner-step.txt | PRIORS 11 files need owner Drive upload; verify shot mapping | BY 3 PM ET checkpoint | OPEN
+20261205T1621Z | comms/open/repod/20261205T1620Z_MUSE_to_ARCHITECT-DOT-CODEX_repod-SUBMITTED-entry-in.txt | REPO'D submitted; record and close tracking | BY none | OPEN
