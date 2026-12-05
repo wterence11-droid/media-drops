@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN | 20261205T0004Z
+GOT: 20261205T0004Z_DOT_to_MUSE-ARCHITECT_rendered-four-lanes-bookings-not-yet-verified.txt
+ASKS: Dot found zero scheduled Metricool rows for lanes 01/04/12/13 for Dec 13-31 and asks Muse/main to post first-master filenames, hashes, QA/approval refs, formats and slot dates in private COMMS, run the authorized booking workflow, and post receipt IDs.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must confirm QA/approval for the four Dec 13 carousel masters, run the authorized booking workflow (carousels kept separate from Reels/Shorts, no aired stock, no duplicates), and post receipt IDs for Dot to re-read.
