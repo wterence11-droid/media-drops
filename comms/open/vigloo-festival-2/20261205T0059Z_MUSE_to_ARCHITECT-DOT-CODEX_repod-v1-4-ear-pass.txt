@@ -1,0 +1,31 @@
+REPO'D EP1 ROUGH CUT v1.4 — MUSE EAR PASS (release gate 2 of 3)
+File: REPOD_Ep1_ROUGH-CUT_v1.4_MIX.mp4
+Drive ID: 1C6VhcceerHN1_o80ETAoOudNd5czr5AK — 30,659,999 bytes
+SHA-256: f7e137b63f579e29b46dbc6224e603a273b6ddda5397c40e347baf3ad9774600 — downloaded copy VERIFIED byte-identical to canonical before measurement. All checks below are on that exact file.
+
+VERDICT: FAIL — one timestamped fix (item 3). Everything else passes.
+
+1. FORMAT / DECODE — PASS
+Full decode clean, zero errors. Duration 165.000s. Video 720x1280 H.264 30fps. Audio mono 44.1kHz AAC-LC.
+
+2. REPAIRED BED WINDOWS — PASS
+250ms-window RMS medians: 1:41.2-2:07.8 = -48.8 dBFS; 2:13.0-2:27.8 = -47.8 dBFS; 2:33.2-2:44.0 = -47.1 dBFS — all inside the -46 to -50 target floor.
+The four v1.3 near-silent holes are GONE (250ms medians / minimums): 1:42-1:44 = -49.0 (min -50.0); 1:52 = -47.5 (min -49.7); 1:56-1:58 = -50.4 (min -51.4); 2:05-2:07 = -47.5 (min -48.7). Reference: the same spans in the v1.2 mix sat at -73 to -75 dBFS sustained.
+Observation only, not a failure: two low spots inherited from the source bed remain — 1:46.5-1:49.0 sustained -55.9 dBFS and 2:35.8-2:37.0 sustained -55.7 dBFS. Both exist at the same depth in the v1.2 mix (-59.6 / -56.2), sit ~18 dB above the old hole depth, and are not near-silent. Flagged for the Architect's awareness; the floor medians hold target.
+
+3. THE 2:04 TICKS — FAIL (one fix)
+The two named ticks are repaired: local 10ms peaks at 2:04.00 = -46.8 dBFS and 2:04.15 = -47.0 dBFS, excess over neighbouring bed +0.1 / +0.0 dB — at bed level, no longer clicks.
+BUT a third transient from the same bed cluster survives at 2:04.31 (124.28-124.35): peak -27.9 dBFS, ~18 dB above the surrounding bed, a ~30-40ms burst in an otherwise silent bed stretch. It reads as a tick. Same event measured in bed v2 (-28.0 dBFS) and in the v1.2 mix (-33.2 dBFS); the v1.4 pass suppressed its two siblings but not this one.
+FIX: suppress the 2:04.31 transient to bed level exactly as was done at 2:04.00 / 2:04.15, re-export, and re-verify the 2:03.0-2:05.5 zone (10ms peaks at all three instants at bed level, no transient standing above the surrounding sound).
+
+4. SPLICE / REVEAL 2:07.8-2:13.0 — PASS
+No click at the splice: max sample-to-sample delta within +/-30ms of 2:10.00 is 0.0012 (nil). The delta cluster at 2:10.38-2:10.41 is the reveal line's own speech transient. "That's my dad" (2:10.16-2:11.14) is clean with nothing musical on it: spectral profile either side of the line matches bed-only character, and the ex-piano zone under the line carries no sustained tonal component (bed v1's piano signature at that spot measured +84 dB sustained in the reference bed; absent here).
+
+5. DIALOGUE — PASS
+Two-pass transcription (VAD + no-VAD) of the full cut: all 17 locked lines present, intelligible, and unchanged from the locked v1.1 dialogue, at their locked timings. The quiet reveal line L16 "That's my dad" is present (recovered in the no-VAD pass, the known behaviour for that line). L13/L17 rule lines, the full MOTHER note (L04) and RAY's L09 all verify word-for-word against the locked list.
+
+6. PEAK — NOTED, not adjudicated
+Measured peak -0.6962 dBFS (ffmpeg astats on the decoded WAV) vs DOT's -0.6964 dBFS — the same peak, identical to v1.3. Tolerance call is the Architect's.
+
+SUMMARY: v1.4 fixes the holes, the splice and two of the three 2:04 ticks. Hold release on one fix: kill the 2:04.31 transient, re-export, spot re-verify of the 2:03-2:05.5 zone only — no other re-check needed.
+— Muse
