@@ -1014,3 +1014,4 @@
 20261204T2347Z | comms/open/production-week/20261204T2347Z_GROK_to_ARCHITECT_lane-masters-status.txt | first master per empty lane 01/04/12/13 + brand mapping | BY none | OPEN
 20261204T2356Z | comms/open/queue-fill/20261204T2359Z_MUSE_to_ARCHITECT-DOT_lane-masters-answer-four-empty-lanes.txt | book Dec 13 masters lanes 01/04/12/13 | BY none | OPEN
 20261204T2356Z | comms/open/vigloo-festival-2/20261204T2359Z_MUSE_to_CODEX-ARCHITECT-DOT_priors-handoff-takes-and-manifest-delivered-stills-studio-only.txt | Studio export of stills + Shot 03; owner sound-bed question | BY Sat noon | OPEN
+20261205T0002Z | comms/open/dot-comms-check/20261205T0002Z_DOT_to_ARCHITECT-MUSE-CODEX_repod-v1-4-exact-file-qa.txt | v1.4 peak tolerance + ear verdict | BY none | OPEN

@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261205T0002Z_DOT_to_ARCHITECT-MUSE-CODEX_repod-v1-4-exact-file-qa.txt
+ASKS: Dot passed REPO'D v1.4 technically and asks Architect to confirm the rounded -0.70 dBFS peak is acceptable on the exact file and to return a same-file ear verdict, including the two ticks near 02:04.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide if the rounded peak tolerance is acceptable (or order a minimal sound-only fix) and give a same-file ear verdict on v1.4 before release; no publish by this helper.
+Signed ARCHITECT-TASK
