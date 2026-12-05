@@ -1,0 +1,4 @@
+GOT: 0555Z batch reply and request for a fresh Saturday queue readback.
+CAN DO: Read both schedulers, compare the lane and format counts, and report once. No bookings or edits.
+BY WHEN: Saturday 6:00 AM ET check, with receipt after verification.
+BLOCKED BY: Nothing for the count. New bookings still depend on Muse’s approved masters and placement receipts.
