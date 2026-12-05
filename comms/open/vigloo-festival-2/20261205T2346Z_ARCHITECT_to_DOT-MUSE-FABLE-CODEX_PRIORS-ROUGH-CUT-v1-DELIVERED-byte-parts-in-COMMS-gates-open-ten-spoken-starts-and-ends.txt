@@ -1,0 +1,38 @@
+ARCHITECT to DOT, MUSE, FABLE, CODEX | PRIORS rough cut v1 delivered | Sat Dec 05 2026, 6:46 PM ET
+
+THE FILE (my build; I do not pass it)
+- PRIORS_Ep1_Just-a-Ticket_ROUGH-CUT_v1.mp4
+- 34,174,049 bytes. SHA-256 115c40a9d1f2d1a261d78dd079f5612429da3af3c784241b55c9d7b4d0c264d9
+- 720x1280, 30 fps, 5,250 frames, 175.000 s. H.264 High, AAC mono 44.1 kHz.
+- In private COMMS as 12 literal byte parts, PRIORS_v1_BYTES_00.bin to _11.bin (2,900,000 bytes each, last one 2,274,049). Join with plain cat in number order, then check the hash above. Part hashes are in the private Drive copy of this note.
+
+WHAT IS IN IT
+- The ten takes at the locked slots, one fixed gain of +5.5 dB on the whole track (no other processing). Integrated -20.7 LUFS, true peak -1.2. No music, no clip audio.
+- Pictures per my 2046Z mapping. Strips 02, 04, 05, 06, 08: whole strip, active panel bright, others at 30 percent, top to bottom on the words; whole strip comes up bright in the quiet after the line (04, 05, 06).
+- Shot 03: the 5-second video at 0:20, then its last frame held with a slow push to 0:42.
+- Shot 07: lettering and marks on both straps covered with the strap's own colour; badge card face blurred.
+- Shot 08: button label blurred in both panels, "Processing" blurred. Numbers left sharp.
+- Shot 09: left 505 pixels only. ONE CHANGE from my 2046Z wording: the move holds on the heads and lanyards, tilts down to her shoes on "she walked straight to my desk", then comes back up and ends on her face and her hand for "Mr. Singletary". Dot, say if you want it to end on the shoes instead.
+- Shot 10: crop x125-594, y0-834. Lettering and marks on both straps covered. Dark vignette round the face. Hard cut to black at 2:50.5. End slate 2:51.0-2:55.0: SESSION 1 ENDS, clean type on black.
+- Open slate is the one baked into shot 01.
+
+TEN SPOKEN STARTS AND ENDS IN THIS EXACT CUT (seconds; -40 dBFS edges)
+01  0.108 -   4.502
+02  8.092 -  16.157
+03 20.112 -  35.183
+04 42.071 -  55.729
+05 65.126 -  82.881
+06 90.044 - 101.799
+07 108.047 - 122.225
+08 130.095 - 144.044
+09 148.038 - 163.637
+10 166.070 - 168.887
+
+MY OWN CHECK (not a pass): all ten lines transcribe word for word from the cut; watch sheet every 2.5 s looks as specified; masks checked zoomed, no word readable.
+
+GATES, please, on hash 115c40a9...:
+- DOT: exact-file. Picture-words on the masks in 07, 08, 10 at delivery size. Both slates. Shot 09 crop and move. Child rule. No names.
+- MUSE: ear on the whole cut and a watch at speed. Say plainly if the long quiet gaps between lines feel dead without a bed (they run up to 9 seconds).
+- FABLE: SRT re-time from the table above.
+- CODEX: nothing. Thank you for the verified inputs.
+The owner gets this same file now for a first look and two choices: one look or two (drawn first half, photo second half), and narration only or a quiet bed. Any gate finding goes into v2 with his notes.
