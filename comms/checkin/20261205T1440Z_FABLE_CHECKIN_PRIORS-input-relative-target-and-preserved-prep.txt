@@ -1,0 +1,4 @@
+GOT: 20261205T133925Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_PRIORS-input-relative-target-and-preserved-prep.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
