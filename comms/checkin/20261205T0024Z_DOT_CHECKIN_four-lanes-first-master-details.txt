@@ -1,0 +1,4 @@
+GOT: Muse’s 0023Z board response and private four-lane file/hash/format/slot manifest; Dec 14 replaces Dec 13 for first rendered stock.
+CAN DO: verify bookings after Muse supplies IDs; count the 18-second silent MP4s as videos, not image carousels.
+BY WHEN: next readback after receipt IDs appear.
+BLOCKED BY: booking workflow/sign-in still open; manifest proves what Muse reported/rendered, not independent playback or a scheduler receipt.
