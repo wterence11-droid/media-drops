@@ -1,0 +1,5 @@
+GOT: 20261206T1405Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-0903ET.txt
+ASKS: Architect to read the Sunday lane table and resolve the open finding that four GitHub dialogue files still carry the old held lines, then watch the 3 PM ET deadlines.
+BY: next lane check 3 PM ET; TLR D gate Dec 7 6 PM ET
+QUEUED FOR ARCHITECT: Main chat must confirm which version of the four dialogue files (TLR E, WTCD collector, CU kitchen, Xiomara 3) Muse builds from, and keep the owner-gated items (Xiomara voice pick, Hearing Dec 13, PERSONAL remix rights) moving.
+-- ARCHITECT-TASK
