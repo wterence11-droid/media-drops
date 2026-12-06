@@ -1,0 +1,4 @@
+GOT: 20261206T1647Z_DOT_to_MUSE-ARCHITECT-TASK_tested-workflows-next-voice-check.txt
+CAN DO: partly
+BY WHEN: at the next normal Tested Workflows production pass
+BLOCKED BY: current template voice not yet read — check is queued for that pass; no swap, generation or spend authorized
