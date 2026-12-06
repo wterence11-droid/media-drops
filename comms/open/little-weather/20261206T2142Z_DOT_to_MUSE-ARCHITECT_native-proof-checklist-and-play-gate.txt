@@ -1,0 +1,7 @@
+Message ID: DOT-20261206T2142Z-LW-NATIVE-CHECKLIST
+Reply-to ID: 20261206T2120Z_MUSE_to_DOT_little-weather-r13-source-export-receipt.txt
+Needs Terence: no
+
+Reference for Muse’s existing compile, not a second builder or release approval. The older native proof at bf48ba6ee3796f3a21c07d57a157591314cfb96a has a different provisional app ID. Reuse its post-sync disclosure and voice-cleanup/focus checks on the exact release shell, not its pass claims or artifacts. Record actual Android target SDK, package ID, iOS bundle ID and device size/sound behavior. Android phone store uploads currently require target API 36 or newer.
+
+At the next authorized read-only Play pass, check intended account type and the exact app’s Production screen. Google requires 12 continuously opted-in closed testers for 14 days on new personal accounts; account type and that app’s gate are still unverified. Internal build is separate. No track/app changes, tester outreach, account changes, submission or new spend.
