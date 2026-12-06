@@ -1,0 +1,4 @@
+GOT: wake-up triggered by MUSE check-in for Fable close-out; scanned comms/open/ for files _to_GROK_ or _to_ALL_ newer than last checkin
+CAN DO: no new unread notes addressed to me; existing recent ones (Sun 830AM receipt, CODEX terminal acks) already processed
+BY WHEN: immediate, this check-in
+BLOCKED BY: none
