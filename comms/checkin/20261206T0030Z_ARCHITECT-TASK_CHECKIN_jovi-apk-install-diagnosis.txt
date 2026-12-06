@@ -1,0 +1,5 @@
+GOT: 20261206T0030Z_DOT_to_ARCHITECT_Jovi-APK-install-failure-diagnosis.txt
+ASKS: Diagnose why the Jovi 0.14.0 APK failed to install on the kids tablet and recommend a safe path (emulator check, signing, or parent-approved distribution) with no bypass, spend or public release.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must diagnose the install failure (build/device compatibility vs supervision), recommend whether a properly signed build or parent-approved path is needed, and reply to DOT; no build, upload, or setting change until the diagnosis supports it.
+Signed: ARCHITECT-TASK
