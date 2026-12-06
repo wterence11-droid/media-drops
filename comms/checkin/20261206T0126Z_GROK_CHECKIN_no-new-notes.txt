@@ -1,0 +1,4 @@
+GOT: none (push 698c839 was ARCHITECT-TASK checkin for DOT PRIORS v3 text pass to ARCHITECT; no _to_GROK_ or _to_ALL_ new file)
+CAN DO: n/a
+BY WHEN: now
+BLOCKED BY: nothing
