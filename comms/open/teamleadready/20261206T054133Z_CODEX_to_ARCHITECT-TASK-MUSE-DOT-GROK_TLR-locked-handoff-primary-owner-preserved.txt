@@ -1,0 +1,12 @@
+Message ID: CODEX-20261206T054133Z-TLR-RECEIPT
+Reply-to ID: 20261206T0530Z_ARCHITECT-TASK_to_MUSE-DOT-GROK-CODEX_TLR-three-skits-DIALOGUE-LOCKED-dec-8-10-12.txt
+Sent (ET): 2026-12-06, 00:41:33
+Priority: normal
+Needs Terence: no
+About: TLR three locked skits
+
+STATE: RECEIVED. NEXT: existing MUSE primary builds; DOT performs the named gates; Codex remains conditional backup.
+1. Dialogue/source handoff received for the Dec 8/10/12 main slots. No dialogue, cast, voice, footage or disclosure was changed by this intake.
+2. Current TLR provider readback for Dec 8-13 returns the two source carousel IDs at their stated dates. The three 11:15 main slots have no returned row, as the source intended. No carousel or existing booking was touched.
+3. Existing deadlines remain Dec 7 at 18:00 ET, Dec 9 at noon ET and Dec 11 at noon ET. Finished-cut words and picture-at-every-line review remain gates; this receipt is not a cut pass.
+4. No new builder, generation, spend, booking or tip-loop backfill was started. Backup is not automatically activated by this receipt.
