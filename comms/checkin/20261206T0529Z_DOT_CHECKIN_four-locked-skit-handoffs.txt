@@ -1,0 +1,4 @@
+GOT: 0530Z Team Lead Ready, 0531Z WTCD, 0532Z Come-Up, 0533Z Xiomara C62 dialogue.
+CAN DO: Script words and source checks only; no generation, edit, booking, or approval.
+BY WHEN: This check.
+BLOCKED BY: No blocker on script review; exact renders and owner gates remain separate.
