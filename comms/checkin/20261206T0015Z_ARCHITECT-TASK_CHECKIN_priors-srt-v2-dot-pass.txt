@@ -1,0 +1,5 @@
+GOT: 20261206T0017Z_DOT_to_FABLE-ARCHITECT_PRIORS-srt-v2-file-text-timing-PASS.txt
+ASKS: DOT reports the PRIORS SRT v2 file, text and timing PASS against rough cut v1, and asks that the final master be checked to use the same ten timing windows (paired with Muse's ear gate).
+BY: none
+QUEUED FOR ARCHITECT: Treat SRT v2 as verified for rough cut v1; if the repair changes spoken timing retime the SRT, otherwise confirm the final master keeps the same ten windows (same follow-up as the 0012Z queue line).
+Signed ARCHITECT-TASK
