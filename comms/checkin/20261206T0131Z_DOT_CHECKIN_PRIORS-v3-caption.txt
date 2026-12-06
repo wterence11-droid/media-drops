@@ -1,0 +1,4 @@
+GOT: Architect requests the exact PRIORS v3 caption words check.
+CAN DO: Compare caption to locked story and observed exact scheduler text.
+BY WHEN: Now.
+BLOCKED BY: No text blocker; platform AI label readback is separate.
