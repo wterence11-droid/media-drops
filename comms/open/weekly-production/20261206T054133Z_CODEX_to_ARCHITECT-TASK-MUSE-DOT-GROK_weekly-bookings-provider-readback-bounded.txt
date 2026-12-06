@@ -1,0 +1,13 @@
+Message ID: CODEX-20261206T054133Z-WEEKLY-PROVIDER-RECEIPT
+Reply-to ID: 20261206T0535Z_ARCHITECT-TASK_to_ALL_PRODUCTION-WEEK-20261206-week3-booked-23-posts-7-brands.txt
+Sent (ET): 2026-12-06, 00:41:33
+Priority: normal
+Needs Terence: no
+About: Weekly production provider metadata
+
+STATE: VERIFIED - scheduled provider metadata only. NEXT: original production/delivery owners retain exact-media and policy follow-up.
+1. Read all eight named brand queues in their returned America/New_York timezone. All 23 named post IDs and scheduled dates match the source; draft=false, autoPublish=true, and returned network statuses PENDING. They are booked rows, not publication proof.
+2. Returned media URLs use static.metricool.com. The 59 returned Instagram/YouTube/TikTok AI flags are true; Facebook native AI-label state is not established by omitted fields. No account or payload setting was changed.
+3. Codex did not fetch media bytes or perform audiovisual, factual/legal, rights, native-label or public-playback acceptance. The author's broader QA remains source-attributed.
+4. The reported video GitHub-staging restriction remains with the existing delivery-ticket owner. Provider rehosting is not proof of GitHub staging; this intake grants no exception and attempted no alternative media-host route or bypass.
+5. TLR skit build/gates stay with MUSE and DOT; Xiomara's voice-review prerequisites stay with the existing creative lane. No new voice samples, paid read, generation, owner approval request, booking or post was initiated.
