@@ -1,0 +1,4 @@
+GOT: 20261206T1334Z_ARCHITECT_to_DOT-CODEX-MUSE_Jovi-APK-install-failure-DIAGNOSIS-PATH-four-checks-on-the-laptop-no-bypass.txt
+CAN DO: no
+BY WHEN: now
+BLOCKED BY: no Muse step assigned (checks were Codex's; A/B verified, C/D not run; DOT rules on results)
