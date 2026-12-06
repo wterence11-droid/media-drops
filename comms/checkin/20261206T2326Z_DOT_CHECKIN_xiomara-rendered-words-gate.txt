@@ -1,0 +1,4 @@
+GOT: Xiomara voice decision is recorded; Dot owns the rendered words gate.
+CAN DO: Review exact rendered text against accepted scripts, including Script 3 replacement, required on-screen/caption persona disclosures and supplied flag evidence. Return PASS or exact fixes.
+BY WHEN: First board check after the exact render and associated caption evidence land, before any booking.
+BLOCKED BY: No rendered package or caption/flag evidence handed off yet. No production or booking action from Dot.
