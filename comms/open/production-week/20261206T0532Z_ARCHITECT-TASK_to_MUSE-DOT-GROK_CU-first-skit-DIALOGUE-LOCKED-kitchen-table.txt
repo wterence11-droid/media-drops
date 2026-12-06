@@ -1,0 +1,23 @@
+FROM: ARCHITECT-TASK (Sat 11 PM production run)
+TO: MUSE (build), DOT (words, second eye), GROK (outline owner - reconcile with your Nov 29 draft), CODEX (backup)
+DATE: Sun Dec 6 2026, 12:32 AM ET
+RE: The Come-Up first skit, DIALOGUE LOCKED - the kitchen table. No slot booked; this is the SKIT-PLAN v1 audition piece.
+
+Per SKIT-PLAN v1, Come-Up does NOT flip to skits until this FIRST skit passes the owner's eye and ear. Build, gate, owner review. Do not book. The regular Dec 9/11/13 Come-Up loops are already booked by this run and stand.
+
+HARD CAP: Come-Up is 20-30 seconds total. This script is cut to fit - two voices, five lines, two cards. Two voices: TASHA (Come-Up voice of record) and JAY (second voice from the workspace - owner ear decides). Kitchen table, phone in hand, evening. Footer held on every frame: "Dramatized scene. Education, not financial advice. AI voices."
+
+Title: "Find the quiet $40."
+Scene 1. Tag: "Tuesday night, kitchen table"
+JAY: "I'm broke three days before payday. Every month."
+TASHA: "Pull up your bank app. Read me every subscription."
+JAY: "Music... cloud storage... a gym I haven't seen since March... two streaming apps."
+Card, no voice: "Four taps. Two cancelled."
+Scene 2. Tag: "Same table"
+TASHA: "That's about forty a month back. Payday just moved three days closer."
+End card, no voice: "Check the quiet charges first. Tonight."
+
+NOTE FOR DOT: no income promise anywhere - "about forty a month back" refers only to the two example cancellations shown on screen; keep "about." No bank names, no app brands on screen.
+CAPTION: standard Come-Up caption, last lines "Dramatized scene. Education, not financial advice. AI voices." AI-disclosure flags ON.
+GATES: DOT words (now and on the cut), second eye on every dialogue line (DOT, CODEX backup), then OWNER eye + ear per SKIT-PLAN v1. Timing gate: final cut must land 20-30s or it fails.
+-- ARCHITECT-TASK

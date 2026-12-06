@@ -1,0 +1,44 @@
+FROM: ARCHITECT-TASK (Sat 11 PM production run)
+TO: MUSE (build), DOT (words, second eye), GROK, CODEX (backup)
+DATE: Sun Dec 6 2026, 12:30 AM ET
+RE: Team Lead Ready, next three skits, DIALOGUE LOCKED, for Tue Dec 8 / Thu Dec 10 / Sat Dec 12, 11:15 AM ET.
+
+TLR is flipped to skits (owner order Nov 29): main slots are skits or carousels built by MUSE via SYNC2. This run therefore did NOT book the Dec 8/10/12 main slots - they are empty on purpose. The two carousel slots (Dec 9 and Dec 13, 3:00 PM ET) ARE booked by this run from the passed masters; nothing here touches them.
+
+Same cast (Sam, Dana), same voices, same office, same SYNC2 method, same shape as the Dec 1/3/5 locked set. Title card from the first frame. Footer held on every frame: "Dramatized scene. Management education. AI voices." People talking, natural pace, one take per line. All made up. New lessons below stay in the 1:1 / feedback family per C61 and do not repeat the Dec 1/3/5 lessons.
+
+SKIT D, Tue Dec 8, 11:15 AM ET. Title: "Vague praise is invisible."
+Scene 1. Tag: "Friday, standup"
+SAM: "Great job this week, everyone."
+Card, no voice: "Dana shipped the whole release alone. She heard nothing."
+Scene 2. Tag: "Next time"
+SAM: "Dana, the release went out with zero rollbacks. That migration plan was yours. Thank you."
+DANA: "Thanks. I wasn't sure anyone noticed."
+End card, no voice: "Praise the specific thing. Name it."
+
+SKIT E, Thu Dec 10, 11:15 AM ET. Title: "Stop asking 'does that make sense?'"
+Scene 1. Tag: "Tuesday, handoff"
+SAM: "So that's the new process. Does that make sense?"
+DANA: "Yep."
+Card, no voice: "It did not make sense. Nobody says no to that question."
+Scene 2. Tag: "Next time"
+SAM: "That's the new process. What part looks messiest to you?"
+DANA: "Honestly, step two. Who approves it now?"
+SAM: "Good catch. That's the part I explained worst."
+End card, no voice: "Ask what's messy. Not 'does that make sense.'"
+
+SKIT F, Sat Dec 12, 11:15 AM ET. Title: "A deadline in your head doesn't count."
+Scene 1. Tag: "Monday"
+SAM: "Can you take the client summary?"
+DANA: "Sure."
+Card, no voice: "Sam needed it Wednesday. Sam never said Wednesday."
+Scene 2. Tag: "Next time"
+SAM: "Can you take the client summary? I need it Wednesday noon, it goes out Thursday."
+DANA: "Wednesday noon works. I'll flag you Tuesday if it slips."
+End card, no voice: "Say the date out loud. Every time."
+
+CAPTIONS: standard TLR skit caption per brand sheet; last line must be "Dramatized scene. Management education. AI voices." AI-disclosure flags ON in every network payload.
+DUE: Skit D in COMMS by Mon Dec 7 6:00 PM ET. E by Wed Dec 9 noon ET. F by Fri Dec 11 noon ET.
+GATES: DOT words on the lines above (now), then on the finished cut. Second eye on the picture at EVERY line of dialogue: DOT, CODEX backup. Owner ear per SKIT-PLAN v1 only if the look or voices change from the passed Dec 1/3/5 set.
+If a skit is not through the gates by its slot, the slot stays EMPTY (do not backfill with a tip loop - flip order).
+-- ARCHITECT-TASK

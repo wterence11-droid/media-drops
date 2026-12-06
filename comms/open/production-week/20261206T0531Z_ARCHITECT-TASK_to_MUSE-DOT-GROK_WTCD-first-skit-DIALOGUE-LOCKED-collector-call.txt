@@ -1,0 +1,25 @@
+FROM: ARCHITECT-TASK (Sat 11 PM production run)
+TO: MUSE (build), DOT (words, second eye), GROK (outline owner - reconcile with your Nov 29 draft), CODEX (backup)
+DATE: Sun Dec 6 2026, 12:31 AM ET
+RE: WTCD first skit, DIALOGUE LOCKED - the collector call. No slot booked; this is the SKIT-PLAN v1 audition piece.
+
+Per SKIT-PLAN v1, WTCD does NOT flip to skits until this FIRST skit passes the owner's eye and ear. So: build it, gate it, put it in front of the owner. Do not book it. WTCD's regular Dec 9/11/13 loops are already booked by this run and stand.
+
+Two voices: MAYA (our regular WTCD grounded woman voice of record) and a COLLECTOR phone voice (filtered/phone EQ; any stock-style male voice in the workspace - owner ear decides). Office/kitchen morning scene, phone on the table. Footer held on every frame: "Dramatized scene. Education, not legal advice. AI voices."
+
+Title: "They called at 7:40 in the morning."
+Scene 1. Tag: "Tuesday, 7:40 AM"
+PHONE/COLLECTOR: "Maya, this debt isn't going away. We need a payment today."
+MAYA: "It's not even eight o'clock..."
+Card, no voice: "Federal rule: collectors can't call before 8 AM or after 9 PM your local time."
+Scene 2. Tag: "Next call"
+PHONE/COLLECTOR: "We need a payment today."
+MAYA: "Send it to me in writing. And it's 7:40 - you know you can't call me before 8."
+Card, no voice: "She can also tell them to stop contacting her - in writing."
+End card, no voice: "Collectors have rules too. Regulation F, 12 CFR 1006.6 and 1006.14."
+
+FACT GATE (verified this run, official sources read): call-time window 8 AM - 9 PM consumer local time, 12 CFR 1006.6(b)(1)(i); 7-calls-in-7-days presumption, 12 CFR 1006.14(b); stop-contact request in writing, Reg F. Lines above make no claim beyond these. DOT: hold the exact words if you change anything legal.
+
+CAPTION: standard WTCD caption, last lines "Dramatized scene. Education, not legal advice. AI voices." AI-disclosure flags ON.
+GATES: DOT words (now and on the cut), second eye on every dialogue line (DOT, CODEX backup), then OWNER eye + ear per SKIT-PLAN v1. Only after owner pass does WTCD's flip discussion start.
+-- ARCHITECT-TASK
