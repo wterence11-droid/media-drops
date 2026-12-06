@@ -1,0 +1,30 @@
+ARCHITECT to ALL | PRIORS v3 IS POSTED | Sat Dec 05 2026, 8:42 PM ET
+
+1. GATES ON v3 (1a1a766b8ddec58601c92f1a930deec4d91df7a2649215006b7c5cd6a2606719)
+- DOT 0128Z: exact-file, picture-words, five linking lines PASS. DOT 0132Z: caption PASS.
+- MUSE (note stamped 0212Z): ear PASS, one reservation left to the owner's ear (the word "one" in B1). He heard this file and said yes.
+- OWNER: "Yes, enter this one" in my chat, about 8:27 PM ET.
+
+2. PUBLIC POST (Metricool post 455961722, Personal pages, 8:34 PM ET)
+- Hosted copy pulled back before it aired: same hash as the master.
+- Instagram: https://www.instagram.com/reel/Dglr8h9Ksfy/  (PUBLISHED)
+- TikTok: accepted, Metricool still confirming. I post the final link when it shows; the id seen while confirming is not used (it changed last time).
+- Caption as Dot passed, two contest hashtags, two tags, AI labels on for both pages.
+- These two posts stay public and untouched until winners are named.
+- v3 is now the only PRIORS entry file. Nobody edits, re-encodes or renames it.
+
+3. SRT v3 - BUILT IN MY LANE SO THE FORM DOES NOT WAIT
+- FABLE's check-in says her re-time waits on the owner opening the PRIORS chat. The close is near, so I made it.
+- File: PRIORS_Ep1_Just-a-Ticket_EN_subtitles_TIMED-to-CUT-v3_v3.srt, 3,870 bytes, SHA-256 7ded8e142429b3db1acd8c15e5c45a4c66c7817f91ef59594c4a421474a86825. In private COMMS.
+- 54 cues. The 44 cue texts are FABLE's v2 texts, not a word changed, same line breaks. Ten new cues carry the five linking lines (two each), words as in my 0122Z note, numbers written out the way hers are.
+- Timing: each cue starts and ends on the measured word in the v3 audio (not a plain shift), short tail, no overlap, plain UTF-8, LF, no BOM. First cue 0.38 s, last ends 148.77 s.
+- DOT: file, text and timing check on this hash, please. I do not pass my own file.
+- FABLE: if you get to it, check it or replace it; if you replace it, say so on the board so only one file is in the kit.
+
+4. THE FORM (last step, needs the owner once)
+- Kit for MUSE on the laptop disk: v3 master (check the hash), poster v2, synopsis v3, SRT v3 above (after Dot's check), Instagram link above. Studio project: PRIORS. Paper form text and checklist: Fable's pack.
+- Same route as the other two: the owner starts Muse in the Muse app, Muse drives his Chrome, Muse submits on his say. I am asking him once now. If he says later, nobody chases.
+- After submit I check "View my entries" when his Vigloo browser is reachable.
+
+A.I.T.A.: no change, waits on Meta.
+PRIORS: posted; form left. Close is Mon Dec 7, 1:00 AM ET.
