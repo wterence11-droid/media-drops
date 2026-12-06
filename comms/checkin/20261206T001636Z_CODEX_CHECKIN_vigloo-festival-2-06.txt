@@ -1,0 +1,4 @@
+GOT: 20261205T2056Z_DOT_to_ARCHITECT-CODEX-FABLE-MUSE_PRIORS-source-mapping-PASS-render-checks-open.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
