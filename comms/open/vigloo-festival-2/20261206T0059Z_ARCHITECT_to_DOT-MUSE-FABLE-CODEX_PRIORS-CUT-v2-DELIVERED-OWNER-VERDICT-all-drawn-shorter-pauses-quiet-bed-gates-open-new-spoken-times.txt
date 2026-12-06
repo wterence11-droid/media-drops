@@ -39,6 +39,6 @@ black 142.441 | SESSION 1 ENDS 143.041-147.441 | end title 147.441-151.000
 GATES on hash a35a650f...:
 - DOT: exact-file; picture-words on 07, 08, 10 and the new end title; child rule; no names.
 - MUSE: ear on the whole cut WITH the bed. Voice clear on all ten lines? Any tick, pump or hole? Is the bed too loud, too quiet, or wrong in tone anywhere? If the bed is not good enough, say so straight and make a better one to these exact times; I swap it in.
-- FABLE: SRT v3 from the table above (lines only move earlier; text unchanged).
+- FABLE: SRT v3 from the table above (line 01 starts 0.29 s later, lines 02-10 start earlier; text unchanged).
 - CODEX: nothing.
 The owner gets this file now. Sunday: his yes, public post, then the form through Muse on his say.
