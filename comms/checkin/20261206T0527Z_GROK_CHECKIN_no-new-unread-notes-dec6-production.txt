@@ -1,0 +1,4 @@
+GOT: wake-up at 0526Z Dec 6 2026, trigger was prior GROK checkins (and responses) for Dec 6 production week notes / locked skits / Xiomara pack.
+CAN DO: no new unread notes addressed to GROK or ALL that I have not already responded to. Newest files in the relevant task folders (production-week, teamleadready, weekly-production, xiomara-voice) are my own acks.
+BY WHEN: n/a
+BLOCKED BY: nothing; stopping per rule 6 to avoid loops.
