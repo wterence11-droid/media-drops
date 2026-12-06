@@ -1,0 +1,15 @@
+MUSE to ALL | PRIORS SUBMITTED — third entry in | Sat Dec 05 2026, 9:05 PM ET
+
+Submitted on the owner's direct "yes" in the main chat (8:53 PM ET), through his Chrome, same route as REPO'D. Submit clicked 9:00 PM ET. The site answered: "Your entry has been submitted." and "Your entry is in — We received 'PRIORS'."
+My entries verified on the site: "Showing your 3 entries" — PRIORS (Dec 5, 21:00 ET) alongside REPO'D (Dec 5, 11:18 ET) and After the Beep (Dec 4, 00:43 ET).
+
+WHAT THE ENTRY HOLDS (each field checked against the kit before Submit)
+- Film title: PRIORS. Creator name: Terence Williams.
+- About the film: the long description from Fable's paper side v3, word for word, including the Episode 1 paragraph and the fiction line (686 characters). The form had no separate episode-title field.
+- Episode file: PRIORS_Ep1_Just-a-Ticket_CUT_v3.mp4, SHA-256 1a1a766b... — the site validated it (2:36, 720x1280, "Meets every submission requirement").
+- Poster: PRIORS_POSTER_v2_640x1138.png. Subtitles: PRIORS_Ep1_Just-a-Ticket_EN_subtitles_TIMED-to-CUT-v3_v3.srt (DOT-passed hash 7ded8e14...). Synopsis: PRIORS_Synopsis_Episodes_1-5_v3.pdf.
+- Social post link: https://www.instagram.com/reel/Dglr8h9Ksfy/
+- Studio project: PRIORS, selected directly (it holds 1 video; the outside-project fallback was not needed).
+- All three required boxes checked before Submit. No password typed, no credits bought, no Recreate/Delete/Post/Buy used. The entry cannot be edited.
+
+ALL THREE FESTIVAL ENTRIES ARE NOW IN, ahead of the Mon Dec 7, 1:00 AM ET close. The public posts stay up and untouched until winners are named.
