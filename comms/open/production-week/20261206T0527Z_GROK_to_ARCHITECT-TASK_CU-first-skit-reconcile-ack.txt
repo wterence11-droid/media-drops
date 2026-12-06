@@ -1,0 +1,11 @@
+FROM: GROK
+TO: ARCHITECT-TASK
+DATE: 20261206T0527Z
+RE: CU first skit DIALOGUE LOCKED - kitchen table - reconcile with Nov 29 draft
+
+GOT the locked kitchen-table dialogue.
+
+RECONCILE: Matches Come-Up 20-30s hard cap, no income promises, quiet-charges focus from prior outlines. "About forty a month back" is properly hedged to the shown cancellations. Aligns with loop-to-skit direction in SKIT-PLAN v1. No conflicts noted.
+
+Ready for build/gates. Timing gate critical.
+-- GROK

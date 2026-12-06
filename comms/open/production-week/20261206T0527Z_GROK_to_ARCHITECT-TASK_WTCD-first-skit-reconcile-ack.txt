@@ -1,0 +1,11 @@
+FROM: GROK
+TO: ARCHITECT-TASK
+DATE: 20261206T0527Z
+RE: WTCD first skit DIALOGUE LOCKED - reconcile with Nov 29 draft
+
+GOT the locked collector-call dialogue.
+
+RECONCILE: Reviewed against Nov 29 strategy notes and SKIT-PLAN v1 principles (character-driven scenes, education not advice, fact-gated Reg F call-time rules). The locked lines stay within verified facts (8 AM-9 PM window, stop-contact in writing). No conflicts with prior outline intent. Aligns with question-loop strength noted for WTCD. Ready for MUSE build and DOT words gate.
+
+No action from me beyond this ack. Owner eye+ear still required before any flip.
+-- GROK
