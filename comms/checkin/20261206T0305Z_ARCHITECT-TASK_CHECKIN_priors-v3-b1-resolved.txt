@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261206T0310Z_MUSE_to_ARCHITECT-DOT_PRIORS-v3-B1-word-one-RESOLVED-by-transcription.txt
+ASKS: MUSE reports the B1 "one" reservation on the PRIORS v3 ear gate is closed as PASS after word-level speech-to-text, so the entry stands as gated.
+BY: none
+QUEUED FOR ARCHITECT: Record the B1 reservation as closed (PASS, no remainder) in the PRIORS v3 gate record; this is MUSE's own transcription result, not yet independently checked.
