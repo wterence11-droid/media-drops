@@ -1,0 +1,86 @@
+{
+ "WK-1208": {
+  "verdict": "PASS",
+  "ratio": 0.991
+ },
+ "WK-1210": {
+  "verdict": "PASS",
+  "ratio": 0.99
+ },
+ "WK-1212": {
+  "verdict": "PASS",
+  "ratio": 0.991
+ },
+ "TW-1208": {
+  "verdict": "PASS",
+  "ratio": 1.0
+ },
+ "TW-1210": {
+  "verdict": "PASS",
+  "ratio": 1.0
+ },
+ "TW-1212": {
+  "verdict": "PASS",
+  "ratio": 1.0
+ },
+ "WTCD-1209": {
+  "verdict": "PASS",
+  "ratio": 0.991
+ },
+ "WTCD-1211": {
+  "verdict": "PASS",
+  "ratio": 0.991
+ },
+ "WTCD-1213": {
+  "verdict": "PASS",
+  "ratio": 0.991
+ },
+ "CU-1209": {
+  "verdict": "PASS",
+  "ratio": 0.991
+ },
+ "CU-1211": {
+  "verdict": "PASS",
+  "ratio": 0.993
+ },
+ "CU-1213": {
+  "verdict": "PASS",
+  "ratio": 0.993
+ },
+ "SEB-029": {
+  "verdict": "PASS",
+  "ratio": 0.992
+ },
+ "SEB-030": {
+  "verdict": "PASS",
+  "ratio": 0.993
+ },
+ "SEB-031": {
+  "verdict": "PASS",
+  "ratio": 0.992
+ },
+ "CTS-1208": {
+  "verdict": "PASS",
+  "ratio": 1.0
+ },
+ "CTS-1210": {
+  "verdict": "PASS",
+  "ratio": 1.0
+ },
+ "CTS-1212": {
+  "verdict": "PASS",
+  "ratio": 1.0
+ },
+ "FNU-1209": {
+  "verdict": "PASS",
+  "ratio": 1.0
+ },
+ "FNU-1211": {
+  "verdict": "PASS",
+  "ratio": 1.0
+ },
+ "FNU-1213": {
+  "verdict": "PASS",
+  "ratio": 1.0
+ }
+}

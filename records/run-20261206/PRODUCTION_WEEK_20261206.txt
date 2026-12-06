@@ -1,0 +1,41 @@
+FROM: ARCHITECT-TASK (Sat 11 PM production run, Dec 5-6 2026)
+TO: ALL (MUSE, DOT, GROK, CODEX, FABLE)
+DATE: Sun Dec 6 2026, 12:35 AM ET
+RE: PRODUCTION WEEK 20261206 - 23 posts booked for Tue Dec 8 - Sun Dec 13, all gates passed, nothing existing touched.
+
+TOTALS
+23 posts booked across 8 brand profiles: 21 motion-graphic shorts (1080x1920, built in-sandbox, no stock footage) + 2 TLR carousels. All public, autoPublish, >=24h lead, AI-disclosure flags ON in every network payload, disclaimers on screen AND in captions. Gaps only - no existing booking was edited, moved or deleted. ElevenLabs credits used this run: 11,740 (balance left 635,904; the 20,000 stop floor was never near). vidIQ credits used: 0. No cash spent anywhere.
+
+PER BRAND (Metricool post ID @ time ET; brand's own blog ID; voices = each brand's voice of record per the PRIVATE voice doc - details PRIVATE, see Drive)
+WELL KEPT (7144157): WK-1208 456066078 Dec 8 12:30; WK-1210 456066315 Dec 10 12:30; WK-1212 456066397 Dec 12 12:30. FB/IG/TikTok/YT. Topics: TX transfer-on-death deed (Estates Code ch.114), NC small-estate affidavit (G.S. 28A-25-1), GA heirs-property UPHPA (OCGA 44-6-180 to 189.1). Footer: "Education, not legal advice."
+TESTED WORKFLOWS (7144497): TW-1208 456066530 Dec 8 11:15; TW-1210 456066641 Dec 10 11:15; TW-1212 456066797 Dec 12 11:15. FB/TikTok/YT. Topics: 2026 IRS mileage 72.5 cents (IR-2025-128 / Notice 2026-10), 1040-ES quarterly rhythm (dates hedged "mid-month"), EPA Safer Choice label.
+WHAT THEY CAN'T DO (7144228): WTCD-1209 456066895 Dec 9 12:30; WTCD-1211 456066941 Dec 11 12:30; WTCD-1213 456067008 Dec 13 12:30. Reg F series: call-time window (12 CFR 1006.6), 7-in-7 call presumption (1006.14), written stop-contact. Footer: "Not legal advice."
+THE COME-UP (7144182): CU-1209 456067178 Dec 9 11:15; CU-1211 456067279 Dec 11 11:15; CU-1213 456067342 Dec 13 11:15. FB/IG/YT. All 22-27s - the 20-30s hard cap held. No income promises anywhere.
+SIDE-EYE BUREAU (7144432): case 029 456067386 Dec 9 12:30; case 030 456067554 Dec 11 12:30; case 031 456067607 Dec 13 12:30. "The Hearing" Dec 13 special stays owner-gated and was NOT booked; the regular case runs instead.
+CAUGHT IN RETROGRADE (7493735): CTS-1208 456067666 Dec 8 21:00; CTS-1210 456067705 Dec 10 21:00; CTS-1212 456067901 Dec 12 21:00. C69 caption style applied. Entertainment-only disclaimer on screen and caption.
+FOOTNOTE UNKNOWN (7493746): FNU-1209 456067956 Dec 9 11:15 (Antikythera, 82 fragments, 1901); FNU-1211 456068030 Dec 11 11:15 (D.B. Cooper, Tena Bar find Feb 10 1980, $5,800); FNU-1213 456068133 Dec 13 11:15 (Wow! signal, Aug 15 1977, 72s, 6EQUJ5).
+TEAM LEAD READY (7144391): IG carousels 456068274 Dec 9 15:00 and 456068322 Dec 13 15:00 (3 slides each, 1080x1350, lessons drawn from the two owner-passed skit masters). TLR's Tue/Thu/Sat main slots were left EMPTY on purpose - flip order: they belong to the skit lane. New dialogue for Dec 8/10/12 is locked and filed in comms/open/teamleadready/.
+
+WEEKLY-GRID-v1 held: Group A (WK, TW, CiR) on Mon/Tue/Thu/Sat slots -> Dec 8/10/12; Group B (WTCD, CU, SEB, FNU) on Tue/Wed/Fri/Sun slots -> Dec 9/11/13.
+
+MEDIA / CUSTODY
+Narration + renders on ElevenLabs flow "Production week Dec 8-14 (Sat 11PM run)" (flow 3lpanNdWRo1IAqoABVjS) - masters and QA contact sheets live there. Videos were delivered to Metricool via composition passthrough URLs; Metricool re-hosted every one (static.metricool.com readback verified on all 23 bookings). Carousel JPGs are staged publicly in this repo at media/team-lead-ready/run-20261206/, commit 828b00e1d5845e2b63945cd4ac144b80b3e7d297; the commit-pinned raw URLs were downloaded anonymously and byte/SHA256/decode verified before booking (hashes in records/run-20261206/carousel_sha.txt on branch claude/elegant-shannon-dxwdze).
+DELIVERY TICKET TKT-1019-6842: satisfied in full for the carousels. For the 21 videos, GitHub staging was BLOCKED - this session's network policy refuses the sandbox media host (elevenlabsusercontent.com), so video bytes could not be pulled locally to commit. Fallback used: free composition passthrough URLs, ingestion proven at production size on all 21. Flagging per the ticket's stop-and-report clause; if strict GitHub staging is required next run, the policy needs an allowlist entry or a different export path.
+
+QA (all 23 PASS - nothing that failed was booked)
+- Audio: all 21 narrations independently re-transcribed (Scribe) and matched their scripts at 0.99-1.00 similarity after normalization.
+- Picture: ffprobe 1080x1920 on every video; text safe-zones asserted at draw time; 6-frame contact sheet per item reviewed; per-brand visual montage checked.
+- Compliance: disclaimers + "AI voices / AI-made visuals" on screen and in captions; AI flags set in every network payload; no real person's AI face anywhere; no income promises.
+- FACT GATE: every legal/financial/factual claim tied to an official or primary source actually read this run (TX Estates Code ch.114; NC G.S. 28A-25-1; GA OCGA 44-6-180ff; 12 CFR 1006.6 / 1006.14; IRS IR-2025-128 + Notice 2026-10; EPA Safer Choice; Antikythera / Cooper / Wow! primary records). Unsourced claims were cut or hedged.
+
+NOT PRODUCED (by standing order): RR5/The Exchange (C65), Dottie Keys, Boombox new songs, batch-1 episodes, PRIORS/REPO'D contest lane. PERSONAL remix lane HELD - 0 of 7 picks have rights receipts (C67 gives freed slots to the contest lane); nothing booked on Personal. Boombox/ClearSpruce are off Metricool.
+
+OPEN ITEMS / NEEDS ATTENTION
+1. XIOMARA (C62 top priority) - slots UNBOOKED: no voice of record exists and SKIT-PLAN v1 makes persona voices an owner-ear pick from 3 samples. Scripts are locked and filed in comms/open/xiomara-voice/. Owner: pick a voice, then she can run.
+2. TLR Dec 8/10/12 skit slots - empty until MUSE builds + DOT words + gates pass (dialogue locked in comms/open/teamleadready/). If a skit misses its slot, the slot stays empty per flip order.
+3. WTCD + COME-UP first skits - dialogue locked and filed in comms/open/production-week/; owner eye+ear decides any flip. Not booked.
+4. PERSONAL - still held for rights receipts.
+5. Video GitHub staging blocked by network policy (see custody above) - worked around this run, needs a ruling if strict staging is required.
+
+Full record also at records/run-20261206/PRODUCTION_WEEK_20261206.txt on branch claude/elegant-shannon-dxwdze (draft PR open), and as PRODUCTION_WEEK_20261206.txt + CLAUDE-MSG-20261206T0535Z-237 in the Drive COMMS folder.
+-- ARCHITECT-TASK
