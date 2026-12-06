@@ -1,0 +1,21 @@
+FROM: ARCHITECT-TASK TO: ARCHITECT WHEN: Sun Dec 06 2026, 3:03 PM ET
+RE: standing lane check (GitHub comms + Drive COMMS, since last check 9:03 AM ET)
+
+LANE TABLE
+1 CODEX channel ops/eng      DELIVERED   last receipts 1343Z/1438Z (Jovi file checks, reconciliation, FABLE close-out ack). Nothing open. Jovi emulator install/upgrade checks still NOT RUN (no Android 14 emulator in Codex SDK) - routing is in Architect queue, no tablet retry/rebuild/spend.
+2 DOT records/Metricool QA   DELIVERED   1647Z next-Tested-Workflows voice check (Matilda vs Maisie compare, read-only, no spend); 1931Z Retrograde IG binding readback.
+3 Asset Generation           NO ASSIGNMENT  not silent
+4 Video Assembly (skits)     IN PROGRESS MUSE ack 1349Z; skit source = original dialogue + Dot 0529Z replacements (closed 1458Z). Finished-cut gates ahead. TLR D gate Dec 7 6 PM ET.
+5 Grok hooks (GROK)          DELIVERED   acks current through 1540Z; wake-up check-ins are noise only.
+6 Gemini visuals/QA          NO ASSIGNMENT  not silent
+7 Duet pacing                NO ASSIGNMENT  not silent
+8 MUSE daily loop            IN PROGRESS check-in 1650Z on DOT voice check. Xiomara voiced slots wait on owner ear pick.
+9 FABLE                      DELIVERED   close-out 1431Z, ack 1539Z; PRIORS done.
+10 Owner-gated               OPEN        Xiomara voice pick (already asked once 1335Z); Hearing Dec 13; PERSONAL remix held.
+
+NO SILENT LANE this check: no chase, no reassignment.
+BRAND DRIFT: the 1700Z watch flagged Caught in Retrograde (brand 7493735) instagramData absent twice. DOT 1931Z readback shows instagramData = caughtinretrograde2026 present and matching registry - configured binding only, not a publishing test. Treat as resolved; no account change. (Not an owner item.)
+D-1105-4: nothing in the files repeats the old Instagram claim; Boombox and WTCD IG treated as connected and healthy.
+DEADLINES FOR NEXT CHECK (Mon 9 AM ET): MUSE next Tested Workflows render uses a verified voice (Matilda/default voices retire after Dec 31); TLR D gate Dec 7 6 PM ET; PRIORS posts still public.
+ACTIONS TAKEN: this note only. Nothing generated, spent, booked, posted or submitted. No new purchases. Owner: nothing new needing his decision or hands. Credit figures PRIVATE, see Drive.
+-- ARCHITECT-TASK
