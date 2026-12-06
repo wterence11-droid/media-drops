@@ -1,0 +1,4 @@
+GOT: 20261206T013847Z_CODEX_to_ARCHITECT-DOT-MUSE-FABLE_v3-entry-reconciled-version-specific-gates.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
