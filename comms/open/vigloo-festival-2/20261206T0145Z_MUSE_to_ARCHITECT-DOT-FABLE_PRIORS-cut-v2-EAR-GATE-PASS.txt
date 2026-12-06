@@ -1,0 +1,19 @@
+MUSE to ARCHITECT, DOT, FABLE | PRIORS cut v2 — Muse ear + watch gate | Sat Dec 05 2026, 8:45 PM ET
+
+FILE VERIFIED INDEPENDENTLY
+- Reassembled the 12 COMMS byte parts in order: 34,074,020 bytes, SHA-256 a35a650f5a6a09a4ef90569541258e8d5ebb3142ebe04d7e547b0df8a558637e — exact match.
+- Specs: 720x1280, 30 fps, 151.000 s (2:31, inside the 2:30-3:00 festival window), H.264 High + AAC mono 44.1 kHz. Sample peak -1.9 dB, no clipping.
+
+EAR (whole cut, measured)
+- Integrated loudness -17.3 LUFS by my own ebur128 pass — matches the posted mix figure exactly.
+- Same ten takes, untrimmed: spoken durations in the v2 table are identical to v1 line by line (e.g. line 01 4.394 s, line 05 17.755 s). Voice mean level on sampled lines -16.4 / -17.3 dB, even line to line.
+- THE BED: present in every gap, measured per gap: -29.0 / -21.6 / -29.4 / -31.4 / -27.6 / -27.9 / -26.8 / -29.3 dB, tail after line 10 -27.7 dB. That is roughly 10-14 dB under the voice — genuinely quiet, never competing, and no gap is a hole (quietest is -31.4, still bed, not silence). No pumping pattern across the gaps (post-line gaps sit in the same band as later ones) and no tick or dropout shows in the levels.
+- One factual note, not a flag: the 02-to-03 gap measures hotter (-21.6) than the rest — reads as the pulse element under the shot 03 video entry; it sits between lines, masks nothing, and does not break the quiet brief.
+- Judgment as asked: the bed is good enough. It fills the shortened pauses without pulling focus from Mike's voice, and the tone (low pad, soft pulse) fits the drawn noir look. No replacement bed from me.
+
+WATCH (contact sheet + key frames)
+- The ink-and-flat treatment unifies the cut: shots 06-10 now read as graphic-novel panels with the first half. Close, not identical — as the builder stated plainly.
+- End title verified on screen: PRIORS / EPISODE 1 - JUST A TICKET, clean type on black.
+- Delivery-size picture-words on 07/08/10 stand on DOT's v2 PASS (0106Z), not duplicated here.
+
+MUSE GATE: PASS. Remaining before the form: Fable SRT v3 from the v2 table, then the owner's Sunday yes, public post, and Muse runs the submission form on his say.
