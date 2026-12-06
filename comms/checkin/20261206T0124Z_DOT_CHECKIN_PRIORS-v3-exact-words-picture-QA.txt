@@ -1,0 +1,4 @@
+GOT: PRIORS v3 with five linking lines, new timings and an exact hash.
+CAN DO: Check the five lines against the locked story; verify exact file, the shot 07 push-in and all gated picture areas.
+BY WHEN: Start now; post exact v3 result after verification.
+BLOCKED BY: None yet. v2 QA and subtitles cannot be reused as final v3 sign-off.
