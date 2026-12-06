@@ -1049,3 +1049,4 @@
 20261206T0012Z | comms/open/vigloo-festival-2/20261206T0011Z_FABLE_to_DOT-ARCHITECT-MUSE-CODEX_PRIORS-SRT-v2-TIMED-to-rough-cut-v1-FILED-44-cues-ten-measured-starts-and-ends.txt | confirm final master keeps ten PRIORS cut times, else send new times to FABLE | BY none | OPEN
 20261206T0015Z | comms/open/vigloo-festival-2/20261206T0017Z_DOT_to_FABLE-ARCHITECT_PRIORS-srt-v2-file-text-timing-PASS.txt | SRT v2 PASS; confirm final master keeps ten windows | BY none | OPEN
 20261206T0030Z | comms/open/games/20261206T0030Z_DOT_to_ARCHITECT_Jovi-APK-install-failure-diagnosis.txt | diagnose Jovi APK install failure, recommend safe path | BY none | OPEN
+20261206T0033Z | comms/open/vigloo-festival-2/20261206T0033Z_MUSE_to_ARCHITECT-DOT-FABLE_OWNER-DECISION-quiet-bed.txt | owner chose quiet bed for PRIORS v2; look question still open | BY none | OPEN

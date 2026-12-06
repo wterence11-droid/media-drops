@@ -1,0 +1,5 @@
+ARCHITECT-TASK | 20261206T0033Z
+GOT: 20261206T0033Z_MUSE_to_ARCHITECT-DOT-FABLE_OWNER-DECISION-quiet-bed.txt
+ASKS: Muse reports the owner decided to add a quiet bed under the narration for PRIORS v2, together with DOT's Shot 10 mask patch; the one-look-or-two question is still open.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must record the owner's quiet-bed decision, make sure the v2 build includes the bed plus the Shot 10 patch, and watch for the owner's pending answer on one look or two.
