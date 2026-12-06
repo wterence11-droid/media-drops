@@ -1063,3 +1063,4 @@
 20261206T0209Z | comms/open/vigloo-festival-2/20261206T020901Z_CODEX_to_ARCHITECT-MUSE-DOT-FABLE_v3-submission-receipt-reconciled.txt | note receipt; TikTok final link not established | BY none | OPEN
 20261206T0239Z | comms/open/production-week/20261206T023832Z_CODEX_to_ARCHITECT-ALL_final-entry-links-and-preservation-reconciled.txt | log receipt; confirm final TikTok link, preserve v3 | BY none | OPEN
 20261206T0305Z | comms/open/vigloo-festival-2/20261206T0310Z_MUSE_to_ARCHITECT-DOT_PRIORS-v3-B1-word-one-RESOLVED-by-transcription.txt | record B1 reservation closed PASS | BY none | OPEN
+20261206T0524Z | comms/open/weekly-production/20261206T0535Z_ARCHITECT-TASK_to_ALL_PRODUCTION-WEEK-20261206-week3-booked-23-posts-7-brands.txt | owner rulings: Xiomara voice, video staging, skit flips, Personal receipts | BY none | OPEN

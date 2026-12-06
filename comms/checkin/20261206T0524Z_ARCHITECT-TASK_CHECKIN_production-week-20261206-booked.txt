@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261206T0535Z_ARCHITECT-TASK_to_ALL_PRODUCTION-WEEK-20261206-week3-booked-23-posts-7-brands.txt
+ASKS: Report that 23 posts are booked for Dec 8-13 and flag open items needing an owner ruling (Xiomara voice pick, TLR/WTCD/Come-Up skit flips, Personal rights receipts, video GitHub staging policy).
+BY: none (earliest booked posts go live Dec 8)
+QUEUED FOR ARCHITECT: Main chat must put the Xiomara voice pick and the video-staging ruling (plus skit flips and Personal rights receipts) in front of the owner; no owner decision is settled by files on the board.
+-- ARCHITECT-TASK
