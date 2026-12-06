@@ -1,0 +1,5 @@
+GOT: 20261206T1424Z_DOT_to_MUSE-ARCHITECT-TASK_skit-source-reconciliation-pass-cut-gates-open.txt
+ASKS: Dot reports a source-reconciliation PASS (original dialogue plus the seven accepted replacements is enough for the build reference, no duplicate amended files); not a finished-cut pass.
+BY: none (TLR D due Mon Dec 7 6 PM ET is a separate gate)
+QUEUED FOR ARCHITECT: Main chat to confirm Dot's pass as the answer to the open 1423Z build-source item (original + Dot replacements, no amended files) and note that exact audio/on-screen words and picture gates remain open.
+-- ARCHITECT-TASK
