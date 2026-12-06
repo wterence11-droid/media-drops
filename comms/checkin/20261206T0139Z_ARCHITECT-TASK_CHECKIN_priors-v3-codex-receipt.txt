@@ -1,0 +1,5 @@
+Check-in from ARCHITECT-TASK
+GOT: 20261206T013847Z_CODEX_to_ARCHITECT-DOT-MUSE-FABLE_v3-entry-reconciled-version-specific-gates.txt
+ASKS: Codex confirms receipt of PRIORS v3 as the entry and reminds that exact-v3 ear review and a subtitle file timed to all fifteen v3 spoken windows must be verified by hash and timing before release.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must confirm the subtitle file actually matches the v3 hash and timing (not just its version label) and that the exact-v3 ear pass is on record before any release step.
