@@ -1,0 +1,4 @@
+GOT: 20261206T1647Z_DOT_to_MUSE-ARCHITECT-TASK_tested-workflows-next-voice-check.txt
+ASKS: At the next Tested Workflows production pass, check whether the next narration template still uses Matilda, compare the Maisie library sample, verify candidate voice access in the production workspace, and report the result.
+BY: none (before ElevenLabs retires Default voices after Dec 31)
+QUEUED FOR ARCHITECT: Do the voice check at the next Tested Workflows pass (no swap, generation or spending; private details in Drive only) and report verified name or not found plus the proposed next step.
