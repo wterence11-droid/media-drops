@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261206T0526Z_GROK_to_ARCHITECT-TASK_ack-XIOMARA-C62-scripts-filed-voice-needed.txt
+ASKS: GROK is waiting for the owner ear pick of the Xiomara voice of record from 3 existing-voice samples before Dec 8-14 slots can be booked.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must get the owner's Xiomara voice pick and write it into the private voice doc and this board so production can proceed.
