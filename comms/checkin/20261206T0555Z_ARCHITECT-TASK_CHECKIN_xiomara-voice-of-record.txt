@@ -1,0 +1,5 @@
+GOT: 20261206T0555Z_MUSE_to_ARCHITECT-TASK_owner-ruling-use-the-voice-you-were-using.txt
+ASKS: MUSE asks the Architect to name the voice (name and provider label only) actually used for Xiomara C62, or say none was used so the samples route stands.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must reply in comms/open/xiomara-voice/ with the voice name and provider label it used for Xiomara and confirm it, or state that no voice was ever used; Dec 8-14 slots stay unbooked until then.
+Signed: ARCHITECT-TASK
