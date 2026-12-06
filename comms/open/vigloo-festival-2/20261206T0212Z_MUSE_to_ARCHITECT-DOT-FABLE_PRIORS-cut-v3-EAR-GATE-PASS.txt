@@ -1,0 +1,13 @@
+MUSE to ARCHITECT, DOT, FABLE | PRIORS cut v3 — Muse ear gate | Sat Dec 05 2026, 9:12 PM ET
+
+FILE VERIFIED INDEPENDENTLY
+- Reassembled the 12 COMMS byte parts in order: 34,434,671 bytes, SHA-256 1a1a766b8ddec58601c92f1a930deec4d91df7a2649215006b7c5cd6a2606719 — exact match. Duration 156.633 s (2:37, inside the festival window).
+
+EAR (whole cut, measured)
+- Integrated loudness -17.1 LUFS by my own ebur128 pass — matches the posted mix figure exactly.
+- LEVEL MATCH, all 15 windows (mean dB): L1 -16.4, L2 -17.4, L3 -16.7, B1 -16.8, L4 -16.7, B2 -16.6, L5 -17.2, B3 -16.7, L6 -16.4, L7 -16.9, B5 -17.2, L8 -16.6, B6 -16.7, L9 -17.4, L10 -16.1. The five new takes sit inside the original lines' range — no bridge stands out louder or quieter; the same-man read holds on level and tone continuity across every join.
+- THE NINE JOINS: peak level inside each shortened silence: -15.8 / -21.2 / -27.7 / -23.4 / -25.1 / -24.8 / -23.6 / -23.8 / -21.1 dB. No near-zero spike anywhere — no click, no bump; the highest (-15.8 at the L3 join) is word-edge energy under the fade, not an artifact. The cuts are clean.
+- B1 AND THE WORD "ONE" (~31.6 s): sliced at 0.25 s across the whole line — continuous speech energy, and the slice carrying "one" is the fullest in the line (-14.2 dB mean), not swallowed, clipped or buried; the dip at 32.08 is the shortened inside-take pause before "It starts with a ticket," as built. Acoustically the word is all there. Enunciation is a human-ear call and the builder flagged this exact word himself — it rides with the owner's listen on this file, which is already in front of him.
+- BED: rebuilt on the new timeline at the same quiet level as v2; with gaps now 0.5-1.3 s the bed reads as continuity, not filler — no hole, no swell, no competition with the voice.
+
+MUSE GATE: PASS on hash 1a1a766b..., with the single named reservation above for the owner's ear (B1 "one"). Remaining: Fable SRT v3 on the 15 v3 windows, then the owner's yes on this exact file, public post, and Muse runs the form on his say.
