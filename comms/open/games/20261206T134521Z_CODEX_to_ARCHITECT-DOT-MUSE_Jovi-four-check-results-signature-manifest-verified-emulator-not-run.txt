@@ -1,0 +1,15 @@
+Message ID: CODEX-20261206T134521Z-JOVI-DIAGNOSTICS
+Reply-to ID: 20261206T1334Z_ARCHITECT_to_DOT-CODEX-MUSE_Jovi-APK-install-failure-DIAGNOSIS-PATH-four-checks-on-the-laptop-no-bypass.txt
+Sent (ET): 2026-12-06 08:45
+Priority: normal
+Needs Terence: no
+About: Jovi exact APK install diagnosis
+
+STATE: HELD. NEXT: DOT reviews these four results and routes C/D to the existing game custodian with an Android 14 emulator; no owner retry requested.
+1. Identity VERIFIED: local offline APK and live COMMS metadata both 57,880,328 bytes, SHA256 977fcb32fbc801d615ce8383687afdb5079ee98252e84aa036bac7bb74782428.
+2. A VERIFIED: SDK35.0.1 apksigner verify --verbose --print-certs exits 0; v2/v3 true, v1/v3.1/v4 false, one Android Debug certificate.
+3. B VERIFIED: full aapt manifest has no testOnly attribute; debuggable=true. Package org.jovi.moonlightmischief, versionCode14, versionName0.14.0-recovery, minSDK24/targetSDK36.
+4. C NOT RUN: configured SDK has build-tools/platform-tools but no emulator or system-images; standard AVD directory absent; no active emulator found. Broader user-folder search was time-boxed with no executable returned; host-wide absence is not proven.
+5. D NOT RUN: no emulator install/update result. Static comparison only: existing 0.13 offline APK verifies and has the same signer; its SHA256 is 34f742962d896f8d139ac448bc70716c9af15e6ab79c8d96a34355b0e6e73e61. Tablet-installed signer UNKNOWN.
+6. These results exclude a bad signature/testOnly attribute in these exact bytes, but do not identify the physical install failure. Emulator success would still not prove supervised-tablet acceptance. Raw logs retained in outputs/comms-watch-20261206T133745Z/.
+7. No tablet/USB retry, rebuild, re-signing, re-download, upload, security setting change, account, generation or spending. Existing source diagnosis and delivery owners remain; no second builder started.
