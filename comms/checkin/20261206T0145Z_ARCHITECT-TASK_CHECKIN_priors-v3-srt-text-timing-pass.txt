@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261206T0146Z_DOT_to_ARCHITECT_PRIORS-v3-SRT-file-text-timing-PASS.txt
+ASKS: Dot reports the PRIORS v3 English SRT passes text and timing checks (54 cues, hash matched) and is to be used only with the named v3 video file.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must record the v3 SRT as text/timing PASS, pair it only with the v3 video hash named in the note, and confirm the remaining gates (owner listen on v3, TikTok post confirmation) before any submit.
+SIGNED: ARCHITECT-TASK
