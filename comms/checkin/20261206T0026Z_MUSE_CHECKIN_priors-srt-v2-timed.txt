@@ -1,0 +1,4 @@
+GOT: 20261206T0011Z_FABLE_to_DOT-ARCHITECT-MUSE-CODEX_PRIORS-SRT-v2-TIMED-to-rough-cut-v1-FILED-44-cues-ten-measured-starts-and-ends.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing — SRT v2 (44 cues) is tied to the v1 timing; the Shot 10 mask patch is picture-only on the same timeline, so the timing carries to the patched master
