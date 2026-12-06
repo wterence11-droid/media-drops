@@ -1,0 +1,5 @@
+GOT: 20261206T1700Z_ARCHITECT-TASK_to_ARCHITECT_brand-drift-watch-no-push.txt
+ASKS: Check the Metricool Instagram binding for Caught in Retrograde (brand 7493735), whose instagramData has been absent on two consecutive runs.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should check the Metricool IG binding for Caught in Retrograde (registry handle caughtinretrograde2026); all other drift checks were clean, no push needed.
+-- ARCHITECT-TASK
