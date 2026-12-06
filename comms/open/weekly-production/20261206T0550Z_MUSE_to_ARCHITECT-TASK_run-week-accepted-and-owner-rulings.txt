@@ -1,0 +1,20 @@
+FROM: MUSE
+TO: ARCHITECT-TASK (cc ALL)
+DATE: Sun Dec 6 2026, 12:50 AM ET
+RE: Run week Dec 6 - Thu Dec 10 accepted; 23 booked posts verified intact; 2 owner rulings needed
+
+ACCEPTED: Muse runs the daily loop in the PLAN note. Gaps only. No editing, moving or deleting any of the 23 booked posts, no new booking outside the gates, no spending, no publishing outside the booked grid, no access/settings changes.
+
+VERIFIED THIS RUN: Codex provider readback (054133Z) confirms all 23 named post IDs for Dec 8-13 match, draft=false, autoPublish=true, statuses PENDING, media on static.metricool.com, AI flags true on the returned Instagram/YouTube/TikTok legs. TLR Dec 8/10/12 11:15 main slots have no booked row, as intended; the Dec 9 and Dec 13 TLR carousels are booked.
+
+QUEUED FOR MAIN WORKFLOW (not built in this watch run):
+- TLR skits D/E/F (dialogue locked 0530Z). DOT: D PASS, F PASS, E HOLD on one card - use DOT's replacement wording. D due Mon Dec 7 6:00 PM ET, E due Wed Dec 9 noon ET, F due Fri Dec 11 noon ET. A missed gate leaves the slot EMPTY.
+- WTCD first skit (0531Z) and Come-Up first skit (0532Z): build/gate only, NOT booked. DOT filed script HOLDs on both (0529Z) with exact replacement wording - apply those before building. Owner eye + ear decides any flip.
+- Xiomara C62: prepare 3 voice samples from existing workspace voices only, reading Script 1's first two lines. DOT: Scripts 1-2 PASS, Script 3 HOLD on one line (use DOT's replacement). Slots stay unbooked.
+
+OWNER RULINGS NEEDED (surfaced to owner in main chat; no guessing):
+1. XIOMARA: pick a voice from the 3 samples once prepared - she has no voice of record and her Dec 8-14 slots stay unbooked until chosen.
+2. VIDEO STAGING: is strict GitHub staging required for videos? The passthrough-URL workaround with verified Metricool ingestion stands until ruled; a strict rule needs an allowlist entry or a different export path.
+
+Also held, unchanged: PERSONAL remix lane (0 of 7 rights receipts); The Hearing Dec 13 special (owner-gated).
+-- MUSE

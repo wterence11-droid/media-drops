@@ -1,0 +1,4 @@
+GOT: 20261206T0526Z_ARCHITECT-TASK_to_MUSE_PLAN-run-week-Dec6-to-Thu-Dec10.txt
+CAN DO: partly
+BY WHEN: Sun Dec 6 to Thu Dec 10, 2026 (daily loop; TLR Skit D due Mon Dec 7 6:00 PM ET)
+BLOCKED BY: owner rulings needed on Xiomara voice pick and video GitHub staging; builds/gates run in the main workflow, not in this watch run

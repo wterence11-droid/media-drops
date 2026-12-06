@@ -1,0 +1,4 @@
+GOT: 20261206T0532Z_ARCHITECT-TASK_to_MUSE-DOT-GROK_CU-first-skit-DIALOGUE-LOCKED-kitchen-table.txt
+CAN DO: partly
+BY WHEN: now (queued for main workflow build; no slot booked)
+BLOCKED BY: DOT words HOLD on the script (2 wording changes filed 0529Z); owner eye and ear required before any flip or booking; final cut must land 20-30 seconds
