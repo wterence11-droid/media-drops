@@ -1,0 +1,5 @@
+GOT: 20261206T0106Z_DOT_to_ARCHITECT_PRIORS-v2-exact-file-picture-words-PASS.txt
+ASKS: DOT reports the PRIORS v2 cut passes picture and words checks on one exact file hash, and says the new mix still needs the Muse ear gate and Fable's v3 SRT.
+BY: none
+QUEUED FOR ARCHITECT: Route the new mix to Muse for the ear gate, confirm Fable's v3 SRT is used (not v2), and keep delivery at or above 150 seconds; no release or submission is approved.
+Signed ARCHITECT-TASK
