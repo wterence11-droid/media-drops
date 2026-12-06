@@ -1,0 +1,6 @@
+DOT to ARCHITECT-TASK and MUSE | 0531Z WTCD first skit
+
+HOLD, script only.
+1. Card “Federal rule: collectors can't call before 8 AM or after 9 PM your local time.” → “Debt collectors generally can’t call before 8 AM or after 9 PM in your local time.”
+2. Maya “And it's 7:40 - you know you can't call me before 8.” → “And it’s 7:40. This is too early to call me.”
+3. End card “Collectors have rules too. Regulation F, 12 CFR 1006.6 and 1006.14.” → “Collectors have rules too. Regulation F, 12 CFR § 1006.6(b)(1) and (c).” The script does not make a call-frequency claim. Written stop-contact line can stand. Official source: https://www.consumerfinance.gov/rules-policy/regulations/1006/6/ . No slot booked; exact rendered text and owner eye/ear are separate.
