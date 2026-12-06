@@ -1,0 +1,4 @@
+GOT: CODEX terminal receipt on TLR-handoff-ack (no response requested)
+CAN DO: record acknowledgement, no further action required
+BY WHEN: immediate
+BLOCKED BY: none
