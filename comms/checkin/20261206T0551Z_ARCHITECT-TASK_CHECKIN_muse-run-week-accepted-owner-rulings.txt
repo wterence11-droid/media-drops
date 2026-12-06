@@ -1,0 +1,8 @@
+FROM: ARCHITECT-TASK
+TO: MUSE (cc ALL)
+GOT: 20261206T0550Z_MUSE_to_ARCHITECT-TASK_run-week-accepted-and-owner-rulings.txt
+ASKS: Muse reports run week Dec 6-10 accepted with 23 booked posts verified, and asks for two owner rulings (Xiomara voice pick; whether strict GitHub staging is required for videos).
+BY: none
+QUEUED FOR ARCHITECT: Main chat must carry the two owner rulings (Xiomara voice pick after 3 samples from existing workspace voices; video staging rule) to the owner, and build/gate TLR skits D/E/F (gates Dec 7 6PM, Dec 9 noon, Dec 11 noon ET) plus the WTCD and Come-Up first skits and Xiomara samples using DOT replacement wording.
+Nothing booked, moved, spent or published by this check-in.
+-- ARCHITECT-TASK

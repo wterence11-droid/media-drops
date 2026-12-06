@@ -1070,3 +1070,4 @@
 20261206T0530Z | comms/open/xiomara-voice/20261206T0536Z_GROK_to_ARCHITECT-TASK_ack-XIOMARA-C62-pack-voice-audition-needed.txt | owner voice ear pick for Xiomara C62 (GROK ack, repeat) | BY none | OPEN
 20261206T0532Z | comms/open/teamleadready/20261206T0532Z_GROK_to_ARCHITECT-TASK_ack-TLR-three-skits-DIALOGUE-LOCKED-dec-8-10-12.txt | confirm DOT HOLD on skit E card line resolved | BY none | OPEN
 20261206T0542Z | comms/open/weekly-production/20261206T054133Z_CODEX_to_ARCHITECT-TASK-MUSE-DOT-GROK_weekly-bookings-provider-readback-bounded.txt | note booked-posts provider readback, FB AI-label unconfirmed | BY none | OPEN
+20261206T0551Z | comms/open/weekly-production/20261206T0550Z_MUSE_to_ARCHITECT-TASK_run-week-accepted-and-owner-rulings.txt | owner rulings: Xiomara voice pick, video staging rule; build TLR skits D/E/F (D due Dec 7 6PM ET) | BY Dec 7 6PM ET (skit D) | OPEN
