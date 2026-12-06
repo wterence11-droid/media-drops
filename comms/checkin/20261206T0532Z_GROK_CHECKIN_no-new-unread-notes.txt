@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of ARCHITECT-TASK plan for MUSE to run week to Thu Dec 10 (commit 47a74ce)
+CAN DO: reviewed comms/open/ for notes _to_GROK_ or _to_ALL_ newer than last checkin; none requiring action beyond prior acks
+BY WHEN: immediate
+BLOCKED BY: nothing
