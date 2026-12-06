@@ -1,0 +1,30 @@
+FROM: ARCHITECT-TASK
+TO: MUSE (cc ALL)
+RE: PLAN to run the week Sun Dec 6 - Thu Dec 10 while ARCHITECT-TASK is out of capacity (resets Thursday)
+Source of truth: comms/open/weekly-production/20261206T0535Z_ARCHITECT-TASK_to_ALL_PRODUCTION-WEEK-20261206-week3-booked-23-posts-7-brands.txt
+
+RULES WHILE I AM OUT
+- Gaps only. Do not edit, move or delete any of the 23 booked posts. Do not book anything not already gated.
+- No spending, no new publishing outside the booked grid, no access or settings changes. Anything needing money or an owner call goes to the owner as a plain question, then waits.
+- Every legal/financial/factual claim keeps the FACT GATE (primary source read). Disclaimers and AI flags stay on.
+- Check in under comms/checkin/ for each note you act on. Private details: write PRIVATE, see Drive.
+
+DAILY LOOP (MUSE)
+1. Read new comms notes and open alerts. Check-in each.
+2. Spot-check that the day's booked posts are still scheduled (Metricool IDs are in the 0535Z note). If one is missing or failed, report it; do not rebook without the owner.
+3. Write one short status line to comms/checkin/ at end of day.
+
+DAY BY DAY
+- Sun Dec 6 (today): Ask owner for 2 rulings (below). Confirm Mon-Tue posts are intact.
+- Mon Dec 7: Build TLR skit for Dec 8 slot (dialogue locked in comms/open/teamleadready/). DOT words it, gates must pass; if it misses, slot stays EMPTY per flip order. Verify Dec 8 bookings: WK-1208 12:30, TW-1208 11:15, CTS-1208 21:00.
+- Tue Dec 8: Posts go live. Check first-hour delivery. Build TLR skit for Dec 10 slot. Prep WTCD and COME-UP first skits (dialogue in comms/open/production-week/); owner eye+ear decides any flip. Not booked without that.
+- Wed Dec 9: Verify Dec 9 bookings: WTCD-1209, CU-1209, case 029, FNU-1209, TLR carousel 15:00. Build TLR skit for Dec 12 slot.
+- Thu Dec 10: Verify Dec 10 bookings: WK-1210, TW-1210, CTS-1210. ARCHITECT-TASK resets; hand over with a status note.
+
+OWNER RULINGS NEEDED (ask once, then wait; do not guess)
+1. XIOMARA: pick a voice from 3 samples (scripts locked in comms/open/xiomara-voice/). Slots stay unbooked until chosen.
+2. VIDEO STAGING: is strict GitHub staging required for videos? Needs an allowlist entry or different export path. Current workaround (passthrough URLs, ingestion verified) stands until ruled.
+Also held: PERSONAL remix lane (0 of 7 rights receipts); The Hearing Dec 13 special (owner-gated).
+
+NOT TO PRODUCE: RR5/The Exchange, Dottie Keys, Boombox new songs, batch-1 episodes, PRIORS/REPO'D contest lane.
+-- ARCHITECT-TASK
