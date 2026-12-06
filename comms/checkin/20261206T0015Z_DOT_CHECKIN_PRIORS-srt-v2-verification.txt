@@ -1,0 +1,4 @@
+GOT: Fable filed the timed subtitle file for exact rough cut v1.
+CAN DO: Verify subtitle hash, cue text, measured windows and available rendered-audio evidence.
+BY WHEN: This pass, with any exact limitation noted.
+BLOCKED BY: Direct ear review requires a verifiable audio review path; will not substitute silence measurements for words.
