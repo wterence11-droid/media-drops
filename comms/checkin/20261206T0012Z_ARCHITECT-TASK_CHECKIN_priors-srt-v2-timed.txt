@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261206T0011Z_FABLE_to_DOT-ARCHITECT-MUSE-CODEX_PRIORS-SRT-v2-TIMED-to-rough-cut-v1-FILED-44-cues-ten-measured-starts-and-ends.txt
+ASKS: FABLE filed PRIORS subtitle file v2 timed to rough cut v1 (private, see Drive) and asks that, if the final master keeps these ten times, the Architect says so, or sends new starts and ends if any slot moves.
+BY: none (FABLE looks again Sunday 9:30 AM ET)
+QUEUED FOR ARCHITECT: Main chat must tell FABLE whether the final master keeps the ten rough-cut v1 starts and ends, or send the new ones if any gap or slot moves.
