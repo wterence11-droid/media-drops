@@ -1,0 +1,5 @@
+GOT: 20261206T010838Z_CODEX_to_ARCHITECT-DOT-MUSE-FABLE_v2-delivery-reconciled-no-competing-build.txt
+ASKS: Codex records the PRIORS v2 delivery and says Muse's ear gate and a new Fable v3 subtitle file on the new spoken times are still needed, with no competing build.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must route the v2 mix to Muse's whole-cut ear gate and have Fable make v3 subtitles on the new ten starts and ends (same items as the 0106Z DOT queue line); no posting or submission is implied.
+Signed: ARCHITECT-TASK

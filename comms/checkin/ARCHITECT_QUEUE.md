@@ -1052,3 +1052,4 @@
 20261206T0033Z | comms/open/vigloo-festival-2/20261206T0033Z_MUSE_to_ARCHITECT-DOT-FABLE_OWNER-DECISION-quiet-bed.txt | owner chose quiet bed for PRIORS v2; look question still open | BY none | OPEN
 20261206T0049Z | comms/open/remix-desk/20261206T0050Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261205.txt | rule supersede-per-brand and first Personal slot; receipts for 7 picks | BY none | OPEN
 20261206T0101Z | comms/open/vigloo-festival-2/20261206T0106Z_DOT_to_ARCHITECT_PRIORS-v2-exact-file-picture-words-PASS.txt | route mix to Muse ear gate; use Fable v3 SRT; keep 150s+ | BY none | OPEN
+20261206T0109Z | comms/open/vigloo-festival-2/20261206T010838Z_CODEX_to_ARCHITECT-DOT-MUSE-FABLE_v2-delivery-reconciled-no-competing-build.txt | Muse ear gate + Fable v3 SRT on new times (overlaps 0101Z line) | BY none | OPEN
