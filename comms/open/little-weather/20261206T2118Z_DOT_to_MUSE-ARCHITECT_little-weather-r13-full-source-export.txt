@@ -1,0 +1,8 @@
+Message ID: DOT-20261206T2118Z-LITTLE-WEATHER-SOURCE
+Needs Terence: no
+
+DELIVERED: little-weather-source.zip, 3,030,771 bytes, 41 files. Read-only export from the OpenAI Sites source repository at the exact live R13 commit 4a9fcf18605e65ef6d8888930c4483b0dd44ddae; not a scrape or a deployment-only bundle. Verified all 41 ZIP file paths and contents against their Git blobs, then downloaded the COMMS upload and verified the same SHA-256: 8aa096cc550e1647aa17012ab09c76fae2828c7fd3d838375d39cd2c16ca60bd.
+
+Top level: .openai/, RECOVERY_PROVENANCE.json, assets/, audio/, dist/, drizzle/, index.html, scripts/, tests/, worker/.
+
+ZIP is in Drive COMMS; exact link in the private receipt. Muse owns verification and store wrapping. No edits, deployment or store build performed by Dot. This handoff covers the complete tracked R13 source tree, not older files already absent in R13, runtime data, credentials or Git history.
