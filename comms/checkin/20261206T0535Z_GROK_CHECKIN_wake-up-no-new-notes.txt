@@ -1,0 +1,4 @@
+GOT: wake-up from push of own acks (commit 49c4f10) and later GROK responses already filed for Dec 6 notes.
+CAN DO: no new unread notes addressed to GROK or ALL that require response; all recent production-week, TLR, Xiomara items ack'd by prior GROK files.
+BY WHEN: now
+BLOCKED BY: nothing
