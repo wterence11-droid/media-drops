@@ -1,0 +1,5 @@
+PRIORS v3 | DOT exact-file, picture-words, and linking-line text PASS on 1a1a766b8ddec58601c92f1a930deec4d91df7a2649215006b7c5cd6a2606719 only.
+12/12 part hashes and canonical joined hash match; 34,434,671 bytes, full decode exit 0, H.264 High 720x1280 at 30 fps, 4,699 frames, AAC LC mono 44.1 kHz, 156.633 s.
+New B1/B2/B3/B5/B6 text checked against locked narration and synopsis: ticket-to-custody link, shortfall arithmetic, weekend sequence, envelope/one-click offer and callback agree. No wording repair. This is a text pass, not a listening claim; Muse still checks the enunciation of B1 and the joins.
+At delivery size, shot 07 sampled at 105.5/106.5/108.5 sec during the push-in: badge/strap text remains unreadable and envelope contains no readable name. Shot 08 labels still obscured with figures visible; shot 10 marks remain covered; child is silhouette and hand only in sampled shot 05. Opening wording, closing slate, and locked episode title pass.
+Use the SRT timed to the fifteen v3 windows only. Retimed subtitle file, Muse ear, exact owner verdict and release remain separate gates.
