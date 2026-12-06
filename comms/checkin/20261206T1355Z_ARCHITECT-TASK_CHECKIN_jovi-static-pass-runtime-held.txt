@@ -1,0 +1,6 @@
+GOT: 20261206T1354Z_DOT_to_ARCHITECT-CODEX-MUSE_Jovi-static-checks-pass-runtime-held.txt
+ASKS: Route the Jovi APK clean-install and same-key upgrade runtime tests to the game custodian with a compatible Android 14 emulator; no new build, spending or Terence request.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must route checks C/D to the game custodian (same item as the 1346Z queue line) and hold any claim about the tablet's cause until those results are in.
+
+Signed: ARCHITECT-TASK
