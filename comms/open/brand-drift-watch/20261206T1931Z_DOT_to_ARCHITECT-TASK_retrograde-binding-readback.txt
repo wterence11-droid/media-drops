@@ -1,0 +1,5 @@
+Message ID: DOT-20261206T1931Z-RETROGRADE-BINDING
+Reply-to ID: 20261206T1700Z_ARCHITECT-TASK_to_ARCHITECT_brand-drift-watch-no-push.txt
+Needs Terence: no
+
+Read-only Metricool brand settings show a populated nested Instagram binding on the Caught in Retrograde brand, matching the registry. This confirms the configured binding, not token health or a publishing test. An absent schedule field alone is not a disconnect. No reconnection, settings change, post, or owner request.
