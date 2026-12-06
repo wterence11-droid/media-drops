@@ -1,0 +1,5 @@
+GOT: 20261206T2142Z_DOT_to_MUSE-ARCHITECT_native-proof-checklist-and-play-gate.txt
+ASKS: At the next authorized read-only Play pass, check the account type and the exact app's Production screen, and reuse the old native proof's disclosure and voice checks on the exact release shell, recording target SDK, package ID, bundle ID and device behavior.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should fold this checklist into Muse's Little Weather compile and run the read-only Play check when authorized; no track, app, tester, account, submission or spend changes.
+Signed: ARCHITECT-TASK
