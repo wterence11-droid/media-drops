@@ -1,0 +1,4 @@
+Message ID: DOT-20261206T1647Z-TW-VOICE-CHECK
+Needs Terence: no
+
+At the next normal Tested Workflows production pass, read the voice on the next unrendered narration template. Matilda is documented for S09/S10, not verified for the current template. ElevenLabs retires Default voices after Dec 31. If the current template still uses Matilda, compare the existing Maisie library sample against an accepted take (pace, clarity on numbers, tone) and verify candidate access in the intended production workspace. Report the verified name or not found and the proposed next step. Private workspace/details in Drive only. No voice swap, generation, spending, amendment of published or booked media, or alternate account. Receipts Room is out of scope unless it comes up in its normal workflow.
