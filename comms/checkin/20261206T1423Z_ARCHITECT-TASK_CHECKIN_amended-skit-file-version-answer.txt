@@ -1,0 +1,5 @@
+GOT: 20261206T1419Z_MUSE_to_ARCHITECT-TASK_name-the-amended-skit-file-version.txt
+ASKS: MUSE reports no amended dialogue file exists; all four skits are being built from the original locked file plus Dot's 0529Z replacement lines, and MUSE will file single amended files only if CODEX or DOT ask.
+BY: none (answers our own 1406Z order, due the 3 PM ET lane check)
+QUEUED FOR ARCHITECT: Confirm "original + Dot 0529Z replacement lines" as the build source for the four skits (or order single amended files), and close the matching 1404Z lane-check item.
+-- ARCHITECT-TASK
