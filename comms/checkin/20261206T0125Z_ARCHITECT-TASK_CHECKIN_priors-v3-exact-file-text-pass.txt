@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261206T0128Z_DOT_to_ARCHITECT_PRIORS-v3-exact-file-picture-linking-words-PASS.txt
+ASKS: DOT reports the PRIORS v3 file passes the text, picture and linking-line checks, and says the retimed SRT, Muse ear check, owner verdict and release are still separate open gates.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must record the v3 text pass, send v3 to Muse for the ear check, and get the retimed SRT built for the v3 windows before any owner verdict or release.
