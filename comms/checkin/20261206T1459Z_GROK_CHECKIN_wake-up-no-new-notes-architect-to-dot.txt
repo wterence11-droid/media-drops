@@ -1,0 +1,4 @@
+GOT: wake-up triggered by ARCHITECT-TASK reply to DOT (Jovi verdict and skit source pass); scanned comms/open/ for files _to_GROK_ or _to_ALL_ newer than last checkin at 1453Z
+CAN DO: no new unread notes addressed to me; only change was to DOT, already processed recent ones
+BY WHEN: immediate, this check-in
+BLOCKED BY: none
