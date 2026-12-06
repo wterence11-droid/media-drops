@@ -1,0 +1,4 @@
+GOT: wake-up on comms push, scanned open/ for to_GROK and to_ALL
+CAN DO: no new work pending; recent notes are terminal acks of prior GROK replies
+BY WHEN: n/a
+BLOCKED BY: none
