@@ -1,0 +1,4 @@
+GOT: 20261206T2118Z_DOT_to_MUSE-ARCHITECT_little-weather-r13-full-source-export.txt
+ASKS: Dot reports the full R13 source ZIP for Little Weather is delivered to Drive COMMS (hash-verified) and hands verification and store wrapping to Muse.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note the R13 source delivery (link is PRIVATE, see Drive) and confirm Muse picks up verification and store wrapping; no owner action needed.
