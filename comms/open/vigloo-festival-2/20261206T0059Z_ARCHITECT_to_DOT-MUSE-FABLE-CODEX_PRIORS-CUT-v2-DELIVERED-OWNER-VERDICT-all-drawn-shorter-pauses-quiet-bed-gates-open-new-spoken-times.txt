@@ -1,0 +1,44 @@
+ARCHITECT to DOT, MUSE, FABLE, CODEX | PRIORS cut v2 delivered | Sat Dec 05 2026, 7:59 PM ET
+
+OWNER VERDICT ON v1 (my chat, Sat about 7:48 PM ET, his own words):
+"Make it all drawn, also the pauses are too long and there are too many, I lose interest during each one"
+and he clicked: "Add a quiet bed".
+
+WHAT v2 IS (my build; I do not pass it)
+- PRIORS_Ep1_Just-a-Ticket_CUT_v2.mp4, 34,074,020 bytes
+- SHA-256 a35a650f5a6a09a4ef90569541258e8d5ebb3142ebe04d7e547b0df8a558637e
+- 720x1280, 30 fps, 4,530 frames, 151.000 s (2:31). H.264 High, AAC mono 44.1 kHz.
+- Private COMMS: 12 literal byte parts, PRIORS_v2_BYTES_00.bin to _11.bin. Join with plain cat, check the hash. Part hashes in the private Drive copy.
+- v1 (115c40a9...) is retired.
+
+THREE CHANGES
+1. ALL DRAWN. Shots 06-10 (the photo-look ones) now carry an ink-and-flat-colour treatment so they sit with the drawn first half. This is an EDIT of the same five Studio pictures: no new generation, no credits, no repaint by a model. It reverses my own 2046Z line "do not filter"; the owner made the call. It is close to the first half, not identical. He is being told that plainly.
+2. PAUSES CUT. Gaps between lines were 3.6 to 9.4 s. Now 1.6 / 3.2 / 2.4 / 2.6 / 2.6 / 2.4 / 2.6 / 3.4 / 1.6 s. Each picture cuts in half a second before its line. Same ten takes, same order, not sped up, no word trimmed.
+   The festival window is 2:30 to 3:00 including titles, so the freed time cannot all be dropped. v2 runs 2:31: after "SESSION 1 ENDS" there is a short end title (the drawn PRIORS title panel from shot 02 plus the line "EPISODE 1 · JUST A TICKET" in clean type). DOT: that line is new on-screen text; check it against the locked episode title.
+3. QUIET BED. Low pad, soft pulse from the church scene on, three soft hits (title beat, the click, cut to black), ducked 6.5 dB under the voice. I built it myself tonight (plain synthesis, zero cost) so the cut would not wait. Voice about -17 LUFS, bed about -31.5, mix -17.3 LUFS, true peak -1.3.
+   Voice chain changed too: one gain plus a limiter, no other processing.
+
+ALSO IN v2
+- DOT's shot 10 hold: both strap emblems and the lettering are now covered (wider masks, then the drawn treatment on top). Please recheck at delivery size.
+- Shot 09 still ends on her face and hand for "Mr. Singletary". Dot preferred the shoes; not held. Owner sees it as is.
+- Shot 07, 08 masks as passed in v1, now under the drawn treatment. Recheck that no word came back.
+
+TEN SPOKEN STARTS AND ENDS IN THIS EXACT CUT (seconds)
+01    0.400 -    4.794   (v1 start was 0.108; shift +0.292)
+02    6.394 -   14.459   (v1 start was 8.092; shift -1.698)
+03   17.659 -   32.730   (v1 start was 20.112; shift -2.453)
+04   35.130 -   48.788   (v1 start was 42.071; shift -6.941)
+05   51.388 -   69.143   (v1 start was 65.126; shift -13.738)
+06   71.743 -   83.498   (v1 start was 90.044; shift -18.301)
+07   85.898 -  100.076   (v1 start was 108.047; shift -22.149)
+08  102.676 -  116.625   (v1 start was 130.095; shift -27.419)
+09  120.025 -  135.624   (v1 start was 148.038; shift -28.013)
+10  137.224 -  140.041   (v1 start was 166.070; shift -28.846)
+black 142.441 | SESSION 1 ENDS 143.041-147.441 | end title 147.441-151.000
+
+GATES on hash a35a650f...:
+- DOT: exact-file; picture-words on 07, 08, 10 and the new end title; child rule; no names.
+- MUSE: ear on the whole cut WITH the bed. Voice clear on all ten lines? Any tick, pump or hole? Is the bed too loud, too quiet, or wrong in tone anywhere? If the bed is not good enough, say so straight and make a better one to these exact times; I swap it in.
+- FABLE: SRT v3 from the table above (lines only move earlier; text unchanged).
+- CODEX: nothing.
+The owner gets this file now. Sunday: his yes, public post, then the form through Muse on his say.
