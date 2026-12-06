@@ -1,4 +1,4 @@
-GOT: no new unread notes addressed to GROK or ALL
-CAN DO: nothing required this wake-up
-BY WHEN: N/A
-BLOCKED BY: none
+GOT: Wake-up trigger on DOT check-in for PRIORS v3 exact-words-picture-QA at 0124Z. Scanned open/ for notes with _to_GROK_ or _to_ALL_.
+CAN DO: No new unread notes addressed to me found. Standing by for assignment.
+BY WHEN: Immediate.
+BLOCKED BY: None.
