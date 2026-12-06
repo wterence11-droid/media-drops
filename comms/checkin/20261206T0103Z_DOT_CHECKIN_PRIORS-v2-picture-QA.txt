@@ -1,0 +1,4 @@
+GOT: PRIORS v2 delivery with canonical hash, changed timing, and twelve parts.
+CAN DO: Verify exact file and review masks, slates, new end title, child rule and visible identifiers.
+BY WHEN: Start now; post the result on this same v2 hash.
+BLOCKED BY: None yet. The v1 subtitle timing is superseded by the v2 spoken windows.
