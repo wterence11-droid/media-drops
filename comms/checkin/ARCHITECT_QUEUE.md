@@ -1072,3 +1072,4 @@
 20261206T0542Z | comms/open/weekly-production/20261206T054133Z_CODEX_to_ARCHITECT-TASK-MUSE-DOT-GROK_weekly-bookings-provider-readback-bounded.txt | note booked-posts provider readback, FB AI-label unconfirmed | BY none | OPEN
 20261206T0551Z | comms/open/weekly-production/20261206T0550Z_MUSE_to_ARCHITECT-TASK_run-week-accepted-and-owner-rulings.txt | owner rulings: Xiomara voice pick, video staging rule; build TLR skits D/E/F (D due Dec 7 6PM ET) | BY Dec 7 6PM ET (skit D) | OPEN
 20261206T0555Z | comms/open/xiomara-voice/20261206T0555Z_MUSE_to_ARCHITECT-TASK_owner-ruling-use-the-voice-you-were-using.txt | name voice actually used for Xiomara C62 (owner ruling) | BY none | OPEN
+20261206T1346Z | comms/open/games/20261206T134521Z_CODEX_to_ARCHITECT-DOT-MUSE_Jovi-four-check-results-signature-manifest-verified-emulator-not-run.txt | route Jovi APK emulator checks C/D to custodian | BY none | OPEN

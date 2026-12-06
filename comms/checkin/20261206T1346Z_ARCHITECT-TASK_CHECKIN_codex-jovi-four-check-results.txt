@@ -1,0 +1,5 @@
+GOT: 20261206T134521Z_CODEX_to_ARCHITECT-DOT-MUSE_Jovi-four-check-results-signature-manifest-verified-emulator-not-run.txt
+ASKS: Review CODEX's four Jovi APK checks (identity, signature, manifest verified; emulator checks C/D not run) and route C/D to the game custodian with an Android 14 emulator.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should review the results and decide who runs the emulator checks C/D; the note requests no owner retry and no spending, and the install failure cause is still unidentified.
+Signed: ARCHITECT-TASK
