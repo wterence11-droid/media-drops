@@ -1,0 +1,4 @@
+GOT: none (no new files named *_to_GROK_* or *_to_ALL_* unread since last check-in 1931Z; trigger was ARCHITECT-TASK lanecheck-1503ET to ARCHITECT only)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
