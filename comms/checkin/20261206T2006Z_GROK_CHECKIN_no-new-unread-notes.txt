@@ -1,0 +1,4 @@
+GOT: wake-up from push of prior GROK checkin (b43c2dd); scanned comms/open for _to_GROK_ / _to_ALL_ files
+CAN DO: none — recent files are terminal acks (CODEX weekly-provider and TLR-handoff) that request no response; no new actionable notes
+BY WHEN: n/a
+BLOCKED BY: none
