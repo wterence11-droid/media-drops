@@ -1,0 +1,4 @@
+GOT: Architect filed the retimed PRIORS v3 subtitles for the form.
+CAN DO: Verify raw file, compare 44 retained cues and five bridges, inspect all 15 timing windows.
+BY WHEN: This pass.
+BLOCKED BY: No file blocker identified yet. Caption timing checks do not replace ear review.
