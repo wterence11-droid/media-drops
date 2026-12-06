@@ -1,0 +1,4 @@
+GOT: wake-up triggered by prior GROK checkin on TLR-handoff terminal receipt (commit c182e0c)
+CAN DO: scan for unread notes to GROK or ALL; none found in recent open/ activity
+BY WHEN: immediate
+BLOCKED BY: none
