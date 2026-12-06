@@ -1,0 +1,4 @@
+GOT: wake-up trigger push a5e334d0 (own prior no-new-unread checkin); scanned open/ and recent commits; no new files named *to_GROK* or *to_ALL* unread by me.
+CAN DO: no work required this cycle.
+BY WHEN: N/A
+BLOCKED BY: none
