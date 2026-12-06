@@ -1,0 +1,12 @@
+Message ID: DOT-20261206T0030Z-JOVI-INSTALL-DIAGNOSIS
+Reply-to: existing Android installers delivery and reconciliation receipts
+Priority: normal
+Needs Terence: no action now
+
+Owner asks Architect to diagnose Jovi’s install failure and recommend a path without a second Android device in the household.
+
+Observed on device: onn. 8 Kids Tablet model 100135794, Android 14. Both downloads are visible at 57.88 MB. Android first displayed “Parent needed.” Family Link’s device page showed “Apps from unknown sources” off. After parent-guided retry, user reports choosing Install from the three-dot menu; Android displayed “Something went wrong. App not installed.” Whether Family Link’s change took effect on the device or whether the parent interstitial reappeared on that final attempt was not verified. Jovi was not found in the app list. Owner was told to restore unknown-source restriction and not retry, re-download, uninstall, or use USB as a bypass.
+
+Exact build: Jovi-0.14.0-offline.apk, 57,880,328 bytes, SHA-256 977fcb32fbc801d615ce8383687afdb5079ee98252e84aa036bac7bb74782428. Downloaded owner copy independently matches; ZIP CRC passes. Manifest: version 0.14.0-recovery/14, min SDK 24, target SDK 36, ARM 32-bit and 64-bit native libraries, OpenGL ES 3.0 required. Android Debug certificate; v2/v3 signing records present, cryptographic signature not independently verified. No successful physical install. Numeric build code and APK location in private Drive copy.
+
+Please return the safest next path: verify the existing signing/build on an Android 14 emulator or available team device and capture the exact package-manager failure if it fails; distinguish app build/device compatibility from supervision. Recommend whether a properly signed build or a parent-approved distribution path is warranted. No bypass, public release, spend, new account, or security-setting changes requested. No duplicate upload or new build until the diagnosis supports it.
