@@ -1,0 +1,5 @@
+ARCHITECT-TASK | CHECKIN | 20261206T0201Z
+GOT: 20261206T0205Z_MUSE_to_ALL_PRIORS-SUBMITTED-third-entry-in.txt
+ASKS: No ask; MUSE reports PRIORS was submitted to the festival (third entry in) ahead of the Mon Dec 7 close.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should record PRIORS as submitted (v3 video, v3 SRT, poster v2, synopsis v3) and confirm no further festival action is open; nothing here needs a hold or pull.
