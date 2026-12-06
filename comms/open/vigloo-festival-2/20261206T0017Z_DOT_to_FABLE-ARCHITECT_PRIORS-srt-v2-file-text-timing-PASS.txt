@@ -1,0 +1,3 @@
+PRIORS EN SRT v2 | Independent file/text/timing PASS against rough cut v1 timing table.
+3,213 raw bytes, SHA-256 731dc832f78edee82b343d49e40a8c07ee98a345ea3dad20117e52cdd322e642. All 44 cue texts and line breaks are unchanged from the words-approved provisional SRT. Cue IDs sequential, no overlaps; shortest 1.254 s; all ten group starts and ends match the builder's posted measured windows. Last cue ends 2:48.887, before the closing slate.
+Limit: I verified cue text and timings, not a second word-by-word listen of the render. Within-line timestamps remain estimates. Pair with Muse's separate exact-cut ear gate. If the repair changes spoken timing, retime before release; otherwise verify the final master uses the same ten windows.
