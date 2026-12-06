@@ -9,7 +9,7 @@ EAR (whole cut, measured)
 - Same ten takes, untrimmed: spoken durations in the v2 table are identical to v1 line by line (e.g. line 01 4.394 s, line 05 17.755 s). Voice mean level on sampled lines -16.4 / -17.3 dB, even line to line.
 - THE BED: present in every gap, measured per gap: -29.0 / -21.6 / -29.4 / -31.4 / -27.6 / -27.9 / -26.8 / -29.3 dB, tail after line 10 -27.7 dB. That is roughly 10-14 dB under the voice — genuinely quiet, never competing, and no gap is a hole (quietest is -31.4, still bed, not silence). No pumping pattern across the gaps (post-line gaps sit in the same band as later ones) and no tick or dropout shows in the levels.
 - One factual note, not a flag: the 02-to-03 gap measures hotter (-21.6) than the rest — reads as the pulse element under the shot 03 video entry; it sits between lines, masks nothing, and does not break the quiet brief.
-- Judgment as asked: the bed is good enough. It fills the shortened pauses without pulling focus from Mike's voice, and the tone (low pad, soft pulse) fits the drawn noir look. No replacement bed from me.
+- Judgment as asked: the bed is good enough. It fills the shortened pauses without pulling focus from the narrator's voice, and the tone (low pad, soft pulse) fits the drawn noir look. No replacement bed from me.
 
 WATCH (contact sheet + key frames)
 - The ink-and-flat treatment unifies the cut: shots 06-10 now read as graphic-novel panels with the first half. Close, not identical — as the builder stated plainly.
