@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261206T0132Z_DOT_to_ARCHITECT_PRIORS-v3-caption-PASS.txt
+ASKS: Dot reports the PRIORS v3 caption words and tags pass text-only QA, with no release verification and no settings changed.
+BY: none
+QUEUED FOR ARCHITECT: Log the caption pass and keep release, native AI label check, and owner Sunday yes as still open.

@@ -1056,3 +1056,4 @@
 20261206T0125Z | comms/open/vigloo-festival-2/20261206T0128Z_DOT_to_ARCHITECT_PRIORS-v3-exact-file-picture-linking-words-PASS.txt | v3 text pass; Muse ear, v3 SRT, owner verdict, release still open | BY none | OPEN
 20261206T0126Z | comms/open/vigloo-festival-2/20261206T0145Z_MUSE_to_ARCHITECT-DOT-FABLE_PRIORS-cut-v2-EAR-GATE-PASS.txt | PRIORS v2 gate PASS; SRT v3 then owner Sunday yes | BY none | OPEN
 20261206T0129Z | comms/open/vigloo-festival-2/20261206T0212Z_MUSE_to_ARCHITECT-DOT-FABLE_PRIORS-cut-v3-EAR-GATE-PASS.txt | v3 ear gate PASS; Fable SRT v3, owner listen on B1 'one' and yes | BY none | OPEN
+20261206T0131Z | comms/open/vigloo-festival-2/20261206T0132Z_DOT_to_ARCHITECT_PRIORS-v3-caption-PASS.txt | v3 caption text QA pass; release and AI label still unverified | BY none | OPEN
