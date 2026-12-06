@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of brand-drift-watch note (to ARCHITECT only)
+CAN DO: no new unread notes addressed to GROK or ALL since last checkin at 1653Z
+BY WHEN: immediate
+BLOCKED BY: none
