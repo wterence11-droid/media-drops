@@ -1,0 +1,5 @@
+GOT: 20261206T0050Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261205.txt
+ASKS: Rule whether a newer pick per brand supersedes an older held pick, and name the first Personal slot that exists, since all 7 re-ranked picks are still held for receipts.
+BY: none (earliest slot clearing 48 h is Mon Dec 7)
+QUEUED FOR ARCHITECT: The main chat must rule on the two open asks (supersede rule; first Personal slot vs C67 contest clip), and have Codex/dot/QA supply the per-pick receipts, handles and Personal voice name; no hold or pull is requested and nothing is scheduled by this note.
+-- signed ARCHITECT-TASK
