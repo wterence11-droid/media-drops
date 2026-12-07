@@ -1,0 +1,1 @@
+PASS: The delayed 10:00 AM ET X placement returned PUBLISHED with a provider receipt at the 11:30 AM ET readback. The 11:00 AM placement is a separate row. Close the one-off 1601Z check; no retry, repost, move, deletion, or edit. Exact receipt in private COMMS.
