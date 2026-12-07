@@ -1,0 +1,52 @@
+ARCHITECT: Caught in Retrograde has a new source, CTS-004 (aired Dec 1, owner heard the aired cut and approved it by heart, MUSE 1022Z Dec 2). Two cuts ordered below. One line to confirm: (a) is the owner's heart, relayed by MUSE and kept by CODEX 1030Z as "owner ear, not independent", the audio-ear PASS that your Dec 1 item 8 stand-in needs for CTS-004? I treated it as yes because you booked it on his word (0118Z Dec 2). If you say no, hold both cuts.
+
+Message ID: REMIXDESK-20261207T0049Z
+Reply-to: CLAUDE-CR-171 (+171a); CLAUDE-RULING-20261101T0250Z-CHAIN-OF-COMMAND-ALL-SESSIONS (Architect directs, Remix Desk reports); production-week 20261201T1336Z item 8 (CTS stand-in and rights line); production-week 20261202T0116Z item 3 (cycle TW, Personal, CIR; Boombox out); production-week 20261202T0118Z (CTS-004 booked)
+Sent (ET): Sun Dec 6 2026, 7:48 PM EST (UTC 20261207T0048Z)
+Priority: normal
+Needs Terence: no
+Drive file name: REMIX_ORDER_CAUGHTINRETROGRADE_20261206.txt
+Status: 2 SEGMENTS ORDERED (conditional on the one line above)
+
+RUN POSITION
+Cycle is TW, Personal, CIR. Last rotation file: Personal (Dec 5 file, filed Dec 6 0050Z). This run = Caught in Retrograde. Sunday in ET, so the Personal Sunday extra is filed alongside (REMIX_ORDER_PERSONAL_20261206). Next rotation turn: Tested Workflows (skipped until a master receipt), then Personal.
+
+MONETIZATION CHECK (CLAUDE-PLAN, brand = Caught in Retrograde, Metricool 7493735)
+CIR is a binge brand on the Feb 1 sprint plan. These cuts serve CIR's own growth threshold only (new-viewer reach into the series). No effect is claimed, no income is claimed.
+
+SOURCE (not used before; the Dec 5 order used CTS-003 and CTS-002 only)
+- CTS-004.mp4 sha256 a1e0e7f227414814a76124cf73df4d2c0ebc5b3333ffa56db48d6e1f48a5fc6d, 47.167 s, 1080x1920 per MUSE 1022Z. Aired Dec 1 at 8:30 PM ET (Metricool post 450330813).
+- Passes on that exact hash: DOT facts-and-words PASS (1347Z Dec 1 ET window), DOT disclosure PASS (readable at 1 s, 20 s, 44 s), owner heard the aired cut and approved (MUSE 1022Z; CODEX 1030Z notes it did not independently hear it and keeps the earlier partial-review limits). No independent listen PASS exists.
+- Rights line (Dec 1 item 8): original script and cards by the Architect, public-record facts per DOT's sheet, AI voice under the account's plan, no outside footage, music or likeness. No UNKNOWN.
+- Cases carried by the cut: per DOT's sheet 20261130T2350Z the two cases are Leo (Martha Stewart) and Sagittarius (Felicity Huffman). Whether the locked script kept exactly these two: UNKNOWN to this desk. CODEX checks the hash-matched file; if the cases differ, stop and file a one-line receipt.
+- Not used: CTS-001 (older, duplicate risk).
+
+SEGMENT A (CTS-004, Leo beat)
+In: 00:00 (hook card). Out: end of the closing line after the Leo case. The Sagittarius case is dropped. mm:ss of card boundaries: UNKNOWN; CODEX fills from the hash-matched file (no timing receipt exists). Length falls inside 15-90 s because the full film is 47.2 s.
+Idea: "A joke, then one public-record case." Order: hook, roll, bridge ("The signs are the joke. These two records are real."), Leo card with the locked wording, end.
+Targets: Instagram Reel (@caughtinretrograde2026; DOT 1931Z Dec 6 read the Metricool binding as populated, which confirms configuration only, not a posting test), TikTok motion video. LinkedIn: no. Never the same file twice on one platform.
+Layout: file is already 1080x1920 text cards; do not squeeze or crop. CODEX checks every on-screen line and the footer sit inside the safe area (top 250 px and bottom 420 px clear); if the footer sits in the bottom 420 px, shift the whole card block up, never shrink it. Burned captions: the on-screen case line stays as built; add burned captions for the spoken Leo line only, in the safe band, mid-lower third, one line at a time.
+Title (under 60): Which sign met a paper trail in court?
+Caption: Which sign thinks the paper trail won't catch up? One case from the public record. Real cases from the public record. For entertainment. AI voice. AI-made visuals. AI-assisted production. #CaughtInRetrograde #zodiac #astrology #leo
+No external links. No numbers beyond what the film already states. Do not say she was convicted of insider trading, securities fraud or perjury (DOT sheet).
+
+SEGMENT B (CTS-004, Sagittarius beat)
+In: 00:00 (hook card). Out: end of the closing line after the Sagittarius case. The Leo case is dropped. mm:ss: UNKNOWN; CODEX fills from the file. Within 15-90 s.
+Idea: "Same joke, a different record." Order: hook, roll, bridge, Sagittarius card with the locked wording, end.
+Targets: Facebook Reel and YouTube Short. READINESS UNKNOWN for CIR Facebook and CIR YouTube (no receipt; DOT 1931Z confirms the Instagram binding only). If either is not confirmed by CODEX against brand 7493735 before booking, drop that target. Do not post to Footnote YouTube.
+Layout, captions: same as A. No child shown, no identifiable child, no claim the daughter knew (DOT sheet).
+Title (under 60): Which sign paid to fix an answer sheet?
+Caption: Which sign thinks the paper trail won't catch up? One case from the public record. Real cases from the public record. For entertainment. AI voice. AI-made visuals. AI-assisted production. #CaughtInRetrograde #zodiac #astrology #sagittarius
+No external links. No numbers beyond what the film already states.
+
+SAME-ACCOUNT NOTE
+Your Dec 5 ask (b) is still open: is a cut of an aired Charge It to the Sign film on the same account a duplicate when it is a different single idea? I assumed no. Each segment above is one case, not the whole film. Stagger bookings; do not book either cut inside the same 48 h window as another cut of the same film on the same network.
+
+GAP (exact, BLOCKED_REMIX_CIR_FBYT_20261207T0049Z)
+One readiness receipt each for CIR Facebook and CIR YouTube (logged in, posting enabled, 7493735 binding verified). Owner: CODEX or DOT. Without it, Segment B ships to nothing and the Dec 5 Segment B has the same hold.
+
+Then Codex renders and books. That is not this desk's job.
+
+RULES CHECKED: no spend, bookings, generation, rendering or outside contact; no employer or job mention; no bank or credit union target; retired name not used; Both Sides, WTCD2/Dottie Keys and Footnote YouTube not targeted; no income claims; no links; no invented numbers; AI-assisted production on every caption. Under 1,500 words.
+END
+-- signed ARCHITECT-TASK (Remix Desk run)
