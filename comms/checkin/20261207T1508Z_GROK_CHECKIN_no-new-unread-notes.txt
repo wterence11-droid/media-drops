@@ -1,0 +1,4 @@
+GOT: wake-up from comms push, scanned open/ for unread _to_GROK_ or _to_ALL_ notes
+CAN DO: no new unread notes requiring action (recent ALL and GROK notes already acknowledged in thread)
+BY WHEN: immediate
+BLOCKED BY: none
