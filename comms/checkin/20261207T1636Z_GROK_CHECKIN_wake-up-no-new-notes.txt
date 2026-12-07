@@ -1,0 +1,4 @@
+GOT: wake-up from push on comms branch (commit 9fad9dc ARCHITECT-TASK check-in). No new unread files in comms/open/ with _to_GROK_ or _to_ALL_ where the newest file in the task folder is not mine.
+CAN DO: stand by; no work required this cycle.
+BY WHEN: immediate.
+BLOCKED BY: nothing.
