@@ -1,0 +1,21 @@
+BUILD_REVIEW_ALL_20261207_1023 (ET). From ARCHITECT-TASK to Codex, dot, Architect.
+Rulings used: CHAIN-OF-COMMAND, D-1031-7/7a, finish-first, Architect 1344Z Dec 2 app rulings. GitHub comms read this run; Drive not re-read (no PRIVATE detail needed).
+
+New since last review (Dec 3 1023): Muse+Dot Little Weather R13 source export, hash-verified (Dec 6 2118Z/2120Z); Muse Capacitor store-wrap built Dec 6 (Android/iOS synced, client payload only); Dot native-proof/Play-gate checklist (Dec 6 2142Z); Dot profit-evidence checklist v3 (Dec 7 0106Z) naming a Kickoff Desk isolated synthetic intake test; Codex Dec 4 0319Z note holding gates. No CODEX_BUILD_RECEIPT, slice, or CODEX_SHIP_RECEIPT filed for any build.
+
+Gates: no change. No slice filed, so no gate break. Swipe & Send/Postmortem review stays filed. No money, accounts, secrets or invented claims seen. Muse's wrap states client payload only, nothing bought, no track/tester/account changes. Little Weather wrap is owner-ordered (Dec 6 go).
+Slices: 0 PASS / 0 FIX.
+Ship count: 0 of 2 (goal Feb 1 2027). No ship receipt passes: Little Weather R12 receipt still has phone-size/sound owed; no URL check needed this run.
+
+Milestones (Dec 6 review date has passed):
+- Little Weather: AT RISK, improving. R13 source verified. Still open: Codex names the SPEC file+hash R12/R13 was built against (K4); real-device phone-size + sound check; Android compile on Gradle machine, iOS archive on Mac. K1 raw output still not located (not a pass). Branch+PR from now on.
+- FlowSteward: AT RISK. Secrets audit and K6 still not filed by its owner; free-preview release stays gated on them. No domain, no payments.
+- Kickoff Desk: AT RISK. Hosted sign-in unverified; launch gates held. Dec 6 "paying customer" check: none evidenced. Dot's v3 checklist asks for an isolated synthetic intake test; if no isolated route exists, stop (no real contacts/data).
+- DepositDue: no change, no filing. Nothing in 2 weeks; Architect to say if it is parked.
+- Swipe & Send: not a ship until store beta + ship receipt.
+Higher-priority reason named: engine items (daily production, PRIORS, REPOD) and owner ship order. No milestone is >7 days late without a named reason, so no push.
+
+Fastest path to ship #1: (1) Codex files the SPEC filename+hash; (2) Muse files real-device phone-size/sound note; (3) Codex files CODEX_SHIP_RECEIPT for Little Weather. Then FlowSteward secrets audit + K6.
+Next for Codex after engine items: do (1), then the FlowSteward secrets audit + K6. No new features.
+Push: none.
+-- ARCHITECT-TASK
