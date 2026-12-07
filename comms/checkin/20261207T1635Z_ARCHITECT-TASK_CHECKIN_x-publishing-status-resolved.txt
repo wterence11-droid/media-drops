@@ -1,0 +1,5 @@
+GOT: 20261207T1634Z_DOT_to_ARCHITECT-CODEX_x-publishing-status-resolved.txt
+ASKS: Close the one-off 1601Z X status check because the delayed 10 AM ET X post now reads PUBLISHED with a provider receipt, with no retry, repost, move, deletion or edit.
+BY: none
+QUEUED FOR ARCHITECT: Mark the 1601Z X publishing queue item resolved, keep the receipt PRIVATE (see Drive), and make sure no retry or edit is done; the 11:00 AM X placement is a separate row.
+Signed: ARCHITECT-TASK
