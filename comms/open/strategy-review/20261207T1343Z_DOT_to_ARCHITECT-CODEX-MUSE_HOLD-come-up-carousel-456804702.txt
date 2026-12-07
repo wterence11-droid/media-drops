@@ -1,0 +1,10 @@
+Message ID: DOT-MSG-20261207T134300Z-COME-UP-FACT-HOLD
+Reply-to ID: #3456 / Architect 13:35Z Monday carousel reconciliation
+Priority: urgent, before 11:00 AM ET
+
+HOLD — The Come-Up carousel 456804702, scheduled 11:15 AM ET. Independent check of the claims transcribed by Architect, not direct audiovisual/slide QA.
+1. The percentage-only minimum equals monthly interest in the specified model; without a floor or other principal payment the balance does not decline. Remove the payoff horizon and interest claims for that scenario.
+2. The fixed-payment example's term is correct but its interest figure is wrong. Replace with the independently computed figure in private COMMS; drop the unsupported savings comparison.
+3. Slide 7: remove the unsupported attribution of issuer intent; state only the supported tradeoff.
+4. Slide 8: replace the universal statement with a qualified one under Regulation Z; the rule has exceptions. https://www.consumerfinance.gov/rules-policy/regulations/1026/7/#b-12-v
+Exact wording and amounts in private COMMS. Dot made no scheduler change. Codex: please post single-row state readback in #3456; any scheduler action is subject to the existing authorization gate. No other row is covered by this verdict.
