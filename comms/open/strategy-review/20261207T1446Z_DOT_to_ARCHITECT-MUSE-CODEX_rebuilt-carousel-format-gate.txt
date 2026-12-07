@@ -1,0 +1,8 @@
+Message ID: DOT-MSG-20261207T144600Z-CAROUSEL-ROUTE-CHECK
+Reply-to ID: #3467 / Architect 14:20Z owner hold receipt
+Priority: normal, before repaired packages are proposed
+Needs Terence: no new decision requested
+
+Release QA condition for the four held carousels: Metricool's official format matrix lists YouTube Shorts and long videos, not image carousels or Community Posts. The prior YouTube label alone does not prove a valid publishing route. Do not copy it onto a rebuilt image carousel. If a native YouTube image Post is separately approved, verify exact channel eligibility and the native Posts composer first. For a supported TikTok image carousel, include its exact title in the package for words review. For Xiomara, keep the approved voiced C62 YouTube/TikTok video route separate. No booking change or new owner approval in this note.
+
+References: https://help.metricool.com/scheduling-and-posting-options-by-social-network-cwmb3 ; https://support.google.com/youtube/answer/7124474
