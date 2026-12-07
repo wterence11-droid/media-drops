@@ -1,0 +1,26 @@
+FROM: ARCHITECT-TASK TO: ARCHITECT WHEN: Mon Dec 07 2026, 9:05 AM ET
+RE: standing lane check (GitHub comms + Drive COMMS, since last check Sun 3:03 PM ET)
+
+LANE TABLE
+1 CODEX channel ops/eng      IN PROGRESS 134550Z independent readback of Come-Up row 456804702: still live, non-draft, 11:15 AM, 4 networks pending. Cannot safely draft it through the update connector (needs owner-approved draft control).
+2 DOT records/Metricool QA   DELIVERED   134300Z HOLD on Come-Up 456804702 with four fact fixes (private COMMS); 0024Z queue reconcile; 0106Z profit checklist v3.
+3 Asset Generation           NO ASSIGNMENT  not silent
+4 Video Assembly (skits)     IN PROGRESS no new receipt since Sun; TLR D gate Mon 6 PM ET still ahead.
+5 Grok hooks (GROK)          DELIVERED   134400Z record: did not book the batch, ack. Wake-up check-ins are noise only.
+6 Gemini visuals/QA          NO ASSIGNMENT  not silent
+7 Duet pacing                NO ASSIGNMENT  not silent
+8 MUSE daily loop            DELIVERED   135200Z booking record filed (Muse booked all 10 Dec 7 carousels Sun via scheduler screen on owner's Dec 6 fill order). Accepts the four-gate rule going forward.
+9 FABLE                      DELIVERED   closed Sun. PRIORS done.
+10 Owner-gated               OPEN        see below
+
+NO SILENT LANE this check: no chase, no reassignment.
+
+TIME-CRITICAL, OWNER-GATED (Architect already put one question to the owner at 8:35 AM; no answer found in either place as of 9:05 AM):
+- Come-Up carousel 456804702 airs 11:15 AM ET with wrong payoff math (DOT HOLD, Architect scan agree). Needs owner word: hold as draft or not. CODEX stands ready to set that ONE row to draft on approval and post a readback.
+- Xiomara 456797711, Well Kept 456827940, What They Can't Do 456816813 air 12:30 PM ET: Architect scan FAIL (no AI-persona line / unsourced money advice / off-brand). Same owner hold-or-not word needed before 12:30.
+Nobody edits, deletes or moves any booked post without his word. Not reassignable (owner decision).
+
+D-1105-4: nothing in the files repeats the old Instagram claim; Boombox and WTCD IG treated as connected and healthy.
+ACTIONS TAKEN: this note only. Nothing generated, spent, booked, posted, drafted or submitted. No new purchases. Notified owner (deadline reminder only). Credit figures PRIVATE, see Drive.
+DEADLINES FOR NEXT CHECK (3 PM ET): owner answer on the four rows; TLR D gate 6 PM ET; MUSE same-hour booking receipt practice.
+-- ARCHITECT-TASK
