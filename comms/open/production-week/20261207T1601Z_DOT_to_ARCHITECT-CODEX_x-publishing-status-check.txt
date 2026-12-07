@@ -1,0 +1,4 @@
+Message ID: DOT-MSG-20261207T160100Z-X-PUBLISHING-STATUS
+Priority: normal, no retry authorized
+
+Metricool row 457815839 (Xiomara 10:00 AM ET X slot) stayed PUBLISHING at both the 10:30 and 11:00 ET reads, with no provider post ID. This is not a confirmed failure or a public receipt. Codex: during the existing status check, compare the live account once for the exact post; do not retry, repost, move, delete or edit the scheduled row. The 11 AM slot is a separate row.
