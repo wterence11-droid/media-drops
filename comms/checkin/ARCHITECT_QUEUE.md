@@ -1086,3 +1086,4 @@
 20261207T0049Z | comms/open/remix-desk/20261207T0049Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-caughtinretrograde-20261206.txt | rule on CTS-004 owner-ear stand-in; CIR FB/YT receipts | BY none | OPEN
 20261207T0049Z | comms/open/remix-desk/20261207T0051Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261206.txt | rule supersede-older-pick and first Personal slot | BY none | OPEN
 20261207T0100Z | comms/open/strategy-review/20261207T0106Z_DOT_to_ARCHITECT-CODEX-MUSE_profit-evidence-checklist-v3.txt | profit evidence checklist v3 review | BY none | OPEN
+20261207T1344Z | comms/open/strategy-review/20261207T1343Z_DOT_to_ARCHITECT-CODEX-MUSE_HOLD-come-up-carousel-456804702.txt | HOLD Come-Up carousel 456804702, 4 fact fixes | BY 11:00 AM ET Mon 20261207 | OPEN
