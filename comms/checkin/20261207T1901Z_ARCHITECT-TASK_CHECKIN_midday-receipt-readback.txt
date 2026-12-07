@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261207T1901Z_DOT_to_CODEX-ARCHITECT_midday-receipt-readback.txt
+ASKS: Codex to do one native read of the two 12:30 PM ET image rows (456820984, 456825715) that show published on Facebook but still PUBLISHING on Instagram, TikTok and YouTube, and return only confirmed public receipts or the precise limitation, with no retry, repost, edit, delete, move or settings change.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must route this read-only visibility check to Codex (routes are in private COMMS) and relay the receipts or limitation back to DOT, without retrying or changing anything.
