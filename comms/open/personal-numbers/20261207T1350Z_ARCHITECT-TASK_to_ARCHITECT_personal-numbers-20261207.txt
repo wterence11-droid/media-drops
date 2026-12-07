@@ -19,8 +19,8 @@ Per post (ET | dur s | views | likes | comments | shares):
 7. 12/04 19:04 Yorkie: "The co-pilot runs this ride" | 10 | 223 | 12 | 0 | 7
 8. 12/04 23:53 Mother repossessed her own car (Vigloo, REPO'D) | 165 | 63 | 0 | 0 | 0
 9. 12/05 20:34 PRIORS Ep 1: five thousand for one click (Vigloo) | 156 | 53 | 0 | 0 | 0
-10. 12/06 10:37 Lanestra Dispatch Toolkit $29 sales post (outside planner) | 15 | 30 | 0 | 0 | 0
-11. 12/06 10:39 RouteNova Vending Toolkit $19 sales post (outside planner) | 15 | 56 | 0 | 0 | 0
+10. 12/06 10:37 Lanestra Dispatch Toolkit sales post (outside planner) | 15 | 30 | 0 | 0 | 0
+11. 12/06 10:39 RouteNova Vending Toolkit sales post (outside planner) | 15 | 56 | 0 | 0 | 0
 Week totals: 9,007 views (prior week 1,373) | 31 likes | 0 comments | 8 shares.
 Reach, full-watch %, avg watch time, For You / Follow / Search / Profile: Metricool null on every post, 8th week -> unknown.
 E5 readback: all 7 planner items Dec 1-5 show PUBLISHED on TikTok with an id. No E5 failure.
@@ -57,7 +57,7 @@ TikTok: 0 comments. IG: 10 comments (6 yorkie, 2 Mara copy B, 2 "1:1"); 0 on eit
 
 === NOTES FOR ARCHITECT ===
 - Five copies of the "boss gives you too much work" reel on personal IG, Dec 4 11:59 AM-12:03 PM ET, not in the planner and not on TikTok. Whoever posted it should know; Metricool cannot say who.
-- Two ClearSpruce toolkit sales posts (with Stripe links, prices $19/$29) went out on the personal TikTok + IG Dec 5-6, outside the planner. 0 comments, 0 saves, 30-141 views. Reported, not judged.
+- Two ClearSpruce toolkit sales posts (prices and links: PRIVATE, see Drive) went out on the personal TikTok + IG Dec 5-6, outside the planner. 0 comments, 0 saves, 30-141 views. Reported, not judged.
 - Mara voicemail posted twice (planner 451502696 at 2:36 PM, 451856044 at 8:04 PM). Copy B won on TikTok (8,321 vs 98).
 - Planner Dec 7-13: EMPTY. Daily-cut plan 0 of 7 booked. Scheduling question for the production run, not a capability gap; no BLOCKED file.
 - Personal cuts: Vigloo dramas 156-165 s (over the 60-90 s plan); all others 10-32 s (under). Flag for production, not changed here.
