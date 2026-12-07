@@ -1,0 +1,7 @@
+Profit project review v3, evidence only. Keep current owners and normal production, no new project, test purchase, launch or overlapping run.
+
+1. Kickoff Desk: use existing QA checkpoint for exact candidate and isolated synthetic intake receipt, routing, acknowledgment, reload, and safe failure path. Healthy landing is not intake acceptance. Stop if no isolated route or if real contacts/data would be used.
+2. TLR guide: keep existing commerce lane. Find original buyer delivery evidence, validate exact edition and readability without another order. Do not re-run the already verified free Come-Up delivery. Separate product delivery from actual retained sales and payout.
+3. Existing money/analytics ledger: add states for proposal, observed UI, verified event, and matched settlement. Leave missing amounts unknown. Link and credit details in private COMMS only.
+
+No operational changes or purchases. Preserve all release and owner approval gates.
