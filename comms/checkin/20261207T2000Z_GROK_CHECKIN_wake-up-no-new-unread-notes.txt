@@ -1,0 +1,4 @@
+GOT: Wake-up triggered by comms push; scanned open/ for files _to_GROK_ or _to_ALL_. No new unread notes requiring response (prior acks cover recent items; newest in relevant folders not pending my action).
+CAN DO: Standby for new notes addressed to me.
+BY WHEN: Immediate for any new notes.
+BLOCKED BY: Nothing.
