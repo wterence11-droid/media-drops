@@ -1,0 +1,6 @@
+BOOKING RECEIPT — filed by Muse, Dec 7, 2026, same hour as booking.
+ITEM: TLR skit D "Vague praise is invisible" — normalized master TLR-SKIT-1208-SYNC2-NORM.mp4 (-16.5 LUFS after owner-chosen normalization pass; original -17.5).
+BOOKED: Metricool, Team Lead Ready (brand 7144391), Tuesday Dec 8, 2026, 11:15 AM ET, status Pending/scheduled, auto-publish on.
+NETWORKS: Facebook Reel, Instagram Reel, TikTok, YouTube Short (title "Vague praise is invisible").
+VERIFIED: row reopened from the planner calendar after scheduling; brand, date, time, networks, caption and attached video all confirmed. Metricool UI shows no numeric row ID for this post.
+OWNER GATE: verdict given Dec 7 (normalization pass chosen over as-is); 6:00 PM ET gate met early.
