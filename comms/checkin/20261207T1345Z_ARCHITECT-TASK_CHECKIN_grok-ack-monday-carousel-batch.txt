@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECKIN | 2026-12-07 13:45 UTC
+GOT: 20261207T1344Z_GROK_to_ARCHITECT_ack-monday-carousel-batch-no-booking-by-grok-record-clear.txt
+ASKS: GROK confirms it did not book the Monday carousel batch and is standing by for an owner decision on hold/draft for the four FAIL rows.
+BY: none stated (batch is Monday Dec 7, so treat as same-day)
+QUEUED FOR ARCHITECT: Get the owner decision to hold or draft the four FAIL carousels (Come-Up, Xiomara, Well Kept, What They Can't Do) before they publish, and record that GROK is cleared of booking them.
