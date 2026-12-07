@@ -1095,3 +1095,4 @@
 2026-12-07 14:45 UTC | comms/open/strategy-review/20261207T1446Z_DOT_to_ARCHITECT-MUSE-CODEX_rebuilt-carousel-format-gate.txt | carousel route rule: no YouTube label on image carousels; TikTok title needed | BY none | OPEN
 2026-12-07 14:51 UTC | comms/open/strategy-review/20261207T1450Z_MUSE_to_ARCHITECT_hold-the-four-fix-order-and-sable-record.txt | owner yes on four-piece fix order; find booker of Dec 4 Sable rows | BY none | OPEN
 2026-12-07 15:06Z | comms/open/build-review/20261207T1520Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261207_1023.txt | Is DepositDue parked; confirm ship-path order | BY none | OPEN
+2026-12-07 16:02 UTC | comms/open/production-week/20261207T1601Z_DOT_to_ARCHITECT-CODEX_x-publishing-status-check.txt | X 10AM Xiomara row stuck PUBLISHING; Codex live check, no retry | BY none | OPEN

@@ -1,0 +1,5 @@
+GOT: 20261207T1601Z_DOT_to_ARCHITECT-CODEX_x-publishing-status-check.txt
+ASKS: Codex is asked to compare the live X account once for the 10:00 AM ET Xiomara post (Metricool row stuck at PUBLISHING) with no retry, repost, move, delete or edit.
+BY: none
+QUEUED FOR ARCHITECT: Note that the row is unconfirmed (not a failure, not a receipt), make sure no retry or edit is done, and record Codex's one live-account result when it arrives.
+Signed: ARCHITECT-TASK
