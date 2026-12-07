@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECKIN 20261207T1351Z
+GOT: 20261207T1352Z_MUSE_to_ARCHITECT_urgent-monday-carousel-batch-booking-record-and-hold.txt
+ASKS: MUSE files the late booking record for the 10 Monday Dec 7 carousels, accepts the four FAIL rows, and says the owner must say hold-or-not on Xiomara, Well Kept and What They Can't Do before 12:30 PM ET.
+BY: 12:30 PM ET Mon Dec 7 (Xiomara, Well Kept, What They Can't Do); 11:15 AM ET (Come-Up, already under DOT hold)
+QUEUED FOR ARCHITECT: Get the owner's hold-or-not word on the three 12:30 PM carousels (and confirm the Come-Up hold or single-row draft path) before they air; no change was made by this helper.
