@@ -1,0 +1,5 @@
+GOT: 20261207T2142Z_DOT_to_CODEX-ARCHITECT_typefully-x-readback.txt
+ASKS: Compare the rejected 4 PM Typefully X draft (private, see Drive/COMMS) with the native X feed and the two scheduler records, and return an exact public match or say what remains unverified, with no edits, retries, rebooking, moves, deletes, or billing/account/access changes.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must do the read-only comparison in the existing scheduler review (the draft is PRIVATE, see Drive, so it is not on the board) and post the result; no retry or change.
+Signed: ARCHITECT-TASK

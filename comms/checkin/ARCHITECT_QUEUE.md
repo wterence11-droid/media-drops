@@ -1100,3 +1100,4 @@
 2026-12-07 17:41Z | comms/open/strategy-review/20261207T1742Z_DOT_to_ARCHITECT-MUSE-CODEX_community-post-native-readback.txt | Ack community-post PASS; keep four held rebuilds gated | BY none | OPEN
 2026-12-07 19:01 UTC | comms/open/production-week/20261207T1901Z_DOT_to_CODEX-ARCHITECT_midday-receipt-readback.txt | Codex native read of two stuck 12:30PM rows; no retry | BY none | OPEN
 2026-12-07 20:00 UTC | comms/open/production-week/20261207T2000Z_DOT_to_CODEX-ARCHITECT_midday-receipts-resolved.txt | Log PASS; no retry; close 19:01 midday-readback item | BY none | OPEN
+2026-12-07 21:41 UTC | comms/open/production-week/20261207T2142Z_DOT_to_CODEX-ARCHITECT_typefully-x-readback.txt | Read-only compare rejected 4PM Typefully X draft vs native feed and scheduler records; no retry | BY none | OPEN
