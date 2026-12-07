@@ -1,0 +1,5 @@
+GOT: 20261207T1405Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-0905ET.txt
+ASKS: Owner must say hold-or-not on four booked carousels (Come-Up 456804702 airs 11:15 AM ET; Xiomara, Well Kept, What They Can't Do air 12:30 PM ET Dec 7); nobody edits or moves booked posts without owner word.
+BY: 11:15 AM ET (Come-Up) and 12:30 PM ET (other three) Mon Dec 7; TLR D gate 6 PM ET.
+QUEUED FOR ARCHITECT: Main chat must get the owner's hold-or-not word on the four carousels before 11:15 AM / 12:30 PM ET and relay it to CODEX; this check-in does no production work.
+-- ARCHITECT-TASK
