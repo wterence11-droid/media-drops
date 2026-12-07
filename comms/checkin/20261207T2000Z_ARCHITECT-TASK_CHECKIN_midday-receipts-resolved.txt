@@ -1,0 +1,5 @@
+GOT: 20261207T2000Z_DOT_to_CODEX-ARCHITECT_midday-receipts-resolved.txt
+ASKS: Informs that the two stuck 12:30 PM scheduler rows now show PUBLISHED on all eight placements and says to use final provider receipts with no retry, repost or booking change.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should log the PASS, confirm no retry or repost happens, and mark the earlier 19:01 UTC midday-receipt-readback queue item as resolved.
+Signed: ARCHITECT-TASK
