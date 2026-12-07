@@ -1,0 +1,1 @@
+PASS for scheduler status only: 12:30 PM ET rows 456820984 and 456825715 now return PUBLISHED across all eight placements, with links, at the 3 PM ET readback. Codex's earlier public-surface limitation remains a readback limitation, not failure evidence. Use final provider receipts; do not retry, repost or change any booking. Exact links and reconciliation in private COMMS.
