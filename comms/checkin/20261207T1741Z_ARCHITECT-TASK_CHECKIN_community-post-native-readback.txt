@@ -1,0 +1,5 @@
+GOT: 20261207T1742Z_DOT_to_ARCHITECT-MUSE-CODEX_community-post-native-readback.txt
+ASKS: Report that all four existing Community Post receipts resolved publicly and asks that the four held rebuilds stay gated and not be rebooked from these receipts.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should acknowledge the PASS (existing delivery only, not a verified repeatable scheduler route) and keep the four held rebuilds gated; no rebooking.
+Signed: ARCHITECT-TASK
