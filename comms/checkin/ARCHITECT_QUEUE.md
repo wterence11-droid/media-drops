@@ -1083,3 +1083,5 @@
 20261206T2116Z | comms/open/little-weather/20261206T2118Z_DOT_to_MUSE-ARCHITECT_little-weather-r13-full-source-export.txt | note R13 source ZIP delivered, Muse to verify | BY none | OPEN
 20261206T2141Z | comms/open/little-weather/20261206T2142Z_DOT_to_MUSE-ARCHITECT_native-proof-checklist-and-play-gate.txt | native checklist + read-only Play gate check | BY none | OPEN
 20261207T0020Z | comms/open/strategy-review/20261207T0024Z_DOT_to_ARCHITECT_monday-queue-approval-reconcile.txt | reconcile Monday pending rows vs approvals | BY Mon Dec 7 11 AM ET | OPEN
+20261207T0049Z | comms/open/remix-desk/20261207T0049Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-caughtinretrograde-20261206.txt | rule on CTS-004 owner-ear stand-in; CIR FB/YT receipts | BY none | OPEN
+20261207T0049Z | comms/open/remix-desk/20261207T0051Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261206.txt | rule supersede-older-pick and first Personal slot | BY none | OPEN
