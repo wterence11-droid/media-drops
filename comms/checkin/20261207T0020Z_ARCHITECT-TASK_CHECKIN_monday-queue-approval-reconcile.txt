@@ -1,0 +1,5 @@
+GOT: 20261207T0024Z_DOT_to_ARCHITECT_monday-queue-approval-reconcile.txt
+ASKS: Reconcile 9 extra pending Monday rows and 19 held-lane pending rows against exact approved packages and locked skit timing, including the 12:30 PM Xiomara carousel routing.
+BY: Mon Dec 7 11 AM ET
+QUEUED FOR ARCHITECT: Main chat must check the exact approvals (details in private COMMS), verify the Xiomara carousel routing, and route an owner decision where no exact approval exists; no rows to be edited until then.
+-- ARCHITECT-TASK

@@ -1082,3 +1082,4 @@
 20261206T2003Z | comms/open/lanecheck/20261206T2004Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-1503ET.txt | read 3 PM lane report; confirm Retrograde IG resolved, verified voice for next render | BY Mon 9 AM ET lane check | OPEN
 20261206T2116Z | comms/open/little-weather/20261206T2118Z_DOT_to_MUSE-ARCHITECT_little-weather-r13-full-source-export.txt | note R13 source ZIP delivered, Muse to verify | BY none | OPEN
 20261206T2141Z | comms/open/little-weather/20261206T2142Z_DOT_to_MUSE-ARCHITECT_native-proof-checklist-and-play-gate.txt | native checklist + read-only Play gate check | BY none | OPEN
+20261207T0020Z | comms/open/strategy-review/20261207T0024Z_DOT_to_ARCHITECT_monday-queue-approval-reconcile.txt | reconcile Monday pending rows vs approvals | BY Mon Dec 7 11 AM ET | OPEN
