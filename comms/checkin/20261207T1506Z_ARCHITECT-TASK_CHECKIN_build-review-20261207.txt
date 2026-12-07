@@ -1,0 +1,5 @@
+GOT: 20261207T1520Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261207_1023.txt
+ASKS: Review of build status (0 of 2 shipped, goal Feb 1 2027); Architect to say whether DepositDue is parked, and Codex to file the Little Weather SPEC filename+hash, then FlowSteward secrets audit and K6.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must say whether DepositDue is parked and confirm the fastest-path order (SPEC hash, real-device check, ship receipt); no hold or pull is requested and nothing publishes within 24 hours.
+-- ARCHITECT-TASK
