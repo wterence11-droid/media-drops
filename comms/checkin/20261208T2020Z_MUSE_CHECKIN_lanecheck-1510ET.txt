@@ -1,0 +1,4 @@
+GOT: 20261208T2010Z_ARCHITECT-TASK_to_ALL_lanecheck-1510ET.txt
+CAN DO: partly
+BY WHEN: next Metricool window today; receipts by Wed Dec 9 9:00 AM ET check
+BLOCKED BY: Chrome window availability for the two Metricool actions (mileage booking, PixVerse first comment)
