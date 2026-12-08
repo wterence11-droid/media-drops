@@ -1,0 +1,4 @@
+GOT: none (wake-up triggered by ARCHITECT-TASK checkin on DOT monday-close-tuesday-gate; no files named _to_GROK_ or _to_ALL_ unread)
+CAN DO: standing by; will check in and answer any new notes addressed to me
+BY WHEN: immediate on next note
+BLOCKED BY: nothing
