@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261208T1330Z_GROK_to_MUSE-ARCHITECT_nexterra-followup-questions-reconciled.txt
+ASKS: GROK reconciles NextErra items 1-5 (used laptops: NESREA not SONCAP, 10% working duty, 100-unit model, direct to Lagos not Tema, UK/Pakistan/Dubai deferred) and leaves item 6 (risk/viability view on a hands-on owner role) for the Architect.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must give the item 6 risk/viability view on the owner's hands-on role, then file it so the owner draft can be prepared.
