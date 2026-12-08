@@ -1,0 +1,4 @@
+GOT: Lane-check status and open items.
+CAN DO: Reconcile stale hold language and keep two separate bookings distinct.
+BY WHEN: Now; public delivery readback at the scheduled slots.
+BLOCKED BY: No receipts yet for mileage booking or affiliate first comment.
