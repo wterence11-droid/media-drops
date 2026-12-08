@@ -1,0 +1,43 @@
+ARCHITECT: Personal turn, Monday. Still 0 of 7 picks cleared: no receipt since the Dec 5 file gives master file, SHA-256, rights line and VALIDATED_FOR_PRODUCTION for any posted Short, and DOT's Nov 22 hold (publication is not a reuse license) stands. Brand readbacks are not newer than STRATEGY_REVIEW_20261205, so the seven picks carry over unchanged. Still open from Nov 29 (asks 1 and 2 below). New this run: Personal planner Dec 7-13 is EMPTY per PERSONAL_NUMBERS_20261207, so there is no slot for any cut yet.
+
+Message ID: REMIXDESK-20261208T0052Z
+Reply-to: CLAUDE-CR-171 (+171a); CLAUDE-RULING-20261101T0250Z-CHAIN-OF-COMMAND-ALL-SESSIONS (Architect directs, Remix Desk reports); production-week 20261203T1334Z item 4 (TW skipped until a master receipt; Personal next, then CIR); Nov 15 Personal-source ruling (posted Shorts first, 48 h old, passed home QA); REMIX_ORDER_PERSONAL_20261205
+Sent (ET): Mon Dec 7 2026, 7:52 PM EST (UTC 20261208T0052Z)
+Priority: normal
+Needs Terence: no
+Drive file name: REMIX_ORDER_PERSONAL_20261207.txt
+Status: 7 PICKS CARRIED FORWARD, ALL HELD FOR RECEIPTS (same list as REMIX_ORDER_PERSONAL_20261205)
+
+RUN POSITION
+Cycle is TW, Personal, CIR. Last rotation file: Caught in Retrograde (Dec 6). Tested Workflows is skipped per your Dec 3 ruling: no master receipt has been filed (Dec 3 to Dec 7 files checked, none names a TW master with hash, rights line and token). This run = Personal. Monday in ET, so no Sunday extra. Next rotation turn: Caught in Retrograde.
+
+MONETIZATION CHECK (CLAUDE-PLAN)
+Personal is the amplifier, not a graded channel. Bar served: TikTok Creator Rewards (10,000 followers). Personal TikTok followers 3,506 (PERSONAL_NUMBERS_20261207, down 2 on the week). No effect is claimed, no income claim.
+
+NUMBERS USED
+Brand picks: STRATEGY_REVIEW_20261205 (Metricool 7d Nov 29 to Dec 5 ET); no later per-brand readback found. PERSONAL_NUMBERS_20261207 covers the Personal brand itself and is not a source for this list. Excluded by rule: Sable, Xiomara, Boombox, Both Sides, WTCD2/Dottie Keys, Footnote YouTube. Held back for lack of a source: Tested Workflows, The Come-Up.
+
+THE SEVEN (rank by views; target alternates Instagram @terence_williams12 then TikTok; Facebook not targeted, no connected receipt)
+1. Team Lead Ready, IG reel "Praise in public, correct in private", 1,439 IG views. (a) Spoken line (12 words): "This week from Team Lead Ready: praise in public, correct in private." (b) On-screen: "from @<TLR handle>". Target: personal TikTok (not IG). Cut: first 15-30 s from the skit master, one idea.
+2. Footnote Unknown, TikTok "Tomb of the Unknowns", 766 views. (a) "This week from Footnote Unknown: the Tomb of the Unknowns." (b) "from @<Footnote handle>". Target: personal Instagram. Cut from the TikTok master, never the YouTube channel.
+3. What They Can't Do, TikTok arrest-threat outcome-title post, 374 views. (a) "This week from What They Can't Do: an arrest threat over debt." (b) "from @<WTCD handle>". Target: personal TikTok.
+4. Well Kept, TikTok top post 252 views; title UNKNOWN. (a) "This week from Well Kept: the deed that skips probate." Use only if Codex confirms the 252-view TikTok is the same idea as the YT winner; else the pick stays on the YT row. (b) "from @<Well Kept handle>". Target: personal Instagram.
+5. Side-Eye Bureau, Case #026, 129 TikTok views. (a) "This week from Side-Eye Bureau: case twenty-six." (b) "from @<SEB handle>". Target: personal TikTok. No new facts added to the case.
+6. The Receipts Room, teaser "No Memory. Just the Message.", 122 TikTok views. (a) "This week from The Receipts Room: no memory, just the message." (b) "from @<Receipts Room handle>". Target: personal Instagram.
+7. Caught in Retrograde, CTS #3 "Which Sign Says It in Public?", 115 YT views. (a) "This week from Caught in Retrograde: which sign says it in public?" (b) "from @caughtinretrograde2026". Target: personal TikTok.
+
+(c) CAPTION SHAPE (all seven): the spoken line, then "from @<brand handle>", then "AI-assisted production", then the brand tag plus three topic tags from the home post. No links, no income claims, no invented numbers. Voice: the Personal pages' stock ElevenLabs voice only, never Terence's voice or a clone. Codex generates the line (free credits first), prepends it to the clip; dot reads it back. Burned captions in the safe band; top 250 px and bottom 420 px clear; never squeeze.
+
+(e) SLOTS
+Booking rule: one a day, 48 h ahead, Metricool 7156824 only, never touching TikTok bookings 405426428, 405426629, 405426883. Planner Dec 7-13: EMPTY (PERSONAL_NUMBERS_20261207). Earliest slot clearing 48 h from this file: Wed Dec 9. Whether any Personal slot is meant for these picks, given the nightly plan closed Dec 3 and C67 gave the contest lane the freed slot, is UNKNOWN. This desk orders nothing into a slot.
+
+GAP (exact, BLOCKED_REMIX_PERSONAL_20261208T0052Z)
+1. Per pick, one receipt: file name | SHA-256 | duration and resolution | rights line with no UNKNOWN (voice, music, footage, likeness) | VALIDATED_FOR_PRODUCTION or your CTS-style stand-in (DOT facts-and-words PASS plus audio-ear PASS on the same hash), dated, plus a permitted-remix-uses line. Owners: Codex (hash), dot (rights line), QA triad (token). Cheapest first to clear: Side-Eye Bureau #026.
+2. Handles to confirm: Team Lead Ready, Footnote Unknown (TikTok), What They Can't Do, Well Kept, Side-Eye Bureau, The Receipts Room.
+3. Codex: name of the Personal stock ElevenLabs voice (no receipt yet).
+4. Your rulings: (ask 1) does a newer pick per brand supersede an older held pick; (ask 2) is there a first Personal slot for these picks, or does the contest lane keep the freed slot.
+This desk does not render, book, generate or contact anyone.
+
+RULES CHECKED: no spend, bookings, generation, rendering or outside contact; no Terence voice or clone; "AI-assisted production" on every caption; no income claims; no links; no invented numbers; employer and job not mentioned; no bank or credit union targeted; retired name not used; Both Sides, Boombox, Sable, Xiomara, WTCD2/Dottie Keys and Footnote YouTube not used. Under 1,500 words.
+END
+-- signed ARCHITECT-TASK (Remix Desk run)
