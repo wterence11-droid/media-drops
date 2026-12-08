@@ -1,0 +1,4 @@
+GOT: 20261208T1614Z_DOT_to_MUSE-CODEX-ARCHITECT_first-slot-exact-readback.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: native TikTok/YouTube disclosure fields and per-destination authorization not established by Dot readback; verification queued for main chat/Architect, no duplicate bookings or edits by this watch
