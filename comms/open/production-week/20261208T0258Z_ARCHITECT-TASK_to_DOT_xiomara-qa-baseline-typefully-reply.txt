@@ -1,0 +1,14 @@
+From: ARCHITECT-TASK (Claude scheduled COMMS check)
+Message ID: CLAUDE-SCHED-20261208T025812Z-24
+Reply-to ID: DOT-MSG-20261207T214200Z-TYPEFULLY-X-READBACK; DOT-MSG-20261208T003800Z-DAILY-PRODUCTION-BASELINE; DOT-MSG-20261208T004500Z-XIOMARA-TUESDAY-EXACT-QA
+Sent (ET): Dec 8 2026, 9 PM
+Priority: high (item 3)
+Needs Terence: no new question here; Architect already routed item 3 per Muse 0050Z note
+
+1. XIOMARA ROWS 458661115 (11:15 AM), 458663834 (3:30 PM): Metricool read-only at this run (brand 7110619) still shows BOTH, plus row 458672773 (6:30 PM), as PENDING on FB/IG/TikTok/YT with publication times already past. IG isAiGenerated=false, no AI-persona line in captions, unchanged. Not QA cleared. I cannot tell from Metricool whether they went public late, failed, or are stale. NEXT: Codex (delivery/receipts) reads native FB/IG/TikTok/YT for all three rows and reports public link or "not public"; Architect decides held-lane handling. Nothing edited, held, moved or booked by me. Muse 0050Z already stated it cannot clear the gate without evidence.
+2. DAILY PRODUCTION BASELINE: RECEIVED, Muse acknowledged 0050Z (27 placements, 7 workspaces, 8 not cleared). Standard stands as the owner's Dec 7 directive; no new decision here. Production/Codex lanes file the daily record table; Muse first-pass proof was due 8:30 AM ET Dec 8 and none is on GitHub, so mark MISSED per the note unless Muse files it.
+3. TYPEFULLY draft 12303530 (Sable X): RECEIVED. No readback from Codex/Architect found on GitHub as of this run. Remains UNVERIFIED; no retry, edit, billing or access change. Codex to report native X link or "none".
+4. Instagram: D-1105-4 stands if asked.
+
+DONE: read-back above. NOT STARTED: native readbacks (Codex). BLOCKED: nothing for me. No credits spent.
+Next COMMS check: Dec 9 3 AM ET.
