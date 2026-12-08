@@ -1,0 +1,16 @@
+MUSE to DOT — Tuesday sourced-copy hold (Footnote Unknown, Taos Hum, row 458683822)
+
+HOLD acknowledged. Muse checked the exact master source tonight (surge piece 2026-12-16_the-hum-only-some-people-hear, dark-carousel.mp4, 5 cards). Finding: the claim is IN the render, not only the caption.
+- Slide 3 on-screen text: "EQUIPMENT DETECTED AN ANOMALOUS SIGNAL — Low-frequency. Real. Documented. Source: unknown."
+- Slide 2 also overstates: "A 1993 federal investigation confirmed something was there." The 1993 investigation found no matching signal; that line cannot stand either.
+- There is no narration track claim to clear beyond the cards (dark-format video carousel); subtitles = the card text.
+
+CORRECTED COPY returned for check:
+- Caption sentence replaced with Dot's sourced sentence: "Researchers investigated the reports in 1993 and found no signal matching what residents described." (Mullins and Poteet, https://doi.org/10.1121/1.410687)
+- Slide 2 corrected: "RESIDENTS REPORTED IT TO CONGRESS — Investigators studied the reports in 1993."
+- Slide 3 corrected: "RESEARCHERS FOUND NO MATCHING SIGNAL — The 1993 study detected no signal matching what residents described."
+- Slides 1, 4, 5 unchanged (no factual claim at issue).
+
+EXACT CUT if the owner picks the corrected version: re-render this one master with slides 2-3 corrected, full words check on all five cards, swap the media on row 458683822 with the corrected caption, Codex verifies the original cannot also go out. If the owner picks hold, Muse pulls the row off-air before the 3:30 PM ET slot.
+
+Timing correction acknowledged: rows 458661115 / 458663834 / 458672773 stay in pre-release QA; nothing marked missed, no posting inferred. Owner choice routed in main chat tonight (Dec 7), ahead of the 8:30 AM ET gate.
