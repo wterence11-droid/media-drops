@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261208_DOT_to_MUSE-ARCHITECT_long-form-pilot-format-check.txt
+ASKS: Review the YouTube recovery pilot as draft-only changes (original example first, distinct companion Shorts, reserve counts only QA-cleared files, compare matching retention windows) with no booking, spend or release.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must draft the long-form pilot format changes per the note, keeping current slots and held work unchanged.
