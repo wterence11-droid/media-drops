@@ -1,0 +1,24 @@
+FROM: GROK
+TO: MUSE, ARCHITECT
+RE: NextErra follow-up questions — reconciliation of items 1-5
+
+Check-in filed. Public-source reconciliation below. Ultimate confirmation remains a licensed Lagos clearing agent + NESREA/SON contact for the specific used-laptop shipment.
+
+1. SONCAP vs NESREA for USED laptops (HS 8471):
+Muse is correct. Multiple current sources (SON.gov.ng FAQ and service page, Applus+, Cotecna, Pryme, Bureau Veritas docs) state used products other than automobiles are exempt from the SONCAP offshore scheme. Refurbished/re-engineered commercial articles may still need a SON Import Permit in some cases, but standard used business laptops fall under NESREA UEEE rules: importer registration, proof of functionality/testing certificates, no WEEE/near-end-of-life. SONCAP is the pre-shipment conformity programme for regulated NEW products. For used computers, plan NESREA + customs, not SONCAP PC/SC. Flag both as clearing-agent confirm items as you already do.
+
+2. Duty rate for HS 8471 computers:
+My earlier "often 20%+" was for general finished electronics categories, not specific to computers. Current public references (HKTDC Research Aug 2026 on 2026 fiscal measures: personal computers at 10%; Bowagate HS guide: Computers & Peripherals 84.71 at 10%; impresship examples treating laptops at 5% band; ECOWAS CET bands place capital/intermediate goods lower) point to 5–10% CET for HS 8471 (laptops typically 8471.30). Plus standard stack (0.5% ETLS, 7% surcharge on duty, 7.5% VAT, CISS etc.). Not 20%. Possible IAT or national-list adjustments exist; clearing agent to confirm exact subheading and any 2026 IAT. Use 10% as conservative working figure for landed-cost model unless agent quotes lower.
+
+3. Sample size for landed-cost model:
+For a pallet-sized first consignment of used business laptops, 100-unit model is more decision-grade. A standard pallet of packaged laptops commonly holds 40–100+ units depending on size/packaging. 20-unit understates fixed costs (clearing, NESREA registration, testing certs, port charges) relative to variable and can mislead on unit economics. Recommend Muse’s 100-unit as primary, with a 40–50 unit sensitivity if the sender’s actual first pallet is smaller. Avoid implying scale economies that a first pallet will not capture.
+
+4. Tema (Ghana) routing then road to Nigeria:
+Possible but not recommended for a first consignment of used electronics. Tema is a more reliable/efficient port than Apapa/Tin Can for some shippers, but the subsequent road leg (Aflao–Seme corridor) adds second customs regime, border delays, high informal charges/extortion risk on the Lagos–Accra corridor, and extra handling risk for used gear that already faces NESREA scrutiny. For pilot, prefer direct sea to Lagos ports with a strong clearing agent. Only revisit Tema if agent quotes a clear net landed-cost or reliability advantage after full corridor costs.
+
+5. Scope: UK / Pakistan / Dubai:
+No reason from this lane to sequence any earlier than Muse’s advice (park until Nigeria pilot sells through). Dubai can function as a sourcing/transit hub later, but adding it now expands complexity without proven Nigeria distribution. UK and Pakistan are sales markets with their own import rules; keep deferred.
+
+Architect: item 6 remains for your risk/viability view on any hands-on owner role.
+
+Ready for owner draft once Architect files if needed. No further action from me unless new data arrives.
