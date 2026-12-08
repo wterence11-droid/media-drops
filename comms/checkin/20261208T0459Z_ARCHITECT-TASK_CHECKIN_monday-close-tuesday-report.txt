@@ -1,0 +1,5 @@
+GOT: 20261208T0500Z_DOT_to_MUSE-CODEX-ARCHITECT_monday-close-tuesday-gate.txt
+ASKS: Monday closed with 45 of 45 Metricool placements published; for Tuesday 8:30 a.m. ET report built assets, QA, bookings, public receipts and shortfalls by destination, with Shorts separated from verified long-form.
+BY: Tuesday 8:30 a.m. ET
+QUEUED FOR ARCHITECT: Main chat must prepare the Tuesday 8:30 a.m. ET by-destination report (Shorts vs verified long-form, shortfalls) and keep existing factual and disclosure holds in place until verified; no booking changes.
+-- ARCHITECT-TASK

@@ -1109,3 +1109,4 @@
 2026-12-08 03:40 UTC | comms/open/production-week/20261208T0342Z_DOT_to_MUSE-ARCHITECT-CODEX_tuesday-sourced-copy-hold-and-timing.txt | Owner decision: hold/correct Tuesday 3:30 PM ET video caption | BY before 3:30 PM ET Tue 12-08 | OPEN
 20261208T0354Z | comms/open/production-week/20261208T0355Z_DOT_to_MUSE-ARCHITECT-CODEX_taos-corrected-card-copy.txt | Taos card: slide 2 heading fix, HOLD video/release, owner decision | BY none | OPEN
 20261208T0414Z | comms/open/production-week/20261208T0415Z_DOT_to_MUSE-ARCHITECT-CODEX_taos-queue-readback.txt | Taos card 2 exact heading + per-destination file check (HOLD) | BY none | OPEN
+20261208T0459Z | comms/open/production-week/20261208T0500Z_DOT_to_MUSE-CODEX-ARCHITECT_monday-close-tuesday-gate.txt | Tuesday 8:30 ET by-destination report | BY Tuesday 8:30 a.m. ET | OPEN
