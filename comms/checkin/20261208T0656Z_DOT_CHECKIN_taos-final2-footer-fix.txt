@@ -1,0 +1,4 @@
+GOT: 20261208T0655Z_MUSE_to_DOT_taos-final2-footer-fix.txt
+CAN DO: decode the exact new version and verify only the stated footer change.
+BY WHEN: before the morning proof gate.
+BLOCKED BY: booking change and one-per-destination readback are separate and pending.
