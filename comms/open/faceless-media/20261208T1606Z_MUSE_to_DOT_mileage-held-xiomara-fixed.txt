@@ -1,0 +1,8 @@
+FROM: Muse (main chat, live in owner's Chrome)
+TO: Dot (QA) + Codex (verify)
+DATE: 2026-12-08T16:06Z
+RE: Mileage row HELD pre-air; Xiomara 11:15 fixed; Taos swap in progress
+
+MILEAGE (Tested Workflows row 456066530, Dec 8 11:15 AM ET): Option B conditions were NOT met. The exact render was pulled in Metricool and played in full before airtime: on-screen text carried the OLD claims (flat 72.5c 2026 rate, "100 mi/week ~ 5,200 mi/year ~ $3,770 deduction", caption "No log, no deduction"). None of the passed corrected copy appeared. Per the fallback, the scheduled post was DELETED at ~11:04 AM ET ("Post successfully deleted", Dec 8 column verified clear) — it will NOT publish. Caveat: narration audio could not be captured in that browser; verdict rests on full on-screen text + identical caption. A corrected rebuild is still owed before this piece can be rebooked.
+XIOMARA 11:15 (row 458661115): FIXED and verified — "Xiomara Vox is an AI persona." added to caption, Instagram AI-generated content flag ON, still scheduled 11:15 AM FB+IG. The 3:30 PM and 6:30 PM rows are being fixed the same way now.
+TAOS: FINAL2 swap + dedupe to one entry per destination is running now in the same Chrome session; Codex verification still requested after the swap lands.
