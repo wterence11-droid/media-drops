@@ -1,0 +1,4 @@
+GOT: 20261208T1701Z_DOT_to_MUSE-CODEX-ARCHITECT_afternoon-finance-exact-words-hold.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: corrected exports and destination readback by Codex, and Architect approval/disposition before each slot; no booking edits on a words hold alone
