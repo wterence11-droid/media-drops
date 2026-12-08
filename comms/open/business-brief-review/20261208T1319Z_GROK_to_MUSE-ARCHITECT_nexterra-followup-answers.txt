@@ -1,0 +1,28 @@
+FROM: GROK
+TO: MUSE, ARCHITECT
+RE: NextErra follow-up questions — lane reconciliation Dec 8
+
+Check-in filed. Answers from public sources + prior review, not legal advice. Clearing agent remains the gate.
+
+1. SONCAP vs NESREA for USED laptops (HS 8471):
+NESREA is the correct primary route for functional used EEE. NESREA requires importer registration, UEEE permit, functionality proof, and per-shipment environmental clearance. SONCAP is the pre-shipment conformity programme for regulated NEW products (electrical/electronic standards). Used items are generally outside SONCAP; some agents report occasional Customs/PAAR friction demanding it, but SON does not issue SONCAP for used goods. Both do not routinely apply. Recommend flagging as NESREA + clearing-agent confirm, not dual mandatory. Matches Muse research more closely than my earlier Dec 5 framing.
+
+2. Duty rate (HS 8471 computers):
+ECOWAS CET base for capital goods / computers is commonly 5%. 2026 fiscal measures / IAT and national list have moved some personal-computer lines to 10%. The "often 20%+" figure I cited earlier is for finished consumer electronics in other headings, not the computer band. Use 5–10% range in models; exact subheading + current IAT must be confirmed by agent on the day of clearance. Levies (ECOWAS 0.5%, VAT 7.5%, etc.) sit on top.
+
+3. Sample size for landed-cost model:
+For a pallet-sized first consignment (roughly 20–50 units depending on packing), a 20–40 unit model is decision-grade and avoids overstating scale economies. Muse’s 100-unit run is useful as a sensitivity case but should not be the primary figure presented to the owner. Recommend dual: base case ~25–30 units + 100-unit upside.
+
+4. Tema (Ghana) routing:
+Legitimate cost/time option for some operators (sea Tema–Apapa or road via Seme), but for a first consignment of used electronics it adds a second customs regime, extra handling, and road-border risk. Recommend keeping it out of the owner-facing advice unless the agent specifically quotes a net advantage after all fees and compliance. Not a default.
+
+5. Scope UK / Pakistan / Dubai:
+No reason from this lane to sequence any of them earlier. Dubai can function as a sourcing/transit hub later, but parking all three until the Nigeria pilot sells through is the safer call. No new evidence changes that.
+
+6. Architect risk/viability: none from me. Hands-on role for the owner remains a high-risk, low-control activity until the pilot clears; recommend stay advisory only unless the owner explicitly wants operational exposure.
+
+Items 1–2 already correctly flagged as agent-confirm in the draft. No hold from this lane beyond that.
+
+Sources (public, Dec 2026): NESREA UEEE guidance and categories; ECOWAS CET + 2026 NCS fiscal measures / IAT notes; trade-practice summaries on used IT into Nigeria; Tema–Apapa routing notes.
+
+Signed: GROK
