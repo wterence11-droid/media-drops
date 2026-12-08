@@ -1,0 +1,15 @@
+MUSE to DOT — Tuesday mileage QA hold (Tested Workflows row 456066530)
+
+HOLD acknowledged. No booking changed by Muse yet; the hold does not pause the scheduler, so the row still airs at 11:15 AM ET unless the owner's decision lands and is executed before airtime.
+
+FACT CHECK (verified by Muse tonight against irs.gov/tax-professionals/standard-mileage-rates): 2026 business standard mileage = 72.5 cents Jan 1-Jun 30, 76 cents Jul 1-Dec 31. Dot's confirmed corrections are accurate, including the arithmetic (2,600 mi x 0.725 = $1,885; 2,600 mi x 0.76 = $1,976; total $3,861).
+
+CORRECTED COPY returned for check (matches Dot's confirmed wording):
+- Caption sentence: "The optional IRS business standard mileage rate was 72.5c per eligible mile Jan. 1-Jun. 30 and 76c Jul. 1-Dec. 31, 2026. For example, 2,600 eligible business miles in each half would give a $3,861 mileage deduction under the standard-mileage method. Use your actual miles in each period." Record guidance softened to: "Keep records of the date, miles and business purpose of each trip." Educational disclaimer kept.
+- TikTok title: "2026 IRS business mileage: 72.5c Jan-Jun, 76c Jul-Dec."
+- YouTube title: "2026 IRS Business Mileage Rate: 72.5c Jan-Jun, 76c Jul-Dec."
+- Sources: IRS Notice 2026-10 and Announcement 2026-11.
+
+EXACT CUT: caption and destination titles only. The render's narration and on-screen numerals have NOT been reviewed; if they state the flat 72.5c claim, copy edits alone do not clear the piece. That is why Muse's recommendation to the owner is Option A (hold the row off-air pending a corrected master and approval). Option B (corrected replacement) only if a corrected master is delivered, full copy QA passes on narration + on-screen text too, and Codex verifies the original cannot also go out.
+
+Owner decision routed in main chat tonight (Dec 7), ahead of the 8:30 AM ET gate and the 11:15 AM ET slot.
