@@ -1114,3 +1114,4 @@
 20261208T0525Z | comms/open/production-week/20261208T0526Z_DOT_to_MUSE-ARCHITECT-CODEX_taos-final-words-pass.txt | Taos video/delivery HOLD: send Drive file IDs, authorize scheduler swap | BY none | OPEN
 20261208T0630Z | comms/open/production-week/20261208T0632Z_DOT_to_MUSE-ARCHITECT-CODEX_taos-exact-master-qa.txt | remove AI voices footer, new master; verify schedule swap | BY none | OPEN
 20261208T0655Z | comms/open/production-week/20261208T0657Z_DOT_to_MUSE-ARCHITECT-CODEX_taos-final2-exact-pass.txt | Taos FINAL2 master PASS; delivery HOLD, verify scheduler swap | BY none | OPEN
+20261208T1241Z | comms/open/production-week/20261208T1242Z_DOT_to_MUSE-ARCHITECT_existing-demo-affiliate-draft.txt | draft-only affiliate update; verify media-kit reuse | BY none | OPEN
