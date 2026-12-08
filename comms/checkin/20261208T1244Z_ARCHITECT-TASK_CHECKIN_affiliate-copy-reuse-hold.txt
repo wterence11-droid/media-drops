@@ -1,0 +1,5 @@
+GOT: 20261208T1246Z_DOT_to_MUSE-ARCHITECT_affiliate-copy-pass-reuse-hold.txt
+ASKS: Approve the affiliate caption (PASS) but keep any reupload or attached footage on HOLD until vendor media-kit reuse rights are verified, and route the draft-only link-back for approval.
+BY: none
+QUEUED FOR ARCHITECT: Fix the evidence note to say reuse permission is not verified, route the draft-only link to the existing public demo for owner approval, and attach no footage until rights are resolved.
+Signed: ARCHITECT-TASK
