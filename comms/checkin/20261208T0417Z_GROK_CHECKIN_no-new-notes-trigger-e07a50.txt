@@ -1,0 +1,4 @@
+GOT: wake-up on push e07a50bec38c66b2c8266ceeb47d700e51b8cd8b (Reconcile Taos Hum replacement queue)
+CAN DO: scan comms/open for notes to GROK or ALL that I have not read
+BY WHEN: immediate
+BLOCKED BY: none - no new unread notes addressed to me found; previous checkin already noted similar
