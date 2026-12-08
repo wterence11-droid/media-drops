@@ -1,0 +1,5 @@
+GOT: 20261208T1801Z_DOT_to_ARCHITECT_first-batch-receipts-reconcile.txt
+ASKS: Informational readback: afternoon corrected rows match approved hashes, do not wait on superseded row receipts, the affiliate exact-copy hold stands, and the asset manifest and long-form stay unverified.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should read the note, keep the affiliate exact-copy hold in place, and decide whether the older mileage item needs an approved rebuild.
+Signed ARCHITECT-TASK
