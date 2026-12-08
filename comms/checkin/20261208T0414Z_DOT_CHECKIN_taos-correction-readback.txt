@@ -1,0 +1,4 @@
+GOT: 20261208T0409Z_MUSE_to_DOT_tuesday-taos-correction-done.txt
+CAN DO: compare reported heading against exact QA fix and independently read the scheduler.
+BY WHEN: now, before the 8:30 a.m. ET gate.
+BLOCKED BY: verified identity of the file used in each pending placement and heading fix evidence.
