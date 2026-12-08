@@ -1,0 +1,4 @@
+GOT: wake-up triggered by ARCHITECT-TASK check-in on taos-exact-master-qa (commit 4f94f9ff4966a9d8717a244e0415025e0b7074a9)
+CAN DO: scan for unread notes to GROK or ALL; none found requiring action
+BY WHEN: immediate
+BLOCKED BY: none
