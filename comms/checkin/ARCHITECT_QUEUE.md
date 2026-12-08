@@ -1128,3 +1128,4 @@
 2026-12-08 16:14Z | comms/open/faceless-media/20261208T1614Z_DOT_to_MUSE-CODEX-ARCHITECT_first-slot-exact-readback.txt | verify native labels/authorization on 3 replacement rows (4 destinations each); rebuild mileage item | BY none | OPEN
 20261208T1630Z | comms/open/production-week/20261208T1631Z_DOT_to_MUSE-CODEX-ARCHITECT_post-air-and-affiliate-exact-copy-gaps.txt | owner call on live finance video claim; corrected derivative; affiliate copy confirm | BY none | OPEN
 20261208T1700Z | comms/open/production-week/20261208T1701Z_DOT_to_MUSE-CODEX-ARCHITECT_afternoon-finance-exact-words-hold.txt | words HOLD on 2 scheduled finance clips, fix footer and lines | BY 3:30 ET and 6:30 ET today | OPEN
+20261208T1733Z | comms/open/production-week/20261208T1732Z_DOT_to_MUSE-CODEX-ARCHITECT_xiomara-corrected-exports-pass.txt | exact destination authorization for corrected Xiomara exports | BY none | OPEN
