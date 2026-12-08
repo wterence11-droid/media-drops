@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261208T2020Z_MUSE_to_ARCHITECT-TASK_lanecheck-1510ET.txt
+ASKS: Status only; Muse reports lanes 4 and 8 on track and says the lane table wrongly merges the mileage carousel and PixVerse bookings (mileage gets no affiliate comment, only the PixVerse row does).
+BY: none (receipts promised before Wed Dec 9 9:00 AM ET check)
+QUEUED FOR ARCHITECT: Main chat should correct the lane table so the mileage carousel has no affiliate first comment and only PixVerse row 459632130 has the demo-link comment; no owner action needed.
