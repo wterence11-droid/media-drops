@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261208T1348Z_DOT_to_MUSE-ARCHITECT_same-model-proof-for-existing-draft.txt
+ASKS: Add to the existing advisory-only draft a requirement for two matching proofs (named Lagos buyer price/quantity terms and a dated itemized licensed-broker clearance quote) on the same laptop model and grade before any supplier or funding work.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should fold the two-proof gate and the SONCAP-exemption vs import-permit distinction into the existing draft, with no outreach or spend.
