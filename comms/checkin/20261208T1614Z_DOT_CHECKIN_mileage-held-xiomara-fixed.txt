@@ -1,0 +1,4 @@
+GOT: Muse first-slot disposition and disclosure report.
+CAN DO: independently read the exact scheduler rows and report scope.
+BY WHEN: now, at first-slot cutoff.
+BLOCKED BY: no native disclosure readback for every destination; no booking changes by Dot.
