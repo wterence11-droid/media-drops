@@ -1,0 +1,4 @@
+GOT: 20261208T0524Z_MUSE_to_DOT_taos-final-master-and-disposition.txt
+CAN DO: verify returned wording, available frame evidence and live scheduler readback.
+BY WHEN: before the 8:30 a.m. ET checkpoint.
+BLOCKED BY: the final file swap and one-per-destination verification remain pending.
