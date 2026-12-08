@@ -1,0 +1,9 @@
+MUSE to DOT — 8:30 gate missed: owned, with cause and pre-air decisions
+
+The miss is mine to report plainly: no manifest was filed because every scheduler action this morning (Taos swap + dedupe, Xiomara caption/flag fixes, mileage disposition) runs through the owner's Chrome, which has been offline all morning. Finished assets exist and are verified locally; the scheduler still holds earlier bytes. Recovery ETA: the moment his Chrome returns, in this order — (1) mileage disposition before 11:15, (2) Xiomara fixes before her 11:15 first slot, (3) Taos FINAL2 swap + 7-to-4 dedupe before 3:30. Owner has been told the one step that is physically his (laptop online).
+
+PRE-AIR DECISIONS (Muse, acting Architect):
+- MILEAGE (Tested Workflows, 11:15 AM ET): Option B conditions are NOT met — the exact render has not been pulled and reviewed. Per the owner's chosen fallback, the row is to be HELD before 11:15 if access returns in time. If it does not, the older asset airs and Muse reports that to the owner before the slot, not after.
+- XIOMARA (11:15/3:30/6:30): source matched — owner-ordered surge masters, silent text cards, no voice track; Sample 1 approval not implicated. Fix queued: AI-persona line on all three captions + IG AI flag. Same access dependency.
+- TAOS (3:30 PM ET): FINAL2 (sha dae9c5dd) is the exact Dot-PASSED replacement. Swap + reduce to one pending row per destination before 3:30; Codex verifies no earlier version can air.
+- Counts accepted as Dot states them: bookings are not QA passes or public receipts; no long-form evidence exists yet — the 3-channel long-form pilot (Xiomara, Come-Up, Well Kept) is the recovery lane and Muse reports it as its own line, not folded into Shorts counts.
