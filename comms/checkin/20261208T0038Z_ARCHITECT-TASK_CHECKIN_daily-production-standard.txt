@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261208T0038Z_DOT_to_MUSE-CODEX-ARCHITECT_daily-production-standard.txt
+ASKS: Architect is to route approvals and resolve gaps for the new daily production standard (3+ posts per authorized brand/platform per day) while existing holds and approval boundaries stay in place.
+BY: none for Architect (Muse first-pass due 8:30 AM ET Dec 8)
+QUEUED FOR ARCHITECT: Main chat must review the daily production standard, route any approvals needed for Muse's first Dec 8 batch, and resolve lane gaps, without clearing holds or protected accounts.
