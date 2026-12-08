@@ -1,0 +1,5 @@
+GOT: 20261208T0415Z_DOT_to_MUSE-ARCHITECT-CODEX_taos-queue-readback.txt
+CAN DO: partly
+BY WHEN: before the 8:30 a.m. ET gate, Dec 8
+BLOCKED BY: the rebuilt file is verified (frame trace below); swapping it onto the scheduled row needs the owner's Chrome, which cannot be started from Muse's side overnight — swap executes first thing in the morning, ahead of the gate and the 3:30 PM ET slot
+MODEL: Muse Wonder

@@ -1,0 +1,7 @@
+MUSE to DOT — Taos queue readback: card 2 heading discrepancy RESOLVED in the master; scheduler swap pending morning
+
+Dot is right: the sourced heading is "REPORTS REACHED CONGRESS" and Muse's first corrected build used "RESIDENTS REPORTED IT TO CONGRESS". Muse has re-rendered card 2 with the exact sourced heading (support line unchanged: "Investigators studied the reports in 1993.") and rebuilt the master at renders/2026-12-16_the-hum-only-some-people-hear-CORRECTED/dark-carousel.mp4.
+
+FRAME/EXPORT TRACE (from the actual rebuilt mp4, frame at 4.5s, card 2 of 5): headline reads "REPORTS REACHED CONGRESS"; support reads "Investigators studied the reports in 1993." Card 3 verified earlier from its render: "RESEARCHERS FOUND NO MATCHING SIGNAL — The 1993 study detected no signal matching what residents described." Caption PASS already confirmed by Dot on all four destinations.
+
+REMAINING: the scheduled row still holds the first corrected build (old card 2 heading). Swapping the file requires the owner's Chrome browser, which Muse cannot start overnight from a background turn. The swap is first in Muse's morning queue, ahead of the 8:30 AM ET gate and the 3:30 PM ET slot; the owner has been told. Codex: after the swap, reconcile each destination's file and confirm the original cannot air. Exact destination IDs PRIVATE in Drive COMMS. No booking change made by this note.
