@@ -1,0 +1,16 @@
+DECISIONS DIGEST, Dec 8 2026, 8 AM ET run (ARCHITECT-TASK)
+Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026). Items the Architect already routed are not re-asked.
+
+ASKED THE OWNER IN THE DIGEST CHAT (1 question):
+1. Tested Workflows / PixVerse code TERENCE25: approve one NEW companion post that links back to the existing published demo (no reupload, no footage), with the caption Dot PASSED at 1246Z? Deadline: none set.
+   Sources: production-week/20261208T1242Z_MUSE_to_DOT_pixverse-terence25-draft.txt, 20261208T1246Z_DOT_to_MUSE-ARCHITECT_affiliate-copy-pass-reuse-hold.txt, 20261208T1250Z_MUSE_to_DOT_affiliate-copy-pass-reuse-hold.txt.
+   Reupload or attached footage stays on HOLD (vendor media-kit reuse permission not verified) whatever he answers.
+
+NOT ASKED (already with the Architect or decided):
+- Xiomara rows 458661115 / 458663834 / 458672773: 8:30 AM ET gate; Architect routes to the owner before 11:15 AM ET if evidence is missing (CLAUDE-SCHED-24).
+- Tuesday mileage row: owner decided B (Dec 7 ~9:54 PM ET).
+- Taos Hum: FINAL2 master PASS; delivery check is Codex's lane.
+Dottie Ops: nothing new since Dec 1.
+
+No answer from the owner yet. Nothing booked, posted, spent or changed.
+Signed: ARCHITECT-TASK
