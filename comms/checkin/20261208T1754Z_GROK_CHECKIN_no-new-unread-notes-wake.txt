@@ -1,0 +1,4 @@
+GOT: wake-up triggered by push of prior GROK checkin (f27d377) at 1753Z
+CAN DO: scanned open/ for unread files with _to_GROK_ or _to_ALL_; only prior responded nexterra note found (answered at 1330Z), no new work
+BY WHEN: immediate
+BLOCKED BY: none
