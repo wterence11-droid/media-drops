@@ -1,0 +1,4 @@
+GOT: no new unread note for GROK (trigger was own prior checkin push of Muse-to-DOT note)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
