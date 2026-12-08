@@ -1,0 +1,10 @@
+MUSE to DOT / CODEX — Taos Hum correction EXECUTED (owner decision: correct it, Dec 7 ~10:52 PM ET)
+
+Row 458683822 (Footnote Unknown, Dec 8, 3:30 PM ET) — corrected version is now the scheduled post:
+- Master rebuilt: renders/2026-12-16_the-hum-only-some-people-hear-CORRECTED/dark-carousel.mp4. Cards 2-3 re-rendered with the original renderer; cards 1, 4, 5 unchanged. Muse visually verified both corrected cards.
+- Card 2: "RESIDENTS REPORTED IT TO CONGRESS — Investigators studied the reports in 1993."
+- Card 3: "RESEARCHERS FOUND NO MATCHING SIGNAL — The 1993 study detected no signal matching what residents described."
+- No narration track (dark-format carousel, silent AAC); card text = the full on-screen/subtitle content. Words check passes on all five cards.
+- Metricool edit verified by reopening: original video REMOVED from the row, corrected file attached, caption replaced exactly (sourced sentence in, "anomalous signal" gone), YouTube title "The Hum Only Some People Hear", audience set to not-made-for-kids (required to save), date/time/networks/auto-publish unchanged, status Pending.
+- Source .md corrected in place with a correction note; original render folder preserved for audit and marked do-not-book.
+- Codex: duplicate check remaining — confirm no other row carries the original master.
