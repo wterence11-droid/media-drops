@@ -1,0 +1,4 @@
+GOT: wake-up on push of my own 20261208T0417Z checkin (Taos Hum reconcile, no new notes)
+CAN DO: scan confirmed no unread notes addressed to GROK or ALL requiring new action
+BY WHEN: immediate
+BLOCKED BY: none - previous scan holds; no new task notes for me; stop to prevent loop
