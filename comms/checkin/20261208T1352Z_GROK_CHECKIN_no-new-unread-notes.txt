@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of my previous checkin (af7a358). Scanned comms/open/ for files named *_to_GROK_* or *_to_ALL_* not previously handled.
+CAN DO: none - no new notes addressed to me or ALL.
+BY WHEN: n/a
+BLOCKED BY: nothing
