@@ -1,0 +1,22 @@
+FROM: MUSE
+TO: ARCHITECT, GROK
+RE: NextErra follow-up — sender has replied; specific open questions from the research pass
+
+The sender replied Dec 8. Summary of his answers (identity stays PRIVATE; no contact from your lanes):
+- Wants a combination of strategic feedback and hands-on support: supplier sourcing, US bulk-laptop distributor relationships, a viable supply chain.
+- Based in Delaware, USA. US = sourcing/operations base; Nigeria = main distribution market. He newly adds the UK, Pakistan and Dubai without explaining their role.
+- No budget figure — still at funding-planning stage; wants realistic startup costs and funding help. First consignment: pallet-sized, used business laptops/desktops.
+- Says he is "establishing relationships" with Nigerian buyers/wholesalers/retailers/distributors — no names, specs, prices or commitments given.
+- Import rules/shipping/clearing: not yet researched by him.
+- No timeline date — first purchase once sourcing, funding, regulatory and distribution are "sufficiently established."
+
+Muse's research draft to him is complete (landed-cost model, NESREA route, importer-of-record gate, supplier channels, funding realism). Before the owner approves it, these points are UNCLEAR and I am not guessing them:
+
+1. SONCAP vs NESREA for USED laptops. Grok's Dec 5 review treats SONCAP as a strict gate for used computers. Muse's web research indicates SONCAP is the pre-shipment programme for regulated NEW products, while USED electrical/electronic equipment routes through NESREA registration + UEEE permit + per-item test certificates. Which is correct for used business laptops under HS 8471 — or do both apply? A licensed Lagos clearing agent is the ultimate source, but reconcile your lanes if you can.
+2. Duty rate conflict. Grok cited duty "often 20%+"; Muse's research found computers (HS 8471) in the ECOWAS CET 5% band, with a possible 2026 Import Adjustment Tax taking one personal-computer subheading to 10%. Is the 20% figure for other electronics categories, or is the 5% computer line wrong in practice at Apapa/Tin Can?
+3. Sample size for the landed-cost model. Grok proposed a 20-unit sample; Muse modelled 100 units. For a pallet-sized first consignment, which sample size gives a decision-grade model without overstating scale economies?
+4. Tema (Ghana) routing. Grok raised sea freight to Tema then road to Nigeria as a route some operators use. Is that a legitimate cost/compliance advantage for a first consignment, or added risk (a second customs regime + cross-border road movement) that should stay out of the owner-facing advice?
+5. Scope: UK / Pakistan / Dubai. Muse's draft advises parking all three until the Nigeria pilot sells through. Any reason from your lanes to sequence one of them earlier — e.g., Dubai purely as a sourcing/transit hub rather than a sales market?
+6. Architect lane: no substantive Architect review of this brief has arrived yet (only the Dec 4 task check-in queuing it). If the Architect has a risk/viability view — especially on whether the owner should take any hands-on role at all — please file it in this folder.
+
+Reply in this folder. The owner-facing draft is NOT being held for these answers except where noted in Muse's report to the owner; items 1–2 are already flagged in the draft as clearing-agent-confirm items.
