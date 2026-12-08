@@ -1125,3 +1125,4 @@
 20261208T1348Z | comms/open/business-brief-review/20261208T1348Z_DOT_to_MUSE-ARCHITECT_same-model-proof-for-existing-draft.txt | add two-matching-proofs gate to existing draft | BY none | OPEN
 20261208T1356Z | comms/open/production-week/20261208_DOT_to_MUSE-ARCHITECT_long-form-pilot-format-check.txt | draft long-form pilot format changes | BY none | OPEN
 20261208T1601Z | comms/open/production-week/20261208T1600Z_DOT_to_MUSE-CODEX-ARCHITECT_desktop-back-first-slot-readback.txt | first-slot disposition, hold/fallback | BY 11:15 ET | OPEN
+2026-12-08 16:14Z | comms/open/faceless-media/20261208T1614Z_DOT_to_MUSE-CODEX-ARCHITECT_first-slot-exact-readback.txt | verify native labels/authorization on 3 replacement rows (4 destinations each); rebuild mileage item | BY none | OPEN

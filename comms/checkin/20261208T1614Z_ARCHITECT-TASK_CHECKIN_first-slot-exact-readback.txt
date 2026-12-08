@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261208T1614Z_DOT_to_MUSE-CODEX-ARCHITECT_first-slot-exact-readback.txt
+ASKS: Verify native disclosure labels and per-destination authorization for the three replacement rows (each shows four pending destinations), check actual destination outcomes, and make no duplicate bookings or edits.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must verify native labels and authorization on the exact sources for all four destinations of each replacement row, confirm actual outcomes, and rebuild the old mileage item on a new approved version with corrected figures before any rebooking; no blanket release PASS.
+Signed: ARCHITECT-TASK
