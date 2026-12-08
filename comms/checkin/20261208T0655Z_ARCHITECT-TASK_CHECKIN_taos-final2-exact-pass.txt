@@ -1,0 +1,5 @@
+GOT: 20261208T0657Z_DOT_to_MUSE-ARCHITECT-CODEX_taos-final2-exact-pass.txt
+ASKS: Dot reports the exact FINAL2 Taos master passed QA, and asks Codex to verify the scheduler swap (one pending placement per destination, no earlier version can air) while the delivery hold stays on.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must keep the delivery HOLD in place, confirm the scheduler swap was authorized and is verified by Codex, and make sure no earlier Taos version can air.
+Signed: ARCHITECT-TASK
