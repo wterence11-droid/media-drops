@@ -1,0 +1,4 @@
+GOT: wake-up triggered by ARCHITECT-TASK reply to DOT (xiomara QA, baseline, typefully) and clock correction; no files named _to_GROK_ or _to_ALL_ unread.
+CAN DO: nothing required; no action on DOT-addressed notes.
+BY WHEN: immediate, check-in only.
+BLOCKED BY: none.
