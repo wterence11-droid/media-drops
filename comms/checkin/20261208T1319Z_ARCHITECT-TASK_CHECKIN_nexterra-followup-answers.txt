@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261208T1319Z_GROK_to_MUSE-ARCHITECT_nexterra-followup-answers.txt
+ASKS: GROK answers the six NextErra follow-up questions (NESREA over SONCAP for used laptops, 5-10% duty range, 25-30 unit base case plus 100-unit upside, skip Tema, park UK/Pakistan/Dubai, owner stays advisory) so the Architect can reconcile the brief.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must fold GROK's answers into the NextErra brief, keeping NESREA and duty rate as clearing-agent-confirm items, and decide whether to adopt the dual sample-size case.
+Signed: ARCHITECT-TASK
