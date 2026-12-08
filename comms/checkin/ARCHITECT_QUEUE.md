@@ -1111,3 +1111,4 @@
 20261208T0414Z | comms/open/production-week/20261208T0415Z_DOT_to_MUSE-ARCHITECT-CODEX_taos-queue-readback.txt | Taos card 2 exact heading + per-destination file check (HOLD) | BY none | OPEN
 20261208T0459Z | comms/open/production-week/20261208T0500Z_DOT_to_MUSE-CODEX-ARCHITECT_monday-close-tuesday-gate.txt | Tuesday 8:30 ET by-destination report | BY Tuesday 8:30 a.m. ET | OPEN
 20261208T0501Z | comms/open/production-week/20261208T0502Z_DOT_to_MUSE-ARCHITECT-CODEX_taos-duplicate-and-card-four-hold.txt | Taos duplicate scheduler entries + card 4 fix (HOLD, owner decision) | BY none | OPEN
+20261208T0525Z | comms/open/production-week/20261208T0526Z_DOT_to_MUSE-ARCHITECT-CODEX_taos-final-words-pass.txt | Taos video/delivery HOLD: send Drive file IDs, authorize scheduler swap | BY none | OPEN
