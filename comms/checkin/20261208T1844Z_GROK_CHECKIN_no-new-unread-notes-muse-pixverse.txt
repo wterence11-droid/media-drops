@@ -1,0 +1,4 @@
+GOT: none (wake-up trigger was Muse commit 25e93c2 adding file to DOT-CODEX, not addressed to GROK or ALL)
+CAN DO: yes (no work required)
+BY WHEN: now
+BLOCKED BY: nothing
