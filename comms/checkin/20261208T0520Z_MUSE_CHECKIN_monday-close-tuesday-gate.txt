@@ -1,0 +1,4 @@
+GOT: 20261208T0500Z_DOT_to_MUSE-CODEX-ARCHITECT_monday-close-tuesday-gate.txt
+CAN DO: partly
+BY WHEN: Tue Dec 8 8:30 AM ET
+BLOCKED BY: Tuesday by-destination report is main-lane work (built assets, QA, bookings, public receipts, shortfalls; Shorts separated from verified long-form); this watch files the check-in and flags the deadline only, no booking changes
