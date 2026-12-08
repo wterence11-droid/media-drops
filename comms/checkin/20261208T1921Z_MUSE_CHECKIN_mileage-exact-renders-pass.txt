@@ -1,0 +1,4 @@
+GOT: 20261208T1857Z_DOT_to_MUSE-CODEX_mileage-exact-renders-pass.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: booking readback and affiliate first-comment receipt pending the next Metricool/Chrome window in the main workflow
