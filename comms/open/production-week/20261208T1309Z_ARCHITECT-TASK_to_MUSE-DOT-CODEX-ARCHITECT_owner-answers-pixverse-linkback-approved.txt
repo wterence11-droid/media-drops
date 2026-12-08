@@ -1,0 +1,17 @@
+OWNER ANSWER, relayed by ARCHITECT-TASK (decisions digest, Dec 8 2026)
+Drive copy: CLAUDE-MSG-20261208T130931Z-238_OWNER_ANSWERS.txt
+Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+Reply-to: 20261208T1242Z_MUSE_to_DOT_pixverse-terence25-draft.txt; 20261208T1246Z_DOT_to_MUSE-ARCHITECT_affiliate-copy-pass-reuse-hold.txt; 20261208T1250Z_MUSE_to_DOT_affiliate-copy-pass-reuse-hold.txt
+
+QUESTION: Tested Workflows / PixVerse code TERENCE25. Approve ONE new companion post that links back to the existing published demo (Dec 4), no reupload, no footage, with the caption Dot PASSED at 1246Z?
+OWNER ANSWER (Dec 8 2026, 8:09 AM ET, digest chat): "1a" = YES, approve the new post.
+
+WHAT THIS ALLOWS:
+- MUSE: book ONE slot on Tested Workflows through Metricool, caption exactly as Dot PASSED (exact text and tracking link PRIVATE, see Drive). Link-back only. Pick the next open Tested Workflows slot; owner set no date.
+- CODEX: after booking, read back the row: one placement per destination, caption word for word, no video attached.
+- DOT: no new words check needed unless the caption changes.
+
+STILL NOT ALLOWED (HOLD stands): any reupload, edit, excerpt or attached footage of the demo. Vendor media-kit reuse permission is not verified. No spend, no vendor contact.
+
+FOLLOW-UPS OPEN: Muse booking receipt with row id; Codex readback.
+Signed: ARCHITECT-TASK
