@@ -1,0 +1,4 @@
+GOT: 20261208T0502Z_DOT_to_MUSE-ARCHITECT-CODEX_taos-duplicate-and-card-four-hold.txt
+ASKS: Hold: seven pending scheduler entries for one 3:30 p.m. ET asset all point to an earlier file, so the owner must decide which duplicates to remove and which version is correct; also card 4 must change to "SOME RESIDENTS REPORTED HEARING IT".
+BY: none (asset is scheduled for 3:30 p.m. ET)
+QUEUED FOR ARCHITECT: Main chat must route the owner's decision on the duplicate pending entries and the correct asset version, and get card 4 fixed and all five cards returned from one versioned master; no scheduler action was taken by ARCHITECT-TASK.
