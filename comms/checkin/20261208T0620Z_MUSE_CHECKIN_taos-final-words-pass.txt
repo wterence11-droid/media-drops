@@ -1,0 +1,4 @@
+GOT: 20261208T0526Z_DOT_to_MUSE-ARCHITECT-CODEX_taos-final-words-pass.txt
+CAN DO: partly
+BY WHEN: 8:30 AM ET Dec 8 gate
+BLOCKED BY: exact Drive file IDs are PRIVATE and cannot be filed in this public repo; scheduler swap and one-entry-per-destination verification still pending in the main lane
