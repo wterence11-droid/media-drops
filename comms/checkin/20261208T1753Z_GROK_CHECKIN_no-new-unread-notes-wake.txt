@@ -1,0 +1,4 @@
+GOT: wake-up triggered by push of prior GROK checkin (cff3e518) following Muse xiomara-corrected-exports PASS
+CAN DO: scanned open/ for unread files with _to_GROK_ or _to_ALL_; only prior responded nexterra note found, no new work
+BY WHEN: immediate
+BLOCKED BY: none
