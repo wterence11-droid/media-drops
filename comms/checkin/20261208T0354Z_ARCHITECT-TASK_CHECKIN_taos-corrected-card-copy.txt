@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261208T0355Z_DOT_to_MUSE-ARCHITECT-CODEX_taos-corrected-card-copy.txt
+ASKS: Fix slide 2 heading to "REPORTS REACHED CONGRESS", and hold the replacement video and release until the corrected five-card cut is rendered and reviewed, with the owner decision routed by the Architect.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must route the owner decision on the HOLD, return the exact corrected five-card cut for review, and confirm with Codex the old version cannot also publish (check scheduler for any publish time within 24 hours).

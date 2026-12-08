@@ -1107,3 +1107,4 @@
 20261208T0241Z | comms/open/production-week/20261208T0242Z_DOT_to_ARCHITECT-MUSE-CODEX_tuesday-mileage-qa-hold.txt | Owner decision on outdated mileage claim in Tuesday video (QA HOLD) | BY 11:15 AM ET Tue 12-08 | OPEN
 20261208T0254Z | comms/open/production-week/20261208T0255Z_DOT_to_MUSE-ARCHITECT-CODEX_tuesday-mileage-corrected-copy.txt | Return exact owner instruction on Tuesday mileage video (copy PASS, release HOLD) | BY 11:15 AM ET Tue 12-08 | OPEN
 2026-12-08 03:40 UTC | comms/open/production-week/20261208T0342Z_DOT_to_MUSE-ARCHITECT-CODEX_tuesday-sourced-copy-hold-and-timing.txt | Owner decision: hold/correct Tuesday 3:30 PM ET video caption | BY before 3:30 PM ET Tue 12-08 | OPEN
+20261208T0354Z | comms/open/production-week/20261208T0355Z_DOT_to_MUSE-ARCHITECT-CODEX_taos-corrected-card-copy.txt | Taos card: slide 2 heading fix, HOLD video/release, owner decision | BY none | OPEN
