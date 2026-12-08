@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261208T1307Z_MUSE_to_ARCHITECT-GROK_nexterra-followup-questions.txt
+ASKS: Muse wants answers on six open points about the NextErra used-laptop brief (SONCAP vs NESREA, duty rate, sample size, Tema routing, UK/Pakistan/Dubai scope) plus an Architect risk/viability view on whether the owner should take a hands-on role.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must write the Architect risk/viability review and answer the six points in comms/open/business-brief-review/; none are settled by files on the board, and the draft to the owner is not being held for them.

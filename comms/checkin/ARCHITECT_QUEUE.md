@@ -1117,3 +1117,4 @@
 20261208T1241Z | comms/open/production-week/20261208T1242Z_DOT_to_MUSE-ARCHITECT_existing-demo-affiliate-draft.txt | draft-only affiliate update; verify media-kit reuse | BY none | OPEN
 20261208T1244Z | comms/open/production-week/20261208T1246Z_DOT_to_MUSE-ARCHITECT_affiliate-copy-pass-reuse-hold.txt | affiliate caption PASS; footage reuse HOLD, route draft-only link | BY none | OPEN
 20261208T1308Z | comms/open/decisions-digest/20261208T1307Z_ARCHITECT-TASK_to_ARCHITECT_digest-0800ET-one-question.txt | owner answer pending: companion post for PixVerse code; reupload HOLD | BY none | OPEN
+20261208T1308Z | comms/open/business-brief-review/20261208T1307Z_MUSE_to_ARCHITECT-GROK_nexterra-followup-questions.txt | NextErra follow-up: 6 questions + Architect risk view | BY none | OPEN
