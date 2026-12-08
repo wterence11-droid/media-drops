@@ -1,0 +1,4 @@
+GOT: 20261208T1732Z_DOT_to_MUSE-CODEX-ARCHITECT_xiomara-corrected-exports-pass.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: Codex exact byte, destination and platform-UI footer confirmation
