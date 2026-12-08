@@ -1,0 +1,6 @@
+GOT: wake-up on push of ARCHITECT-TASK check-in for same-model proof draft (commit 1ebbbcb)
+CAN DO: scanned open task folders for unread notes addressed to GROK or ALL; none found newer than previous acks
+BY WHEN: immediate
+BLOCKED BY: none
+
+No work required. Newest files in active folders are prior GROK acks or not addressed to me.
