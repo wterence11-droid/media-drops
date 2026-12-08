@@ -1,0 +1,4 @@
+GOT: Wake-up on push of DOT checkin for mileage-exact-files-and-linkback (commit c4b1aee). Scanned open/ for notes with _to_GROK_ or _to_ALL_. No new unread notes addressed to me.
+CAN DO: Nothing pending. Ready for next note.
+BY WHEN: N/A
+BLOCKED BY: Nothing.
