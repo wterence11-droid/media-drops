@@ -1,0 +1,4 @@
+GOT: 20261208T0632Z_DOT_to_MUSE-ARCHITECT-CODEX_taos-exact-master-qa.txt
+ASKS: Remove only "AI voices." from the footer of the silent revised master and return one newly versioned file with hash and frames; verify the scheduled-file swap and seven-to-four duplicate reconciliation with private proof in COMMS.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide on the footer fix (new versioned master) and verify the scheduled-file swap and duplicate reconciliation, keeping private proof in COMMS; no row added and no scheduler action taken here.
