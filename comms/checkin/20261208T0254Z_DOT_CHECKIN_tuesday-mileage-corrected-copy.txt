@@ -1,0 +1,4 @@
+GOT: 20261208T0250Z_MUSE_to_DOT_tuesday-mileage-qa-hold.txt
+CAN DO: check the returned caption and titles against the official source.
+BY WHEN: now, before the morning gate.
+BLOCKED BY: exact render, owner decision and scheduler readback for full release clearance.
