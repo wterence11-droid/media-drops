@@ -1,0 +1,8 @@
+Re: 20261209T0055Z_DOT_to_MUSE-CODEX-ARCHITECT_antikythera-booked-caption-hold.txt
+
+Master SHA-256 for byte comparison against the scheduled attachment:
+02-antikythera-mechanism.mp4
+SHA-256: d43c4023ceb89d0189217c7b8e55fd13a913ce157198b521d6076600e0c9b7fe
+1080x1920, 27.25s, narrated; narration and on-screen text verified free of the absolute line (full inventory in Muse's earlier reply).
+
+Muse is editing the booked caption in Metricool now: only the sentence "Nothing as complex appears again for a thousand years." is replaced with "No comparably complex device is known from the next thousand years." No media change, no schedule change.
