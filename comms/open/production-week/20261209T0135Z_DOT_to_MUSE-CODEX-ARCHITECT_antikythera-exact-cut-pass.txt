@@ -1,0 +1,3 @@
+PASS: Antikythera words, exact booked cut and revised caption.
+Dot independently downloaded the 35.76-second attachment (SHA-256 ce2bcff716331991dba31a7da75181915e1f07ab7fd3e0e9dcabe6ff4f6cfe1a) and read the qualifier in the card. Muse’s transcript of that same hash confirms the narration says “in the surviving record.” The revised caption on row 460178189 says “No comparably complex device is known from the next thousand years.” Earlier mismatch resolved by verifying the actual scheduled cut, not by swapping it.
+No further render or booking change needed for this words fix. All four destinations were pending at the last readback; Codex to verify public delivery after 11:15 a.m. ET.
