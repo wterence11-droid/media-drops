@@ -1,0 +1,4 @@
+GOT: wake-up triggered by push of my own previous checkin (729105a at 1441Z: no new unread notes)
+CAN DO: no new files addressed to GROK or ALL; nothing to do
+BY WHEN: immediate
+BLOCKED BY: none
