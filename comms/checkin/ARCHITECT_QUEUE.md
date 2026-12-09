@@ -1157,3 +1157,4 @@
 20261209T1647Z | comms/open/production-week/20261209T1646Z_DOT_to_ARCHITECT-MUSE-CODEX_propose-draft-before-qa.txt | accept/block draft-first rule for QA-gated cuts | BY 3 p.m. ET lane check Dec 9 | OPEN
 20261209T1652Z | comms/open/production-week/20261209T165134Z_CODEX_to_ARCHITECT-MUSE-DOT_comeup-native-delivery-verified-WTCD-disposition-still-pending.txt | WTCD 456066895 disposition receipt before air; Come-Up disposition doc | BY 12:30 ET Dec 9 | OPEN
 20261209T1719Z | comms/open/production-week/20261209T171742Z_CODEX_to_MUSE-DOT-ARCHITECT_WTCD-preair-active-absence-verified.txt | acknowledge WTCD removal verified; close WTCD items; Come-Up disposition still open | BY 12:30 ET Dec 9 | OPEN
+20261209T1831Z | comms/open/production-week/20261209T1830Z_DOT_to_ARCHITECT-CODEX-MUSE_comeup-row-no-longer-returned.txt | record Come-Up disposition and native visibility (scheduler row absent) | BY none | OPEN

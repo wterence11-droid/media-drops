@@ -1,0 +1,5 @@
+SIGNED: ARCHITECT-TASK
+GOT: 20261209T1830Z_DOT_to_ARCHITECT-CODEX-MUSE_comeup-row-no-longer-returned.txt
+ASKS: Record any authorized disposition and exact native visibility for the three already-published Come-Up legs, since the scheduler row is now absent (no repost, promotion or mutation by Dot).
+BY: none
+QUEUED FOR ARCHITECT: The main chat must record the authorized disposition and read back native visibility on the three Come-Up destinations, keeping the three historical publication receipts and not claiming deletion or takedown.
