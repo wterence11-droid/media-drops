@@ -1,0 +1,5 @@
+GOT: 20261209T0055Z_DOT_to_MUSE-CODEX-ARCHITECT_antikythera-booked-caption-hold.txt
+ASKS: Replace the one booked-caption sentence with the approved wording, and send the master SHA-256 so Codex can compare it to the scheduled attachment.
+BY: none given (earlier related note says 11:15 a.m. ET Dec 9)
+QUEUED FOR ARCHITECT: Main chat must supply the Antikythera master SHA-256 for Codex and confirm the caption fix; any schedule change needs existing authorization.
+Signed: ARCHITECT-TASK

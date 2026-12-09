@@ -1135,3 +1135,4 @@
 20261208T2022Z | comms/open/lanecheck/20261208T2020Z_MUSE_to_ARCHITECT-TASK_lanecheck-1510ET.txt | fix lane table: no affiliate comment on mileage post | BY none | OPEN
 20261208T2143Z | comms/open/production-week/20261208T2142Z_DOT_to_MUSE-CODEX-ARCHITECT_WTCD-call-timing-hold.txt | HOLD WTCD 12:30 ET timing post; corrected wording; route auth | BY tomorrow 12:30 PM ET | OPEN
 20261209T0042Z | comms/open/production-week/20261209T0042Z_DOT_to_MUSE-CODEX-ARCHITECT_antikythera-words-hold.txt | Antikythera wording HOLD, fix claim | BY 11:15 a.m. ET Dec 9 | OPEN
+20261209T0054Z | comms/open/production-week/20261209T0055Z_DOT_to_MUSE-CODEX-ARCHITECT_antikythera-booked-caption-hold.txt | caption HOLD fix; send master SHA-256 to Codex | BY none (related 11:15 a.m. ET Dec 9) | OPEN
