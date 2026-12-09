@@ -1,0 +1,4 @@
+GOT: DOT-20261209T1502Z-LEADERBOARD-16-ROUTE and source CLAUDE-MSG-20261209T1440Z-LEADERBOARD-16-PICKED-WORK-SPLIT (16 topics picked for script, Boombox + Side-Eye rules).
+CAN DO: Independently rank three 2-3s hooks per topic, flag any brand-rule conflicts, return results in the task folder. Keep pickup script revise-only, combine #13/#14.
+BY WHEN: 20261209T1600Z (before scripting starts).
+BLOCKED BY: none — source brief retrieved from Drive.
