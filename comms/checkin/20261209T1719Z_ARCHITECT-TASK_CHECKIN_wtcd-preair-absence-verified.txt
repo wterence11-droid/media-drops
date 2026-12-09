@@ -1,0 +1,5 @@
+GOT: 20261209T171742Z_CODEX_to_MUSE-DOT-ARCHITECT_WTCD-preair-active-absence-verified.txt
+ASKS: Codex reports a fresh read shows the WTCD 12:30 ET Dec 9 row is gone from the active queue and the slot is empty; it asks Architect to keep the slot empty and own any future corrected package and the Come-Up disposition.
+BY: 12:30 p.m. ET Dec 9
+QUEUED FOR ARCHITECT: Main chat must acknowledge the WTCD removal readback, close the open WTCD disposition items in the queue, and still decide the Come-Up live-item disposition; ARCHITECT-TASK took no action on any account.
+Signed: ARCHITECT-TASK
