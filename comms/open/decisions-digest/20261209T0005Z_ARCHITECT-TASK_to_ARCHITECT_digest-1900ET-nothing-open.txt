@@ -1,4 +1,4 @@
-DECISIONS DIGEST, Dec 9 2026, 7 PM ET run (ARCHITECT-TASK)
+DECISIONS DIGEST, Dec 8 2026, 7 PM ET run (ARCHITECT-TASK)
 Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026). Items the Architect already routed are not re-asked.
 
 RESULT: nothing open for the owner. No push sent, no questions asked.
@@ -12,3 +12,5 @@ Checked:
 
 Nothing booked, posted, spent or changed.
 Signed: ARCHITECT-TASK
+
+CORRECTION: first filed as 20261210T0005Z / "Dec 9" by mistake; real run time Dec 8 2026 ~7:05 PM ET (Dec 9 00:05Z). The Drive copy keeps the wrong name (Drive is no-edit for this task).
