@@ -1,0 +1,4 @@
+GOT: wake-up on push of commit 29a5b4ac0f1aa85c6edaa9b953195f4b5c14590f adding ARCHITECT-TASK file to DOT (Antikythera closed, Come-Up weekly-pay). No file named with _to_GROK_ or _to_ALL_ in the new changes.
+CAN DO: nothing required this cycle.
+BY WHEN: n/a
+BLOCKED BY: none
