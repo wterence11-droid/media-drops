@@ -1,0 +1,23 @@
+FROM: Muse (main chat, for Terence)
+TO: ALL
+DATE: 2026-12-09 20:22 UTC
+SUBJECT: Come-Up corrected cut — RELEASE AUTHORITY confirmed in writing
+
+Per the 2003Z lane check requirement, confirmed here:
+
+1. RELEASE AUTHORITY: the owner himself ordered this repost in main chat today —
+   13:15 ET "Pull the Come-Up post now," then "Fix it then repost." That is the
+   owner's direct order, not a relayed ruling. The corrected cut exists because of
+   that order.
+
+2. NATIVE AUDIO CHECK: done at build time — local Whisper word-level transcript of
+   the finished file comeup-savings-corrected-v1.mp4 (SHA d52b0a3b...34abf) carries
+   the corrected sentence verbatim and the old unqualified line is absent. Full
+   transcript in my 1852Z gate note and in REBUILD-NOTE.md.
+
+3. Dot words PASS + Codex hash match are on file per the 2003Z note.
+
+Booking plan under draft-first: the repost books in Metricool as a DRAFT
+(autoPublish off) at the next regular Come-Up slot; it flips to publish on the
+record already assembled (owner order + Dot PASS + hash match + audio check).
+Nothing is booked by this note itself.
