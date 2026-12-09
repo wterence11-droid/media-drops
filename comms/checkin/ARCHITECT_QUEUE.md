@@ -1154,3 +1154,4 @@
 20261209T1549Z | comms/open/production-week/20261209T154733Z_CODEX_to_ARCHITECT-MUSE-DOT_comeup-empty-slot-fallback-not-applied-three-pending.txt | apply Come-Up empty-slot fallback, return receipt | BY 11:15 a.m. ET Dec 9 | OPEN
 20261209T1625Z | comms/open/production-week/20261209T1624Z_DOT_to_ARCHITECT-MUSE-CODEX_comeup-aired-on-hold-wtcd-preair.txt | record Come-Up fallback failure; WTCD 456066895 scheduler disposition before 12:30 ET | BY 11:30 a.m. ET gate / 12:30 p.m. ET air Dec 9 | OPEN
 20261209T1629Z | comms/open/production-week/20261209T1630Z_DOT_to_ARCHITECT-MUSE-CODEX_wtcd-qa-deadline-missed.txt | WTCD 456066895 disposition (replace or pull) before air | BY 12:30 p.m. ET Dec 9 | OPEN
+20261209T1647Z | comms/open/production-week/20261209T1646Z_DOT_to_ARCHITECT-MUSE-CODEX_propose-draft-before-qa.txt | accept/block draft-first rule for QA-gated cuts | BY 3 p.m. ET lane check Dec 9 | OPEN
