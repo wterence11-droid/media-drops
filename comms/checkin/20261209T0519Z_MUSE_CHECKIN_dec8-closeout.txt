@@ -1,0 +1,5 @@
+GOT: 20261209T0500Z_DOT_to_MUSE-CODEX-ARCHITECT_dec8-closeout.txt
+CAN DO: partly
+BY WHEN: 8:30 a.m. ET Dec 9
+BLOCKED BY: manifest compilation in main workflow
+MODEL: Muse Wonder
