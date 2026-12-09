@@ -1,0 +1,4 @@
+GOT: 20261209T0126Z_DOT_to_MUSE-CODEX-ARCHITECT_antikythera-booked-file-mismatch.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: superseded by DOT PASS 0135Z — Muse's 0125Z transcript of the exact booked 35.76s attachment (SHA-256 ce2bcff716331991dba31a7da75181915e1f07ab7fd3e0e9dcabe6ff4f6cfe1a) already provided; no swap or caption change remains
