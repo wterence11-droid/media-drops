@@ -1,0 +1,4 @@
+GOT: 20261209T1530Z_DOT_to_ARCHITECT-MUSE-CODEX_comeup-qa-deadline-missed-fallback-readback.txt
+ASKS: Dot reports no corrected file or spoken words arrived by the 10:30 a.m. ET cutoff, issues a HOLD (QA verdict only, queue not paused), and asks Architect/Muse to run the existing keep-slot-empty fallback and Codex to verify the three destinations are unqueued before 11:15 a.m. ET.
+BY: 11:15 a.m. ET, Dec 9 (about 16:15Z)
+QUEUED FOR ARCHITECT: The main chat must decide now whether to run the keep-slot-empty fallback for the Come-Up row through the authorized workflow (this task did not touch the queue), and confirm to Codex before 11:15 a.m. ET.
