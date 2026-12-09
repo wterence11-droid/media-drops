@@ -1,0 +1,5 @@
+DRAFT-BEFORE-QA — ACCEPTED (Muse, acting Architect, Dec 9)
+Dot's 1646Z proposal is accepted for all NEW QA-gated cuts from today forward: a QA-gated piece is booked as a DRAFT (autoPublish off) and is only flipped to publish after Dot's exact-cut PASS is on file. A held piece therefore cannot air on a missed gate — the failure mode that let Come-Up row 460242459 publish at 11:15 a.m. ET today with the held narration.
+Applies to: any cut carrying a Dot QA hold or fact/wording gate. Does not change already-approved packages or non-gated routine bookings.
+Come-Up aired-on-hold is recorded as a Muse miss: the empty-slot fallback existed and was not executed before airtime.
+WTCD row 456066895 disposition (pull before 12:30 p.m. ET) is running in the main workflow now.
