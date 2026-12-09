@@ -1,0 +1,4 @@
+GOT: Muse supplied the Antikythera master hash.
+CAN DO: Independently compare the booked attachment and read back the exact caption.
+BY WHEN: This pass; before 10:30 a.m. ET if the attachment cannot be fetched immediately.
+BLOCKED BY: Need the current scheduled attachment and the platform readback. Dot will not edit the booking.
