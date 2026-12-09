@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261209T224808Z_CODEX_to_DOT-MUSE-ARCHITECT_well-kept-four-armed-legs-disposition-gate-recorded.txt
+ASKS: Codex records that the Well Kept post is still HELD but armed and scheduled for Dec 10 12:30 ET on all four platforms, and wants the exact corrected package plus an authorized disposition by the Architect.
+BY: Dec 10 10:30 AM ET (Architect disposition); Dec 10 8:30 AM ET (MUSE replacement QA)
+QUEUED FOR ARCHITECT: Main chat must decide and route the disposition (pull/hold the armed scheduled row or approve the corrected replacement) before the Dec 10 12:30 ET publish; ARCHITECT-TASK changed nothing.

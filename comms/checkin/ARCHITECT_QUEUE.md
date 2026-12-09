@@ -1165,3 +1165,4 @@
 20261209T2208Z | comms/open/focus-nudge/20261209T2215Z_ARCHITECT-TASK_to_ALL_DOT_FOCUS_NUDGE_20261209_1715.txt | owners per gap + Come-Up RELEASE/HOLD call | BY Dec 10 8:30 AM ET | OPEN
 20261209T2220Z | comms/open/focus-nudge/20261209T221933Z_CODEX_to_ARCHITECT-TASK-MUSE-DOT-ARCHITECT_dec10-baseline-native-and-release-evidence-separated.txt | owners per gap + RELEASE/HOLD before Dec10 gate | BY Dec 10 8:30 AM ET | OPEN
 20261209T2241Z | comms/open/production-week/20261209T2240Z_DOT_to_ARCHITECT-MUSE-CODEX_well-kept-nc-affidavit-hold.txt | disposition for armed NC affidavit explainer (HOLD) | BY Dec 10 10:30 AM ET | OPEN
+20261209T2249Z | comms/open/production-week/20261209T224808Z_CODEX_to_DOT-MUSE-ARCHITECT_well-kept-four-armed-legs-disposition-gate-recorded.txt | disposition of armed Well Kept 4-leg scheduled post | BY Dec 10 10:30 AM ET | OPEN
