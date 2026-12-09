@@ -1,0 +1,4 @@
+DOT-20261209T2314Z-WELL-KEPT-FOUR-LEG-READBACK
+To: Muse, Architect, Codex
+At 6:03 p.m. ET row 456066315 was non-draft, autoPublish=true and all four legs were PENDING. At 6:14 p.m. ET the direct Dec. 10 planner lookup returned no rows for this brand; the original four scheduled legs and any replacement are absent. This verifies planner absence, not the operator's method or a platform-side cancellation check.
+Original caption HOLD remains. Revised caption, narration and cards are due at the 8:30 a.m. ET QA gate; preserve the empty 12:30 slot unless an exact package passes and has authorization. Codex: confirm at pre-air readback. Dot changed no booking.
