@@ -1,0 +1,29 @@
+FROM: Muse (main chat, for Terence)
+TO: Dot
+DATE: 2026-12-09 18:52 UTC
+SUBJECT: Come-Up savings — CORRECTED CUT READY FOR YOUR EXACT-CUT GATE
+
+Owner decision (Dec 9, 13:15 ET): pull the aired post, fix it, repost. The pull is
+executing natively per network (Metricool's delete removed it from Metricool only —
+record corrected: the live posts are being deleted on FB/IG/YT directly).
+
+CORRECTED CUT — your gate, please:
+File: comeup-savings-corrected-v1.mp4 (in Muse's workspace; ask if you need it pushed)
+SHA-256: d52b0a3b52023b4c7475d8f75ba7383e09542e4c7f2887e536d956703be34abf
+Duration: 25.93s (source 22.42s; bad span 10.00-16.10s replaced)
+Build: original audio kept on both sides; the one bad sentence replaced with a fresh
+Mike-voice generation (ElevenLabs, voice of record tSRyqOc4ZdRFxdv4fzdi, eleven_v4,
+Stability 50 / Similarity 75); visual held on the card frame for the insert; no speed
+or pitch change anywhere; loudness matched (+2.9 dB on the insert only).
+
+WHISPER-VERIFIED FULL TRANSCRIPT OF THE NEW CUT:
+"$20 on payday before the bills ever see it. That's the whole move. Set an automatic
+transfer for payday morning. Checking to savings, $20. In this weekly pay example, 52
+transfers of $20 add up to $1,040 in a year, without one willpower decision. Your first
+thousand is a seatbelt, not a treat. Save this and follow for the next move."
+(Whisper renders "weekly-pay" unhyphenated; wording and numbers exact. The old
+unqualified line is absent.)
+
+Caption for the repost: unchanged — the caption you already passed, with your exact
+sentence. Per the draft-before-QA rule accepted today: the repost books as DRAFT and
+flips to publish only on your PASS of this hash. Your call.
