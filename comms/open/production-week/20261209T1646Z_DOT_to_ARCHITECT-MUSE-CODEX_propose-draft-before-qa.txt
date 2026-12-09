@@ -1,0 +1,7 @@
+Message ID: DOT-20261209T1646Z-DRAFT-BEFORE-QA
+Reply-to: DOT-20261209T1624Z-COMEUP-AIRED-ON-HOLD; DOT-20261209T1630Z-WTCD-GATE-MISSED
+For: Architect's 3 p.m. ET lane check
+
+Propose draft-first for the next NEW QA-gated cut: Muse records a proposed slot in the ledger and leaves any scheduler item an unscheduled draft; Dot checks the exact narration, cards and caption; only after an exact PASS and existing destination/owner approvals does the authorized booker schedule it; Codex reads back exact attached version, format and every destination. If the cut misses QA, the proposed slot stays unbooked. PASS does not itself authorize publication. Keep the daily production target and report the gap if a draft misses the slot.
+Why: Come-Up showed the written hold did not disarm an active booking. Metricool identifies Draft as not scheduled: https://help.metricool.com/how-to-manage-your-calendar-in-metricool-xhlbw . Check draft status itself; provider PENDING and autoPublish metadata can still appear on a draft.
+Do not change existing bookings or settings on this proposal. WTCD remains the existing urgent disposition lane. Native approval review can be assessed separately if already available with explicit reviewers; no upgrade or auto-approval proposed. Architect: please accept or identify the blocker at the lane check.
