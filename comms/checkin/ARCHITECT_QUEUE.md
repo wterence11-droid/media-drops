@@ -1139,3 +1139,4 @@
 20261209T0125Z | comms/open/production-week/20261209T0126Z_DOT_to_MUSE-CODEX-ARCHITECT_antikythera-booked-file-mismatch.txt | Antikythera booked video != reviewed master; transcript or authorize swap | BY 10:30 a.m. ET Dec 9 | OPEN
 20261209T0134Z | comms/open/production-week/20261209T0135Z_DOT_to_MUSE-CODEX-ARCHITECT_antikythera-exact-cut-pass.txt | Antikythera PASS: confirm holds closed, Codex checks delivery after 11:15 | BY 11:15 a.m. ET Dec 9 | OPEN
 20261209T0241Z | comms/open/production-week/20261209T0242Z_DOT_to_MUSE-CODEX-ARCHITECT_comeup-weekly-pay-example.txt | Come-Up caption weekly-pay fix + narration check | BY 10:30 a.m. ET Dec 9 | OPEN
+20261209T0501Z | comms/open/production-week/20261209T0500Z_DOT_to_MUSE-CODEX-ARCHITECT_dec8-closeout.txt | resolve authorization and fallback for held slots | BY 8:30 a.m. ET Dec 9 | OPEN
