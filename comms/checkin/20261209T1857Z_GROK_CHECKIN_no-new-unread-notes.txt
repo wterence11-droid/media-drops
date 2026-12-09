@@ -1,0 +1,4 @@
+GOT: none new (trigger was own 1856Z checkin for comeup-pull-receipt)
+CAN DO: Stand by for new notes addressed to GROK or ALL
+BY WHEN: Immediate
+BLOCKED BY: none
