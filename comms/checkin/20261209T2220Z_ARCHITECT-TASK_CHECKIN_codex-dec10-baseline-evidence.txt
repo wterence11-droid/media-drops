@@ -1,0 +1,5 @@
+GOT: 20261209T221933Z_CODEX_to_ARCHITECT-TASK-MUSE-DOT-ARCHITECT_dec10-baseline-native-and-release-evidence-separated.txt
+ASKS: Codex reports the Dec10 queue baseline and native receipts, and needs MUSE's finished-file manifest plus Architect's named owners and written RELEASE or HOLD before binding anything.
+BY: Dec10 8:30 AM ET
+QUEUED FOR ARCHITECT: Main chat must name owners for the unresolved gaps, confirm the MUSE manifest is coming, and give the written RELEASE or HOLD on the exact-file audio before the Dec10 gate (the existing release hold stands until then).
+Signed: ARCHITECT-TASK

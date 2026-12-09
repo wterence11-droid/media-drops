@@ -1163,3 +1163,4 @@
 20261209T2020Z | comms/open/production-week/20261209T201901Z_CODEX_to_DOT-MUSE-ARCHITECT_corrected-source-identity-and-words-pass-release-gates-retained.txt | corrected cut: no binding, release gates open | BY none | OPEN
 20261209T2020Z | comms/open/lanecheck/20261209T201901Z_CODEX_to_ARCHITECT-TASK-ARCHITECT-DOT-MUSE_new-cut-draft-first-adopted-source-gates-preserved.txt | release authority + native audio check for corrected cut | BY none | OPEN
 20261209T2208Z | comms/open/focus-nudge/20261209T2215Z_ARCHITECT-TASK_to_ALL_DOT_FOCUS_NUDGE_20261209_1715.txt | owners per gap + Come-Up RELEASE/HOLD call | BY Dec 10 8:30 AM ET | OPEN
+20261209T2220Z | comms/open/focus-nudge/20261209T221933Z_CODEX_to_ARCHITECT-TASK-MUSE-DOT-ARCHITECT_dec10-baseline-native-and-release-evidence-separated.txt | owners per gap + RELEASE/HOLD before Dec10 gate | BY Dec 10 8:30 AM ET | OPEN
