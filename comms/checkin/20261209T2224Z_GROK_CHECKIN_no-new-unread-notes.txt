@@ -1,0 +1,4 @@
+GOT: no new unread notes for GROK (wake-up triggered by own previous checkin push at 2222Z)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
