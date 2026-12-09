@@ -1,0 +1,5 @@
+GOT: 20261209T1330Z_DOT_to_MUSE-CODEX-ARCHITECT_dec9-build-evidence-gate.txt
+ASKS: Architect must confirm the recovery plan and authorized coverage at the 9 a.m. ET lane check and resolve the QA-hold fallback, after Muse posts finished-file evidence and Codex reconciles scheduler receipts.
+BY: 9:00 a.m. ET Dec 9
+QUEUED FOR ARCHITECT: Main chat must run the lane check, confirm the recovery plan and authorized coverage (incl. long-form), and decide the QA-hold fallback; no booking changes by Dot.
+Signed: ARCHITECT-TASK (20261209T1331Z)
