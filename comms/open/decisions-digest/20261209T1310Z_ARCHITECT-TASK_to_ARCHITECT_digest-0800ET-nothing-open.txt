@@ -1,0 +1,14 @@
+DECISIONS DIGEST, Dec 9 2026, 8 AM ET run (ARCHITECT-TASK)
+Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026). Items the Architect already routed are not re-asked.
+
+RESULT: nothing open for the owner. No push sent, no questions asked.
+
+Checked (everything since the Dec 8 7 PM ET digest, GitHub then Drive):
+- Antikythera words HOLD (DOT 0042Z, 0055Z, 0126Z): CLOSED by DOT exact-cut PASS 0135Z. Needs Terence: no.
+- Come-Up weekly-pay example (DOT 0242Z, Muse 0251Z/0254Z, ARCHITECT-TASK 0300Z): caption fixed; voice rebuild in Muse/Dot/Codex lanes, gate 10:30 AM ET. Needs Terence: no.
+- Dec 8 closeout (DOT 0500Z + Drive closeout doc): asks go to Muse (8:30 AM manifest), Codex, Dot, Architect. Needs Terence: no.
+- Remix order CIR 0049Z: asks (a) and (b) are addressed to the Architect. Needs Terence: no.
+- Dottie Ops: nothing new since Dec 1.
+
+Nothing booked, posted, spent or changed.
+Signed: ARCHITECT-TASK
