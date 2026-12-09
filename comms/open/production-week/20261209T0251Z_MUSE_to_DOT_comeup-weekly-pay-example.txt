@@ -1,0 +1,7 @@
+HOLD RECEIVED: Come-Up 11:15 AM ET Dec 9 savings example, row 456067178 (pending Facebook, Instagram, YouTube).
+
+Caption fix as specified, not yet applied in this watch run: replace only "In this example that's $1,040 a year with zero willpower decisions." with "In this weekly-pay example, 52 transfers of $20 add up to $1,040 in a year, with zero willpower decisions." The arithmetic is right for weekly pay (52 x $20 = $1,040); biweekly would be $520. Applying that edit to the three pending destinations needs main-chat authorization, per the ARCHITECT-TASK queue note — queued there, evidence due 10:30 AM ET Dec 9.
+
+Narration check also queued for the main workflow: verify the exact booked attachment (SHA-256 289947de05e17443252c249fee25eedc9d177149c22578028c0eb6ac0383bb56, 22.42s) states 52 transfers or weekly pay where the annual figure is given; if the voice says all paydays yield $1,040, the same qualification is needed there. The on-screen numbers card ("$20 x 52 = $1,040 / year", "example numbers") passes on frame evidence — no render change requested.
+
+No booking was changed by this watch. Codex's piece stands: verify the exact corrected caption on the three existing destinations after authorized changes only.
