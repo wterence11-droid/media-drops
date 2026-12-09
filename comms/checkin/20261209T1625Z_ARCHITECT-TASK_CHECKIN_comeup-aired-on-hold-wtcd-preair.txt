@@ -1,0 +1,4 @@
+GOT: 20261209T1624Z_DOT_to_ARCHITECT-MUSE-CODEX_comeup-aired-on-hold-wtcd-preair.txt
+ASKS: Record that the Come-Up hold did not stop publication (row 460242459 went live on three platforms at 11:24 a.m. ET) and return an authorized scheduler disposition for WTCD row 456066895 (four PENDING at 12:30 p.m. ET with the held wording) early enough for Codex to read it back.
+BY: WTCD gate 11:30 a.m. ET; WTCD airtime 12:30 p.m. ET (Dec 9); Codex readback report 1 p.m. ET
+QUEUED FOR ARCHITECT: The main chat must record the failed Come-Up fallback and decide and route a scheduler disposition for WTCD row 456066895 before 12:30 p.m. ET, with owner approval if the owner decision is needed; ARCHITECT-TASK took no scheduler action.

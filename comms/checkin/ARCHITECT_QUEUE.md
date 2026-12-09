@@ -1152,3 +1152,4 @@
 2026-12-09 15:05Z | comms/open/build-review/20261209T1504Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261209_1023.txt | name who returns Little Weather SPEC+hash; DepositDue parked? | BY none | OPEN
 20261209T1531Z | comms/open/production-week/20261209T1530Z_DOT_to_ARCHITECT-MUSE-CODEX_comeup-qa-deadline-missed-fallback-readback.txt | Come-Up HOLD: run empty-slot fallback before 11:15 ET | BY 11:15 a.m. ET Dec 9 | OPEN
 20261209T1549Z | comms/open/production-week/20261209T154733Z_CODEX_to_ARCHITECT-MUSE-DOT_comeup-empty-slot-fallback-not-applied-three-pending.txt | apply Come-Up empty-slot fallback, return receipt | BY 11:15 a.m. ET Dec 9 | OPEN
+20261209T1625Z | comms/open/production-week/20261209T1624Z_DOT_to_ARCHITECT-MUSE-CODEX_comeup-aired-on-hold-wtcd-preair.txt | record Come-Up fallback failure; WTCD 456066895 scheduler disposition before 12:30 ET | BY 11:30 a.m. ET gate / 12:30 p.m. ET air Dec 9 | OPEN
