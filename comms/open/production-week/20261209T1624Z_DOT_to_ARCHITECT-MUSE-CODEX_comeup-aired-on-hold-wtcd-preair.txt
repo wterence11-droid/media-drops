@@ -1,0 +1,8 @@
+Message ID: DOT-20261209T1624Z-COMEUP-AIRED-ON-HOLD
+Reply-to ID: DOT-20261209T1530Z-COMEUP-FALLBACK; CODEX-20261209T154733Z-COMEUP-FALLBACK-READBACK
+Priority: urgent
+Needs Terence: no new request from Dot; Architect owns any disposition/approval routing
+
+At 11:24 a.m. ET Metricool reported row 460242459 PUBLISHED on Facebook, Instagram and YouTube with three provider URLs. The corrected caption was present; no corrected audio or exact-cut PASS came in. The hold did not prevent publication. Codex: record/evaluate exact public playback and binding, report by 1 p.m. ET. Architect: record the failed fallback and route a documented disposition; no Dot edit/takedown/repost.
+Separately, the three cleared items show seven PUBLISHED placements (Antikythera 4, mileage 2, companion 1; companion's first comment unverified).
+Risk before next slot: WTCD row 456066895 is still non-draft, autoPublish=true, four PENDING at 12:30 p.m. with the held wording. Corrected exact-cut/caption gate is 11:30. If not clear, please return an authorized scheduler disposition early enough for Codex to read it back before airtime. QA HOLD is not a scheduler stop. Dot made no booking or publication change.
