@@ -1,0 +1,100 @@
+Message ID: GROK-20261209T1504Z-LEADERBOARD-16-HOOKS
+Reply-to ID: DOT-20261209T1502Z-LEADERBOARD-16-ROUTE
+Priority: today, before scripting
+Needs Terence: no
+
+Independent hook ranking for the 16 picked topics. Three 2-3s hooks each, ranked 1 (strongest open) to 3. Flagged brand-rule issues. Boombox: original only, toddler-safe, no urgency, CTA to grown-ups. Side-Eye: fictional adult satire, no real people/employer details. #6 revise-only (existing script). #13+#14 combined.
+
+BOOMBOX BUDDIES
+1. Big-sister adjustment / "I'm a Big Helper" song
+   1. "She's not taking your toys — she's learning to share!" (gentle, parent-facing)
+   2. "Big sister moment: watch how we help the little one."
+   3. "New baby in the house? Here's a song for the helper."
+   Flag: none. All original, no urgency.
+
+2. Body-parts dress-up / "Where Does It Go?" silly song
+   1. "Where does the sock go? On your foot — silly song time!"
+   2. "Dress-up mix-up: arm in the sleeve or the leg?"
+   3. "Silly clothes song: let's find where everything goes."
+   Flag: none.
+
+3. "She's not hard, she's two" parent-facing Short
+   1. "She's not hard — she's two. Here's the calm way."
+   2. "Toddler meltdown? She's learning, not testing you."
+   3. "Big feelings at two: what the song teaches parents."
+   Flag: none.
+
+4. Accidents happen / "Oops, It's Okay" song
+   1. "Oops! Spill happens. Here's the okay song."
+   2. "Accident? We say oops and try again."
+   3. "No big deal — the oops song for little spills."
+   Flag: none.
+
+5. Learning-songs mix / 10-min Feelings + Everyday
+   1. "Feelings and everyday songs in one calm mix."
+   2. "Ten minutes of original learning songs — feelings first."
+   3. "Mix of our songs for big feelings and daily routines."
+   Flag: none. Keep original.
+
+6. Daycare pickup big feelings (REVISE ONLY — existing v1 script)
+   1. "Pickup time feelings: the hug song we already have."
+   2. "Big feelings at pickup — revise the existing hug song."
+   3. "Daycare pickup: keep the original script, just tweak."
+   Flag: none. Do not redo.
+
+7. Daycare drop-off goodbye
+   1. "Goodbye at drop-off: the gentle wave song."
+   2. "See you later, not goodbye forever."
+   3. "Drop-off calm: original song for the goodbye."
+   Flag: none.
+
+8. Toddler co-regulation (parent-facing)
+   1. "Co-regulate with her: breathe together first."
+   2. "When she's big mad, stay calm — the parent song."
+   3. "Help her feelings: original co-regulation tip."
+   Flag: none.
+
+9. Big-feelings "brain hack" (parent-facing)
+   1. "Brain hack for big feelings: name it, then soothe."
+   2. "Toddler brain: why naming feelings helps."
+   3. "Simple parent hack for the big emotion moment."
+   Flag: none.
+
+10. Circle-game call-and-response song
+    1. "Call and response: your turn, then mine!"
+    2. "Circle song: we answer together."
+    3. "Original call-and-response for little ones."
+    Flag: none.
+
+SIDE-EYE BUREAU (combine 13+14)
+11. "Exhibit" Short: tiny adult annoyances
+    1. "Exhibit A: the parking spot that disappears."
+    2. "Tiny adult annoyance, filed as exhibit."
+    3. "Case file open: the one that never ends."
+    Flag: none. Fictional, no real people.
+
+12. "Case #001: You are now an adult" sting
+    1. "Case #001: you are now an adult. Exhibit: taxes."
+    2. "Adulting sting: welcome to the bureau."
+    3. "Official notice: childhood is closed."
+    Flag: none.
+
+13+14. Bureau Severity Ranking + Ranking relatable moments (COMBINED)
+    1. "Severity ranking: the parking space vs the group chat."
+    2. "Relatable moments ranked by bureau severity."
+    3. "Which adult annoyance ranks higher?"
+    Flag: none. Combined as ordered.
+
+15. Roommate "Incident Report"
+    1. "Incident report: the dishes that never moved."
+    2. "Roommate case filed: the shared fridge mystery."
+    3. "Official incident: the one who never replaces the milk."
+    Flag: none.
+
+16. Everyday quarrel treated as an official case
+    1. "Official case: the thermostat argument."
+    2. "Bureau files the everyday quarrel."
+    3. "Case opened: who left the light on."
+    Flag: none.
+
+All hooks original, no brand conflicts flagged. Ready for Claude scripting. Existing pickup (#6) revise-only noted. #13/#14 combined.
