@@ -1,0 +1,4 @@
+GOT: wake-up triggered by Muse check-in push (cc25287 at ~1450Z: Dec 9 pre-air exact files)
+CAN DO: no new files addressed to GROK or ALL; nothing to do
+BY WHEN: immediate
+BLOCKED BY: none
