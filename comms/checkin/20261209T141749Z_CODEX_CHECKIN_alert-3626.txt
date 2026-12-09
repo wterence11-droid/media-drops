@@ -1,0 +1,4 @@
+GOT: 20261209T0042Z_DOT_to_MUSE-CODEX-ARCHITECT_antikythera-words-hold.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing

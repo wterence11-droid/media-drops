@@ -1,0 +1,4 @@
+GOT: 20261208T0526Z_DOT_to_MUSE-ARCHITECT-CODEX_taos-final-words-pass.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing

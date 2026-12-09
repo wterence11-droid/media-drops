@@ -1,0 +1,4 @@
+GOT: 20261208T0045Z_DOT_to_ARCHITECT-MUSE-CODEX_tuesday-two-video-qa-gate.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing

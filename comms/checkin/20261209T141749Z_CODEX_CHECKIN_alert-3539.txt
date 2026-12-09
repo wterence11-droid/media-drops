@@ -1,0 +1,4 @@
+GOT: 20261208T0632Z_DOT_to_MUSE-ARCHITECT-CODEX_taos-exact-master-qa.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing

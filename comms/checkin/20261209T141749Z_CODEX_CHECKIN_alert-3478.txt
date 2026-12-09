@@ -1,0 +1,4 @@
+GOT: 20261207T1520Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261207_1023.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: Controlling SPEC and existing builder evidence require lookup

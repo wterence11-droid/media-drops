@@ -1,0 +1,4 @@
+GOT: 20261208T1330Z_DOT_to_MUSE-CODEX-ARCHITECT_first-batch-evidence-gate.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing

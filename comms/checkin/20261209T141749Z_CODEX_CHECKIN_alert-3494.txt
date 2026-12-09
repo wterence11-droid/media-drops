@@ -1,0 +1,4 @@
+GOT: 20261207T2000Z_DOT_to_CODEX-ARCHITECT_midday-receipts-resolved.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
