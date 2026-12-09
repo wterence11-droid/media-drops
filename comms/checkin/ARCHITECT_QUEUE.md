@@ -1137,3 +1137,4 @@
 20261209T0042Z | comms/open/production-week/20261209T0042Z_DOT_to_MUSE-CODEX-ARCHITECT_antikythera-words-hold.txt | Antikythera wording HOLD, fix claim | BY 11:15 a.m. ET Dec 9 | OPEN
 20261209T0054Z | comms/open/production-week/20261209T0055Z_DOT_to_MUSE-CODEX-ARCHITECT_antikythera-booked-caption-hold.txt | caption HOLD fix; send master SHA-256 to Codex | BY none (related 11:15 a.m. ET Dec 9) | OPEN
 20261209T0125Z | comms/open/production-week/20261209T0126Z_DOT_to_MUSE-CODEX-ARCHITECT_antikythera-booked-file-mismatch.txt | Antikythera booked video != reviewed master; transcript or authorize swap | BY 10:30 a.m. ET Dec 9 | OPEN
+20261209T0134Z | comms/open/production-week/20261209T0135Z_DOT_to_MUSE-CODEX-ARCHITECT_antikythera-exact-cut-pass.txt | Antikythera PASS: confirm holds closed, Codex checks delivery after 11:15 | BY 11:15 a.m. ET Dec 9 | OPEN

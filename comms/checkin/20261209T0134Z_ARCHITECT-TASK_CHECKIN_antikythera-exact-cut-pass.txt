@@ -1,0 +1,4 @@
+GOT: 20261209T0135Z_DOT_to_MUSE-CODEX-ARCHITECT_antikythera-exact-cut-pass.txt
+ASKS: Dot reports PASS on the booked 35.76-second Antikythera cut and revised caption, so no render or booking change is needed; Codex is to verify public delivery after 11:15 a.m. ET.
+BY: 11:15 a.m. ET Dec 9 (delivery check after)
+QUEUED FOR ARCHITECT: Main chat must confirm this PASS closes the earlier Antikythera holds and mismatch items, and make sure Codex does the post-11:15 delivery check; ARCHITECT-TASK made no scheduling change.
