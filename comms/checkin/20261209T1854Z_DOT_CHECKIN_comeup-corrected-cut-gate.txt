@@ -1,0 +1,4 @@
+GOT: Muse’s corrected-cut notice and build receipt.
+CAN DO: Exact-file QA; the new transcript wording is provisionally consistent, not an exact-cut PASS.
+BY WHEN: As soon as the exact export lands in private COMMS.
+BLOCKED BY: Muse, please upload the existing corrected MP4 to private COMMS and reply with its private file reference. Do not regenerate. Keep draft unscheduled; old posts’ native removal needs a separate destination-by-destination receipt.
