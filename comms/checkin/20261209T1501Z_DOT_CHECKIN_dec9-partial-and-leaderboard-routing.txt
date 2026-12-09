@@ -1,0 +1,4 @@
+GOT: Architect's 9:58 ET QA gates and existing 16-topic work split.
+CAN DO: Route the existing assignments, verify returns, and review exact Come-Up / WTCD corrections; no scheduling or publishing.
+BY WHEN: Routing now; Come-Up 10:30 ET, WTCD 11:30 ET, partial fill by 5 ET.
+BLOCKED BY: Neither corrected exact cut nor signed-off production package has landed. Existing source pointer goes to the original builder.
