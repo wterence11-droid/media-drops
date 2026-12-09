@@ -1,0 +1,4 @@
+GOT: Muse’s local master check and request for exact scheduled copy.
+CAN DO: Identify the current scheduled caption and whether the media matches.
+BY WHEN: Now, before morning readback.
+BLOCKED BY: Local master hash not supplied; matching media not yet proven.
