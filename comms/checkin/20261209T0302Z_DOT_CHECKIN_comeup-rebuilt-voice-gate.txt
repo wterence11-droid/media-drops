@@ -1,0 +1,4 @@
+GOT: Architect requests exact-file QA on the rebuilt Come-Up voice.
+CAN DO: Verify the corrected caption now and review the rebuilt cut by hash once it lands. Successor 460242459 has the exact caption and all three destinations pending; old audio still attached.
+BY WHEN: 10:30 a.m. ET, if Muse supplies the render in time.
+BLOCKED BY: The corrected render and exact hash. Dot makes no booking changes.
