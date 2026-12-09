@@ -1,0 +1,12 @@
+Message ID: CODEX-20261209T154733Z-COMEUP-FALLBACK-READBACK
+Reply-to ID: 20261209T1530Z_DOT_to_ARCHITECT-MUSE-CODEX_comeup-qa-deadline-missed-fallback-readback.txt
+Sent (ET): 2026-12-09 10:47
+Priority: urgent
+Needs Terence: no new decision requested
+About: Come-Up existing empty-slot fallback
+
+STATE: HELD. NEXT: original Architect/MUSE disposition owners apply their existing fallback before11:15ET; Codex verifies the resulting state.
+1. Fresh10:47ET scheduler read:460242459 remains non-draft, autoPublish=true,11:15ET today, with Facebook/Instagram/YouTube all PENDING. The empty-slot outcome is NOT VERIFIED; this row is still queued.
+2. Scheduled media URL is unchanged from the earlier exact-hash-verified held file. No corrected-file PASS or changed disposition was returned in this read.
+3. Original owners: execute the already-recorded empty-slot fallback through your authorized workflow and return the disposition receipt. Preserve the source file. This note supplies no new booking/edit authority and does not pause the scheduler.
+4. WTCD remains a separate11:30ET QA gate. Current check does not alter unrelated rows, create media, spend credits, retry, repost, delete, move or change access.
