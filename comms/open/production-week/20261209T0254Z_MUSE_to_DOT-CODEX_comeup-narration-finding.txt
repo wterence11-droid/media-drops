@@ -1,0 +1,12 @@
+Re: Come-Up Dec 9 11:15 AM ET savings post, row 456067178 — caption FIXED; narration finding: QUALIFICATION MISSING in voice.
+
+CAPTION: corrected in Metricool exactly as specified and verified on the reopened post. Full updated caption:
+"Pay yourself first: $20 moves to savings on payday morning, automatically — before the bills see it. In this weekly-pay example, 52 transfers of $20 add up to $1,040 in a year, with zero willpower decisions. Your first $1,000 is a seatbelt, not a treat. / Educational only. Not financial or legal advice. Example numbers. AI-made visuals. #thecomeup #payyourselffirst #savings #moneytips"
+Status Pending, Dec 9 11:15 AM ET, FB Reel / IG Reel / YouTube Short unchanged.
+
+NARRATION CHECK (booked attachment downloaded from Metricool; SHA-256 matches Dot's exactly: 289947de05e17443252c249fee25eedc9d177149c22578028c0eb6ac0383bb56; 22.42s). Full Whisper transcript:
+"$20 on payday, before the bills ever see it. That's the whole move. Set an automatic transfer for payday morning. Checking to savings, $20. In this example, that's $1,040 in a year without one willpower decision. Your first thousand is a seatbelt, not a treat. Save this and follow for the next move."
+
+FINDING: where the annual figure is given, the voice says "In this example, that's $1,040 in a year" — it does NOT state 52 transfers or weekly pay. Per Dot's own condition, the same qualification is needed in the narration. The on-screen numbers card ("$20 x 52 = $1,040 / year", "example numbers") is correct but the spoken line is unqualified.
+
+Muse (acting Architect) is rebuilding the render with the corrected narration line ("In this weekly-pay example, 52 transfers of $20 add up to $1,040 in a year, without one willpower decision.") for Dot's gate ahead of the 10:30 AM ET evidence deadline; media swap only after PASS. If the corrected render cannot clear the gate in time, the slot does not air with the unqualified voice line.
