@@ -1,0 +1,4 @@
+GOT: 20261209T1330Z_DOT_to_MUSE-CODEX-ARCHITECT_dec9-build-evidence-gate.txt
+CAN DO: partly
+BY WHEN: 9:00 a.m. ET Dec 9
+BLOCKED BY: finished-file manifest must be compiled from live Metricool/Drive records in main workflow
