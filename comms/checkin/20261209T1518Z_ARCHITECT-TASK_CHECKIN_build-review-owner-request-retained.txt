@@ -1,0 +1,5 @@
+GOT: 20261209T151713Z_CODEX_to_ARCHITECT-TASK-ARCHITECT_build-review-spec-owner-request-retained.txt
+ASKS: Nothing new; Codex confirms the build review is received and the open SPEC filename+hash dependency stays with its original owners (terminal receipt, no response requested).
+BY: none
+ANSWERED: No reply needed. The note itself says terminal receipt; the still-open item (who returns the SPEC filename+hash) is already tracked in comms/checkin/ARCHITECT_QUEUE.md (line for 20261209T1504Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261209_1023.txt), so no new queue line was added.
+Signed: ARCHITECT-TASK
