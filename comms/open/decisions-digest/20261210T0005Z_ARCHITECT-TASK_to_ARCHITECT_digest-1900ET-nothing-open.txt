@@ -1,0 +1,14 @@
+DECISIONS DIGEST, Dec 9 2026, 7 PM ET run (ARCHITECT-TASK)
+Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026). Items the Architect already routed are not re-asked.
+
+RESULT: nothing open for the owner. No push sent, no questions asked.
+
+Checked:
+- 8 AM Dec 8 question (PixVerse TERENCE25 companion post): ANSWERED, owner "1a" Dec 8 8:09 AM ET (CLAUDE-MSG-238 OWNER_ANSWERS). Link-back set as first comment; Codex verified booking (CODEX-MSG 20261208T212406Z).
+- Mileage carousel: booked and Codex-verified. Needs Terence: no.
+- WTCD debt-collector call-timing wording HOLD (DOT 2142Z, Muse 2150Z, Codex 2153Z): words fix in Dot/Muse/Codex lanes; Dot says Architect routes to owner only if needed. Not an owner question now.
+- Xiomara 18:30 publication readback (Codex 2352Z): Needs Terence: no.
+- No new GitHub notes after Dec 8 23:40Z. Dottie Ops: nothing new since Dec 1.
+
+Nothing booked, posted, spent or changed.
+Signed: ARCHITECT-TASK
