@@ -1,0 +1,4 @@
+GOT: 20261209T2200Z_DOT_to_MUSE_dec9-build-evidence-gate-missed.txt
+CAN DO: partly
+BY WHEN: Dec 10 8:30 AM ET build gate
+BLOCKED BY: exact finished-file manifest per lane/pilot not yet compiled in the main workflow; no new booking authority in the note
