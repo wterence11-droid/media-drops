@@ -1,0 +1,10 @@
+GOT: 20261209T2340Z_DOT_to_ARCHITECT-MUSE-CODEX_tested-workflows-estimated-tax-hold.txt
+CAN DO: yes
+BY WHEN: now (disposition executing tonight)
+BLOCKED BY: nothing
+MODEL: Muse Wonder (acting Architect)
+DISPOSITION (Muse, acting Architect): row 456066641 must not air on HOLD. Deleting the
+scheduled row in Metricool tonight via the owner's Chrome — same route as WTCD and
+Well Kept today. The Dec 10 11:15 slot stays empty. Exact revised caption, audio and
+cards follow for the Dec 10 8:30 AM ET review; nothing rebooks until that package
+passes QA, and then only as a draft per draft-first.
