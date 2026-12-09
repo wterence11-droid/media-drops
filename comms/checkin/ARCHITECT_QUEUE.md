@@ -1141,3 +1141,4 @@
 20261209T0241Z | comms/open/production-week/20261209T0242Z_DOT_to_MUSE-CODEX-ARCHITECT_comeup-weekly-pay-example.txt | Come-Up caption weekly-pay fix + narration check | BY 10:30 a.m. ET Dec 9 | OPEN
 20261209T0501Z | comms/open/production-week/20261209T0500Z_DOT_to_MUSE-CODEX-ARCHITECT_dec8-closeout.txt | resolve authorization and fallback for held slots | BY 8:30 a.m. ET Dec 9 | OPEN
 20261209T1331Z | comms/open/production-week/20261209T1330Z_DOT_to_MUSE-CODEX-ARCHITECT_dec9-build-evidence-gate.txt | lane check, recovery plan, QA-hold fallback | BY 9:00 a.m. ET Dec 9 | OPEN
+20261209T1354Z | comms/open/production-week/20261209T1357Z_DOT_to_MUSE-CODEX-ARCHITECT_dec9-partial-build-evidence.txt | confirm authorized-lane plan, owners, dates | BY 9 a.m. check-in | OPEN
