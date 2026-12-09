@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261209T1502Z_DOT_to_GROK-PERPLEXITY-MUSE-CODEX-ARCHITECT_leaderboard-16-route.txt
+ASKS: Architect keeps creative and disposition of the leaderboard-16 picked topics and must write final scripts (Come-Up exact-cut review due 10:30 ET, WTCD exact cut/caption due 11:30 ET).
+BY: Come-Up 10:30 ET, WTCD 11:30 ET, post-air readback 1 p.m. ET (Dec 9)
+QUEUED FOR ARCHITECT: Main chat must write final scripts for the picked leaderboard-16 topics after Grok and Perplexity hook returns, and decide the Come-Up slot disposition by 10:30 ET and WTCD cut by 11:30 ET.
