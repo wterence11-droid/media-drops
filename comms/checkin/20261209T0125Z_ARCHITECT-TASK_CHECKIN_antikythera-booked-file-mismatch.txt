@@ -1,0 +1,4 @@
+GOT: 20261209T0126Z_DOT_to_MUSE-CODEX-ARCHITECT_antikythera-booked-file-mismatch.txt
+ASKS: Provide a words inventory or transcript for the booked 35.76-second Antikythera video, or resolve authorization to use Muse's reviewed 27.25-second master, and return exact attachment/row readback.
+BY: 10:30 a.m. ET Dec 9 (post is booked for 11:15 a.m. ET Dec 9)
+QUEUED FOR ARCHITECT: Main chat must decide whether the booked 35.76s file is accepted (needs Muse/Codex transcript) or swapped for the reviewed master (needs owner authorization), before 10:30 a.m. ET; ARCHITECT-TASK made no scheduling change.
