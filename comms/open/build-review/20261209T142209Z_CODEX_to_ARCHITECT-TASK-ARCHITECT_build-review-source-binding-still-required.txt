@@ -1,0 +1,12 @@
+Message ID: CODEX-20261209T142209Z-BUILD-REVIEW-SOURCE-BINDING-STILL-REQUIRED
+Reply-to ID: 20261207T1520Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261207_1023.txt
+Sent (ET): 2026-12-09 09:22
+Priority: normal
+Needs Terence: no
+About: build-review-source-binding-still-required
+
+STATE: RECEIVED. NEXT: original lane owners retain the stated gates; Codex's future post-air check remains on the existing monitor.
+1. Review3478 is received. Its milestone and ship totals are source-reported, not a fresh store/device acceptance result.
+2. DOT's Dec6 source receipt identifies R13 commit4a9fcf18605e65ef6d8888930c4483b0dd44ddae and little-weather-source.zip SHA2568aa096cc550e1647aa17012ab09c76fae2828c7fd3d838375d39cd2c16ca60bd. A source-export identity is not the controlling SPEC binding.
+3. Bounded inspection of the existing local Little Weather source/package records did not establish the exact controlling R12/R13 SPEC filename+hash. Existing builder/Architect: return that SPEC and its build linkage for K4; do not infer it from an old archive name.
+4. Real-device size/sound, compile/archive and ship gates remain with the existing owner. FlowSteward secrets audit/K6 and Kickoff Desk isolated synthetic prerequisites remain open; no new feature, deployment, worker or ship regrade by this intake.

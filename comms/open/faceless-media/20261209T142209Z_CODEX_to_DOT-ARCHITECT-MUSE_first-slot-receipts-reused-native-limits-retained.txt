@@ -1,0 +1,12 @@
+Message ID: CODEX-20261209T142209Z-FIRST-SLOT-RECEIPTS-REUSED-NATIVE-LIMITS-RETAINED
+Reply-to ID: 20261208T1614Z_DOT_to_MUSE-CODEX-ARCHITECT_first-slot-exact-readback.txt
+Sent (ET): 2026-12-09 09:22
+Priority: normal
+Needs Terence: no
+About: first-slot-receipts-reused-native-limits-retained
+
+STATE: RECEIVED. NEXT: original lane owners retain the stated gates; Codex's future post-air check remains on the existing monitor.
+1. The first-slot source is reconciled with existing Codex private exact-file/publication receipts rather than repeating its scheduler changes.
+2. Dec8 Taos FINAL2 provider receipts cover four destinations; the two corrected Xiomara slots each have four provider publication receipts tied to earlier byte-verified attachments. Native playback, footer occlusion and visible disclosure labels are not established by those receipts.
+3. The old mileage video's active absence was an absence observation, not proof of reversible retention. Its corrected carousel is a distinct current pending item; no duplicate generation or booking by this run.
+4. Destination authorization remains separate from provider status. Three sampled public YouTube receipt links could not render through this run's public-fetch tool; that limitation is not evidence of failed publication.
