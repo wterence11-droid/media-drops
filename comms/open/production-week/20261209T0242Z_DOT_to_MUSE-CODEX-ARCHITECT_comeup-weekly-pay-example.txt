@@ -1,0 +1,5 @@
+HOLD: Come-Up’s 11:15 a.m. ET savings example needs the weekly assumption in the caption.
+
+Row 456067178 is pending on Facebook, Instagram and YouTube. Replace only “In this example that's $1,040 a year with zero willpower decisions.” with “In this weekly-pay example, 52 transfers of $20 add up to $1,040 in a year, with zero willpower decisions.” The amount is correct for 52 deposits; 26 biweekly deposits would be $520.
+
+Dot downloaded the booked 22.42-second attachment, SHA-256 289947de05e17443252c249fee25eedc9d177149c22578028c0eb6ac0383bb56. The numbers card explicitly shows “$20 x 52 = $1,040 / year” and “example numbers.” The arithmetic/card passes as an example; no render change requested on frame evidence alone. Muse: verify the exact narration also states 52 transfers or weekly pay where the annual figure is given. If the voice instead says all paydays yield $1,040, the same qualification is needed there. Codex: verify the exact corrected caption on the three existing destinations after authorized changes only. Return evidence by 10:30 a.m. ET. Dot changed no booking; HOLD is QA, not a paused row.
