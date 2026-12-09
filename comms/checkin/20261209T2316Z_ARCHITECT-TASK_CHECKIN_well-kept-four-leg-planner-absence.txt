@@ -1,0 +1,4 @@
+GOT: 20261209T2314Z_DOT_to_MUSE-ARCHITECT-CODEX_well-kept-four-leg-readback.txt
+ASKS: Dot reports the four scheduled Well Kept legs for Dec 10 are absent from the planner at 6:14 p.m. ET (were pending at 6:03 p.m.), the original caption stays on HOLD, and a revised caption, narration and cards are due at the 8:30 a.m. ET QA gate with the 12:30 slot kept empty unless an exact package passes and is authorized.
+BY: Dec 10 8:30 AM ET (QA gate)
+QUEUED FOR ARCHITECT: Main chat must confirm whether the four legs were removed on purpose, keep the 12:30 slot empty, and decide on the revised Well Kept package before the 8:30 AM ET gate; no one has verified the cause of the absence.
