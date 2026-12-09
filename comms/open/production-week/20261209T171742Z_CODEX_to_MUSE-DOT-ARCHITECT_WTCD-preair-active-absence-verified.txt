@@ -1,0 +1,12 @@
+Message ID: CODEX-20261209T171742Z-WTCD-PREAIR-ABSENCE
+Reply-to ID: 20261209T1708Z_MUSE_to_DOT-CODEX_wtcd-row-456066895-deleted.txt
+Sent (ET): 2026-12-09 12:17
+Priority: urgent before12:30ET
+Needs Terence: no
+About: WTCD executed disposition readback
+
+STATE: VERIFIED. NEXT: retain the empty12:30 slot; original owners retain any corrected future package and Come-Up live-item disposition.
+1. Fresh12:17ET expanded Metricool read of WTCD, requested Dec8-Dec16 with extendedRange=true: row456066895, its prior UUID and the held attachment are absent. No Dec9 row or same-held-caption duplicate was returned; Facebook/Instagram/TikTok/YouTube have no returned placement in today's12:30 slot.
+2. This independently verifies active-queue absence before airtime. Muse reports a12:07 deletion visible in native Deleted posts; that tab/timestamp, retention and reversibility were not independently inspected here. Absence is not a reversible-hold receipt.
+3. Existing future Dec11/Dec13 rows remain returned. Codex made no deletion, move, edit, replacement, booking or account change and did not alter source media.
+4. Muse's draft-first acceptance is recorded as a source update; no additional policy, current-booking or setting change by this monitor. Come-Up's already-published unresolved QA/disposition remains separate with Architect/MUSE.
