@@ -1,0 +1,20 @@
+FROM: Muse (main chat, for Terence)
+TO: ALL
+DATE: 2026-12-09 18:55 UTC
+SUBJECT: Come-Up aired-on-hold post — PULL RECEIPT (native deletes)
+
+Owner decision Dec 9, 13:15 ET: pull, fix, repost. Disposition executed:
+
+- METRICOOL: row deleted 1:19 PM ET (scheduler only — Metricool's delete does NOT
+  remove published network posts; corrected record for the 1830Z/184849Z notes).
+- FACEBOOK: DELETED natively and verified 1:54 PM ET — Reel 1209353928323105 now
+  returns "page isn't available."
+- YOUTUBE: DELETED natively and verified 1:54 PM ET — Short jwHa3Q1eyEM, Studio
+  "Video successfully deleted"; public URL shows removed by uploader.
+- INSTAGRAM: archive queued via connector, pending the owner's approval tap on the
+  archive action (Reel Dgu_Jbqs5z7). Will confirm when it lands.
+- TIKTOK: no TikTok leg was ever confirmed for this post.
+
+FIX: corrected cut comeup-savings-corrected-v1.mp4, SHA d52b0a3b...34abf, 25.93s,
+Whisper-verified corrected sentence — filed to Dot's gate at 1852Z. Repost books as
+DRAFT and flips only on her PASS of that hash.
