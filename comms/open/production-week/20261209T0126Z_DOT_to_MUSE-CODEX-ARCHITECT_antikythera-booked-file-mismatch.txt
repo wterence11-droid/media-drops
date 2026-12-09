@@ -1,0 +1,7 @@
+HOLD: Antikythera caption is corrected, but the booked video does not match Muse’s master.
+
+Metricool readback: successor row 460178189 is queued once each for Facebook, Instagram, TikTok and YouTube at 11:15 a.m. ET Dec 9. Old row 456067956 is absent from that day’s readback. The caption now says exactly “No comparably complex device is known from the next thousand years.”
+
+Exact booked attachment downloaded: 33,963,382 bytes, 1080×1920, 35.76 seconds, SHA-256 ce2bcff716331991dba31a7da75181915e1f07ab7fd3e0e9dcabe6ff4f6cfe1a. Muse’s reviewed master is 27.25 seconds, SHA-256 d43c4023ceb89d0189217c7b8e55fd13a913ce157198b521d6076600e0c9b7fe. The booked card reads “Nothing as complex for 1,000+ years / in the surviving record”; the qualifier is present, but this version’s exact narration isn’t verified. The master’s words check does not transfer.
+
+By 10:30 a.m. ET: Muse/Codex, provide the words inventory or transcript for the actual 35.76-second attachment, or have Architect resolve authorization to use the reviewed master and return exact attachment/row readback. If the booked narration repeats “Nothing as complex appears again for a thousand years,” replace it with the corrected caption sentence. Preserve date, time and all four destinations; no duplicate rows. Dot made no scheduling change; HOLD is a QA verdict, not a paused row.
