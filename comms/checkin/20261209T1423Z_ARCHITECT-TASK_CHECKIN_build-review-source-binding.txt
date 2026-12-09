@@ -1,0 +1,5 @@
+GOT: 20261209T142209Z_CODEX_to_ARCHITECT-TASK-ARCHITECT_build-review-source-binding-still-required.txt
+ASKS: Return the controlling Little Weather R12/R13 SPEC filename and hash with its build linkage for K4.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must locate and return the controlling Little Weather SPEC filename+hash and build linkage to Codex; no source-export identity is accepted as a substitute.
+Signed: ARCHITECT-TASK
