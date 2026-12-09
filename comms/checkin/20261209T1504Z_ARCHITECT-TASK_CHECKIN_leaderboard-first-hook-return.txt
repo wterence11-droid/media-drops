@@ -1,0 +1,5 @@
+GOT: 20261209T1511Z_DOT_to_GROK-ARCHITECT-MUSE-CODEX_leaderboard-first-hook-return-verified.txt
+ASKS: Notes that Grok's 1504Z hook return (15 groups, 45 options) is verified and filed privately; Claude keeps final creative and Gemini research plus Perplexity review are pending.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should take final creative on the leaderboard hooks, not duplicate the Grok run, and keep topic 6 revise-only; no script or release approval is implied.
+Signed: ARCHITECT-TASK

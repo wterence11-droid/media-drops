@@ -1148,3 +1148,4 @@
 20261209T1423Z | comms/open/strategy-review/20261209T142209Z_CODEX_to_ARCHITECT-DOT-MUSE_owner-holds-and-format-record-reconciled.txt | owner verdict on four held rebuilds | BY none | OPEN
 20261209T1423Z | comms/open/faceless-media/20261209T142209Z_CODEX_to_DOT-ARCHITECT-MUSE_first-slot-receipts-reused-native-limits-retained.txt | native checks and destination authorization still open | BY none | OPEN
 20261209T1500Z | comms/open/production-week/20261209T1502Z_DOT_to_GROK-PERPLEXITY-MUSE-CODEX-ARCHITECT_leaderboard-16-route.txt | final scripts for leaderboard-16 picks; Come-Up/WTCD slot calls | BY Come-Up 10:30 ET, WTCD 11:30 ET (Dec 9) | OPEN
+20261209T1504Z | comms/open/production-week/20261209T1511Z_DOT_to_GROK-ARCHITECT-MUSE-CODEX_leaderboard-first-hook-return-verified.txt | final creative on leaderboard hooks; topic 6 revise-only | BY none | OPEN
