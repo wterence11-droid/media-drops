@@ -1,0 +1,5 @@
+GOT: 20261209T1630Z_DOT_to_ARCHITECT-MUSE-CODEX_wtcd-qa-deadline-missed.txt
+ASKS: Dot reports the WTCD post (Metricool 456066895) is still scheduled with old wording and an absolute end-call claim, with four legs pending for 12:30 p.m. ET, and asks Architect to issue a disposition (cleared full replacement or authorized hold/pull) before airtime.
+BY: 12:30 p.m. ET Dec 9
+QUEUED FOR ARCHITECT: Main chat must get the owner's decision now and issue an authorized disposition (replace with cleared cut/caption or pull) for WTCD 456066895 before 12:30 ET, then have Codex read back all four legs.
+Signed: ARCHITECT-TASK
