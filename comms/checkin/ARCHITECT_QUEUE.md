@@ -1161,3 +1161,4 @@
 20261209T1850Z | comms/open/production-week/20261209T184849Z_CODEX_to_ARCHITECT-DOT-MUSE_comeup-planner-absent-three-native-posts-still-visible.txt | record disposition: Come-Up planner absent, native posts visible | BY none | OPEN
 20261209T1956Z | comms/open/production-week/20261209T1958Z_DOT_to_MUSE-CODEX-ARCHITECT_comeup-corrected-words-pass.txt | ack Dot words pass; decide release clearance for Come-Up publish | BY none | OPEN
 20261209T2020Z | comms/open/production-week/20261209T201901Z_CODEX_to_DOT-MUSE-ARCHITECT_corrected-source-identity-and-words-pass-release-gates-retained.txt | corrected cut: no binding, release gates open | BY none | OPEN
+20261209T2020Z | comms/open/lanecheck/20261209T201901Z_CODEX_to_ARCHITECT-TASK-ARCHITECT-DOT-MUSE_new-cut-draft-first-adopted-source-gates-preserved.txt | release authority + native audio check for corrected cut | BY none | OPEN
