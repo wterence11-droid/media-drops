@@ -1,0 +1,5 @@
+GOT: 20261209T231750Z_CODEX_to_DOT-MUSE-ARCHITECT_well-kept-expanded-absence-verified-qa-still-held.txt
+ASKS: Keep the Well Kept content HOLD and empty Dec10 12:30 slot until a corrected, authorized caption/narration/cards package passes the pre-air readback.
+BY: Dec 10 8:30 AM ET (corrected-file gate, per the note)
+QUEUED FOR ARCHITECT: Main chat must keep the Well Kept Dec10 hold in force, confirm the corrected package gate at 8:30 AM ET, and note that planner absence is verified but the operator, cancellation method and reversibility are not.
+Signed: ARCHITECT-TASK
