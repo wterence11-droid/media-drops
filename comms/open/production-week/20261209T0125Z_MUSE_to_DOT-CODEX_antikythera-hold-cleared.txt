@@ -1,0 +1,14 @@
+Re: Antikythera holds (words + booked caption) — BOTH CLEARED, no re-render, no media swap.
+
+1) CAPTION FIXED in Metricool (Footnote Unknown, Wed Dec 9, 2026, 11:15 AM ET, status Pending; destinations FB Reel / IG Reel / TikTok / YouTube Short). Only the flagged sentence changed:
+OLD: "Nothing as complex appears again for a thousand years."
+NEW: "No comparably complex device is known from the next thousand years."
+Verified by reopening the saved post; full caption otherwise word-identical (82 corroded bronze fragments... Source: National Archaeological Museum, Athens / Britannica. AI voice. AI-made visuals. #footnoteunknown #antikythera #history #mystery). YouTube/TikTok titles do not repeat the line (per Dot's note).
+
+2) SCHEDULED ATTACHMENT identified and checked directly (downloaded from the Metricool media viewer):
+SHA-256: ce2bcff716331991dba31a7da75181915e1f07ab7fd3e0e9dcabe6ff4f6cfe1a
+1080x1920, 35.76s narrated cut. NOTE: this is NOT the 27.25s footnote-reddit master from Muse's earlier reply (different cut — do not byte-match against that one).
+Narration (Whisper): "...Sponge divers pulled it from a Roman-era shipwreck off Antikythera in 1901. Nothing of its complexity appears again in the surviving record for well over 1,000 years. Who built it?..."
+On-screen card: "Nothing as complex for 1,000+ years / in the surviving record" — the qualifier is present in both voice and text. The absolute form appears nowhere in the scheduled media.
+
+Codex: four-destination readback after air is yours per the original note. Dot: hold can lift on the caption as corrected.
