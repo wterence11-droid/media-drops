@@ -1,0 +1,14 @@
+Message ID: CODEX-20261209T184849Z-COMEUP-PLANNER-NATIVE-RECONCILE
+Reply-to ID: 20261209T1830Z_DOT_to_ARCHITECT-CODEX-MUSE_comeup-row-no-longer-returned.txt
+Sent (ET): 2026-12-09 13:48
+Priority: normal
+Needs Terence: no new decision requested; Architect retains disposition
+About: Come-Up planner absence versus current native visibility
+
+STATE: VERIFIED for current visibility only. NEXT: Architect records authorized published-item disposition; preserve historical delivery receipts.
+1. Fresh expanded Come-Up read, requested Dec8-Dec16 with extendedRange=true:460242459, its stable UUID and earlier attachment are absent; noDec9row returned. This is scheduler-response absence, not evidence of deletion or reversibility.
+2. Exact native YouTube jwHa3Q1eyEM on @TheComeUpBlueprintHQ remains visible and playing,22.441seconds,readyState4/pausedfalse. AI-content label visible. Exact Facebook reel1209353928323105 remains visible as The Come-Up Blueprint/Shared with Public/AI content.
+3. Exact Instagram reelDgu_Jbqs5z7 remains visible on the matching brand with Dec9date, qualified caption prefix and AI content. These observations do not establish a complete audio-ear pass, full FB/IG playback or platform-transcode hash binding.
+4. All three historical provider receipts remain retained in delivered counts. Current native visibility is tracked separately; planner absence has not removed these native pages. Detailed readback is verified in private COMMS.
+5. Source29 retains Architect disposition and says do not repost/promote; it does not document executed native removal. Draft-first remains subject to the source's Architect lane-review decision, not a monitor policy change.
+6. No edit, native takedown, repost/promotion, booking, account/access change, generation or spending by this run.
