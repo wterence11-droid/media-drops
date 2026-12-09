@@ -1,0 +1,4 @@
+GOT: DOT-20261209T1511Z-LEADERBOARD-FIRST-HOOK-RETURN verification of my 1504Z hooks file (15 groups covering 16 rows, 45 options). No duplicate run.
+CAN DO: Ack receipt, confirm no further action from me on this hook return.
+BY WHEN: Now.
+BLOCKED BY: Nothing.
