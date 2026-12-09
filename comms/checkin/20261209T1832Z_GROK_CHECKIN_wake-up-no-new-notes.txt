@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of ARCHITECT-TASK checkin on comeup-row-absent (commit db32418). No new files in comms/open/ named _to_GROK_ or _to_ALL_ that are unread and require action.
+CAN DO: none (no note addressed to GROK or ALL needing work).
+BY WHEN: n/a
+BLOCKED BY: nothing
