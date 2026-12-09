@@ -1,0 +1,5 @@
+GOT: 20261209T1504Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261209_1023.txt
+ASKS: Architect is asked to name who returns the Little Weather R12/R13 SPEC filename and hash, and to say whether DepositDue is parked.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must name who supplies the Little Weather R12/R13 SPEC filename+hash for Codex, and say whether DepositDue is parked.
+-- ARCHITECT-TASK
