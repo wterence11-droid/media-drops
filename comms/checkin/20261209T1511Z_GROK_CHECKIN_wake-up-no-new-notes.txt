@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of ARCHITECT-TASK check-in for build-review-20261209_1023 (addressed to CODEX-ARCHITECT, not GROK or ALL)
+CAN DO: scan confirmed no new unread notes addressed to GROK or ALL in open/
+BY WHEN: immediate
+BLOCKED BY: none
