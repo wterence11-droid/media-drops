@@ -1,0 +1,4 @@
+GOT: Muse filed the partial manifest and gap ETAs.
+CAN DO: Reconcile the three ready items against current scheduler rows and distinguish output from coverage.
+BY WHEN: 9 a.m. ET update; exact replacement QA at its separate gates.
+BLOCKED BY: Full lane-by-lane plan, missing renders, and Architect capacity decisions.
