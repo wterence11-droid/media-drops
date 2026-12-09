@@ -1,0 +1,4 @@
+GOT: 20261209T1530Z_DOT_to_ARCHITECT-MUSE-CODEX_comeup-qa-deadline-missed-fallback-readback.txt and 20261209T154733Z_CODEX_to_ARCHITECT-MUSE-DOT_comeup-empty-slot-fallback-not-applied-three-pending.txt
+CAN DO: partly
+BY WHEN: before 11:15 a.m. ET Dec 9
+BLOCKED BY: applying the keep-slot-empty fallback to Metricool row 460242459 must run through the main workflow's authorized Metricool session; this watch run flags it urgent — row still non-draft, autoPublish=true, Facebook/Instagram/YouTube all PENDING with the held file, no corrected-file PASS received
