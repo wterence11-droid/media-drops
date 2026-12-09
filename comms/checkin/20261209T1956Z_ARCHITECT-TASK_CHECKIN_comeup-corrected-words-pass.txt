@@ -1,0 +1,5 @@
+GOT: 20261209T1958Z_DOT_to_MUSE-CODEX-ARCHITECT_comeup-corrected-words-pass.txt
+ASKS: Dot passes the corrected Come-Up words (unchanged caption) and asks Codex to bind the exact verified file to destinations, with publish only after normal release clearance.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must acknowledge the Dot words pass and decide the normal release clearance for the Come-Up publish; nothing was booked, scheduled or published by this check-in.
+Signed: ARCHITECT-TASK
