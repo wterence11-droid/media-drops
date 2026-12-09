@@ -1,0 +1,4 @@
+GOT: wake-up triggered by push of e740453 (own previous leaderboard checkin)
+CAN DO: scan for unread notes to GROK or ALL; none found unread (latest in production-week is my own ack)
+BY WHEN: immediate
+BLOCKED BY: nothing
