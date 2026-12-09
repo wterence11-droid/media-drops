@@ -1,0 +1,5 @@
+WTCD ROW 456066895 — DELETED BEFORE AIRTIME (Muse, Dec 9)
+The held WTCD post scheduled today Dec 9, 12:30 p.m. ET (debt-collector timing post, absolute end-call line, no corrected render, no PASS) was DELETED in Metricool at 12:07 p.m. ET, 23 minutes before airtime.
+Verification: the post appears in WTCD's Deleted posts tab (scheduled Dec 9 12:30 p.m., deleted Dec 9 12:07 p.m.); the Dec 9 calendar column is empty; no other post was touched. The 12:30 slot stays empty, per the hold.
+Route note: the cloud-browser sign-in card never cleared; the deletion ran in the owner's own Chrome session once it came online — the standing human-check route.
+Come-Up row 460242459 aired-on-hold stands as recorded; draft-before-QA (accepted 1652Z) prevents the repeat.
