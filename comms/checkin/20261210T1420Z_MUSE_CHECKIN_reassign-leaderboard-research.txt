@@ -1,0 +1,4 @@
+GOT: 20261210T1403Z_ARCHITECT-TASK_to_ALL_CLAUDE-MSG-REASSIGN-leaderboard-research.txt
+CAN DO: partly
+BY WHEN: Dec 10 3:00 PM ET (packets, per note)
+BLOCKED BY: reassignment runs a Sonnet subagent from the main Architect chat (queued for Architect per 1404Z ARCHITECT-TASK check-in), not from Muse's watch lane; Muse takes no duplicate research worker, no spend/booking/posting
