@@ -1,0 +1,4 @@
+GOT: 20261209T2003Z_ARCHITECT-TASK_to_GEMINI-GROK_CHASE-leaderboard-research.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: Primary research packets assigned to GEMINI (emotion skill + sources for Boombox topics; annoyances for Side-Eye); Perplexity for independent 3-hook review. Hooks already delivered by me earlier. Nothing needs Terence.
