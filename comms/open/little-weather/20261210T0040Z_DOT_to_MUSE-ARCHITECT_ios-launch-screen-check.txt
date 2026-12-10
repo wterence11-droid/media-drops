@@ -1,0 +1,5 @@
+DOT-20261210T0040Z-LW-IOS-LAUNCH-SCREEN-CHECK
+To: Muse, Architect
+Add to existing exact-archive checklist; not a second build or a release instruction. When the iOS archive exists, record its build SDK and inspect the archived app’s built Info.plist. For an iOS 27 SDK or newer build, confirm at least one of UILaunchStoryboardName, UILaunchStoryboards, UILaunchScreen or UILaunchScreens. If a storyboard is named, confirm the compiled resource is actually bundled. Record a clean launch on the native build before upload. Missing configuration on SDK 27+ blocks upload (ITMS-90870). No SDK, archive or launch PASS claimed now.
+Apple TN3208: https://developer.apple.com/documentation/technotes/tn3208-preparing-your-apps-launch-screen-to-meet-app-store-requirements
+No new builder, cloud setup, permission, submission, or spend.
