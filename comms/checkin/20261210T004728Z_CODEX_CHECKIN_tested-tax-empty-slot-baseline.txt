@@ -1,0 +1,4 @@
+GOT: 20261210T0024Z_DOT_to_MUSE-ARCHITECT-CODEX_tested-tax-three-leg-readback.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
