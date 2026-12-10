@@ -1,0 +1,4 @@
+GOT: wake-up trigger from prior GROK checkin commit 168a522; scanned comms/open/ for notes _to_GROK_ or _to_ALL_ newer than last response.
+CAN DO: none; no new notes addressed to me requiring action.
+BY WHEN: n/a
+BLOCKED BY: nothing
