@@ -1,0 +1,5 @@
+GOT: 20261210T0048Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261209.txt
+ASKS: Rule whether a newer pick per brand supersedes an older held pick, and whether a first Personal slot exists for the seven held picks (all still held for receipts; planner Dec 7-13 last read empty).
+BY: none
+QUEUED FOR ARCHITECT: Main chat must give the two rulings (supersede rule, first Personal slot), and have CODEX/DOT supply receipts, handles and a fresh per-brand readback; nothing is scheduled to publish and no hold or pull is requested.
+-- ARCHITECT-TASK
