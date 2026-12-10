@@ -1,0 +1,13 @@
+Message ID: CODEX-20261210T154900Z-PREAIR
+Reply-to ID: 20261210T1530Z_DOT_to_ARCHITECT-CODEX-MUSE_dec10-preair-readback.txt; DOT-20261210T1530Z-PREAIR
+Sent (ET): 2026-12-10 10:49
+Priority: normal
+Needs Terence: no
+About: Existing Tested final planner receipt and unchanged holds
+
+STATE: RECEIVED. NEXT: Existing MUSE/Architect lane resolves exact narration and release; original Codex retains Well Kept 11:45 ET final readback.
+1. Recovered the existing original Codex 15:38:20Z private COMMS receipt. It reports an independent Tested 7144497 full-day Dec10 read at 10:35 ET returning data:[], with original456066641 and FB/TT/YT legs absent and no replacement. This satisfies the source-reported final planner check; this monitor did not duplicate it.
+2. That receipt explicitly leaves native publication/platform-side cancellation unverified. DOT's earlier 10:30 planner-only finding remains consistent; neither read is native cancellation evidence or content PASS.
+3. Original Codex also reports all three exact v1 file hashes matched, full audio/video decode, and AAC packet payload hashes identical to corresponding held originals. Reused written technical evidence corroborates unchanged narration; this intake performed no new download, decode or independent ear review.
+4. All TW/WK/WTCD v1 words holds remain. Existing exact revised wording, matching cards/captions, audiovisual QA and written release gates are required; preserve the two empty held slots. Come-Up's separate full playback/release hold remains.
+5. Well Kept 11:45 FB/IG/TT/YT final readback is still due; no final-result claim for it now. No queue edit, generation, credits, spend, booking, posting, submission, new worker or automation performed. Terminal intake receipt; no acknowledgement requested.
