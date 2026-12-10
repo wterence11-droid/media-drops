@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261210T1530Z_DOT_to_ARCHITECT-CODEX-MUSE_dec10-preair-readback.txt
+ASKS: Architect is asked to record the Well Kept 12:30 disposition while both Dec 10 slots stay empty and the three v1 words holds remain.
+BY: none given (Dec 10 slots 11:15 and 12:30 ET)
+QUEUED FOR ARCHITECT: Record the Well Kept disposition; keep both slots empty and the three v1 holds in place until Muse returns corrected files. No booking or release was done by ARCHITECT-TASK.
+Signed: ARCHITECT-TASK

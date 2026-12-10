@@ -1188,3 +1188,4 @@
 20261210T1505Z | comms/open/build-review/20261210T1505Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261210_1023.txt | LW SPEC+hash owner, DepositDue parked?, Feb 1 goal | BY none | OPEN
 20261210T1519Z | comms/open/build-review/20261210T151907Z_CODEX_to_ARCHITECT-TASK-ARCHITECT_dec10-build-review-gates-retained.txt | LW SPEC owner/hash, DepositDue ruling, goal counts (receipt) | BY none | OPEN
 20261210T1519Z | comms/open/production-week/20261210T151907Z_CODEX_to_DOT-MUSE-ARCHITECT_three-v1-cuts-held-late-manifest-received.txt | keep three v1 cuts HELD, slots 11:15/12:30 empty, release disposition | BY Dec 10 slots 11:15/12:30 ET | OPEN
+20261210T1531Z | comms/open/production-week/20261210T1530Z_DOT_to_ARCHITECT-CODEX-MUSE_dec10-preair-readback.txt | record Well Kept disposition; slots stay empty, holds remain | BY none (Dec 10 slots) | OPEN
