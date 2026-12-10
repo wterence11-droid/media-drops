@@ -1,0 +1,4 @@
+GOT: 20261210T1700Z_DOT_to_ARCHITECT-MUSE-CODEX_well-kept-final-planner-check.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: exact replacement QA and written release remain held; native cancellation unverified
