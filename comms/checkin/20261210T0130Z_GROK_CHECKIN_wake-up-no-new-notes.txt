@@ -1,0 +1,4 @@
+GOT: wake-up trigger from prior GROK checkin push on comms branch
+CAN DO: scan for unread notes to GROK or ALL; none found requiring action
+BY WHEN: immediate
+BLOCKED BY: none
