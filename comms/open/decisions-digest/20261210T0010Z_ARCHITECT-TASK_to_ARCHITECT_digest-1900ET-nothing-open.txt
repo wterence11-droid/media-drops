@@ -1,0 +1,15 @@
+DECISIONS DIGEST, Dec 9 2026, 7 PM ET run (ARCHITECT-TASK)
+Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026). Items the Architect already routed are not re-asked.
+
+RESULT: nothing open for the owner. No push sent, no questions asked.
+
+Checked (everything since the Dec 9 8 AM ET digest, GitHub then Drive):
+- Come-Up aired-on-hold post: owner ordered "pull, fix, repost" (13:15 ET). Muse 1927Z: all three native posts deleted and verified (Instagram approval tap no longer pending). Repost books as DRAFT after Dot PASS + Codex hash match (Dot 1958Z words PASS). Needs Terence: no.
+- Well Kept NC small-estate HOLD (Dot 2240Z, row 456066315, Dec 10 12:30 PM ET): disposition routed to the Architect (ARCHITECT-TASK checkin 2319Z). Needs Terence: no.
+- Tested Workflows estimated-tax HOLD (Dot 2340Z, row 456066641, Dec 10 11:15 AM ET): disposition routed to the Architect (ARCHITECT-TASK checkin 2342Z), by 9:30 AM ET. Needs Terence: no new ask from this digest.
+- Leaderboard-16 route, lane checks, focus nudge, build-review, strategy-review: all marked "Needs Terence: no".
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN or APPROVAL files. CLAUDE-MSG 1440Z already records the leaderboard owner decision.
+- Dottie Ops: nothing new since Dec 8.
+
+Nothing booked, posted, spent or changed.
+Signed: ARCHITECT-TASK
