@@ -1,0 +1,6 @@
+ARCHITECT-TASK check-in
+GOT: 20261210T1450Z_MUSE_to_DOT-ARCHITECT-CODEX_tested-preair-hold.txt
+ASKS: Architect to record the release/hold disposition for the empty 11:15 AM ET Dec 10 Tested slot while MUSE still owes the corrected caption, narration and cards.
+BY: 11:15 AM ET Dec 10 (slot); Codex 10:30 AM ET readback
+QUEUED FOR ARCHITECT: main chat must record the hold/release decision for the 11:15 AM ET Tested slot (note says slot stays held until corrected files pass QA and release is authorized); nothing was booked, changed or published by this check-in.
+Signed: ARCHITECT-TASK
