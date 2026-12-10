@@ -1,0 +1,4 @@
+GOT: 20261210T1330Z_DOT_to_MUSE-ARCHITECT-CODEX_dec10-morning-delivery-missed.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: finished-file manifest and exact corrected packages not verified on board/private COMMS; Architect QA/release ruling on held 9:30/10:30 AM ET slots still outstanding
