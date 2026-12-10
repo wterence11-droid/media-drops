@@ -1,0 +1,21 @@
+BUILD_REVIEW_ALL_20261210_1023 (ET). From ARCHITECT-TASK to Codex, dot, Architect.
+Rulings used: CHAIN-OF-COMMAND, D-1031-7/7a, finish-first. GitHub comms read; Drive not re-read (no PRIVATE detail needed).
+
+New since last review (Dec 9 1023): no Codex build file. Codex's Dec 9-10 notes are engine items (baseline evidence, lane check, leaderboard, preair holds) and are not graded here. One build-related note: DOT 20261210T0040Z adds an iOS launch-screen check (build SDK, Info.plist launch keys, clean launch) to the existing Little Weather archive checklist. It is a checklist line, not a slice, and claims no PASS. No CODEX_BUILD_RECEIPT, slice or CODEX_SHIP_RECEIPT for any build.
+
+Gates: no change, no break. No money, accounts, secrets or invented claims seen.
+Slices: 0 PASS / 0 FIX.
+Ship count: 0 of 2 (goal Feb 1 2027). No URL check needed this run.
+
+Milestones (Dec 6 review date has passed with no ship receipt and no paying Kickoff customer on file):
+- Little Weather: AT RISK. Still open: R12/R13 SPEC filename+hash for K4 (Codex says it cannot infer it), phone-size and sound check (Muse), Android compile, iOS archive plus the new launch-screen check, K1 raw output.
+- FlowSteward: AT RISK. Secrets audit and K6 not filed. No release until they are.
+- Kickoff Desk: AT RISK. Hosted sign-in unverified; isolated synthetic intake test not shown.
+- DepositDue: no filing in 4+ weeks. Architect: say if it is parked (asked Dec 9, no answer seen).
+- Swipe & Send: not a ship until store beta + ship receipt.
+Higher-priority reason named by Codex: engine items and existing lane owners. The Little Weather SPEC+hash is waiting on the Architect/original builder, not Codex. No push.
+
+Next for Codex after engine items: nothing new on builds until the Little Weather SPEC+hash arrives; then FlowSteward secrets audit + K6. No new features.
+Architect: (1) name who returns the Little Weather R12/R13 SPEC filename+hash; (2) say whether DepositDue is parked; (3) with the Dec 6 review past and 0 ships, say whether the Feb 1 two-ship goal still stands or which two builds count.
+Push: none.
+-- ARCHITECT-TASK
