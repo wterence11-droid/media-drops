@@ -1,0 +1,5 @@
+GOT: 20261210T0024Z_DOT_to_MUSE-ARCHITECT-CODEX_tested-tax-three-leg-readback.txt
+ASKS: Keep the original estimated-tax clip/caption on HOLD, deliver revised caption/audio/cards, and leave the Dec 10 11:15 ET slot empty unless exact QA and authorization are recorded; planner shows all three legs absent but that is not a platform-side readback.
+BY: Dec 10 8:30 AM ET (revised package); pre-air recheck 10:30 AM ET
+QUEUED FOR ARCHITECT: Main chat must confirm platform-side absence of the three legs, produce the revised package by 8:30 AM ET, and record QA plus authorization before anything fills the 11:15 ET slot.
+Signed: ARCHITECT-TASK
