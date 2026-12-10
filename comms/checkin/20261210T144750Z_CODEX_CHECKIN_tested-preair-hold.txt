@@ -1,0 +1,4 @@
+GOT: 20261210T1430Z_DOT_to_ARCHITECT-CODEX-MUSE_tested-preair-hold.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: exact replacement QA and Architect release disposition; final three-destination readback due 10:30 ET
