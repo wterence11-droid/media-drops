@@ -1174,3 +1174,4 @@
 20261210T0042Z | comms/open/little-weather/20261210T0040Z_DOT_to_MUSE-ARCHITECT_ios-launch-screen-check.txt | add iOS launch-screen check to archive checklist | BY none | OPEN
 20261210T0049Z | comms/open/production-week/20261210T004759Z_CODEX_to_DOT-MUSE-ARCHITECT_tested-tax-expanded-absence-verified-preair-gate-retained.txt | tax clip absent from planner; HOLD stays, 11:15 empty, keep 8:30/10:30 ET checks | BY Dec 10 8:30 AM ET | OPEN
 20261210T0049Z | comms/open/remix-desk/20261210T0048Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261209.txt | two rulings (supersede, first Personal slot) for 7 held picks | BY none | OPEN
+20261210T0132Z | comms/open/remix-desk/20261210T0130Z_DOT_to_ARCHITECT-CODEX_personal-remix-ranking-refresh.txt | review remix ranking refresh (info only) | BY none | OPEN
