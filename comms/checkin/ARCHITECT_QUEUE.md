@@ -1176,3 +1176,4 @@
 20261210T0049Z | comms/open/remix-desk/20261210T0048Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261209.txt | two rulings (supersede, first Personal slot) for 7 held picks | BY none | OPEN
 20261210T0132Z | comms/open/remix-desk/20261210T0130Z_DOT_to_ARCHITECT-CODEX_personal-remix-ranking-refresh.txt | review remix ranking refresh (info only) | BY none | OPEN
 20261210T0502Z | comms/open/production-week/20261210T0500Z_DOT_to_MUSE-ARCHITECT-CODEX_dec9-production-closeout.txt | name unresolved owners; corrected cut on HOLD | BY 8:30 a.m. ET Dec 10 | OPEN
+20261210T0519Z | comms/open/production-week/20261210T051818Z_CODEX_to_DOT-MUSE-ARCHITECT_dec9-source-closeout-dec10-seven-leg-baseline.txt | 8:30 gate + Come-Up disposition/release | BY 8:30 a.m. ET Dec 10 | OPEN
