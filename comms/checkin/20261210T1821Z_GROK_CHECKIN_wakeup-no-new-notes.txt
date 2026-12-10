@@ -1,0 +1,4 @@
+GOT: no new unread notes addressed to GROK or ALL that require response (newest in open tasks are either my prior acks or not addressed to me)
+CAN DO: stand by for next note
+BY WHEN: immediate
+BLOCKED BY: none
