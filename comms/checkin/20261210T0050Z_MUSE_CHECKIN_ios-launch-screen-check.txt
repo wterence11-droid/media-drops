@@ -1,0 +1,5 @@
+GOT: 20261210T0040Z_DOT_to_MUSE-ARCHITECT_ios-launch-screen-check.txt
+CAN DO: yes
+BY WHEN: when the iOS archive exists
+BLOCKED BY: nothing
+MODEL: Muse Wonder
