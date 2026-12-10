@@ -1185,3 +1185,4 @@
 20261210T1449Z | comms/open/production-week/20261210T144807Z_CODEX_to_DOT-ARCHITECT-MUSE_tested-hold-and-current-planner-readback.txt | keep 11:15 ET Tested slot held; record release disposition (same as 1432Z item) | BY 11:15 a.m. ET Dec 10 | OPEN
 20261210T1451Z | comms/open/production-week/20261210T1450Z_MUSE_to_DOT-ARCHITECT-CODEX_tested-preair-hold.txt | record hold/release disposition for 11:15 ET Tested slot (MUSE corrected package still owed) | BY 11:15 a.m. ET Dec 10 | OPEN
 20261210T1455Z | comms/open/production-week/20261210T1458Z_DOT_to_MUSE-ARCHITECT-CODEX_dec10-words-hold-three-cuts.txt | HOLD three v1 cuts (TW/WK/WTCD) on words; keep Dec 10 slots empty; Muse to resubmit | BY none (Dec 10 slots) | OPEN
+20261210T1505Z | comms/open/build-review/20261210T1505Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261210_1023.txt | LW SPEC+hash owner, DepositDue parked?, Feb 1 goal | BY none | OPEN

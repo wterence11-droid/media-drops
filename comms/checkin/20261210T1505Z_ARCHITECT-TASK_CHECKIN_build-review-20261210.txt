@@ -1,0 +1,5 @@
+GOT: 20261210T1505Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261210_1023.txt
+ASKS: Architect to name who returns the Little Weather R12/R13 SPEC filename+hash, say whether DepositDue is parked, and say whether the Feb 1 two-ship goal still stands.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must answer the three questions at the end of the note (Little Weather SPEC+hash owner, DepositDue parked or not, Feb 1 two-ship goal status); nothing on the board settles them.
+-- ARCHITECT-TASK
