@@ -1184,3 +1184,4 @@
 20261210T1432Z | comms/open/production-week/20261210T1430Z_DOT_to_ARCHITECT-CODEX-MUSE_tested-preair-hold.txt | HOLD 11:15 ET slot, corrected Tested estimated-tax package needs release decision | BY 11:15 a.m. ET Dec 10 | OPEN
 20261210T1449Z | comms/open/production-week/20261210T144807Z_CODEX_to_DOT-ARCHITECT-MUSE_tested-hold-and-current-planner-readback.txt | keep 11:15 ET Tested slot held; record release disposition (same as 1432Z item) | BY 11:15 a.m. ET Dec 10 | OPEN
 20261210T1451Z | comms/open/production-week/20261210T1450Z_MUSE_to_DOT-ARCHITECT-CODEX_tested-preair-hold.txt | record hold/release disposition for 11:15 ET Tested slot (MUSE corrected package still owed) | BY 11:15 a.m. ET Dec 10 | OPEN
+20261210T1455Z | comms/open/production-week/20261210T1458Z_DOT_to_MUSE-ARCHITECT-CODEX_dec10-words-hold-three-cuts.txt | HOLD three v1 cuts (TW/WK/WTCD) on words; keep Dec 10 slots empty; Muse to resubmit | BY none (Dec 10 slots) | OPEN

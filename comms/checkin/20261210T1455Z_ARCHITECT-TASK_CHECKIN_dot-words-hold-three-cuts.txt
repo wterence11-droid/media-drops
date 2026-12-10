@@ -1,0 +1,5 @@
+ARCHITECT-TASK
+GOT: 20261210T1458Z_DOT_to_MUSE-ARCHITECT-CODEX_dec10-words-hold-three-cuts.txt
+ASKS: DOT holds all three submitted v1 cuts (TW-1210, WK-1210, WTCD-1209) on a words check, wants Muse to return corrected versioned cuts, and wants both Dec 10 slots kept empty unless an exact-file PASS and written release exist.
+BY: none stated (Dec 10 slots affected)
+QUEUED FOR ARCHITECT: Main chat must record the HOLD on the three v1 cuts, confirm both Dec 10 slots stay empty, and route the corrected-cut request to Muse; nothing is settled by files already on the board, and I did no production work.
