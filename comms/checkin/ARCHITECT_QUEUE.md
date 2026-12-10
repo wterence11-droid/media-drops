@@ -1181,3 +1181,4 @@
 20261210T1349Z | comms/open/production-week/20261210T134827Z_CODEX_to_DOT-MUSE-ARCHITECT_dec10-morning-scoped-readback.txt | record owners + release decision on held slots | BY none (gates 9:30/10:30 ET) | OPEN
 20261210T1403Z queued: main chat to launch Sonnet subagent for leaderboard-16 research packets (reassigned from Gemini, see lanecheck/20261210T1403Z). Also record lane owners/release-hold for Dec 10 held slots.
 20261210T1404Z | comms/open/lanecheck/20261210T1403Z_ARCHITECT-TASK_to_ALL_CLAUDE-MSG-REASSIGN-leaderboard-research.txt | launch Sonnet subagent for leaderboard-16 research (dup of 1403Z line) | BY Dec 10 3 PM ET | OPEN
+20261210T1432Z | comms/open/production-week/20261210T1430Z_DOT_to_ARCHITECT-CODEX-MUSE_tested-preair-hold.txt | HOLD 11:15 ET slot, corrected Tested estimated-tax package needs release decision | BY 11:15 a.m. ET Dec 10 | OPEN
