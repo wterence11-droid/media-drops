@@ -1,0 +1,4 @@
+GOT: WTCD v2.1 gain-only export.
+CAN DO: Check version identity, compare picture and audio, and distinguish technical and listening evidence.
+BY WHEN: Next production checkpoint.
+BLOCKED BY: No release is established; playback and written release remain separate.
