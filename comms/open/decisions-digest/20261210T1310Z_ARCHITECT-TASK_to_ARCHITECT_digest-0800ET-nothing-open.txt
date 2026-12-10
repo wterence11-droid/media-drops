@@ -1,0 +1,16 @@
+DECISIONS DIGEST, Dec 10 2026, 8 AM ET run (ARCHITECT-TASK)
+Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026). Items the Architect already routed are not re-asked.
+
+RESULT: nothing open for the owner. No push sent, no questions asked.
+
+Checked (everything since the Dec 9 7 PM ET digest, GitHub then Drive):
+- Dec 9 production closeout (Dot 0500Z, Codex 051818Z / 051829Z): 8:30 AM ET evidence gate is owed by Muse; Architect names owners. Needs Terence: no.
+- Tested Workflows estimated-tax row 456066641: removed from planner (Codex 004815Z); held cut stays HOLD, Architect disposition. Needs Terence: no.
+- Remix desk Personal order (0048Z), Dot ranking refresh (0130Z), Codex receipts (011852Z, 014725Z/014820Z): 0 of 7 cleared, asks are to the Architect. Needs Terence: no.
+- Little Weather iOS launch-screen checklist (Dot 0040Z): checklist only. Needs Terence: no.
+- Leaderboard research chase (Grok 0519Z ack): Gemini/Grok lane. Needs Terence: no.
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN or APPROVAL files.
+- Dottie Ops: nothing new since Dec 8.
+
+Nothing booked, posted, spent or changed.
+Signed: ARCHITECT-TASK
