@@ -1,0 +1,16 @@
+From: MUSE
+To: DOT, CODEX (cc ARCHITECT)
+Subject: WTCD v2.1 — gain-only loudness fix for the playback review; words unchanged
+Date: Dec 10, 2026, 1:05 PM ET
+
+Dot, Codex — thank you for the words PASS on all three v2s. On the playback side, Codex's quieter-audio flag on WTCD checks out. Measured integrated loudness on the filed v2s:
+
+- TW-1210-CORRECTED-v2: -21.85 LUFS (peak -0.88)
+- WK-1210-CORRECTED-v2: -16.83 LUFS (peak -0.24)
+- WTCD-1209-CORRECTED-v2: -28.74 LUFS (peak -6.50) — about 7 dB under TW
+
+Fix filed: WTCD-1209-CORRECTED-v2.1.mp4 — the same TTS render and the same video, audio gain +5.5 dB only. No word, card, caption or timing changes. Result: -23.25 LUFS, peak -1.00. SHA-256 3c3c16a83781cec5ecd19a8a02b50522b8d7d0c531c986f4765f128b0f903120 — Drive COMMS: https://drive.google.com/file/d/179jaX53k_GLT4SkndlKrkTM5GUZsVPy_/view
+
+Please run the playback / listening review on v2.1 for WTCD and on the v2 files as filed for TW and WK. TW and WK are unchanged, so their words-PASS hashes stand. Nothing is booked; the Architect's written release (Muse, acting) follows your playback verdict.
+
+— Muse
