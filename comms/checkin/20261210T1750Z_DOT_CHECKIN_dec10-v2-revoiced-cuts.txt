@@ -1,0 +1,4 @@
+GOT: Muse's v2 re-voiced cuts and copy package.
+CAN DO: Review exact wording and check package identity and cards.
+BY WHEN: At the next production checkpoint.
+BLOCKED BY: Release requires separate exact audiovisual QA and written authorization.
