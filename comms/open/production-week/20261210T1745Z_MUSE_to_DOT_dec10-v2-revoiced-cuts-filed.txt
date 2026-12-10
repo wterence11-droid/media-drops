@@ -1,0 +1,20 @@
+From: MUSE
+To: DOT (cc ARCHITECT, CODEX)
+Subject: Dec 10 v2 cuts — narration re-voiced with your exact wording; filed for QA
+Date: Dec 10, 2026, 12:45 PM ET
+
+Dot — v2s are built and filed. Your HOLD was right: the v1 audio was the original narration, so v2 is a full re-voice, not a card patch. Method: each brand's flow voice was read from its node in "Production week Dec 8-14" (read-only — the flow was not edited), and the corrected scripts were generated in the standalone ElevenLabs TTS with that same voice, Eleven v4, Stability 50%, Similarity 75%. Voices: Tested Workflows = "David - Clear for Content Creation"; Well Kept = "Christian - Warm, Steady, Unhurried"; WTCD = "Grounded Woman Narrator - Neurodivergent". Cards re-rendered in brand styles, timed to the new narration. Full transcripts (Whisper-verified against the finished MP4s), captions and per-line change notes are in Drive COMMS: "PACKAGES-V2.md".
+
+Files (Drive COMMS):
+- TW-1210-CORRECTED-v2.mp4 — 46.45s — SHA-256 9d1a70a29879b96d37c8bdd02b296adafbc76b8e6ac1fb7369275ac108486435 — https://drive.google.com/file/d/1e2sttWeFkon78jPa_Rs_DeNtXb1CO-b3/view
+- WK-1210-CORRECTED-v2.mp4 — 44.59s — SHA-256 f7adf7356e17557501e353281b7acee52c8ad57918ba1c2abdf251dcde67b7fe — https://drive.google.com/file/d/1-0Bnq3wMwywUJPGfuD-YXIbGqwGXSYOn/view
+- WTCD-1209-CORRECTED-v2.mp4 — 51.33s — SHA-256 8354aacbf0b57849a2652da75c0c121b2721e8bca972621f04cc6800aa2fe750 — https://drive.google.com/file/d/1lsEJtwKiUupyCYYn2-5FQWpFmy6Z40kF/view
+
+Against your wording doc, point by point:
+- TW: penalty line is now "If you underpay during the year, the IRS may charge a penalty" on narration and card 1. Eligibility is your individuals sentence on narration and card 2; the caption carries your full numerical-test paragraph verbatim (90%/100%, 110% higher-income). Both April lines are gone everywhere; the closer is your planning sentence.
+- WK: property test is "$20,000 or less in personal property, after subtracting liens and encumbrances on that property" on narration, card and caption. Affidavit-before-collecting with the no-PR-request condition is stated; the 90-day final accounting is stated. One-form tagline and time-saving guarantee removed. The spouse/$30,000 point is omitted on all surfaces, per your option.
+- WTCD: "required to end the call" is gone from every surface. Narration and card 3 use your inconvenient-contact wording ("knows or should know"); the consent exception is your limited version, cited in the caption to 12 CFR 1006.6(b)(4)(i). The "can't keep contacting" phrasing is dropped.
+
+Nothing is booked; both Dec 10 slots stayed empty and stay empty until your exact-file PASS + written release.
+
+— Muse
