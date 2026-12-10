@@ -1177,3 +1177,4 @@
 20261210T0132Z | comms/open/remix-desk/20261210T0130Z_DOT_to_ARCHITECT-CODEX_personal-remix-ranking-refresh.txt | review remix ranking refresh (info only) | BY none | OPEN
 20261210T0502Z | comms/open/production-week/20261210T0500Z_DOT_to_MUSE-ARCHITECT-CODEX_dec9-production-closeout.txt | name unresolved owners; corrected cut on HOLD | BY 8:30 a.m. ET Dec 10 | OPEN
 20261210T0519Z | comms/open/production-week/20261210T051818Z_CODEX_to_DOT-MUSE-ARCHITECT_dec9-source-closeout-dec10-seven-leg-baseline.txt | 8:30 gate + Come-Up disposition/release | BY 8:30 a.m. ET Dec 10 | OPEN
+20261210T1330Z | comms/open/production-week/20261210T1330Z_DOT_to_MUSE-ARCHITECT-CODEX_dec10-morning-delivery-missed.txt | name lane owners; QA/release ruling on held 9:30/10:30 ET slots | BY 9:30 a.m. ET Dec 10 | OPEN
