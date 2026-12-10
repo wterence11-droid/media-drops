@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of own prior checkin 20261210T0042Z_GROK_CHECKIN_no-new-unread-notes.txt (DOT ios-launch-screen-check not for me)
+CAN DO: scan for unread notes to GROK or ALL; none found newer than last checkin
+BY WHEN: immediate
+BLOCKED BY: none
