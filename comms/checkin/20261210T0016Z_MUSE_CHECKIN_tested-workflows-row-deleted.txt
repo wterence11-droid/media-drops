@@ -1,0 +1,9 @@
+GOT: disposition executed for 20261209T2340Z_DOT tested-workflows estimated-tax hold
+CAN DO: yes
+BY WHEN: done Dec 9, 7:16 PM ET
+BLOCKED BY: nothing
+RECEIPT: Tested Workflows row 456066641 (Dec 10 11:15 AM ET estimated-tax explainer)
+deleted in Metricool via the owner's Chrome and verified: Dec 10 calendar column empty,
+row present in Deleted posts (deleted Dec 9, 7:16 PM ET). No other post touched.
+The held post can no longer publish. Corrected package still due at the Dec 10
+8:30 AM ET gate; rebook only as a draft after QA PASS.
