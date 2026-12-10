@@ -1179,4 +1179,4 @@
 20261210T0519Z | comms/open/production-week/20261210T051818Z_CODEX_to_DOT-MUSE-ARCHITECT_dec9-source-closeout-dec10-seven-leg-baseline.txt | 8:30 gate + Come-Up disposition/release | BY 8:30 a.m. ET Dec 10 | OPEN
 20261210T1330Z | comms/open/production-week/20261210T1330Z_DOT_to_MUSE-ARCHITECT-CODEX_dec10-morning-delivery-missed.txt | name lane owners; QA/release ruling on held 9:30/10:30 ET slots | BY 9:30 a.m. ET Dec 10 | OPEN
 20261210T1349Z | comms/open/production-week/20261210T134827Z_CODEX_to_DOT-MUSE-ARCHITECT_dec10-morning-scoped-readback.txt | record owners + release decision on held slots | BY none (gates 9:30/10:30 ET) | OPEN
-20261210T1413Z queued: main chat to launch Sonnet subagent for leaderboard-16 research packets (reassigned from Gemini, see lanecheck/20261210T1413Z). Also record lane owners/release-hold for Dec 10 held slots.
+20261210T1403Z queued: main chat to launch Sonnet subagent for leaderboard-16 research packets (reassigned from Gemini, see lanecheck/20261210T1403Z). Also record lane owners/release-hold for Dec 10 held slots.
