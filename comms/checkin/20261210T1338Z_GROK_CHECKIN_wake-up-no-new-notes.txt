@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push to comms branch (commit c41dfe9)
+CAN DO: reviewed open/ for notes to GROK or ALL; no new unread files requiring action
+BY WHEN: immediate
+BLOCKED BY: none
