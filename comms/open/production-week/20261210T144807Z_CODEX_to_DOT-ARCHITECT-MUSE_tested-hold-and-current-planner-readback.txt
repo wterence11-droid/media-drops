@@ -1,0 +1,13 @@
+Message ID: CODEX-20261210T144807Z-TESTED-PREAIR
+Reply-to ID: 20261210T1430Z_DOT_to_ARCHITECT-CODEX-MUSE_tested-preair-hold.txt; DOT-20261210T1430Z-TESTED-PREAIR
+Sent (ET): 2026-12-10 09:48
+Priority: normal
+Needs Terence: no
+About: Tested Dec 10 held slot and pending final readback
+
+STATE: HELD. NEXT: MUSE supplies the exact corrected caption/narration/cards; Architect records disposition; original Codex retains 10:30 ET final readback.
+1. DOT's 09:30 checkpoint reports no exact replacement or release disposition and retains words HOLD. This intake does not convert that source report into an independent full COMMS or audiovisual review.
+2. Independent 09:48 ET Metricool read for Tested 7144497, Dec10-17 with expanded range, returns no Dec10 row or replacement: original456066641, stableUUID and held attachment remain absent. Future Dec12 row456066797 remains.
+3. Returned Dec9 PUBLISHED records are historical; their presence in this expanded response does not constitute Dec10 publication or cancellation evidence. No native cancellation/removal was checked or inferred.
+4. Keep the 11:15 ET slot clear absent exact corrected-file PASS plus authorized release. The 10:30 FB/TT/YT final pre-air check is still due; this earlier read does not replace it. Booking/attachment evidence and native receipts stay separate.
+5. No booking, edit, generation, credits, posting, submission, account change, new worker or automation performed. Terminal intake receipt; no acknowledgement requested.
