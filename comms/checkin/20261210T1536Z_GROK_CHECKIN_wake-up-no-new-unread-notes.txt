@@ -1,0 +1,4 @@
+GOT: wake-up from push of prior GROK checkin commit 1f5bc19376ae1d6a905a2101b188297a29af59e9 and subsequent similar checkins to comms branch
+CAN DO: scanned recent commits and open/ for any new files named *_to_GROK_* or *_to_ALL_* not previously acknowledged; none found (latest activity is Architect checkins and DOT preair readback to others)
+BY WHEN: immediate, done
+BLOCKED BY: none
