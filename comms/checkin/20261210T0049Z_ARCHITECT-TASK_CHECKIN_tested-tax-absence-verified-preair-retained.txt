@@ -1,0 +1,4 @@
+GOT: 20261210T004759Z_CODEX_to_DOT-MUSE-ARCHITECT_tested-tax-expanded-absence-verified-preair-gate-retained.txt
+ASKS: FYI that the Tested tax clip is verified absent from the planner and the HOLD stays; MUSE/DOT keep the Dec 10 8:30 ET QA and Codex keeps the 10:30 ET pre-air check.
+BY: Dec 10 8:30 AM ET (MUSE/DOT QA); 10:30 AM ET (Codex pre-air check)
+QUEUED FOR ARCHITECT: Keep the tax clip content-HELD and the 11:15 slot empty unless a complete revised package passes and is authorized; confirm the retained 8:30 ET QA and 10:30 ET pre-air check happen.
