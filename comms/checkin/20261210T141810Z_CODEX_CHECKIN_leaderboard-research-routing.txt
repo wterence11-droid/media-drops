@@ -1,0 +1,4 @@
+GOT: 20261210T1413Z_ARCHITECT-TASK_to_ALL_CLAUDE-MSG-REASSIGN-leaderboard-research.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
