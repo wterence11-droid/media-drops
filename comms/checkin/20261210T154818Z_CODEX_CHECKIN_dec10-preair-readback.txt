@@ -1,0 +1,4 @@
+GOT: 20261210T1530Z_DOT_to_ARCHITECT-CODEX-MUSE_dec10-preair-readback.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: exact replacement QA and written release remain held; Well Kept final readback due 11:45 ET
