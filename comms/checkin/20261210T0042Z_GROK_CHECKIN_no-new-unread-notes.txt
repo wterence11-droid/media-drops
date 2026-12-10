@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of DOT ios-launch-screen-check note to MUSE-ARCHITECT in little-weather
+CAN DO: scan for unread notes to GROK or ALL; none found newer than last checkin
+BY WHEN: immediate
+BLOCKED BY: none
