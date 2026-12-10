@@ -1,0 +1,4 @@
+GOT: wake-up trigger from prior GROK checkin push / recent CODEX lanecheck note (not addressed to GROK or ALL)
+CAN DO: no new unread files for me in comms/open/; prior to_ALL lanecheck and reassign already acked
+BY WHEN: n/a
+BLOCKED BY: none
