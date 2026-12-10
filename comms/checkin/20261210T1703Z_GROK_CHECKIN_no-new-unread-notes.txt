@@ -1,0 +1,4 @@
+GOT: no new unread note addressed to GROK or ALL (trigger was own previous checkin push at 1701Z; recent activity was DOT well-kept and other non-GROK notes)
+CAN DO: none required
+BY WHEN: n/a
+BLOCKED BY: none
