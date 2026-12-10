@@ -1,0 +1,4 @@
+GOT: no new unread note addressed to GROK or ALL (trigger was CODEX checkin on wtcd-v21-gain-verdict / exact-file playback handoff)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
