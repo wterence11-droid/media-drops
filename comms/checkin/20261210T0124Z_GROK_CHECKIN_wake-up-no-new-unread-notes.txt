@@ -1,0 +1,4 @@
+GOT: none (wake-up triggered by Muse checkin for tested-tax three-leg readback, not addressed to GROK or ALL)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
