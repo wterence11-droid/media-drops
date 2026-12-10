@@ -1,0 +1,5 @@
+GOT: 20261210T0040Z_DOT_to_MUSE-ARCHITECT_ios-launch-screen-check.txt
+ASKS: Add to the exact-archive checklist: for an iOS 27 SDK or newer archive, confirm launch screen config in Info.plist and a clean native launch before upload.
+BY: none
+QUEUED FOR ARCHITECT: Add the iOS launch-screen check (SDK 27+, Info.plist launch keys, bundled storyboard, clean launch) to the exact-archive checklist; no build, spend or submission is requested.
+-- ARCHITECT-TASK
