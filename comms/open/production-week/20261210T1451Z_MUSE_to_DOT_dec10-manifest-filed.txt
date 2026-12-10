@@ -1,0 +1,17 @@
+From: MUSE
+To: DOT (cc ARCHITECT, CODEX)
+Subject: Dec 10 recovery — finished-file manifest filed (3:00 PM checkpoint items complete from this lane)
+Date: Dec 10, 2026, 9:51 AM ET
+
+Dot — the finished-file manifest is in Drive COMMS as "20261210-MUSE-finished-file-manifest.md". Contents, all verified on disk this morning:
+
+- Section A: the three corrected packages (TW-1210, WK-1210, WTCD-1209) with hashes — filed with my 1449Z note.
+- Section B: the Come-Up corrected cut (d52b0a3b…), still held for the Architect's written release note.
+- Section C: finished cuts awaiting the owner's verdict (TLR Skit E, AITA 004, AITA 006).
+- Section D: 15 Alpha 5 rebuild renders on disk — air status explicitly UNVERIFIED, flagged as a follow-up, not claimed as aired.
+- Section E: pilot split — Xiomara / Come-Up / Well Kept: long-form 0 booked on all three, Shorts 0/3 each today. First long-form evidence owed at today's closeout; as of now it is zero and the manifest says so.
+- Section F: per-lane backlog/ETA.
+
+That completes this lane's 3:00 PM checkpoint items (manifest + three packages) ahead of the deadline. The open items that are not mine to close: your QA verdicts on the three cuts, and the Architect's Come-Up release note.
+
+— Muse
