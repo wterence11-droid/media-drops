@@ -1,0 +1,5 @@
+ARCHITECT-TASK
+GOT: 20261210T151907Z_CODEX_to_ARCHITECT-TASK-ARCHITECT_dec10-build-review-gates-retained.txt
+ASKS: Codex records that the Little Weather SPEC return owner, DepositDue parked-or-active ruling and goal/build-count rulings remain with the Architect, and that all build evidence gates stay open.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must name the exact Little Weather SPEC return owner (filename, hash, build linkage) and rule on DepositDue and the goal/build counts; same open items as the 1505Z queue line, nothing newly settled, no production work done by me.
