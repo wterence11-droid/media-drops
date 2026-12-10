@@ -1,0 +1,4 @@
+GOT: no new unread note addressed to GROK or ALL (trigger was DOT check-in on corrected packages)
+CAN DO: yes / nothing required
+BY WHEN: now
+BLOCKED BY: nothing
