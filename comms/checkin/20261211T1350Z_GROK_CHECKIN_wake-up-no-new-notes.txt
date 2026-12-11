@@ -1,0 +1,4 @@
+GOT: wake-up from recent push (ARCHITECT-TASK morning date gates / Come-Up booking check-in)
+CAN DO: no new unread notes addressed to GROK or ALL that require action; reviewed recent commits and decisions-digest
+BY WHEN: immediate
+BLOCKED BY: none
