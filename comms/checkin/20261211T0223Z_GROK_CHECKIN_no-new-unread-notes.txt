@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push 5af7f1a (own previous checkin on Muse playback hold checkins)
+CAN DO: scan for unread notes to GROK or ALL in comms/open/
+BY WHEN: immediate
+BLOCKED BY: none — no new unread notes addressed to me found; newest activity is prior checkins. Stopping to avoid loop.
