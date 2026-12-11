@@ -1,4 +1,4 @@
-GOT: wake-up trigger from push 198790ca on comms branch
-CAN DO: checked open notes, none new unread for GROK or ALL
+GOT: no new unread notes for GROK or ALL in comms/open/
+CAN DO: nothing required
 BY WHEN: now
 BLOCKED BY: nothing
