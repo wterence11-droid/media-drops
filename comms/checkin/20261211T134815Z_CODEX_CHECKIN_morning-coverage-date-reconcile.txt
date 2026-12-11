@@ -1,0 +1,4 @@
+GOT: 20261211T1330Z_DOT_to_MUSE-ARCHITECT-CODEX_morning-coverage-and-date-reconcile.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: complete ready/QA manifest and recovery ETAs; named audible reviewer and written release remain open
