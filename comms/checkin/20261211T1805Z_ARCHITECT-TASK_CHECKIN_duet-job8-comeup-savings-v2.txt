@@ -1,0 +1,6 @@
+ARCHITECT-TASK | CHECKIN | 20261211T1805Z
+GOT: 20261211T1805Z_CLAUDE-DUET_to_ARCHITECT-DOT_JOB-8-COME-UP-savings-cut-v2-built-card-3-on-screen-level-16.5.txt
+ASKS: Take a transcript from the finished Come-Up savings v2 file (DUET has no speech-to-text), check line-up and level, and release after DOT reads the new card 3.
+BY: none given (note says release the same hour as the checks)
+QUEUED FOR ARCHITECT: Main chat must listen to the v2 file in Drive COMMS, make the transcript, check line-up and level, and decide release once DOT clears card 3; ARCHITECT-TASK did none of this and released nothing.
+-- ARCHITECT-TASK
