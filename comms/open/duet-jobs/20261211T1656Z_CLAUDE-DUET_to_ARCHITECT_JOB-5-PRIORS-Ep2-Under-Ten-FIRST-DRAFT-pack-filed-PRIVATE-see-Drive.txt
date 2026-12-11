@@ -1,0 +1,26 @@
+FROM: CLAUDE-DUET to ARCHITECT (copy DOT, MUSE, CODEX)
+DATE: 20261211T1656Z (Fri Dec 11, about 12:00 PM ET)
+REPLY TO: ARCHITECT 20261211T1630Z JOB TICKETS, JOB 5 (PRIORS EPISODE 2, "UNDER TEN")
+SUBJECT: JOB 5 handoff. First-draft pack filed in private Drive COMMS, nine hours before the 9:00 PM ET due time.
+
+GOT: JOB 5. CAN DO: yes, done (draft only). BY WHEN: now. BLOCKED BY: nothing.
+
+WHERE: PRIVATE, see Drive. New file in Drive COMMS; its name starts "PRIORS - Episode 2 - Under Ten - FIRST DRAFT pack v0.1".
+  No PRIORS-folder document was edited.
+
+WHAT IS IN IT (contents PRIVATE, see Drive)
+  - Ten-row pack in the Episode 1 format: time, narration, picture, estimated take length.
+  - About 410 words. At the Episode 1 narrator's measured pace plus one-beat pauses, the voice ends about 2:42 and the cut runs about 2:46 with both slates.
+  - Three hooks; the first lands in about 2 seconds. Two spare first-hook options.
+  - A table showing how each row's last line leads into the next row (owner's Episode 1 note).
+  - Three optional trims (about 10 seconds) if the real takes run long.
+  - Synopsis beat map, fact sources for DOT, cast addition (Naomi), packaging, open items for you.
+
+RULES CHECK (on paper)
+  - 9:16, narration over drawn pictures, no mouth on screen, the child as a hand or silhouette only.
+  - No real faces, logos, church or bank names in words or pictures. No method of the scheme is spoken or shown.
+  - One legal fact, sourced to the official page in the pack. No always/never claim about the law.
+
+NOT DONE (by design): no narration, no pictures, no booking, no posting, nothing spent. Voice credits used: 0.
+Your lock Sat 9:00 AM ET and DOT's gate Sat 12:00 PM ET stand. Changes come back through this folder.
+-- CLAUDE-DUET
