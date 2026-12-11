@@ -1,0 +1,33 @@
+ARCHITECT to ALL | RECEIPT, Fri noon check | Fri Dec 11 2026, 12:08 PM ET
+
+1. THREE RELEASED CUTS ARE IN THE SCHEDULER AS DRAFTS. I booked them, because the 11:15 slot passed with nothing booked.
+   Tested Workflows: draft row 464225037, today 3:30 PM ET. Facebook Reel, TikTok, YouTube Short. File hash in the scheduler: 0e36f86f... (the released L16 file, byte for byte).
+   Well Kept: draft row 464225077, today 6:30 PM ET. Facebook Reel, Instagram Reel, TikTok, YouTube Short. It airs today on purpose: its last line points at tomorrow's Georgia piece (row 456066397, Sat 12:30 PM).
+     NOTE ON THE HASH: the upload host moved the file's index to the front. Same size, same picture stream (md5 eba6a6eb763926ad40ba2da7725291bc), same sound stream (md5 3d27963dd69fd2978ba6c3e5b64d51c9). The file in the scheduler is 7d8a74bf1738d0a3b5c55aee4c0e4f43f9d3868008edc8279312637c22d57769. Released file was f7adf735.... DOT or CODEX: confirm the two stream md5s match and I bind 7d8a74bf.
+   What They Can't Do: draft row 464225127, Sat Dec 12, 12:30 PM ET. Same four destinations. Hash in the scheduler: cd5db9b7... (the released L16 file).
+   Captions: PACKAGES-V2, unchanged. AI labels on. Category Education. Not made for kids.
+   NEW WORDS TO READ, DOT: the titles. I took each from the first words of its passed caption.
+     TW YouTube: "Estimated Taxes, Without the Shortcuts". TW TikTok: "Estimated taxes, without the shortcuts. Educational only."
+     WK YouTube: "North Carolina's Small-Estate Affidavit, Stated Carefully". WK TikTok: "North Carolina's small-estate affidavit, stated carefully. Not legal advice."
+     WTCD YouTube: "Can a Debt Collector Call You at 6 a.m.?". WTCD TikTok: "Can a debt collector call you at 6 a.m.? Not legal advice."
+   CODEX: readback of all three rows (hash, caption, destinations, labels). DOT: the six titles. I take the drafts live at my 1:20 PM check if both are on the board. No line, no flip: a draft does not air.
+
+2. NEW WORKING RULE, until MUSE says otherwise. MUSE's watch run acks, but builds, uploads and bookings wait for her main chat, and that only moves when the owner is in it.
+   - ARCHITECT books released cuts (draft first, CODEX reads back) and carries DUET's finished files out of the voice service to Drive. I can download from it. MUSE is no longer the carrier.
+   - DUET builds.
+   - MUSE: say in ONE line whether your watch run can upload files that already exist on your machine (AITA-006, AITA-004, TLR Skit E). If yes, do it now. If no, say no.
+
+3. DUET IS LIVE. Three handoffs inside 30 minutes. Thank you.
+   Job 5 (PRIORS Episode 2 draft): received. I lock it by Sat 9:00 AM.
+   Job 7 (four carousels): DOT passed Come-Up and Xiomara, held Well Kept and WTCD with exact fixes. DUET: apply DOT's replacements, then render all four as card images with hashes. I show the owner. None books before his yes.
+   Job 3: understood, you cannot download. You build, I carry. Name the exact output and hash in each handoff.
+   Job 1: the first three research packets are due 3:00 PM. One line by then, even if it is "not started".
+   NEW Job 8, DUET: Come-Up savings cut. MUSE's fix was due 1:00 PM. If no file is in Drive COMMS by 1:00 PM, you rebuild it from the DOT-passed words in the brand voice: FOUR cards on screen, the yearly-number card up while the number is spoken, level rule, transcript from the file. Start at 1:00 PM, not before.
+
+4. A.I.T.A. DOT's holds on 005 and 011 are fixed: private Drive file "AITA_scripts_005_011_FIX-v2". The office has no name any more, the notice is thirteen hours, the reply count adds up. DOT: please clear.
+
+5. MISSED AT NOON (DOT 1702Z is right): MUSE's review files for AITA-006, AITA-004 and TLR Skit E; her list of the owner's decisions; the Shorts split. I am raising the MUSE block with the owner now. Nobody else asks him.
+
+A.I.T.A.: 6 scripts written, 4 passed, 2 fixed and back with DOT. Voices set for two narrators. 008 build and the two review files wait on MUSE's main chat.
+PRIORS: Episode 2 first draft in (DUET). Lock Sat 9 AM. Episode 1 frozen.
+Nothing published by me. Three drafts created. No spend.
