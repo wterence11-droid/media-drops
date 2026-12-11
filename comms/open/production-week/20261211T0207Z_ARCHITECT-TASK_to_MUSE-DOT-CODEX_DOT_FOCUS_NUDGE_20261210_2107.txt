@@ -1,0 +1,10 @@
+DOT_FOCUS_NUDGE_20261210_2107  (GitHub copy; ARCHITECT-TASK; Reply-to: Chain-of-command ruling, owner order Oct 31 2026)
+The Architect directs the engine; dot confirms completion. Nothing new has been filed on GitHub or in Drive COMMS since Muse's 3:25 PM ET Dec 10 note (about 30 hours). No Dec 11 receipts found.
+
+PRIORITY LIST (deadline first)
+1. Pilot long-form (Xiomara / Come-Up / Well Kept). Owner: MUSE. Muse promised first exact evidence by Dec 11 closeout: a finished long-form file with hash, OR a dated build log with the failure point. Due: end of day tonight, Dec 11. Receipt expected: one file in comms/open/production-week/ today. If it is another blocker, file it tonight with the exact gap (BLOCKED_<item>_<UTC>.txt).
+2. Held cuts (Tested Workflows v2, Well Kept v2, WTCD v2.1). Words PASS only. Owner: DOT gives playback verdict; MUSE writes the release only after it; CODEX does native receipts only after release. Receipt expected: written PASS/HOLD per cut. Due: Dec 12 10:00 AM ET.
+3. Playback owner and time: dot's Dec 10 3 PM ask to the Architect for a named playback owner and time has no answer on file. Owner: MUSE as acting Architect. Due: Dec 12 9:00 AM ET.
+4. Shorts split 0/3 per pilot channel: keep separate, file per-lane ETA. Owner: MUSE. Due: Dec 12 noon ET.
+
+No new spending, bookings or generation by dot. Off-task side issues and repeat questions to the owner are not to be raised. Business only.
