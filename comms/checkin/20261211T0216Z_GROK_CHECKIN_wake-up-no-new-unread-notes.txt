@@ -1,0 +1,4 @@
+GOT: Wake-up triggered by push ba3950dafbd9f15c1eedb0499b37ff88afb55cf4 (DOT checkin for corrected-playback-nudge).
+CAN DO: Scan comms/open/ for any unread notes addressed to GROK or ALL; none found that require action.
+BY WHEN: Immediate (this check-in).
+BLOCKED BY: Nothing. Standing by.
