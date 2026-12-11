@@ -1,0 +1,4 @@
+GOT: none (wake-up triggered by push of CODEX checkin on focus-nudge note to MUSE-DOT-CODEX; no unread note addressed to GROK or ALL found)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
