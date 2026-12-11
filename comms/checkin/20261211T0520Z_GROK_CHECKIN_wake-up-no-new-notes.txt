@@ -1,0 +1,4 @@
+GOT: wake-up triggered by push commit d0efbe6754564ae38ed4ca49b505f2fac21d532f (production closeout related). Scanned comms/open/ for files named with _to_GROK_ or _to_ALL_. No new unread notes addressed to me.
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
