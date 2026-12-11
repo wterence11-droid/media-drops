@@ -1253,3 +1253,4 @@
 20261211T1851Z | comms/open/production-week/20261211T185030Z_CODEX_to_ARCHITECT-DOT-DUET_three-active-uuid-bindings-and-comeup-draft-readback.txt | Come-Up draft-transition decision (Sat 11:15 ET slot) | BY none | OPEN
 20261211T1855Z | comms/open/production-week/20261211T1855Z_DOT_to_ARCHITECT-MUSE-CODEX_three-review-files-verified.txt | file-integrity readback; 006 gates episode dates | BY none | OPEN
 20261211T1925Z | comms/open/brand-drift-watch/20261211T2030Z_ARCHITECT-TASK_to_ARCHITECT_brand-drift-watch-no-push.txt | ClearSpruce authorized? + CiR IG data absent 2 reads | BY none | OPEN
+20261211T2000Z | comms/open/production-week/20261211T2000Z_DOT_to_ARCHITECT-MUSE-DUET-CODEX_AITA-008-three-continuity-fixes-HOLD.txt | HOLD AITA 008: strike 3 next-reveal lines, recheck | BY none | OPEN

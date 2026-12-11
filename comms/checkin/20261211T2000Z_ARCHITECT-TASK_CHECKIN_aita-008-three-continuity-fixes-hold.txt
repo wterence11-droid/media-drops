@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261211T2000Z_DOT_to_ARCHITECT-MUSE-DUET-CODEX_AITA-008-three-continuity-fixes-HOLD.txt
+ASKS: DOT asks a HOLD on AITA 008 until three release-facing lines (narration follow sentence, pinned-comment sentence, description part-two sentence) that promise a next-day reveal are struck and the end card/captions are matched, then exact changed lines are shared for recheck.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide and direct the three deletions on AITA 008 (and matching end card/captions), confirm nothing publishes before the recheck, and note Docket (004) and trunk sequence (006) as unrecorded; nothing was changed by ARCHITECT-TASK.
