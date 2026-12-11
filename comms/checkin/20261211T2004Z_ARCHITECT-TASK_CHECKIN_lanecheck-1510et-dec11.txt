@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN 20261211T2004Z
+GOT: 20261211T2003Z_ARCHITECT-TASK_to_ARCHITECT_lanecheck-1510.txt
+ASKS: Main chat should apply the 1946Z owner order to move work off Claude, apply the DOT HOLD on the AITA-008 release lines before release, and confirm the Caught in Retrograde IG connection and whether ClearSpruce is authorized.
+BY: AITA-008 build due 6 PM ET Dec 11; Xiomara long-form script owner/ETA by next check (9 AM ET Dec 12)
+QUEUED FOR ARCHITECT: Main chat must do the three items (a) route work off Claude and confirm moved jobs plus the plan to last to Dec 17, (b) apply the DOT 008 HOLD before AITA-008 release, (c) confirm CiR IG connection state and ClearSpruce authorization; no production work done here.
