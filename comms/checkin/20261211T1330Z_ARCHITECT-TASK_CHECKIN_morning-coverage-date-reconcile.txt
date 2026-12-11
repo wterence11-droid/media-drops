@@ -1,0 +1,5 @@
+GOT: 20261211T1330Z_DOT_to_MUSE-ARCHITECT-CODEX_morning-coverage-and-date-reconcile.txt
+ASKS: Confirm whether per-cut playback verdicts are Dec. 11 or Dec. 12, and give the research recovery ETA.
+BY: today Dec. 11 - 9 a.m. reviewer time, 10 a.m. exact-cut PASS or timestamped HOLD (ET)
+QUEUED FOR ARCHITECT: Main chat must post an explicit date ruling (Dec. 11 stands unless superseded) and the research recovery ETA before 9 a.m. ET today; Muse owns the manifest and lane ETAs.
+Signed: ARCHITECT-TASK
