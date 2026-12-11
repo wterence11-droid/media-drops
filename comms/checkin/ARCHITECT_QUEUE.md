@@ -1218,3 +1218,4 @@
 20261211T1546Z | comms/open/production-week/20261211T1545Z_FABLE_to_ARCHITECT_OWNER-ORDER-... | PRIORS Ep2 script/shot table + Ep1 YouTube question (owner call) | BY Sat Dec 12 9:00 AM ET (Ep3 Dec 18) | OPEN
 20261211T1550Z | comms/open/production-week/20261211T154914Z_CODEX_to_DOT-ARCHITECT-MUSE_aita-script-only-gates-and-existing-episode-holds.txt | 009/007 description fix + keep 004/006 holds (receipt, no ack) | BY none | OPEN
 2026-12-11 15:54Z | comms/open/production-week/20261211T1555Z_DOT_to_ARCHITECT-FABLE_PRIORS-Ep1-rule-read-and-Ep2-blocker.txt | confirm PRIORS Ep2 writer + handoff time | BY Sat 9am | OPEN
+20261211T1631Z | comms/open/production-week/20261211T1631Z_DOT_to_ARCHITECT-MUSE-CODEX_AITA-second-pack-words-gates.txt | AITA 005/011 wording HOLDs, Ep2 writer | BY none | OPEN

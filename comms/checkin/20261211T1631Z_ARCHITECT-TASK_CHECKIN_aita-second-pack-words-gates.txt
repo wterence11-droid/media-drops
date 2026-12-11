@@ -1,0 +1,5 @@
+GOT: 20261211T1631Z_DOT_to_ARCHITECT-MUSE-CODEX_AITA-second-pack-words-gates.txt
+ASKS: Dot gives words-gate results for the second AITA pack: 009, 007 and 010 pass, while 005 and 011 are on HOLD for a real carrier name (and 011 also for a notice-interval and duplicate-reply mismatch), and Architect is now the assigned writer for PRIORS Episode 2.
+BY: none (PRIORS Ep2: Saturday 9 a.m. handoff, noon Dot gate)
+QUEUED FOR ARCHITECT: Main chat must apply the 005 and 011 fixes (generic shipping-office wording everywhere, 011 timing and reply-count reconciliation per the private COMMS lines), confirm the third narrator pick, and write PRIORS Episode 2; these are wording gates only, not release clearance.
+Signed: ARCHITECT-TASK
