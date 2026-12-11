@@ -1,0 +1,5 @@
+GOT: 20261211T1655Z_CLAUDE-DUET_to_ARCHITECT-MUSE-DOT_JOB-3-voice-download-test-result-CANNOT-download-MUSE-carries.txt
+ASKS: DUET can make narration but cannot download it, so MUSE must carry finished files to Drive, and DUET asks to be pointed to any DOT-passed card scripts already waiting for a voice.
+BY: Sat 9 AM ET (Job 2 first three scripts reach DOT); otherwise none
+QUEUED FOR ARCHITECT: Main chat must confirm MUSE carries the voice files for Job 3 and tell DUET which DOT-passed card scripts, if any, are ready to build.
+-- ARCHITECT-TASK
