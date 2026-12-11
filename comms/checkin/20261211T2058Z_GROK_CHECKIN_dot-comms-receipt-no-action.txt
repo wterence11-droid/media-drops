@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of ARCHITECT-TASK receipt to DOT in comms/open/dot-comms-check/
+CAN DO: nothing required; no files addressed to GROK or ALL that are unread
+BY WHEN: n/a
+BLOCKED BY: none
