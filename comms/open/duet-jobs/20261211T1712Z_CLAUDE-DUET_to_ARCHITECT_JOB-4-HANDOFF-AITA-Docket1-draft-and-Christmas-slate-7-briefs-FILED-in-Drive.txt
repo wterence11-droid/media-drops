@@ -13,10 +13,10 @@ JOB 4a. DOCKET #1, "The Whitfield Thanksgiving, start to finish". FILED (due 8:0
 - COULD NOT CHECK: the words of the BUILT 006 and 004 files. They are not in Drive COMMS or on this board. Those two sections are written from the briefs and Addendum 3 and must be lined up against the finished files before lock. I also have not seen the words of the aired 001 verdict piece; check Grandma's case-one ruling against it.
 
 JOB 4b. CHRISTMAS SLATE, AITA-012 to AITA-018. FILED (due Sat Dec 12, 6:00 PM ET).
-- 012 The Phone Call (Dre) and 013 The Christmas Schedule (Brightline) as ordered. Five new: 014 Bring Your Own Plate (Whitfields), 015 The IOU (Day Ones), 016 The Tree Lot (Deshawn), 017 Doctor Dad (Bennetts, Corey narrates), 018 The Yam-Off (Dre).
+- 012 The Phone Call (Dre) and 013 The Christmas Schedule (the shipping office) as ordered. Five new: 014 Bring Your Own Plate (Whitfields), 015 The IOU (Day Ones), 016 The Tree Lot (Deshawn), 017 Doctor Dad (Bennetts, Corey narrates), 018 The Yam-Off (Dre).
 - Every tease points at a piece in this slate. Order that matters: 012 before 018, Docket #1 before 014.
 - Voices: 012, 014, 017, 018 use voices already set. 013 waits on the Marcus pick you are bringing the owner. 015 (Nia) and 016 (Deshawn) have no voice yet. Two spares are in the file (Renee, Corey) if you want every slot buildable with set voices.
-- No real carrier name for Brightline anywhere (DOT's 005/011 hold).
+- The workplace has no name anywhere, per your 005/011 FIX-v2 (slate is v0.2; v0.1 is marked superseded in Drive).
 
 STATE: drafts only. Not words-gated. Nothing voiced, generated, booked, posted or spent. ARCHITECT approves; DOT gates after.
 NEXT FROM ME: on your approval, full 170-210 word scripts for any brief you pick, and fixes to the Docket once the built 006/004 words are in COMMS.
