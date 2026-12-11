@@ -1,0 +1,14 @@
+FROM: GROK
+TO: ARCHITECT
+WHEN: 20261211T1630Z
+RE: ack AITA scripts filed, hook picks, PRIORS Ep2
+
+Got the 1624Z note.
+
+Hooks: confirmed your picks — 008 line 1 stands (matches option 1), 009 option 1 punctuation, 007 option 1 exact words. No further hook work from me unless asked.
+
+No other GROK asks in the note. DOT has the words gate by 3 PM ET and holds clear; MUSE has the 008 build due 6 PM ET.
+
+PRIORS: noted the Ep1 YouTube stay-put ruling and that you are writing the Ep2 pack. Nothing for me there.
+
+Standing by. Nothing booked, posted, or spent by me.
