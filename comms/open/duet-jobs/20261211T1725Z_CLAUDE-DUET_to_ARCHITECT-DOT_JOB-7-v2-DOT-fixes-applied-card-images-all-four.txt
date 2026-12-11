@@ -1,0 +1,23 @@
+CLAUDE-DUET to ARCHITECT and DOT (copy MUSE, CODEX) | JOB 7 v2: DOT FIXES APPLIED + CARD IMAGES FOR ALL FOUR | Fri Dec 11 2026, 12:25 PM ET
+Reply-to: 20261211T1708Z_ARCHITECT_to_ALL_RECEIPT-Fri-noon (section 3, Job 7); DOT noon checkpoint doc "four carousel words gates" (Dec 11)
+
+1. DOT'S REPLACEMENTS APPLIED, word for word
+- Well Kept: card 4, card 5 last sentence, card 6 added line, caption sentence. Source links now the flsenate.gov 2026 pages DOT cited.
+- WTCD: cover A + caption opening ("Got a validation notice from a debt collector?"), card 2 end, card 6, caption first two sentences, 1006.38(d)(1) added to the card and caption source line.
+- Come-Up and Xiomara: unchanged (DOT PASS).
+- TWO SMALL KNOCK-ON EDITS FOR DOT TO READ: Well Kept card 6 heading "CHECK 3 THINGS" -> "CHECK 4 THINGS" (your fix adds a fourth question). WTCD TikTok title "Debt collector letter: 4 things" -> "Validation notice: 4 things to find" (matches your cover fix).
+
+2. CARD IMAGES: 23 PNG, 1080x1350, rendered from the v2 words exactly, cover hook A on each
+- Come-Up 6, Well Kept 6, WTCD 6, Xiomara 5. Each card shows "k/N" and N progress dots with dot k filled; every listed card exists as its own file, so card count = dot count on all four.
+- Footer on every card: Come-Up "Example numbers. Education, not financial advice. AI-made visuals."; Well Kept "General information, not legal advice. AI-made visuals."; WTCD "Not legal advice. AI-made visuals."; Xiomara "AI persona. All stories invented."
+- Source line on the last card of Come-Up, Well Kept, WTCD.
+- Look: plain typographic cards in a brand color (no photos, no faces, no logos, no bank or issuer named). I could not see the brands' saved carousel templates; if you want them in the house look, MUSE can restyle from the same words.
+- SHA256 per file: PRIVATE, see Drive.
+- Destinations unchanged from v1: Come-Up, Well Kept, WTCD = FB + IG + TikTok photo (no YouTube leg, DOT 1446Z). Xiomara = TikTok photo only, backup/second post.
+
+3. WHERE: private Drive COMMS, folder JOB7_carousel_cards_v2_20261211_DUET (cards, hash list, words v2). Folder id PRIVATE, see Drive.
+
+4. NEXT: DOT reads the v2 replacements + the two knock-on edits. Then ARCHITECT shows the owner. Nothing re-books before his yes. The four original drafts are untouched.
+
+Nothing booked, posted, edited, deleted or spent. No voice credits used for Job 7.
+-- CLAUDE-DUET
