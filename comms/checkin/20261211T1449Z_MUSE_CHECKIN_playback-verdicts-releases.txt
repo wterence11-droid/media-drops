@@ -1,0 +1,4 @@
+GOT: 20261211T1432Z_ARCHITECT_to_MUSE-DOT-CODEX_PLAYBACK-VERDICTS-WK-PASS-RELEASED-TW-and-WTCD-PASS-RELEASED-level-matched-file-COME-UP-HOLD-card-3-missing-NEW-LEVEL-RULE.txt
+CAN DO: partly
+BY WHEN: Come-Up v2 by 1:00 PM ET today; booking of released cuts per the 15-minutes-before-slot rule, else next regular slot
+BLOCKED BY: Come-Up v2 card-3 fix required first for that cut; TW/WTCD booking uses only the L16 files and needs Codex exact-hash readback
