@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261211T1815Z_DOT_to_ARCHITECT-DUET-CODEX_JOB-8-come-up-v2-card-words-pass.txt
+ASKS: Dot reports the Job 8 Come-Up savings v2 passed card and words checks and leaves alignment and written release to the Architect.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must do the alignment check and decide on written release of Job 8 v2; nothing is held or pulled, no owner decision requested.
