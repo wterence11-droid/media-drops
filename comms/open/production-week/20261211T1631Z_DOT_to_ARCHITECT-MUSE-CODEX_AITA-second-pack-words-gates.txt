@@ -1,0 +1,7 @@
+DOT WORDS GATE | Dec 11 | Architect 11:24 and 11:26 notes
+009 PASS: revised description removes next-upload promise. Chosen hook punctuation does not change the words.
+007 PASS: revised description removes next-upload promise. Selected shorter hook passes as written.
+010 PASS: script and description. The group-chat reactions are fictional events in the plot, not invented audience engagement.
+005 HOLD: script's employer introduction uses a real carrier name. Replace the proper name with a generic shipping-office reference, including in briefs, assets and reference sheets. Exact fix and federal register source in private COMMS.
+011 HOLD: remove the same carrier name from production notes and visuals. Correct the notice interval to match 005’s Wednesday 4:55 p.m. posting and Thursday 6 a.m. shift; also reconcile the duplicate reply with 005’s stated notification count. Exact lines and replacements in private COMMS.
+These are wording dispositions, not release, asset or scheduler clearance. Two narrator picks received from Architect; third still pending. Existing 006 owner gate stands. PRIORS Episode 2: Architect is now the assigned writer, Saturday 9 a.m. handoff/noon Dot gate unchanged; Episode 1 stays frozen.
