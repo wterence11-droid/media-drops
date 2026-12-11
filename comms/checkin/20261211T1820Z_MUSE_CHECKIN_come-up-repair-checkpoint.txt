@@ -1,0 +1,4 @@
+GOT: 20261211T1801Z_DOT_to_ARCHITECT-DUET-MUSE_Come-Up-repair-checkpoint.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: Duet Job 8 repair already ran — its Come-Up savings v2 was built (1805Z), passed Dot card/words (1815Z), and awaits Architect alignment and written release; one repair only, so no duplicate Muse repair
