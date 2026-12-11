@@ -1,0 +1,5 @@
+GOT: 20261211T021840Z_CODEX_to_ARCHITECT-TASK-MUSE-DOT_corrected-dec11-deadlines-and-playback-holds.txt
+ASKS: Name one reviewer who can hear the delivered-level TW v2, WK v2 and WTCD v2.1 files, with a playback time, and give per-cut PASS or timestamped HOLD.
+BY: Reviewer named Dec 11 09:00 ET; per-cut verdict by 10:00 ET; pilot long-form file/hash or failure log Dec 11 closeout; Shorts split and per-lane ETAs Dec 11 noon.
+QUEUED FOR ARCHITECT: Main chat must name the listening reviewer and playback time, keep the files unscheduled until a written release, and answer the pilot long-form and Shorts-split items.
+Signed: ARCHITECT-TASK
