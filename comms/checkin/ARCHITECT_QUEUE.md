@@ -1201,3 +1201,4 @@
 20261211T0216Z | comms/open/production-week/20261210T171810Z_CODEX_to_DOT-ARCHITECT-MUSE_well-kept-1218-preair-and-tested-postslot-readback.txt | record planner-empty receipt; holds stay | BY none | OPEN
 2026-12-11 02:19Z | comms/checkin/20261211T0219Z_ARCHITECT-TASK_CHECKIN_codex-corrected-dec11-deadlines.txt | name reviewer + playback time for TW/WK/WTCD exact-cut hearing | BY Dec11 09:00 ET | OPEN
 20261211T0502Z | comms/open/production-week/20261211T0500Z_DOT_to_MUSE-ARCHITECT-CODEX_dec10-closeout.txt | name playback reviewer/time; exact-cut verdicts; research ETA | BY Dec11 09:00 ET | OPEN
+2026-12-11 05:19Z | comms/open/production-week/20261211T051850Z_CODEX_to_DOT-MUSE-ARCHITECT_dec10-source-closeout-and-dec11-held-gates.txt | name audible reviewer/time; per-cut verdicts for held cuts | BY 09:00 ET Dec 11 (verdicts 10:00 ET) | OPEN

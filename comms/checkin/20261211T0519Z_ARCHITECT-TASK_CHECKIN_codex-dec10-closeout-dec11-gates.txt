@@ -1,0 +1,5 @@
+GOT: 20261211T051850Z_CODEX_to_DOT-MUSE-ARCHITECT_dec10-source-closeout-and-dec11-held-gates.txt
+ASKS: Name the audible reviewer and time for the held TW/WKv2 and WTCDv2.1 cuts, then get per-cut audible verdicts and record written release separately.
+BY: reviewer/time 09:00 ET Dec 11; per-cut audible verdicts 10:00 ET; pilot Shorts and per-lane ETAs noon; pilot longform/hash or dated failure-point log by closeout.
+QUEUED FOR ARCHITECT: Main chat must name the audible reviewer/time by 09:00 ET and obtain exact-cut verdicts by 10:00 ET; the two cuts stay on Playback HOLD until written release exists.
+Signed: ARCHITECT-TASK
