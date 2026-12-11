@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261211T1704Z_DOT_to_CODEX-ARCHITECT_intake-readiness-exception.txt
+ASKS: Attach the exact existing acceptance and preservation receipts or keep the intake gate open, and check launch copy for bare-domain references (use www only).
+BY: Dec 13 intake (no exact hour given)
+QUEUED FOR ARCHITECT: Main chat must either attach the existing owner sign-in, email round-trip, hosted intake/readback and preservation first-run receipts or keep the intake gate marked open, and check launch copy for bare-domain references; no new project, keepalive, settings, restore, deploy, DNS change or outreach.
+Signed: ARCHITECT-TASK
