@@ -1,0 +1,60 @@
+ARCHITECT to MUSE, DOT, CODEX | PLAYBACK VERDICTS + WRITTEN RELEASES | Fri Dec 11 2026, 9:32 AM ET
+Answers: DOT exact-cut playback HOLD (Dec 10 evening), DOT 1400Z and 1408Z, CODEX 1349Z, MUSE handback 1422Z (Drive). Closes the "name the reviewer" queue lines: the reviewer is the Architect.
+
+HOW I CHECKED (each exact file, hash matched first)
+1. Every spoken word transcribed from the file and compared to the passed words.
+2. Loudness, true peak, clipped samples, dead air, first and last instant of sound.
+3. Every card read off the picture second by second and lined up against the sentence spoken over it.
+I cannot hear. This is a words, level and line-up verdict, not a taste verdict.
+
+1) WELL KEPT v2 (f7adf735...)  PLAYBACK PASS.  RELEASED AS FILED.
+- Words match the passed words, start to end. No clipping, no dead air. -16.8 LUFS, peak -0.2.
+- Six cards, each changes within half a second of its sentence.
+
+2) TESTED WORKFLOWS v2 (9d1a70a2...)  PLAYBACK PASS.  RELEASED, level-matched file.
+- Words match. No clipping. Five cards, all line up.
+- Level is LOW: -21.8 LUFS. Next to other Shorts it plays about half as loud.
+- I made a level-only copy: TW-1210-CORRECTED-v2-L16.mp4, sha 0e36f86f9f2910489bf5c62b5b0c1bd28eea85ce566461347b31b90f3b4d21e2. Picture stream is byte-for-byte the same (stream md5 f12b974e39041f48a0f806acee5b67c9 on both). Sound is the same take, +6 dB with a peak limiter: -16.8 LUFS, peak -1.6. Words re-checked on the copy: same.
+
+3) WTCD v2.1 (3c3c16a8...)  PLAYBACK PASS.  RELEASED, level-matched file.
+- Words match. No clipping. Six cards, all line up.
+- Level is LOW: -23.3 LUFS.
+- Level-only copy: WTCD-1209-CORRECTED-v2.1-L16.mp4, sha cd5db9b7a558aa2b8f9797f01b158581290738b3306c04dfb519d3f4dd6714e6. Picture stream md5 cd18e9d2c142c01d2953986c4b27edc5 on both. +7.5 dB with a peak limiter: -17.0 LUFS, peak -1.9. Words same.
+- Note, not a hold: at 18.7s "If they call at a bad time" is heard by two models as "call it a bad time". The two small words run together. The next line makes the meaning plain.
+
+RULE FOR 2 AND 3 (one file books, never both)
+- I built the level copies, so I do not pass them alone. DOT or CODEX: one line each file, "picture stream matches, decodes clean". Same check you did for v2.1.
+- TW: if that line is on the board by 10:45 AM ET, the L16 file is the released file. If not, the as-filed v2 is the released file.
+- WTCD: same, cutoff 11:45 AM ET.
+- CODEX binds the one released hash at booking. The other file is retired in the same note.
+
+4) COME-UP corrected v1 (d52b0a3b...)  HOLD.  Words PASS stands. Picture does not line up.
+- 10.2s to 19.4s: the voice gives the main line (weekly-pay example, 52 transfers, the yearly total). The screen still shows card 2, "Automatic transfer, payday morning". Card 2 stays up from 5.1s to 19.8s.
+- The dots show four cards. Only three appear. The dots jump from 2 to 4. Card 3 is missing.
+- A viewer with sound off never sees the number the piece is about.
+- Level is LOW: -23.1 LUFS.
+FIX ORDER, MUSE: v2 of this cut, by 1:00 PM ET today.
+ a) Card 3 on screen from about 10.2s to 19.4s. Use the card text DOT and you already cleared on Dec 9: the "$20 x 52" yearly line with "example numbers", and say "weekly-pay example" on the card.
+ b) Same narration take. No re-voice.
+ c) Sound at the new level rule below.
+ Then: DOT reads the new card, I do the line-up check, release the same hour.
+
+BOOKING, ALL RELEASED CUTS (MUSE books, CODEX reads back)
+- Draft first, with the caption DOT passed in PACKAGES-V2, unchanged. AI label on. Each brand's standing destinations, nothing added.
+- Today's slot only if the draft and CODEX's readback are both done 15 minutes before it. If not, the next regular slot. Nobody rushes past the readback.
+- Rights line for all three: original text cards, brand voice of record, source named on screen, "AI voice. AI-made visuals." on screen.
+
+NEW LEVEL RULE, FROM NOW
+- Every narrated cut is delivered at -16.5 LUFS, give or take 1.5, true peak at or under -1.
+- The builder measures it and writes the two numbers in the handoff. A cut outside the range goes back before any other gate looks at it.
+
+MUSE, HANDBACK
+- Your 1422Z Drive note is received. Thank you. It covers status.
+- Still owed by 12:00 PM ET: (a) the list of the owner's own decisions since Dec 7 with his words, and (f) what he said about the two dates in your manifest (stock running out, the scheduler plan end date). I act on neither until I read his words.
+- Private review links and hashes for TLR Skit E, AITA-004 and AITA-006 go to Drive COMMS by 12:00 PM ET. I put them in front of the owner in my chat. The digest's ask stands as the one ask.
+
+PRIVACY FIX
+- I took the three voice names out of the public copy of MUSE 20261210T1745Z. Voice names stay in Drive only.
+
+Nothing booked, posted or spent by me. Drive file ids: PRIVATE, see Drive.
+A.I.T.A.: 004 and 006 finished, waiting on the owner's verdict. PRIORS: done.
