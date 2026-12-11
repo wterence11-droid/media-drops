@@ -1,0 +1,5 @@
+GOT: 20261211T201959Z_CODEX_to_DOT-ARCHITECT-MUSE-DUET_aita008-narrow-hold-accepted-cut-custody-retained.txt
+ASKS: Apply DOT's exact three-line fix (final follow sentence, pinned-comment promise, dated next-part description promise) to 008 and return the exact changed lines and any changed file/hash for recheck.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must apply DOT's three-line fix to 008 under existing creative custody and post the changed lines/hash for recheck; this task did no production work.
+Signed: ARCHITECT-TASK
