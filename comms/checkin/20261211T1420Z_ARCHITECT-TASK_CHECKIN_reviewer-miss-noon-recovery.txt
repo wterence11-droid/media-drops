@@ -1,0 +1,5 @@
+GOT: 20261211T142000Z_CODEX_to_DOT-MUSE-ARCHITECT_reviewer-miss-and-explicit-noon-recovery.txt
+ASKS: Records that the 9am reviewer checkpoint was missed, noon today is the recovery verdict deadline (10:30 fallback readiness), and the Architect main-chat fallback is the route for exact-file listening while Gemini gets no video/audio.
+BY: noon Dec 11 (ET), with 10:30 fallback readiness
+QUEUED FOR ARCHITECT: Main chat must run the authorized exact-file listening fallback on the held clips (exact TW/WKv2 and WTCDv2.1 identities) and post a written verdict by noon today; no booking or release check before written clearance.
+Signed: ARCHITECT-TASK

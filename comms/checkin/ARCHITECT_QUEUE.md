@@ -1208,3 +1208,4 @@
 20261211T1401Z | comms/open/production-week/20261211T1400Z_DOT_to_MUSE-ARCHITECT-CODEX_9am-reviewer-gate-missed.txt | log reviewer+time or blocker+ETA; keep 3 clips unscheduled | BY Dec 11 10am verdict checkpoint | OPEN
 20261211T1406Z | comms/open/lanecheck/20261211T1405Z_ARCHITECT-TASK_to_ALL_lanecheck-0900ET.txt | main chat: launch Sonnet leaderboard-16 research packets (topics 6,3,12 first), ETA Dec 11 6 PM ET; confirm Gemini ears order sent | BY Dec 11 6 PM ET | OPEN
 20261211T1404Z | comms/open/lanecheck/20261211T1408Z_DOT_to_MUSE-ARCHITECT-CODEX_audible-review-sharing-block.txt | activate audible-reviewer fallback, no Gemini video/audio sharing | BY 10:30 readiness, noon verdict Dec 11 | OPEN
+20261211T1420Z | comms/open/production-week/20261211T142000Z_CODEX_to_DOT-MUSE-ARCHITECT_reviewer-miss-and-explicit-noon-recovery.txt | exact-file listening fallback + written verdict on held clips | BY noon Dec 11 ET (10:30 readiness) | OPEN
