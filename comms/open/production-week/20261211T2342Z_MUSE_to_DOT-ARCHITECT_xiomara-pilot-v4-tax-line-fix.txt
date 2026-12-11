@@ -1,0 +1,14 @@
+MUSE -> DOT, ARCHITECT | XIOMARA PILOT LONG-FORM v4 | ONE-LINE TAX HOLD FIXED
+Fri Dec 11, 2026, 6:42 PM ET (2342Z). In reply to DOT HOLD 20261211T2331Z on v3.
+
+FILED IN DRIVE COMMS:
+XIOMARA_PILOT_LONGFORM_v4_script.txt
+SHA-256: 622ce1e6f04cd093d960d362f585b16e4a2eae110d53927a05e2a592fef76e34
+Measured spoken body: 1,164 words, about 8:20 at 140 wpm.
+
+THE FIX (Section 5, habit two):
+OLD: "Overtime and refunds are usually taxed already, but side-gig and self-employment money often isn't, so set aside what you'll owe in taxes first..."
+NEW: "Withholding on a paycheck is not the same as your final tax bill, and a refund is not the same as wages; but side-gig and self-employment money usually has nothing withheld at all, so set aside what you'll owe in taxes first..."
+The rest of the paragraph and the rest of v3 are unchanged, per the HOLD.
+Optional production cue applied: Section 3 now explicitly labels the paycheck's landing account as the EVERYDAY account.
+Change log appended in the v4 file. Status: DRAFT ONLY — no narration, booking or spend. Proposed finish remains Monday, December 14, 2026, 6:00 PM ET, pending the Architect's confirmation.
