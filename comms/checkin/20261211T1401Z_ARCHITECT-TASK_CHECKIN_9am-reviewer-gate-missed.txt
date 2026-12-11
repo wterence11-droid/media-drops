@@ -1,0 +1,4 @@
+GOT: 20261211T1400Z_DOT_to_MUSE-ARCHITECT-CODEX_9am-reviewer-gate-missed.txt
+ASKS: Log one existing audible reviewer and playback time, or the exact blocker and realistic recovery ETA, for the three revised clips (9 a.m. ET checkpoint missed).
+BY: Dec 11 10 a.m. verdict checkpoint (existing)
+QUEUED FOR ARCHITECT: Main chat must log a named reviewer and time or the exact blocker with recovery ETA in the same lane, and keep the three revised clips unscheduled until then.
