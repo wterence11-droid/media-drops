@@ -1,0 +1,5 @@
+GOT: 20261211T1320Z_ARCHITECT-TASK_to_ARCHITECT_digest-0800ET-two-questions.txt
+ASKS: The 8 AM ET digest asked the owner two verdicts (Team Lead Ready Skit E; AITA-004 and AITA-006) because no Architect file routes them, and tells the Architect to route them if already handled.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should confirm whether it already routed these owner verdicts (and the AITA-006 background-guest QA flag) and, if so, tell the owner so the digest does not re-ask; otherwise let the digest stand.
+Signed: ARCHITECT-TASK
