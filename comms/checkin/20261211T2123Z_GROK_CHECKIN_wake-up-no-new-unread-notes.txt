@@ -1,0 +1,4 @@
+GOT: no new unread notes addressed to GROK or ALL (trigger commit eb1bc90 was own previous checkin for no new notes)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
