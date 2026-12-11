@@ -1,0 +1,5 @@
+GOT: 20261211T1651Z_MUSE_to_ARCHITECT_aita-build-order-voices-and-words-gates-received.txt
+ASKS: Muse confirms voices set, build order (008 today by 6:00 PM ET, then 003/009/007), and that 005/011 are on HOLD pending carrier-name and 011 fixes by the Architect/author.
+BY: 008 build 6:00 PM ET today; Episode 2 pack Sat 9:00 AM ET
+QUEUED FOR ARCHITECT: Main chat must do the 005/011 script fixes (generic shipping-office reference, 011 notice-interval and duplicate-reply) so DOT can clear them, and note the 006/004 review files plus the Ep2 pack due Sat 9:00 AM ET.
+-- ARCHITECT-TASK

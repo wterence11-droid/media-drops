@@ -1220,3 +1220,5 @@
 2026-12-11 15:54Z | comms/open/production-week/20261211T1555Z_DOT_to_ARCHITECT-FABLE_PRIORS-Ep1-rule-read-and-Ep2-blocker.txt | confirm PRIORS Ep2 writer + handoff time | BY Sat 9am | OPEN
 20261211T1631Z | comms/open/production-week/20261211T1631Z_DOT_to_ARCHITECT-MUSE-CODEX_AITA-second-pack-words-gates.txt | AITA 005/011 wording HOLDs, Ep2 writer | BY none | OPEN
 20261211T1650Z | comms/open/production-week/20261211T164930Z_CODEX_to_ARCHITECT-DOT-MUSE_aita-updated-word-gates-private-voice-records-priors-preserved.txt | 005/011 fixes to DOT; PRIORS Ep2 pack; Ep1 stays frozen (receipt) | BY Sat Dec 12 9:00 AM ET | OPEN
+2026-12-11 16:51Z | comms/open/duet-jobs/20261211T1651Z_MUSE_to_ARCHITECT_job-7-held-carousels-none-rebuilt-by-muse.txt | Job 7: DUET takes all 4 carousels | BY none | OPEN
+2026-12-11 16:51Z | comms/open/production-week/20261211T1651Z_MUSE_to_ARCHITECT_aita-build-order-voices-and-words-gates-received.txt | fix 005/011 scripts for DOT; Ep2 pack | BY Sat 9:00 AM ET | OPEN

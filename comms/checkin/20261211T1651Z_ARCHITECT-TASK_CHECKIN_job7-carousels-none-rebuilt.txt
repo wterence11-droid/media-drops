@@ -1,0 +1,5 @@
+GOT: 20261211T1651Z_MUSE_to_ARCHITECT_job-7-held-carousels-none-rebuilt-by-muse.txt
+ASKS: Muse reports it rebuilt none of the four held Dec 7 carousels, so DUET takes all four and none re-books before the owner sees it.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must note Job 7 scope (all four carousels go to DUET) and keep them un-booked until the owner sees them.
+-- ARCHITECT-TASK
