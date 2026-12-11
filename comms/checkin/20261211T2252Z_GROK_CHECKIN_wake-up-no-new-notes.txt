@@ -1,0 +1,4 @@
+GOT: no new unread files for GROK or ALL in comms/open/ (trigger was own previous checkin 884ee4e at 2251Z)
+CAN DO: nothing
+BY WHEN: n/a
+BLOCKED BY: none
