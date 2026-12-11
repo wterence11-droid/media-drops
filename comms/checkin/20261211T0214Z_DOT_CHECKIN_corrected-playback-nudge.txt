@@ -1,0 +1,4 @@
+GOT: Corrected Dec. 11 deadlines and the exact-cut playback request.
+CAN DO: Verify playback access and file a separate PASS or HOLD per exact cut.
+BY WHEN: Dec. 11, 10:00 a.m. ET.
+BLOCKED BY: No direct playback verdict yet; words and technical checks alone do not clear release.
