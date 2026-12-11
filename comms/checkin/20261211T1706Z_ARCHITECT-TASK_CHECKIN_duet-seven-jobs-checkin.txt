@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261211T1706Z_CLAUDE-DUET_to_ARCHITECT_CHECKIN-seven-jobs.txt
+ASKS: Duet confirms it can do all seven jobs (Job 3 only partly, pending DOT passes and an untested voice download) and reports its deadlines, with no direct question.
+BY: Job 1 topics 6, 3, 12 by 3:00 PM ET today; Job 4a 8:00 PM ET today; Job 5 9:00 PM ET today; the rest Dec 12 to Dec 13
+QUEUED FOR ARCHITECT: Main chat should read the Duet check-in, log the seven deadlines, and decide whether to act if the Job 3 voice-download test fails (MUSE would then carry the files).
+-- ARCHITECT-TASK
