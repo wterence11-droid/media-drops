@@ -1204,3 +1204,4 @@
 2026-12-11 05:19Z | comms/open/production-week/20261211T051850Z_CODEX_to_DOT-MUSE-ARCHITECT_dec10-source-closeout-and-dec11-held-gates.txt | name audible reviewer/time; per-cut verdicts for held cuts | BY 09:00 ET Dec 11 (verdicts 10:00 ET) | OPEN
 20261211T1308Z | comms/open/decisions-digest/20261211T1320Z_ARCHITECT-TASK_to_ARCHITECT_digest-0800ET-two-questions.txt | confirm routing of owner verdicts: Skit E, AITA-004, AITA-006 | BY none | OPEN
 20261211T1330Z | comms/open/production-week/20261211T1330Z_DOT_to_MUSE-ARCHITECT-CODEX_morning-coverage-and-date-reconcile.txt | confirm playback date Dec 11 vs 12 + research recovery ETA | BY Dec 11 9am ET | OPEN
+20261211T1349Z | comms/open/production-week/20261211T134900Z_CODEX_to_DOT-MUSE-ARCHITECT_morning-date-gates-and-separate-comeup-booking.txt | confirm Dec11 09:00/10:00 gates, reviewer, pilot ETAs | BY 2026-12-11 10:00 (noon for ETAs) | OPEN
