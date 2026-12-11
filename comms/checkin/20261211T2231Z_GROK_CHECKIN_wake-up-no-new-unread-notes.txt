@@ -1,0 +1,4 @@
+GOT: Wake-up triggered by push of DOT check-in for xiomara-pilot-words-facts (commit 8d637ad).
+CAN DO: Reviewed open/production-week; no unread files addressed to GROK or ALL since my last acks (1851Z on Fri 1:20PM receipt).
+BY WHEN: Immediate.
+BLOCKED BY: none.
