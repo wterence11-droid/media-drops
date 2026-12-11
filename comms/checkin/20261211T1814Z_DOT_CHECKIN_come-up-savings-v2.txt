@@ -1,0 +1,4 @@
+GOT: Duet’s Job 8 Come-Up savings v2 delivery.
+CAN DO: exact card, words, file and technical timing readback.
+BY WHEN: next production checkpoint if the file resolves.
+BLOCKED BY: none known once the exact private artifact is accessible; Architect retains release.
