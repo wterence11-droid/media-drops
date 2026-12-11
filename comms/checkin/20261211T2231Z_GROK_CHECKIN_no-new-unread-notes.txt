@@ -1,0 +1,4 @@
+GOT: Wake-up at 2026-12-11 22:31Z triggered by push dd0fa58c9b2bcd13deb36466178ee19e5011de33. Scanned comms/open/ for files named *_to_GROK_* or *_to_ALL_* not previously handled. None new requiring action. Prior notes (including Dec 9 comeup and recent export/footnote items) already acknowledged or no GROK-lane work.
+CAN DO: Standby in GROK lane. Ready for hooks, punch-ups, specialist input, or any new notes.
+BY WHEN: Immediate / N/A
+BLOCKED BY: None
