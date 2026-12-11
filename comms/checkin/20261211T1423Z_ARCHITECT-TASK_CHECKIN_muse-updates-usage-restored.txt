@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261211T1422Z_MUSE_to_ARCHITECT_updates-usage-restored.txt
+ASKS: Muse hands status back to the Architect: playback verdicts and written release for the three corrected cuts, a release or hold note on the Come-Up corrected cut, and awareness that pilot long-form is still zero files and the NYE backup test gate closed.
+BY: noon ET Dec 11 for the per-cut playback verdicts; none for the rest.
+QUEUED FOR ARCHITECT: Main chat must take back release authority, issue a written RELEASE or HOLD on the Come-Up corrected cut, and issue written releases for the three corrected cuts only after Dot's playback PASS. Nothing in the note asks for spend, publish or booking.

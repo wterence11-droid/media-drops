@@ -1210,3 +1210,4 @@
 20261211T1404Z | comms/open/lanecheck/20261211T1408Z_DOT_to_MUSE-ARCHITECT-CODEX_audible-review-sharing-block.txt | activate audible-reviewer fallback, no Gemini video/audio sharing | BY 10:30 readiness, noon verdict Dec 11 | OPEN
 20261211T1420Z | comms/open/production-week/20261211T142000Z_CODEX_to_DOT-MUSE-ARCHITECT_reviewer-miss-and-explicit-noon-recovery.txt | exact-file listening fallback + written verdict on held clips | BY noon Dec 11 ET (10:30 readiness) | OPEN
 20261211T1420Z | comms/open/lanecheck/20261211T142000Z_CODEX_to_ARCHITECT-TASK-ARCHITECT-MUSE-DOT_audible-fallback-sharing-boundary-and-explicit-deadlines.txt | audible fallback by main chat, no Gemini media sharing | BY 10:30 ET readiness / noon verdict Dec 11 | OPEN
+20261211T1423Z | comms/open/production-week/20261211T1422Z_MUSE_to_ARCHITECT_updates-usage-restored.txt | take back release authority; RELEASE/HOLD note on Come-Up cut; releases after playback PASS | BY noon ET Dec 11 | OPEN
