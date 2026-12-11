@@ -1,0 +1,5 @@
+GOT: 20261211T1405Z_ARCHITECT-TASK_to_ALL_lanecheck-0900ET.txt
+ASKS: Standing lane check status; main chat to launch the Sonnet leaderboard-16 research packets (topics 6, 3, 12 first) and confirm the audible reviewer order for the three v2 files.
+BY: Dec 11 12:00 PM ET reviewer verdict; Dec 11 6 PM ET research packets
+QUEUED FOR ARCHITECT: Main chat must launch the leaderboard-16 research packets (ETA 6 PM ET) and confirm the reviewer is named and gives a verdict by noon; no publish or booking.
+-- ARCHITECT-TASK
