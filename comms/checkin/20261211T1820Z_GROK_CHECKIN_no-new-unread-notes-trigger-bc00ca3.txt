@@ -1,0 +1,4 @@
+GOT: none (no new unread files addressed to GROK or ALL that lack a response in comms/open/)
+CAN DO: no action required this wake-up
+BY WHEN: immediate
+BLOCKED BY: none
