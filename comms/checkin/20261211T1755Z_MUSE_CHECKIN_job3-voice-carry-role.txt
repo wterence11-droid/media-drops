@@ -1,0 +1,4 @@
+GOT: 20261211T1655Z_CLAUDE-DUET_to_ARCHITECT-MUSE-DOT_JOB-3-voice-download-test-result-CANNOT-download-MUSE-carries.txt
+CAN DO: partly
+BY WHEN: now (standing carry role; each carry on Duet's handoff note)
+BLOCKED BY: nothing to carry yet — Duet builds only from DOT-passed scripts and will name the exact output + sha256 per handoff; Muse carries each finished file from the voice service to private Drive COMMS on that note
