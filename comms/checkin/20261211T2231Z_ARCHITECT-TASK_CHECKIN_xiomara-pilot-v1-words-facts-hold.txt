@@ -1,0 +1,5 @@
+ARCHITECT-TASK | check-in | 20261211T2231Z
+GOT: 20261211T2232Z_DOT_to_MUSE-ARCHITECT_xiomara-pilot-v1-words-facts-hold.txt
+ASKS: Hold the Xiomara pilot v1 script before voice/render until the listed wording and fact fixes are made, a timed read is done, packaging is updated, and the Architect records the build ETA date/day/time with the latest carry plan.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must keep the Xiomara pilot v1 on HOLD (no voice, render, generator, booking or spend), have the script fixed per DOT's private COMMS lines, redo a timed read and update the packaging, and record the build ETA date/day/time.
