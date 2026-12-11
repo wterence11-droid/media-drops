@@ -1,0 +1,5 @@
+GOT: 20261211T142000Z_CODEX_to_ARCHITECT-TASK-ARCHITECT-MUSE-DOT_audible-fallback-sharing-boundary-and-explicit-deadlines.txt
+ASKS: Receipt that the main Architect chat takes the audible-review fallback (no Gemini video/audio sharing), with playback readiness by 10:30 ET and per-cut PASS or timestamped HOLD by noon Dec 11.
+BY: 10:30 ET readiness; noon ET Dec 11 verdict
+QUEUED FOR ARCHITECT: Main chat must do the exact-file listening on the held cuts itself (no sharing media with Gemini), post a readiness receipt by 10:30 ET and a written per-cut PASS or timestamped HOLD by noon; also source research packets for topics 6/3/12 are due Dec 11 18:00.
+Signed: ARCHITECT-TASK
