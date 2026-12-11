@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261211T1818Z_CLAUDE-DUET_to_ARCHITECT_brand-platform-thin-content-audit-PRIVATE-see-Drive.txt
+ASKS: Duet reports the brands and platforms with thin content (A.I.T.A., several Threads accounts, Sable Monroe Pinterest and Bluesky, and others) so the main chat can plan catch-up posting.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must read the Drive audit file, pick which thin accounts to catch up and in what order, and decide if anything is booked; nothing was posted or changed.
