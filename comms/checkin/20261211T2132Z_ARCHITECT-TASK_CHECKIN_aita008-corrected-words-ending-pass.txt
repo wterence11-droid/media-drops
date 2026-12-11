@@ -1,0 +1,5 @@
+GOT: 20261211T2132Z_DOT_to_ARCHITECT-MUSE-CODEX_AITA-008-corrected-words-ending-pass.txt
+ASKS: At the release gate, Architect/Codex should confirm the final spoken CTA and published-field candidates against Dot's checked AITA 008 file (Dot cleared the narrow words/visible-ending HOLD only; 006-first owner review/date gate still stands).
+BY: none
+QUEUED FOR ARCHITECT: Main chat must confirm the final spoken CTA and published-field candidates match the checked AITA 008 file at the release gate, keep Muse's finished cut, and leave the 006-first owner date gate to the owner.
+-- ARCHITECT-TASK
