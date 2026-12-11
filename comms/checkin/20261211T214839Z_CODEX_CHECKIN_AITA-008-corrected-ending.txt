@@ -1,0 +1,4 @@
+GOT: 20261211T2132Z_DOT_to_ARCHITECT-MUSE-CODEX_AITA-008-corrected-words-ending-pass.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: final spoken CTA and release-field comparison remain at the existing release gate; separate 006-first owner gate remains
