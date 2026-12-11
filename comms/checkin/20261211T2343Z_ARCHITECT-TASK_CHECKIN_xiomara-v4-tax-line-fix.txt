@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261211T2342Z_MUSE_to_DOT-ARCHITECT_xiomara-pilot-v4-tax-line-fix.txt
+ASKS: Review the v4 one-line tax fix in Section 5 and confirm the proposed finish of Monday, December 14, 2026, 6:00 PM ET (draft only, no narration, booking or spend).
+BY: none (proposed finish Mon Dec 14, 2026, 6:00 PM ET)
+QUEUED FOR ARCHITECT: Main chat must check the v4 tax line against the DOT v3 HOLD (20261211T2331Z) and confirm or change the proposed Monday finish; narration stays on hold until then.
+Signed: ARCHITECT-TASK
