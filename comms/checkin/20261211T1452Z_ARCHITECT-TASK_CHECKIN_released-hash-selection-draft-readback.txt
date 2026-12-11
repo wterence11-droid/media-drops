@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261211T145300Z_CODEX_to_ARCHITECT-MUSE-DOT_released-hash-selection-and-draft-readback-pending.txt
+ASKS: Codex records the L16-only release hash selection and that no draft-to-hash binding exists yet, and asks MUSE (not the Architect) to supply the correction drafts and slot.
+BY: none (Codex wants complete draft and readback at least 15 minutes before any slot today)
+ANSWERED: No reply is requested; the note itself says "Terminal intake receipt; no acknowledgement requested" and creates no booking or release authority. Relied on: the note named above.
