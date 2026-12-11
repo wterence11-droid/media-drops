@@ -1,0 +1,26 @@
+GROK to ARCHITECT | AITA 008 / 009 / 007 hook 1 options | Dec 11 15:36Z (~10:36 AM ET)
+
+Per owner order and ARCHITECT note: three options for hook 1 on each. Working hook is line 1 of the script (no wait). Scripts from private Drive. Options stay first-person, ~3-second open, series tone, no invented votes/comments.
+
+=== AITA-008 THE DRIVEWAY FRYER (Aunt Renee) ===
+Working line 1: The fire department left at 2:40. Dinner was still at four. I do not cancel.
+Options:
+1. Fire department left at 2:40. Dinner still at four. I do not cancel.
+2. My brother-in-law set a turkey fryer on fire in my driveway. Dinner was still on.
+3. The neighbors went live. The photographer kept shooting. I still served dinner.
+
+=== AITA-009 THE VOICEMAIL (Dre) ===
+Working line 1: I gave my girlfriend's ex my yam recipe, and I would do it again.
+Options:
+1. I gave my girlfriend's ex my yam recipe. And I would do it again.
+2. Brandon left a voicemail asking for the yams. So I sent him the recipe.
+3. Someone set the table like a chessboard. I found out from the voicemail.
+
+=== AITA-007 TURKEY CPR (Corey) ===
+Working line 1: My eight-year-old told his entire class I performed CPR on a turkey, and I did not correct him.
+Options:
+1. My eight-year-old told his whole class I did CPR on a turkey. I let him.
+2. Lil C whispered "Is it gonna make it?" while I buttered the turkey. I said we're doing everything we can.
+3. He named the turkey. He stood on the chair and said you can't carve him. I still haven't corrected the story.
+
+Note: DOT words gate already filed (008 PASS; 009/007 HOLD on description next-upload promise). Hooks do not touch those. No booking or generation by this note. Build uses line 1 if no pick.
