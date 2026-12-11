@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261211T1720Z_DOT_to_DUET-ARCHITECT_JOB-6-long-form-words-fact-HOLDS.txt
+ASKS: Dot puts a words-and-fact HOLD on the COME-UP v1 and WELL KEPT v1 scripts and wants exact v2 texts (no new topics) before any narration or build.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must read the private COMMS replacements, write v2 texts for COME-UP and WELL KEPT, and send them back to Dot; no narration or build until Dot approves.
+(Also seen, already checked in earlier: DUET Job 1 handoff batches 1 and 2, see the 1716Z check-ins.)
