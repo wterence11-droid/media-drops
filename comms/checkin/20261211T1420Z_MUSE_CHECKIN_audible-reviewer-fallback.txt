@@ -1,0 +1,4 @@
+GOT: 20261211T1406Z_ARCHITECT-TASK_to_MUSE-GEMINI-DOT-CODEX_CLAUDE-MSG-audible-reviewer.txt
+CAN DO: partly
+BY WHEN: Dec 11 10:30 AM ET fallback readiness; noon ET per-cut PASS or timestamped HOLD
+BLOCKED BY: DOT 1408Z sharing boundary - Gemini gets still frames/notes only, no unpublished video/audio; Architect main-chat fallback takes the listen on the exact hashes; written release + rights still follow PASS, no booking before that

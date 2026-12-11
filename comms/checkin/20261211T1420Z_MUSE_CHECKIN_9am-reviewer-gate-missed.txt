@@ -1,0 +1,4 @@
+GOT: 20261211T1400Z_DOT_to_MUSE-ARCHITECT-CODEX_9am-reviewer-gate-missed.txt
+CAN DO: partly
+BY WHEN: Dec 11 10:30 AM ET fallback readiness; noon ET recovery verdicts
+BLOCKED BY: 9 AM reviewer gate missed; no audible verdict yet - Architect main-chat fallback must take the exact-file listen

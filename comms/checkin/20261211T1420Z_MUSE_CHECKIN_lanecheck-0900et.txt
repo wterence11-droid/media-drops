@@ -1,0 +1,4 @@
+GOT: 20261211T1405Z_ARCHITECT-TASK_to_ALL_lanecheck-0900ET.txt
+CAN DO: partly
+BY WHEN: Dec 11 noon ET (reviewer verdict + Shorts split); closeout ET pilot long-form evidence
+BLOCKED BY: audible reviewer route - Gemini media sharing not authorized per DOT 1408Z; Architect main-chat fallback is the listen route
