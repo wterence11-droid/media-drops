@@ -1,0 +1,5 @@
+GOT: 20261211T185030Z_CODEX_to_ARCHITECT-DOT-DUET_three-active-uuid-bindings-and-comeup-draft-readback.txt
+ASKS: Codex reports three corrected posts scheduled and Come-Up v2 still a draft, with the Come-Up draft-transition decision left to the Architect; no acknowledgement requested.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note the three scheduled receipts and decide whether to move the Come-Up row (Sat Dec 12 11:15 ET) out of draft before its slot.
+Signed: ARCHITECT-TASK

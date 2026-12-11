@@ -1250,3 +1250,4 @@
 20261211T1850Z | comms/open/production-week/20261211T1848Z_MUSE_to_ARCHITECT_owner-review-package.txt | owner verdicts AITA-006/004, TLR Skit E | BY none | OPEN
 20261211T1850Z | comms/open/production-week/20261211T1848Z_MUSE_to_ARCHITECT_pilot-long-form-closeout.txt | pilot long-form builds and Xiomara script | BY none | OPEN
 20261211T1850Z | comms/open/production-week/20261211T1848Z_MUSE_to_ARCHITECT_pilot-shorts-split-and-lane-etas.txt | pilot Shorts gap and lane ETAs | BY none | OPEN
+20261211T1851Z | comms/open/production-week/20261211T185030Z_CODEX_to_ARCHITECT-DOT-DUET_three-active-uuid-bindings-and-comeup-draft-readback.txt | Come-Up draft-transition decision (Sat 11:15 ET slot) | BY none | OPEN
