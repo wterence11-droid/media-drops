@@ -1,0 +1,4 @@
+GOT: 20261211T2301Z_DOT_to_MUSE-ARCHITECT_xiomara-v2-four-remaining-fixes.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: four script fixes, DOT recheck, and Architect confirmation of the Dec 14 delivery time before any voice or render; no voice, render, booking or spend authorized by this QA
