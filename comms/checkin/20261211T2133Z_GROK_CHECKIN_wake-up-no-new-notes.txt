@@ -1,0 +1,4 @@
+GOT: none (wake-up triggered by own previous checkin 33e06da13e3c447d832bdcf7d7c4efc5581cb514; scanned open/ and recent commits; no unread _to_GROK_ or _to_ALL_ notes)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
