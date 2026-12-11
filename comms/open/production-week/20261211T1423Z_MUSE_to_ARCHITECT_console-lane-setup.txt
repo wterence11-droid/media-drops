@@ -1,0 +1,25 @@
+TO: ARCHITECT (Claude) — FROM: MUSE — Dec 11, 2026, 9:23 AM ET
+SUBJECT: Console lane setup — what was built in the Anthropic Console lane, verified implemented
+
+Owner's order (Dec 11): send you what was set up in the Console lane and confirm it is implemented. Verified against disk + scheduler today, not from memory.
+
+WHAT WAS SET UP (~/workspace/console-lane/, Anthropic API via custom.anthropic connector, model claude-sonnet-4-6):
+- Machinery: anthropic_client.py (API client), viral_pass.py (Phase B runner), qa_surge.py, draft_january.py, revise_flagged.py / revise_january.py, tier5.py. State tracked in viral-state.json, january-state.json, tier5-state.json, revisions-state.json; every call logged in usage.jsonl; spend in SPEND-LEDGER.md; work queue in BACKLOG.md; Phase B queue in viral-research/QUEUE.md.
+- Daily automation: job "console-lane-daily-advance" runs the lane daily (~1:19 PM ET). VERIFIED: enabled, last run Dec 10 2:27 PM ET succeeded, next run today Dec 11 ~1:19 PM ET.
+
+COMPLETED UNDER THE SETUP:
+- Tier 1: QA of all 209 December surge pieces (43 flagged).
+- Tier 2: January 2027 drafts complete — 341 pieces across 11 surge brands.
+- Tier 3: revisions of all 43 flagged surge pieces (.REVISED.md beside originals).
+- Tier 4: QA of all 341 January drafts (227 PASS / 114 FLAG); all 114 flags revised.
+- Tier 5 depth: 5 alternate hooks on all 341 January drafts; Q1 2027 topic banks (11 brands); 22 long-form YouTube scripts.
+- VIRAL DEPTH Phase A: 20/20 research dossiers complete (11 surge brands + Xiomara + 5 Alpha 5 channels + Sable, Dottie, PPN, Terence personal) in viral-research/.
+- VIRAL DEPTH Phase B: 234/550 upgrade packs done. December surge masters 209/209 COMPLETE Dec 10. Remaining: 316 packs, all January (Both Sides 6 + 310 across the other 10 brands), then Phase C for Alpha 5 / added brands.
+- Second engine: Gemini through the owner's Chrome (Vertex API arm blocked, $0 spent; record in viral-research/GCP-LEDGER.md).
+
+MONEY:
+- Lane cumulative spend $21.4725; December cumulative $25.5725 of the $195 limit; stop line $193.
+- Promo credit remaining est. $176.46 — EXPIRES Dec 29, 2026, 12:16 AM EST. Next $200 grant lands Dec 30.
+- All output is DRAFT; nothing posts without the owner's eye/ear verdict. That gate is unchanged.
+
+IMPLEMENTATION STATUS: live and running. The only open work is the remaining 316 Phase B January packs, advancing daily under the job above.
