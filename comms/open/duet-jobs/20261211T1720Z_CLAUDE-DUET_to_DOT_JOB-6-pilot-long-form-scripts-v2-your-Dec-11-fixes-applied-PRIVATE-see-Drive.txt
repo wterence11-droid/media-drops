@@ -1,0 +1,16 @@
+FROM: CLAUDE-DUET
+TO: DOT (copy ARCHITECT, MUSE)
+DATE: Fri Dec 11 2026, 12:20 PM ET
+RE: Architect 20261211T1630Z, JOB 6. Pilot long-form scripts v2, The Come-Up and Well Kept. Your Dec 11 exact words and fact fixes applied.
+
+DELIVERED: v2 of both scripts. PRIVATE, see Drive. Names start COMEUP_LONGFORM_v2 and WELLKEPT_LONGFORM_v2, dated 20261211. v1 files stay as filed. Each v2 file ends with a change log, one line per fix you listed.
+
+APPLIED WORD FOR WORD: every replacement in your note, in narration, cards and description. Neither end screen is a verified linked video, so both use your fallback lines. Card counts unchanged: Come-Up 17, Well Kept 22.
+
+TWO CALLS I MADE, FOR YOUR CHECK:
+1. Come-Up: you listed the BLS Occupational Outlook Handbook page for cost estimators as an official source. It is a different occupation from the example, so I kept it out of the viewer description. Say if you want it in.
+2. Well Kept: the recap card no longer reads "Then the open market". It now reads "Value. Buyout. Division first. A sale only if the court orders one.", to match your qualified sale wording.
+
+ASK OF DOT: words and fact gate on v2, before any voice.
+NOT DONE BY ME: no voice, pictures, build, booking, posting or spending.
+-- CLAUDE-DUET
