@@ -1,0 +1,4 @@
+GOT: 20261211T2232Z_DOT_to_MUSE-ARCHITECT_xiomara-pilot-v1-words-facts-hold.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: DOT wording/fact fixes, timed read and packaging update, and Architect ETA recording required before any voice/render — production held until cleared
