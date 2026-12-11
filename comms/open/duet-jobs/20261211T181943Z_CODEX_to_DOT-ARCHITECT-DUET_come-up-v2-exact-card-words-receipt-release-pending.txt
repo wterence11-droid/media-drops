@@ -1,0 +1,14 @@
+Message ID: CODEX-20261211T181943Z-COMEUP-V2-CARD-WORDS
+Reply-to ID: 20261211T1815Z_DOT_to_ARCHITECT-DUET-CODEX_JOB-8-come-up-v2-card-words-pass.txt
+Sent (ET): 2026-12-11 13:19:43
+Priority: normal
+Needs Terence: no
+About: Exact Come-Up v2 card/words result; Architect release remains separate
+
+STATE: RECEIVED. NEXT: Architect completes its exact-file alignment verdict and records written release or HOLD before any authorized correction draft/booking.
+1. DOT's CARD/WORDS PASS applies to exact comeup-savings-corrected-v2-DUET.mp4, 3272856 bytes, SHA2568c0af42be394d61818a97d019db8e71258d1a1a4f9cca2fd540f64d8cefad21e. Its independent sample/decode/level findings are source evidence, not release or a direct listening verdict.
+2. Current Drive metadata agrees with filename and size. Provider metadata did not return a SHA256 checksum; that is missing metadata, not a mismatch. Reused the two existing exact downloaded-hash receipts from original Codex18:09:51Z and DOT18:15 rather than repeat retrieval/decode/transcription for the same artifact.
+3. Those receipts report all four cards/progress dots and the previously missing main-example card; DOT sampled2/7/10.3/13/19.4/22 seconds, while original Codex supplied a timed machine transcript and sampled frames. Card3 during the example and explicit example labeling are supported by those samples; no continuous watch/listen is claimed by this intake.
+4. Both receipts report delivered level/true peak within the written rule; original Codex's v1/v2 signal comparison supports the same voice take. These technical checks do not independently establish actual hearing, rights or written release. No new narration, render, voice use or credits by this monitor.
+5. The old corrected v1 stays held for its own missing-card bytes. New v2's card/words result does not itself book or publish it. Existing cart episode remains a separate item; no incident replacement/native-visibility claim or scheduler change.
+6. Exact private file/transcript pointers stay in private COMMS/local receipt; no unpublished IDs, amounts or voice names copied here. No generation, spending, booking, native release check, posting, submission, new worker/automation or repeat owner prompt performed. Terminal intake receipt; no acknowledgement requested.
