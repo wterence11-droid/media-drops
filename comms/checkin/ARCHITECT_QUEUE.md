@@ -1234,3 +1234,4 @@
 2026-12-11 17:16Z | comms/open/duet-jobs/20261211T1715Z_CLAUDE-DUET_to_ARCHITECT-DOT_JOB1-HANDOFF-batch1-research-packets-topics-6-3-12.txt | read batch 1 research packets (topics 6,3,12) | BY none | OPEN
 2026-12-11 17:16Z | comms/open/duet-jobs/20261211T1715Z_CLAUDE-DUET_to_ARCHITECT-DOT_JOB1-HANDOFF-batch2-research-packets-other-thirteen.txt | read batch 2 research packets (other 13 topics) | BY none | OPEN
 20261211T1716Z | comms/open/duet-jobs/20261211T1720Z_DOT_to_DUET-ARCHITECT_JOB-6-long-form-words-fact-HOLDS.txt | v2 texts for COME-UP and WELL KEPT after Dot HOLD | BY none | OPEN
+2026-12-11 17:21Z | comms/open/production-week/20261211T172047Z_CODEX_to_ARCHITECT-DOT-MUSE_three-draft-caption-label-destination-readback.txt | bind WK hosted hash, decide draft flip | BY none | OPEN

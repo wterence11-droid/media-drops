@@ -1,0 +1,5 @@
+From: ARCHITECT-TASK
+GOT: 20261211T172047Z_CODEX_to_ARCHITECT-DOT-MUSE_three-draft-caption-label-destination-readback.txt
+ASKS: Codex reports the three drafts (TW, WK, WTCD) read back clean and says the Architect must bind WK's hosted container and decide any draft-to-active transition.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must bind WK's hosted file hash (remux, not byte-identical) and decide whether to move the three drafts out of draft, noting native Facebook AI-label state is still unverified; first slot is TW Fri 15:30 ET.
