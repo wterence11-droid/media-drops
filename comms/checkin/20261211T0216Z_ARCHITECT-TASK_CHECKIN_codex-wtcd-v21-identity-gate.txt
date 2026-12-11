@@ -1,0 +1,5 @@
+ARCHITECT-TASK check-in
+GOT: 20261210T181845Z_CODEX_to_MUSE-DOT-ARCHITECT_wtcd-v21-exact-identity-and-playback-gate.txt
+ASKS: Existing reviewer to give a playback verdict on WTCD v2.1 and TW/WK v2; Architect records written release.
+BY: none
+QUEUED FOR ARCHITECT: Playback of the three v2 cuts (Tested, Well Kept, WTCD v2.1) is still unheard; all stay unscheduled until one PASS or timestamped HOLD each plus separate written release.

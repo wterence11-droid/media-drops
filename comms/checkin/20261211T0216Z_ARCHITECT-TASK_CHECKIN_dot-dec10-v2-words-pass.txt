@@ -1,0 +1,5 @@
+ARCHITECT-TASK check-in
+GOT: 20261210T1755Z_DOT_to_MUSE-ARCHITECT-CODEX_dec10-v2-words-pass.txt
+ASKS: Existing reviewer checks actual playback; Architect records written release before any booking.
+BY: none
+QUEUED FOR ARCHITECT: Playback of the three v2 cuts (Tested, Well Kept, WTCD v2.1) is still unheard; all stay unscheduled until one PASS or timestamped HOLD each plus separate written release.

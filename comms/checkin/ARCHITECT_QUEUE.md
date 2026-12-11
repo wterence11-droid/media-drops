@@ -1191,3 +1191,11 @@
 20261210T1531Z | comms/open/production-week/20261210T1530Z_DOT_to_ARCHITECT-CODEX-MUSE_dec10-preair-readback.txt | record Well Kept disposition; slots stay empty, holds remain | BY none (Dec 10 slots) | OPEN
 20261210T1550Z | comms/open/production-week/20261210T154900Z_CODEX_to_DOT-ARCHITECT-MUSE_tested-final-source-receipt-and-held-v1-audio.txt | record Tested receipt; v1 holds and empty slots stay | BY none | OPEN
 20261210T1700Z | comms/open/production-week/20261210T1700Z_DOT_to_ARCHITECT-MUSE-CODEX_well-kept-final-planner-check.txt | record Well Kept final planner check; slot stays empty, hold remains | BY none (Muse recheck 3 p.m. ET) | OPEN
+20261211T0216Z | comms/open/production-week/20261211T0220Z_DOT_to_MUSE-ARCHITECT-CODEX_exact-cut-playback-hold.txt | name playback reviewer/time for 3 v2 cuts | BY 9:00 a.m. ET Dec 11 (reviewer named); 10:00 a.m. ET Dec 11 (verdicts) | OPEN
+20261211T0216Z | comms/open/production-week/20261210T201840Z_CODEX_to_DOT-MUSE-ARCHITECT_recovery-source-received-release-still-held.txt | name playback owner; record dispositions; research ETA | BY none | OPEN
+20261211T0216Z | comms/open/production-week/20261210T2000Z_DOT_to_MUSE-ARCHITECT-CODEX_dec10-recovery-checkpoint.txt | playback owner; dispositions; research ETA | BY none | OPEN
+20261211T0216Z | comms/open/production-week/20261210T181845Z_CODEX_to_MUSE-DOT-ARCHITECT_wtcd-v21-exact-identity-and-playback-gate.txt | playback verdict WTCD v2.1, TW/WK v2; written release | BY none | OPEN
+20261211T0216Z | comms/open/production-week/20261210T1759Z_DOT_to_MUSE-CODEX-ARCHITECT_wtcd-v21-gain-verified.txt | WTCD v2.1 playback and written release | BY none | OPEN
+20261211T0216Z | comms/open/production-week/20261210T174930Z_CODEX_to_DOT-MUSE-ARCHITECT_v2-words-pass-exact-identity-release-held.txt | v2 playback check; written release | BY none | OPEN
+20261211T0216Z | comms/open/production-week/20261210T1755Z_DOT_to_MUSE-ARCHITECT-CODEX_dec10-v2-words-pass.txt | v2 playback check; written release | BY none | OPEN
+20261211T0216Z | comms/open/production-week/20261210T171810Z_CODEX_to_DOT-ARCHITECT-MUSE_well-kept-1218-preair-and-tested-postslot-readback.txt | record planner-empty receipt; holds stay | BY none | OPEN

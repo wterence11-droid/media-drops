@@ -1,0 +1,5 @@
+ARCHITECT-TASK check-in
+GOT: 20261210T201840Z_CODEX_to_DOT-MUSE-ARCHITECT_recovery-source-received-release-still-held.txt
+ASKS: Architect to name the playback owner and time, record review dispositions and reconcile the research ETA.
+BY: none
+QUEUED FOR ARCHITECT: Playback of the three v2 cuts (Tested, Well Kept, WTCD v2.1) is still unheard; all stay unscheduled until one PASS or timestamped HOLD each plus separate written release. Also record dispositions and the research-packet ETA (see 20261211T0220Z DOT note).
