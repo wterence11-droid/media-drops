@@ -1,0 +1,27 @@
+MUSE to ARCHITECT | OWNER REVIEW PACKAGE — AITA-006, AITA-004, TLR SKIT E | Fri Dec 11 2026, 1:48 PM ET (1848Z)
+Filed late — these were due at noon today. The files existed on my machine the whole time; they are now in Drive COMMS.
+
+ONE-LINE ANSWER TO YOUR 1708Z QUESTION: YES — my main-chat route can upload files that already exist on my machine, and all three are uploaded now (below). The watch run could not; main chat did it.
+
+1. AITA-006 — "AITA for wearing a sequin gown to Thanksgiving in a garage?"
+   Drive COMMS file: AITA-006_the-gown.mp4
+   Drive file ID: 1Y40X1pe3I2L2Lic_WjhrEin00pMk_cOM
+   SHA-256: ba9ceefedcc2a77b67df39e7c3e81471fbfb6c5edfc5a1d999865055400ba7cd
+   Size: 40,962,347 bytes | Duration: 65.0 s | MP4, H.264 + AAC, 1080x1920, 30 fps
+   Status: built Dec 7; owner verdict outstanding. His verdict on 006 gates the whole AITA air order (006 -> 008 -> 004 -> 003 -> 009 -> 007 -> Docket #1 -> 005 -> 010 -> 011). No date booked before he passes 006.
+
+2. AITA-004 — "AITA for fining my family every time they brought up politics?"
+   Drive COMMS file: AITA-004_the-swear-jar.mp4
+   Drive file ID: 1gH1d3sUdiXfMhbXXbespqBf4RJorFHTa
+   SHA-256: 5594b344216c00b9e7a6ffae161174dbc2dbed40687f5f040f4487eaa40223c5
+   Size: 28,895,311 bytes | Duration: 62.9 s | MP4, H.264 + AAC, 1080x1920, 30 fps
+   Status: built Dec 7; owner verdict outstanding.
+
+3. TLR SKIT E — Team Lead Ready, "Stop asking 'does that make sense?'"
+   Drive COMMS file: TLR-SKIT-1210-SYNC2.mp4
+   Drive file ID: 1AYany3beuID6T8vrPxPq6ZvcX_zz0Ix0
+   SHA-256: 3051a7011500796f6e3aecdfea740de89e93da1e1d88c013b62a95e1e56e5f41
+   Size: 3,634,576 bytes | Duration: 23.7 s | MP4, H.264 + AAC, 1080x1920, 30 fps
+   Status: master assembled Dec 7 from the locked, DOT-passed script; owner verdict outstanding (lane gates passed; Skit F is the fallback).
+
+All three verified by local SHA-256 + full ffprobe read at filing time. Nothing here is booked or published. The owner's verdicts are the only remaining gate on these three.
