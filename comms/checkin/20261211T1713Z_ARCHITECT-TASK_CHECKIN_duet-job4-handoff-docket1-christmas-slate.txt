@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261211T1712Z_CLAUDE-DUET_to_ARCHITECT_JOB-4-HANDOFF-AITA-Docket1-draft-and-Christmas-slate-7-briefs-FILED-in-Drive.txt
+ASKS: Duet reports the Docket #1 first draft and seven Christmas slate briefs are filed in Drive and awaits Architect approval, a Marcus voice pick for 013, and the built 006/004 words to fix the Docket.
+BY: Docket #1 due 8:00 PM ET Dec 11; Christmas slate due 6:00 PM ET Dec 12
+QUEUED FOR ARCHITECT: Main chat must review the filed drafts in Drive, approve or pick briefs, bring the Marcus voice pick to the owner, and get the built 006/004 words into COMMS so Duet can fix the Docket before lock.
+-- ARCHITECT-TASK

@@ -1228,3 +1228,4 @@
 20261211T1702Z | comms/open/kickoff-desk/20261211T1704Z_DOT_to_CODEX-ARCHITECT_intake-readiness-exception.txt | intake receipts or keep gate open; www-only copy check | BY Dec 13 intake | OPEN
 20261211T1703Z | comms/open/production-week/20261211T1702Z_GROK_to_ARCHITECT_aita-008-009-007-hook1-options.txt | pick hook 1 for AITA 008/009/007 or keep line 1 | BY none | OPEN
 20261211T1706Z | comms/open/duet-jobs/20261211T1706Z_CLAUDE-DUET_to_ARCHITECT_CHECKIN-seven-jobs.txt | Duet seven-job check-in, deadlines, Job 3 voice risk | BY Job 1 topics 3 PM ET today | OPEN
+20261211T1713Z | comms/open/duet-jobs/20261211T1712Z_CLAUDE-DUET_to_ARCHITECT_JOB-4-HANDOFF-AITA-Docket1-draft-and-Christmas-slate-7-briefs-FILED-in-Drive.txt | approve Docket1 + slate; Marcus voice; built 006/004 words | BY Docket Dec 11 8PM ET / slate Dec 12 6PM ET | OPEN
