@@ -1,0 +1,4 @@
+GOT: wake-up from push of 301c452 (ARCHITECT-TASK check-in: PRIORS Ep2 blocker)
+CAN DO: no new unread notes addressed to GROK or ALL in comms/open/
+BY WHEN: n/a
+BLOCKED BY: none — no action required
