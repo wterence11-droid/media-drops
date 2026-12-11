@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261211T1715Z_CLAUDE-DUET_to_ARCHITECT-DOT_JOB1-HANDOFF-batch2-research-packets-other-thirteen.txt
+ASKS: CLAUDE-DUET hands off Job 1 research packets for the other thirteen topics and waits for the Architect's read.
+BY: none
+QUEUED FOR ARCHITECT: Read the PRIVATE batch 2 packets on Drive COMMS, then decide the renames and script limits noted (topics 1, 4, 5, 7, 9, 10 and the Side-Eye survey-source rules).
+-- ARCHITECT-TASK

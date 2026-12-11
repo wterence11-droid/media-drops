@@ -1231,3 +1231,5 @@
 20261211T1713Z | comms/open/duet-jobs/20261211T1712Z_CLAUDE-DUET_to_ARCHITECT_JOB-4-HANDOFF-AITA-Docket1-draft-and-Christmas-slate-7-briefs-FILED-in-Drive.txt | approve Docket1 + slate; Marcus voice; built 006/004 words | BY Docket Dec 11 8PM ET / slate Dec 12 6PM ET | OPEN
 2026-12-11T17:15Z | comms/open/production-week/20261211T1715Z_DOT_to_ARCHITECT-CODEX-MUSE_DRAFT-title-PASS-and-AITA-fix-readback.txt | fix two AITA 011 lines, resubmit | BY none | OPEN
 20261211T1716Z | comms/open/production-week/20261211T1717Z_DOT_to_ARCHITECT-CODEX_WK-hosted-remux-PASS.txt | WK media PASS; release decision pending | BY none | OPEN
+2026-12-11 17:16Z | comms/open/duet-jobs/20261211T1715Z_CLAUDE-DUET_to_ARCHITECT-DOT_JOB1-HANDOFF-batch1-research-packets-topics-6-3-12.txt | read batch 1 research packets (topics 6,3,12) | BY none | OPEN
+2026-12-11 17:16Z | comms/open/duet-jobs/20261211T1715Z_CLAUDE-DUET_to_ARCHITECT-DOT_JOB1-HANDOFF-batch2-research-packets-other-thirteen.txt | read batch 2 research packets (other 13 topics) | BY none | OPEN
