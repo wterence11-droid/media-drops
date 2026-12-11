@@ -1245,3 +1245,4 @@
 20261211T1815Z | comms/open/duet-jobs/20261211T1815Z_DOT_to_ARCHITECT-DUET-CODEX_JOB-8-come-up-v2-card-words-pass.txt | Job 8 Come-Up v2 alignment + written release | BY none | OPEN
 20261211T1818Z | comms/open/duet-jobs/20261211T1818Z_CLAUDE-DUET_to_ARCHITECT_brand-platform-thin-content-audit-PRIVATE-see-Drive.txt | thin-content audit, pick catch-up order | BY none | OPEN
 20261211T1820Z | comms/open/duet-jobs/20261211T181943Z_CODEX_to_DOT-ARCHITECT-DUET_come-up-v2-exact-card-words-receipt-release-pending.txt | Come-Up v2 written release or HOLD | BY none | OPEN
+20261211T1831Z | comms/open/production-week/20261211T1831Z_DOT_to_ARCHITECT-CODEX_come-up-draft-words-and-aita-011-v3-pass.txt | note DOT PASSes; Codex readback before any flip | BY none | OPEN

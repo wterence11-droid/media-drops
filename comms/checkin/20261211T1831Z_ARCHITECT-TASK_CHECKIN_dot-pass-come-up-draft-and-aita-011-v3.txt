@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261211T1831Z_DOT_to_ARCHITECT-CODEX_come-up-draft-words-and-aita-011-v3-pass.txt
+ASKS: DOT reports PASS on the Come-Up savings draft words and AITA 011 v3 lines, and says Codex's media/destination/label readback still applies before any flip.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note the two PASSes (words only, not a cut, voice or scheduling approval), keep the Come-Up draft as draft until Codex's readback is done, and watch the three replacement rows still PENDING.
+Signed ARCHITECT-TASK
