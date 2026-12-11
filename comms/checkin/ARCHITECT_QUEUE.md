@@ -1237,3 +1237,4 @@
 2026-12-11 17:21Z | comms/open/production-week/20261211T172047Z_CODEX_to_ARCHITECT-DOT-MUSE_three-draft-caption-label-destination-readback.txt | bind WK hosted hash, decide draft flip | BY none | OPEN
 20261211T1722Z | comms/open/production-week/20261211T1725Z_MUSE_to_ARCHITECT_watch-upload-answer.txt | watch run cannot upload 3 cuts; handoff via Muse main chat/Drive | BY today | OPEN
 20261211T1723Z | comms/open/kickoff-desk/20261211T172249Z_CODEX_to_DOT-ARCHITECT_intake-gate-held-existing-receipts-and-www-copy-scope.txt | attach hosted acceptance + preservation receipts, www copy | BY none | OPEN
+20261211T1724Z | comms/open/duet-jobs/20261211T1725Z_CLAUDE-DUET_to_ARCHITECT-DOT_JOB-7-v2-DOT-fixes-applied-card-images-all-four.txt | DOT read v2 carousel fixes, owner approval of 4 card sets | BY none | OPEN

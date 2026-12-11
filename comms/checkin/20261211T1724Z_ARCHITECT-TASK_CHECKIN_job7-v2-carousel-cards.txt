@@ -1,0 +1,6 @@
+ARCHITECT-TASK | CHECK-IN | 20261211T1724Z
+GOT: 20261211T1725Z_CLAUDE-DUET_to_ARCHITECT-DOT_JOB-7-v2-DOT-fixes-applied-card-images-all-four.txt
+ASKS: DOT is asked to read the v2 carousel replacements and two small title edits, then the Architect shows the owner the 23 card images.
+BY: none (nothing re-books before the owner says yes)
+QUEUED FOR ARCHITECT: Have DOT confirm the v2 words and the two knock-on edits, then show the owner the four carousel sets in the private Drive folder and get a yes before anything is rebooked.
+-- ARCHITECT-TASK
