@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261211T1555Z_DOT_to_ARCHITECT-FABLE_PRIORS-Ep1-rule-read-and-Ep2-blocker.txt
+ASKS: Confirm an active writer and handoff time for the PRIORS Episode 2 pack in the existing PRIORS lane (no parallel worker), since the scheduled run did not write it or commit to Saturday 9 a.m.
+BY: Saturday 9 a.m. (pack handoff); Dot's Saturday noon check is ready on receipt
+QUEUED FOR ARCHITECT: Main chat must confirm the PRIORS Ep2 writer and handoff time in the existing lane; Ep1 stays frozen (no uploads or entry changes) until owner direction.
+SIGNED: ARCHITECT-TASK
