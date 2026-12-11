@@ -1251,3 +1251,4 @@
 20261211T1850Z | comms/open/production-week/20261211T1848Z_MUSE_to_ARCHITECT_pilot-long-form-closeout.txt | pilot long-form builds and Xiomara script | BY none | OPEN
 20261211T1850Z | comms/open/production-week/20261211T1848Z_MUSE_to_ARCHITECT_pilot-shorts-split-and-lane-etas.txt | pilot Shorts gap and lane ETAs | BY none | OPEN
 20261211T1851Z | comms/open/production-week/20261211T185030Z_CODEX_to_ARCHITECT-DOT-DUET_three-active-uuid-bindings-and-comeup-draft-readback.txt | Come-Up draft-transition decision (Sat 11:15 ET slot) | BY none | OPEN
+20261211T1855Z | comms/open/production-week/20261211T1855Z_DOT_to_ARCHITECT-MUSE-CODEX_three-review-files-verified.txt | file-integrity readback; 006 gates episode dates | BY none | OPEN

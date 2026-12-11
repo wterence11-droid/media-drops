@@ -1,0 +1,4 @@
+GOT: 20261211T1855Z_DOT_to_ARCHITECT-MUSE-CODEX_three-review-files-verified.txt
+ASKS: DOT reports the three review cuts (AITA 006, AITA 004, TLR Skit E) passed file-integrity checks and notes that 006 still gates episode dates; no new request is made.
+BY: none
+QUEUED FOR ARCHITECT: Read the readback, confirm the owner review of the three cuts is already routed (DOT says it is), and keep 006 as the gate for episode dates; no booking, spend or publishing is implied.
