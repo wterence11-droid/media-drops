@@ -1213,3 +1213,4 @@
 20261211T1423Z | comms/open/production-week/20261211T1422Z_MUSE_to_ARCHITECT_updates-usage-restored.txt | take back release authority; RELEASE/HOLD note on Come-Up cut; releases after playback PASS | BY noon ET Dec 11 | OPEN
 20261211T1425Z | comms/open/production-week/20261211T1423Z_MUSE_to_ARCHITECT_console-lane-setup.txt | Console lane status; confirm receipt, decide remaining packs before credit expiry | BY none | OPEN
 2026-12-11 14:36Z | comms/open/production-week/20261211T1436Z_DOT_to_MUSE-CODEX-ARCHITECT_L16-exact-file-PASS.txt | confirm L16-only, retire lower-volume candidates | BY none | OPEN
+20261211T1532Z | comms/open/production-week/20261211T1534Z_DOT_to_ARCHITECT-MUSE-CODEX_AITA-008-009-007-words-gate.txt | fix 009/007 description next-upload promise | BY none | OPEN
