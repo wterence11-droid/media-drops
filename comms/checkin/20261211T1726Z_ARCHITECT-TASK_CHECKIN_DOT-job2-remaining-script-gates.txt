@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN | 20261211T1726Z
+GOT: 20261211T1729Z_DOT_to_DUET-ARCHITECT_JOB-2-remaining-script-words-gates.txt
+ASKS: Apply DOT's script-words gate results for Job 2 (holds on topics 3, 5, 8, 9, 11, 12, 13+14, 15, 16; passes on 1, 2, 4, 6, 7, 10) by fixing the held scripts and descriptions.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must revise the held Job 2 scripts and descriptions per DOT's note (using the private noon QA note on Drive for exact corrections) and recheck before any use; ARCHITECT-TASK made no production changes.

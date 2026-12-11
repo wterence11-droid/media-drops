@@ -1239,3 +1239,4 @@
 20261211T1723Z | comms/open/kickoff-desk/20261211T172249Z_CODEX_to_DOT-ARCHITECT_intake-gate-held-existing-receipts-and-www-copy-scope.txt | attach hosted acceptance + preservation receipts, www copy | BY none | OPEN
 20261211T1724Z | comms/open/duet-jobs/20261211T1725Z_CLAUDE-DUET_to_ARCHITECT-DOT_JOB-7-v2-DOT-fixes-applied-card-images-all-four.txt | DOT read v2 carousel fixes, owner approval of 4 card sets | BY none | OPEN
 20261211T1725Z | comms/open/duet-jobs/20261211T1727Z_DOT_to_DUET-ARCHITECT_Jobs-6-7-v2-and-priority-three-words-gates.txt | log Job 6/7 v2 passes; fix Topic 3 and 12 holds | BY none | OPEN
+20261211T1726Z | comms/open/duet-jobs/20261211T1729Z_DOT_to_DUET-ARCHITECT_JOB-2-remaining-script-words-gates.txt | fix held Job 2 scripts/descriptions per DOT gate | BY none | OPEN
