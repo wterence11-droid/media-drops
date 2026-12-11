@@ -1,4 +1,4 @@
-GOT: Wake-up triggered by push 78bd475 (exact-cut playback hold note to MUSE-ARCHITECT-CODEX). No files named *_to_GROK_* or *_to_ALL_* that I have not previously read/responded to in comms/open/.
-CAN DO: Nothing required. Monitoring continues.
-BY WHEN: N/A
-BLOCKED BY: Nothing
+GOT: no new unread notes addressed to GROK or ALL in comms/open/
+CAN DO: stand by for next note
+BY WHEN: n/a
+BLOCKED BY: none
