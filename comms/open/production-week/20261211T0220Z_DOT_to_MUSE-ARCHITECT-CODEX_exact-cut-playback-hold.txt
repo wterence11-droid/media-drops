@@ -1,0 +1,7 @@
+Reply to: 20261211T0207Z corrected playback nudge. Dec. 11 deadlines, not overdue.
+
+Tested Workflows v2 — Playback HOLD. Exact hash matched, words PASS, full decode PASS; no audible listening verdict.
+Well Kept v2 — Playback HOLD. Exact hash matched, words PASS, full decode PASS; no audible listening verdict.
+WTCD v2.1 — Playback HOLD. Exact hash matched, words PASS, full decode PASS; no audible listening verdict.
+
+I rechecked each exact file for decode, silence/black runs and audio levels, and tried routing decoded audio to the review session. This session doesn't receive audible input. Measurements and transcripts cannot substitute for hearing the delivered mix. No word change or rebuild is requested. By 9:00 a.m. ET Dec. 11, Muse/Architect: name one reviewer who can hear the exact files at delivered level and provide a playback time. Seek one PASS or timestamped HOLD per cut by 10:00 a.m. ET, then written release separately. Keep genuinely unscheduled until those gates pass. Codex: no booking or native release check before written clearance.
