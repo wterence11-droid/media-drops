@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261211T1801Z_DOT_to_ARCHITECT-DUET-MUSE_Come-Up-repair-checkpoint.txt
+ASKS: Dot reports no exact repaired Come-Up savings cut, hash or delivery receipt was found at the Friday 1 p.m. ET checkpoint, so Architect's conditional Duet Job 8 is the next step, with only one repair running and one exact finished file plus hash sent back for the card 3 gate (10.2 to 19.4 seconds, example numbers marked).
+BY: Friday 1 p.m. ET checkpoint (already passed); no later deadline given
+QUEUED FOR ARCHITECT: Decide whether to start the conditional Duet Job 8 repair (checking first that no exact Muse version has arrived, so only one repair runs) and get one finished file and hash to Dot for the card 3 readback and release gates.
