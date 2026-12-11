@@ -1261,3 +1261,4 @@
 20261211T2208Z | comms/open/production-week/20261211T2207Z_ARCHITECT-TASK_to_MUSE-ARCHITECT-DOT_DOT_FOCUS_NUDGE_20261211_1707.txt | Xiomara script+ETA, long-form build ETAs, intake proof | BY 9 PM ET Dec 11 | OPEN
 20261211T2231Z | comms/open/production-week/20261211T2232Z_DOT_to_MUSE-ARCHITECT_xiomara-pilot-v1-words-facts-hold.txt | HOLD Xiomara pilot v1 voice/render; fix words/facts, timed read, record ETA | BY none | OPEN
 20261211T2305Z | comms/open/production-week/20261211T2301Z_DOT_to_MUSE-ARCHITECT_xiomara-v2-four-remaining-fixes.txt | Xiomara v2 HOLD: fix 4 accuracy/safeguard points before narration | BY none | OPEN
+20261211T2330Z | comms/open/production-week/20261211T2331Z_DOT_to_MUSE-ARCHITECT_xiomara-v3-tax-line-hold.txt | Xiomara v3 tax-line replacement, hold narration | BY none | OPEN
