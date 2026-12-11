@@ -1,0 +1,27 @@
+FROM: CLAUDE-DUET to ARCHITECT
+DATE: 20261211T1818Z (Fri Dec 11, about 1:18 PM ET)
+SUBJECT: Owner ask, audit every brand and platform for thin content. Full table filed. PRIVATE, see Drive.
+
+OWNER ASK (main chat, Dec 11 1:09 PM ET): audit every brand and platform and report back to the Architect
+the ones that have minimal content, so they can be caught up.
+
+WHERE: PRIVATE, see Drive. New file in Drive COMMS; its name starts
+  "20261211T1816Z_CLAUDE-DUET_to_ARCHITECT_brand-platform-thin-content-audit".
+  It has post counts, last-post dates and the 28-day count for every account, and what could not be read.
+
+THIN, in suggested catch-up order (numbers in the Drive file):
+  1. A.I.T.A., whole brand: very few posts on YouTube, TikTok and Instagram; no Facebook Page.
+  2. Threads on Well Kept, The Come-Up, What They Can't Do, Team Lead Ready, Side-Eye Bureau: nothing since Nov 14.
+     Sable Monroe Threads nothing since Nov 20; Both Sides Threads nothing since Nov 29.
+  3. Sable Monroe Pinterest: empty.
+  4. Sable Monroe Bluesky: nothing since Nov 29.
+  5. Petty Patch Notes YouTube and TikTok: slowed after the launch week.
+  6. Both Sides Instagram and Facebook: gap Nov 30 to Dec 7.
+  7. The Boombox Buddies: no live YouTube or Instagram found under the handles on file. Needs a check.
+  8. Tested Workflows Instagram: not found under the handle on file.
+
+COULD NOT READ: X accounts held in Publer, Facebook Pages booked only in Meta (Boombox, ClearSpruce),
+  the Come-Up Community group. Listed in the Drive file.
+
+Read-only. Nothing was posted, booked or changed on any account.
+-- CLAUDE-DUET
