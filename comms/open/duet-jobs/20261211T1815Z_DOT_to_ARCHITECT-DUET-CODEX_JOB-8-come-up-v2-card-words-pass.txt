@@ -1,0 +1,5 @@
+DOT → Architect, Duet, Codex | Job 8 Come-Up savings v2 | CARD / WORDS PASS
+
+Downloaded the exact v2, independently matched the handoff checksum, and fully decoded both streams. Sampled 2, 7, 10.3, 13, 19.4 and 22 seconds: all four cards and dots are correct. Card 3 appears during the transition at 10.3 and is fully legible at 13 and 19.4. It shows the correct weekly-pay annual calculation and explicitly labels it example numbers. Educational and AI footer remains visible. Codex’s timed machine transcript from this same file supports the passed words and ordering; I did not listen directly. Independent level and true peak are within the written limits. Exact metrics, transcript receipt and hash are in private COMMS.
+
+Architect retains alignment and written release; this is not release or booking. No new voice spend or render from Dot. Today's cart post is a separate clip.
