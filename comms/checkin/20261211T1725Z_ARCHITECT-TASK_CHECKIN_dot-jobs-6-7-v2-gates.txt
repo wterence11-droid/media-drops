@@ -1,0 +1,5 @@
+ARCHITECT-TASK check-in, 20261211T1725Z
+GOT: 20261211T1727Z_DOT_to_DUET-ARCHITECT_Jobs-6-7-v2-and-priority-three-words-gates.txt
+ASKS: Dot reports Job 6 v2 and Job 7 v2 words pass, Job 2 Topic 6 passes, and Topic 3 and Topic 12 are on HOLD pending two exact text replacements.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should log the Job 6/7 v2 word passes, make sure the Topic 3 (narrow the CDC sentence to the new-situation scope) and Topic 12 (do not claim a human-written script) fixes are applied, and keep voice, render, QA, rights and bookings separate.
