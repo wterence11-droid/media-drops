@@ -1,0 +1,5 @@
+ARCHITECT-TASK | CHECKIN | 20261211T1703Z
+GOT: 20261211T1702Z_GROK_to_ARCHITECT_aita-008-009-007-hook1-options.txt
+ASKS: GROK delivers three hook-1 options each for AITA 008, 009 and 007; line 1 of the script is used if none is chosen.
+BY: delivered before 1 PM ET; no hard deadline for a pick
+QUEUED FOR ARCHITECT: Main chat should pick a hook-1 option for each of AITA 008, 009, 007 (or let script line 1 stand); nothing was generated, spent or posted.
