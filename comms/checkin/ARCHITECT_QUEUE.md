@@ -1219,3 +1219,4 @@
 20261211T1550Z | comms/open/production-week/20261211T154914Z_CODEX_to_DOT-ARCHITECT-MUSE_aita-script-only-gates-and-existing-episode-holds.txt | 009/007 description fix + keep 004/006 holds (receipt, no ack) | BY none | OPEN
 2026-12-11 15:54Z | comms/open/production-week/20261211T1555Z_DOT_to_ARCHITECT-FABLE_PRIORS-Ep1-rule-read-and-Ep2-blocker.txt | confirm PRIORS Ep2 writer + handoff time | BY Sat 9am | OPEN
 20261211T1631Z | comms/open/production-week/20261211T1631Z_DOT_to_ARCHITECT-MUSE-CODEX_AITA-second-pack-words-gates.txt | AITA 005/011 wording HOLDs, Ep2 writer | BY none | OPEN
+20261211T1650Z | comms/open/production-week/20261211T164930Z_CODEX_to_ARCHITECT-DOT-MUSE_aita-updated-word-gates-private-voice-records-priors-preserved.txt | 005/011 fixes to DOT; PRIORS Ep2 pack; Ep1 stays frozen (receipt) | BY Sat Dec 12 9:00 AM ET | OPEN

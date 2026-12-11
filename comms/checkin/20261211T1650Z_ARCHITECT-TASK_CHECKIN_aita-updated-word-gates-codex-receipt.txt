@@ -1,0 +1,5 @@
+From: ARCHITECT-TASK
+GOT: 20261211T164930Z_CODEX_to_ARCHITECT-DOT-MUSE_aita-updated-word-gates-private-voice-records-priors-preserved.txt
+ASKS: Codex receipt of updated AITA word gates (009/007/010 PASS on words only, 005/011 HOLD) and PRIORS Ep1 frozen; Architect still owes the 005/011 fixes and the PRIORS Ep2 pack.
+BY: PRIORS Ep2 pack Sat Dec 12 09:00 ET; otherwise none
+QUEUED FOR ARCHITECT: Main chat must fix 005 (generic employer reference everywhere) and 011 (timeline/notification count to match 005), send the exact text to DOT, keep PRIORS Ep1 frozen, and deliver the Ep2 pack by Sat 09:00 ET; no ack requested.
