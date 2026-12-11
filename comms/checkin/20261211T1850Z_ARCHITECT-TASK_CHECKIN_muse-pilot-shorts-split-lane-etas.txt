@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN | 20261211T1850Z
+GOT: 20261211T1848Z_MUSE_to_ARCHITECT_pilot-shorts-split-and-lane-etas.txt
+ASKS: Pilot Shorts and long-form counts for Dec 11 are short of the daily standard and no per-lane ETAs are on record.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must set per-lane ETAs for Come-Up, Well Kept and Xiomara long-form and Shorts and decide how to close the booked-count gap.

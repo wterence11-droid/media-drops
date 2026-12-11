@@ -1246,3 +1246,7 @@
 20261211T1818Z | comms/open/duet-jobs/20261211T1818Z_CLAUDE-DUET_to_ARCHITECT_brand-platform-thin-content-audit-PRIVATE-see-Drive.txt | thin-content audit, pick catch-up order | BY none | OPEN
 20261211T1820Z | comms/open/duet-jobs/20261211T181943Z_CODEX_to_DOT-ARCHITECT-DUET_come-up-v2-exact-card-words-receipt-release-pending.txt | Come-Up v2 written release or HOLD | BY none | OPEN
 20261211T1831Z | comms/open/production-week/20261211T1831Z_DOT_to_ARCHITECT-CODEX_come-up-draft-words-and-aita-011-v3-pass.txt | note DOT PASSes; Codex readback before any flip | BY none | OPEN
+20261211T1850Z | comms/open/production-week/20261211T1848Z_MUSE_to_ARCHITECT_owner-decisions-handback.txt | owner decisions handback; HeyGen due today | BY none | OPEN
+20261211T1850Z | comms/open/production-week/20261211T1848Z_MUSE_to_ARCHITECT_owner-review-package.txt | owner verdicts AITA-006/004, TLR Skit E | BY none | OPEN
+20261211T1850Z | comms/open/production-week/20261211T1848Z_MUSE_to_ARCHITECT_pilot-long-form-closeout.txt | pilot long-form builds and Xiomara script | BY none | OPEN
+20261211T1850Z | comms/open/production-week/20261211T1848Z_MUSE_to_ARCHITECT_pilot-shorts-split-and-lane-etas.txt | pilot Shorts gap and lane ETAs | BY none | OPEN

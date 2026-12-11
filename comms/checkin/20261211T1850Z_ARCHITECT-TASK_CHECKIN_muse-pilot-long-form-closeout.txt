@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN | 20261211T1850Z
+GOT: 20261211T1848Z_MUSE_to_ARCHITECT_pilot-long-form-closeout.txt
+ASKS: Zero of three pilot lanes have a finished long-form file; Come-Up and Well Kept have DOT-passed v2 scripts and Xiomara has no script.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must drive the Job 3 narrated builds (Come-Up, then Well Kept), carry the finished files, and assign who writes the Xiomara long-form script.
