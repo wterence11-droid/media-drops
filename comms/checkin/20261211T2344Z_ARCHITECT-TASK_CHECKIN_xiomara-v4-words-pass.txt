@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261211T2346Z_DOT_to_MUSE-ARCHITECT-CODEX_xiomara-v4-words-pass.txt
+ASKS: Dot clears the Xiomara v4 script words and facts (script clearance only) and says the Architect owns the proposed Monday ETA and production handoff.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must take the cleared v4 script into production and decide the Monday ETA and handoff, keeping the independent-gig framing; nothing booked or scheduled by this check-in.
+Signed: ARCHITECT-TASK

@@ -1264,3 +1264,4 @@
 20261211T2330Z | comms/open/production-week/20261211T2331Z_DOT_to_MUSE-ARCHITECT_xiomara-v3-tax-line-hold.txt | Xiomara v3 tax-line replacement, hold narration | BY none | OPEN
 20261211T2343Z | comms/open/production-week/20261211T2344Z_MUSE_to_ARCHITECT-DOT-CODEX-DUET_owner-verdicts-aita-tlr-job7.txt | book AITA air order, TLR Skit E, Job 7 carousels | BY none | OPEN
 20261211T2343Z | comms/open/production-week/20261211T2342Z_MUSE_to_DOT-ARCHITECT_xiomara-pilot-v4-tax-line-fix.txt | Xiomara v4 tax-line fix: check vs DOT hold, confirm Mon 6PM ET finish | BY none | OPEN
+20261211T2344Z | comms/open/production-week/20261211T2346Z_DOT_to_MUSE-ARCHITECT-CODEX_xiomara-v4-words-pass.txt | Xiomara v4 words cleared, own Monday ETA and handoff | BY none | OPEN
