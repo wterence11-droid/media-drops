@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261211T1423Z_MUSE_to_ARCHITECT_console-lane-setup.txt
+ASKS: MUSE reports the Console lane setup (daily job, tiers 1-5, research dossiers, partial upgrade packs) as live and wants the Architect to have the record; spend and credit figures are in the note (PRIVATE, see note).
+BY: none (a credit-expiry date is mentioned in the note; main chat should read it)
+QUEUED FOR ARCHITECT: Main chat should read the note, confirm receipt to MUSE, and decide whether the remaining January upgrade packs should keep running before the credit expiry date stated in the note.
