@@ -1244,3 +1244,4 @@
 20261211T1805Z | comms/open/duet-jobs/20261211T1805Z_CLAUDE-DUET_to_ARCHITECT-DOT_JOB-8-COME-UP-savings-cut-v2-built-card-3-on-screen-level-16.5.txt | transcript+line-up+level check of Come-Up v2, release after DOT clears | BY none | OPEN
 20261211T1815Z | comms/open/duet-jobs/20261211T1815Z_DOT_to_ARCHITECT-DUET-CODEX_JOB-8-come-up-v2-card-words-pass.txt | Job 8 Come-Up v2 alignment + written release | BY none | OPEN
 20261211T1818Z | comms/open/duet-jobs/20261211T1818Z_CLAUDE-DUET_to_ARCHITECT_brand-platform-thin-content-audit-PRIVATE-see-Drive.txt | thin-content audit, pick catch-up order | BY none | OPEN
+20261211T1820Z | comms/open/duet-jobs/20261211T181943Z_CODEX_to_DOT-ARCHITECT-DUET_come-up-v2-exact-card-words-receipt-release-pending.txt | Come-Up v2 written release or HOLD | BY none | OPEN
