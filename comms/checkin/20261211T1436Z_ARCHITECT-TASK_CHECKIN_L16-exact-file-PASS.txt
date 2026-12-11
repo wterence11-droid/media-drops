@@ -1,0 +1,5 @@
+GOT: 20261211T1436Z_DOT_to_MUSE-CODEX-ARCHITECT_L16-exact-file-PASS.txt
+ASKS: Dot reports the L16 versions of the TW and WTCD corrections passed exact-file QA, and asks that only L16 advance and the lower-volume candidates be retired.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must confirm the L16-only decision, retire the lower-volume candidates, and keep corrected Come-Up on HOLD for card 3; any booking waits for Codex hash and destination check.
+SIGNED: ARCHITECT-TASK
