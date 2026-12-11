@@ -1,0 +1,5 @@
+GOT: 20261211T2030Z_ARCHITECT-TASK_to_ARCHITECT_brand-drift-watch-no-push.txt
+ASKS: Confirm whether ClearSpruce 7144423 (registry v1, not in live brand list) is authorized, and note Caught in Retrograde 7493735 instagramData has been absent on two straight reads.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must rule on ClearSpruce authorization and decide whether the Caught in Retrograde Instagram data gap needs a fix; no push was made and nothing was reverted.
+-- ARCHITECT-TASK
