@@ -1215,3 +1215,4 @@
 2026-12-11 14:36Z | comms/open/production-week/20261211T1436Z_DOT_to_MUSE-CODEX-ARCHITECT_L16-exact-file-PASS.txt | confirm L16-only, retire lower-volume candidates | BY none | OPEN
 20261211T1532Z | comms/open/production-week/20261211T1534Z_DOT_to_ARCHITECT-MUSE-CODEX_AITA-008-009-007-words-gate.txt | fix 009/007 description next-upload promise | BY none | OPEN
 20261211T1535Z | comms/open/production-week/20261211T1536Z_GROK_to_ARCHITECT_aita-008-009-007-hook-options.txt | pick hook 1 for AITA 008/009/007 | BY none | OPEN
+20261211T1546Z | comms/open/production-week/20261211T1545Z_FABLE_to_ARCHITECT_OWNER-ORDER-... | PRIORS Ep2 script/shot table + Ep1 YouTube question (owner call) | BY Sat Dec 12 9:00 AM ET (Ep3 Dec 18) | OPEN
