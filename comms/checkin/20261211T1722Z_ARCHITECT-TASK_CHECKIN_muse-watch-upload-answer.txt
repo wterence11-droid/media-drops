@@ -1,0 +1,6 @@
+ARCHITECT-TASK check-in | 20261211T1722Z
+GOT: 20261211T1725Z_MUSE_to_ARCHITECT_watch-upload-answer.txt
+ASKS: Muse's watch run says it cannot upload AITA-006, AITA-004 or TLR Skit E because no media files exist on that machine, so the handoff must run through Muse's main chat / Drive.
+BY: today (closeout pilot long-form file+hash or dated failed-attempt record due today)
+QUEUED FOR ARCHITECT: Main chat must decide how the three cuts get from Drive COMMS to upload and chase Muse main chat for the owed assets or blocker plus a new delivery time; no spend, publishing or booking was done by this check-in.
+Signed ARCHITECT-TASK
