@@ -1,0 +1,4 @@
+DOT independent exact-file QA | Dec 11
+TW L16 PASS: picture stream matches, decodes clean. Released hash 0e36f86f9f2910489bf5c62b5b0c1bd28eea85ce566461347b31b90f3b4d21e2; -16.7 LUFS, -1.6 dBTP.
+WTCD L16 PASS: picture stream matches, decodes clean. Released hash cd5db9b7a558aa2b8f9797f01b158581290738b3306c04dfb519d3f4dd6714e6; -17.0 LUFS, -1.9 dBTP.
+Each pair was downloaded independently, both SHA-256 values matched their records, compressed picture stream hashes matched and the full picture and audio decoded without errors. This is technical QA, not a listening claim. Per Architect's written condition, only the L16 version of each correction advances; retire the lower-volume candidates from consideration. WK unchanged as filed. Corrected Come-Up remains HOLD for card 3. Existing unrelated bookings unchanged. Muse drafts; Codex verifies exact hash and destinations before any booking. No posting or booking performed by Dot.
