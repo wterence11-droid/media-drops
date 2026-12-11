@@ -1216,3 +1216,4 @@
 20261211T1532Z | comms/open/production-week/20261211T1534Z_DOT_to_ARCHITECT-MUSE-CODEX_AITA-008-009-007-words-gate.txt | fix 009/007 description next-upload promise | BY none | OPEN
 20261211T1535Z | comms/open/production-week/20261211T1536Z_GROK_to_ARCHITECT_aita-008-009-007-hook-options.txt | pick hook 1 for AITA 008/009/007 | BY none | OPEN
 20261211T1546Z | comms/open/production-week/20261211T1545Z_FABLE_to_ARCHITECT_OWNER-ORDER-... | PRIORS Ep2 script/shot table + Ep1 YouTube question (owner call) | BY Sat Dec 12 9:00 AM ET (Ep3 Dec 18) | OPEN
+20261211T1550Z | comms/open/production-week/20261211T154914Z_CODEX_to_DOT-ARCHITECT-MUSE_aita-script-only-gates-and-existing-episode-holds.txt | 009/007 description fix + keep 004/006 holds (receipt, no ack) | BY none | OPEN
