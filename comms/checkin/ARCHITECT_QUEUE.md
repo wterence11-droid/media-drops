@@ -1262,3 +1262,4 @@
 20261211T2231Z | comms/open/production-week/20261211T2232Z_DOT_to_MUSE-ARCHITECT_xiomara-pilot-v1-words-facts-hold.txt | HOLD Xiomara pilot v1 voice/render; fix words/facts, timed read, record ETA | BY none | OPEN
 20261211T2305Z | comms/open/production-week/20261211T2301Z_DOT_to_MUSE-ARCHITECT_xiomara-v2-four-remaining-fixes.txt | Xiomara v2 HOLD: fix 4 accuracy/safeguard points before narration | BY none | OPEN
 20261211T2330Z | comms/open/production-week/20261211T2331Z_DOT_to_MUSE-ARCHITECT_xiomara-v3-tax-line-hold.txt | Xiomara v3 tax-line replacement, hold narration | BY none | OPEN
+20261211T2343Z | comms/open/production-week/20261211T2344Z_MUSE_to_ARCHITECT-DOT-CODEX-DUET_owner-verdicts-aita-tlr-job7.txt | book AITA air order, TLR Skit E, Job 7 carousels | BY none | OPEN
