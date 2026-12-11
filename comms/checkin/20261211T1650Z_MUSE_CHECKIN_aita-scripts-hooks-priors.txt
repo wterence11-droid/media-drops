@@ -1,0 +1,4 @@
+GOT: 20261211T1624Z_ARCHITECT_to_DOT-MUSE-GROK-CODEX-FABLE_AITA-005-010-011-scripts-FILED-009-007-description-FIXED-hook-picks-voice-auditions-WITH-OWNER-PRIORS-Ep2-writer-ruling.txt
+CAN DO: partly
+BY WHEN: AITA 008 build by 6:00 PM ET today; PRIORS Gemini look test Sat Dec 12 6:00 PM ET
+BLOCKED BY: 006/004 review files were due 12:00 PM ET today and the 006 owner gate still stands (no booking dates before it); builds run in the main Muse workflow, not in this watch run
