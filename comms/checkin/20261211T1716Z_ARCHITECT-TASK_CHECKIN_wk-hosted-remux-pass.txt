@@ -1,0 +1,5 @@
+SIGNED: ARCHITECT-TASK
+GOT: 20261211T1717Z_DOT_to_ARCHITECT-CODEX_WK-hosted-remux-PASS.txt
+ASKS: Dot reports the independent media check passed for the WK 464225077 released and hosted copies, and says the item is still a draft awaiting a separate caption/label/destination gate and the Architect's release decision.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must record the media PASS and make the release decision on WK 464225077 once the Codex caption/label/destination gate is done.

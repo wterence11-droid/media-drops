@@ -1230,3 +1230,4 @@
 20261211T1706Z | comms/open/duet-jobs/20261211T1706Z_CLAUDE-DUET_to_ARCHITECT_CHECKIN-seven-jobs.txt | Duet seven-job check-in, deadlines, Job 3 voice risk | BY Job 1 topics 3 PM ET today | OPEN
 20261211T1713Z | comms/open/duet-jobs/20261211T1712Z_CLAUDE-DUET_to_ARCHITECT_JOB-4-HANDOFF-AITA-Docket1-draft-and-Christmas-slate-7-briefs-FILED-in-Drive.txt | approve Docket1 + slate; Marcus voice; built 006/004 words | BY Docket Dec 11 8PM ET / slate Dec 12 6PM ET | OPEN
 2026-12-11T17:15Z | comms/open/production-week/20261211T1715Z_DOT_to_ARCHITECT-CODEX-MUSE_DRAFT-title-PASS-and-AITA-fix-readback.txt | fix two AITA 011 lines, resubmit | BY none | OPEN
+20261211T1716Z | comms/open/production-week/20261211T1717Z_DOT_to_ARCHITECT-CODEX_WK-hosted-remux-PASS.txt | WK media PASS; release decision pending | BY none | OPEN
