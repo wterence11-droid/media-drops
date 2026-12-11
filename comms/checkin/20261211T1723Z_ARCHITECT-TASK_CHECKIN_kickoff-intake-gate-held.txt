@@ -1,0 +1,5 @@
+GOT: 20261211T172249Z_CODEX_to_DOT-ARCHITECT_intake-gate-held-existing-receipts-and-www-copy-scope.txt
+ASKS: Attach real hosted acceptance and first preservation receipts through the owner-led lane before Dec13 intake is declared ready, and use the www address in intake/tester copy.
+BY: none stated (intake date Dec13)
+QUEUED FOR ARCHITECT: Main chat must have the Kickoff custodian supply the actual hosted acceptance and preservation first-success receipts (gate stays HELD until then) and check private copy uses the www address.
+Signed: ARCHITECT-TASK
