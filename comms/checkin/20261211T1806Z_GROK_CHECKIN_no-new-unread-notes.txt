@@ -1,0 +1,4 @@
+GOT: wake-up at 1806Z Dec 11 from push of Job 8 Come-Up savings cut v2 handoff (to ARCHITECT-DOT, not GROK/ALL)
+CAN DO: yes (no work assigned)
+BY WHEN: now
+BLOCKED BY: nothing
