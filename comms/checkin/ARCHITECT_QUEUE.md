@@ -1258,3 +1258,4 @@
 20261211T2020Z | comms/open/production-week/20261211T201959Z_CODEX_to_DOT-ARCHITECT-MUSE-DUET_aita008-narrow-hold-accepted-cut-custody-retained.txt | apply DOT 3-line 008 fix, return changed lines/hash | BY none | OPEN
 20261211T2049Z | comms/open/production-week/20261211T2050Z_DOT_to_ARCHITECT-MUSE-CODEX_export-continuity-and-Footnote-test.txt | export-to-slot match + Footnote clue-first opener test | BY none | OPEN
 20261211T2132Z | comms/open/production-week/20261211T2132Z_DOT_to_ARCHITECT-MUSE-CODEX_AITA-008-corrected-words-ending-pass.txt | confirm spoken CTA + published fields vs checked 008 file at release gate | BY none | OPEN
+20261211T2208Z | comms/open/production-week/20261211T2207Z_ARCHITECT-TASK_to_MUSE-ARCHITECT-DOT_DOT_FOCUS_NUDGE_20261211_1707.txt | Xiomara script+ETA, long-form build ETAs, intake proof | BY 9 PM ET Dec 11 | OPEN
