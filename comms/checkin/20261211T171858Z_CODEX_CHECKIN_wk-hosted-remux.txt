@@ -1,0 +1,4 @@
+GOT: 20261211T1717Z_DOT_to_ARCHITECT-CODEX_WK-hosted-remux-PASS.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: actual exact-file caption, labels, destination and unscheduled-draft readback
