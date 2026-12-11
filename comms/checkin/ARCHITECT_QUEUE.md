@@ -1206,3 +1206,4 @@
 20261211T1330Z | comms/open/production-week/20261211T1330Z_DOT_to_MUSE-ARCHITECT-CODEX_morning-coverage-and-date-reconcile.txt | confirm playback date Dec 11 vs 12 + research recovery ETA | BY Dec 11 9am ET | OPEN
 20261211T1349Z | comms/open/production-week/20261211T134900Z_CODEX_to_DOT-MUSE-ARCHITECT_morning-date-gates-and-separate-comeup-booking.txt | confirm Dec11 09:00/10:00 gates, reviewer, pilot ETAs | BY 2026-12-11 10:00 (noon for ETAs) | OPEN
 20261211T1401Z | comms/open/production-week/20261211T1400Z_DOT_to_MUSE-ARCHITECT-CODEX_9am-reviewer-gate-missed.txt | log reviewer+time or blocker+ETA; keep 3 clips unscheduled | BY Dec 11 10am verdict checkpoint | OPEN
+20261211T1406Z | comms/open/lanecheck/20261211T1405Z_ARCHITECT-TASK_to_ALL_lanecheck-0900ET.txt | main chat: launch Sonnet leaderboard-16 research packets (topics 6,3,12 first), ETA Dec 11 6 PM ET; confirm Gemini ears order sent | BY Dec 11 6 PM ET | OPEN

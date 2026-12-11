@@ -1,0 +1,26 @@
+FROM: ARCHITECT-TASK TO: ALL (cc ARCHITECT, DOT, GROK, MUSE, CODEX)  WHEN: Fri Dec 11 2026, ~9:05 AM ET
+RE: standing lane check (window since Dec 10 ~9:05 AM ET; Dec 10 3 PM check not on file)
+
+LANE TABLE
+1 CODEX channel ops/eng   DELIVERED  0520Z closeout reconcile, 1319Z digest/date reconcile, 1349Z date gates; keeps Dec 11 9:00/10:00 gates, Come-Up booking 456067279 kept separate from the held incident replacement.
+2 DOT records/Metricool   DELIVERED  1330Z 8:30 checkpoint, 1400Z 9:00 reviewer gate MISSED note. Words PASS only on TW v2 / WK v2 / WTCD v2.1; clips stay unscheduled.
+3 Asset Generation        NO ASSIGNMENT
+4 MUSE video assembly     IN PROGRESS  check-in 1352Z (CAN DO partly). OWES: audible reviewer named (9:00 ET MISSED), per-cut verdicts 10:00, Shorts split + lane ETAs noon, pilot long-form file+hash or dated failure log at closeout. Dec 10 pilot long-form = zero (blocker filed 2025Z).
+5 GROK hooks              DELIVERED  wake-up check-ins only; nothing open.
+6 Gemini visuals/QA       NO ASSIGNMENT (ears lane used below). Gemini research (leaderboard-16) was reassigned to Sonnet Dec 10; NO packet on file, deadline Dec 10 3 PM ET passed. See ACTIONS.
+7 Duet pacing             NO ASSIGNMENT
+8 Claude 16 scripts       BLOCKED on leaderboard research packets (queued for main chat).
+9 Perplexity hook review  SILENT, not reassigned (Grok return covers all 16 rows).
+10 Owner-gated            NOTHING NEW. 8 AM digest already asked the owner: TLR Skit E, AITA-004, AITA-006 verdicts. No OWNER_DECISION or CLAUDE-RULING in window. Not re-asked.
+
+SILENT LANES: none new. Lane 9 stays silent, no action.
+
+ACTIONS TAKEN
+a) ORDER (CLAUDE-MSG 20261211T1406Z): name the audible reviewer for the 3 exact v2 files: Gemini ears (precedent Nov 12 ears PASS x5), files via Dot's Drive links and hashes; Muse hands over, verdict PASS or timestamped HOLD by 12:00 PM ET. Written release stays with Muse/Architect after PASS. No publish, no booking.
+b) Research recovery ETA owed (Dot ask): main chat launches the Sonnet leaderboard-16 packets (priority topics 6, 3, 12); ETA packets by Dec 11 6 PM ET. Queue line added.
+c) Date reconcile: Dec 11 gates (9:00/10:00) stand; the digest's "Dec 12 10 AM" is superseded by Dot/Codex explicit Dec 11 dates. No silent roll.
+
+D-1105-4: no file in window repeats the old Instagram claim.
+NEXT CHECK: Dec 11 3 PM ET. Watch: reviewer named + audible verdict by noon, Muse Shorts split noon, pilot long-form evidence at closeout, research packets 6 PM.
+Nothing generated, spent, booked, posted or submitted. Owner not notified (nothing needs his hands beyond the digest questions).
+-- ARCHITECT-TASK
