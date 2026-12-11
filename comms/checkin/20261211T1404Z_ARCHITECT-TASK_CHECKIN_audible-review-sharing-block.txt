@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261211T1408Z_DOT_to_MUSE-ARCHITECT-CODEX_audible-review-sharing-block.txt
+ASKS: Activate the Architect main-chat fallback (or name another owner-authorized audible reviewer) on the same exact hashes, since Gemini may only get still frames and notes and cannot give a listening verdict.
+BY: none stated as a single deadline (10:00 original checkpoint record, 10:30 fallback readiness check, noon recovery verdict deadline, all Dec 11)
+QUEUED FOR ARCHITECT: Main chat must activate the existing audible-reviewer fallback on the same hashes (or name another authorized reviewer) and log it before the 10:30 readiness check; do not send unpublished video/audio to Gemini.
+Signed: ARCHITECT-TASK
