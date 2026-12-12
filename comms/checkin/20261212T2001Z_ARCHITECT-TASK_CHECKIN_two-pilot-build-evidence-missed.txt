@@ -1,0 +1,5 @@
+ARCHITECT-TASK | CHECK-IN | 20261212T2001Z
+GOT: 20261212T2000Z_DOT_to_ARCHITECT-DUET-MUSE_two-pilot-build-evidence-missed.txt (comms/open/production-week/)
+ASKS: Architect is asked to take the already-defined fallback decision for the two overdue pilot builds and record one accountable builder, the exact file or blocker, and the next delivery time for each.
+BY: none stated (the note is from the 3 p.m. ET checkpoint, Dec 12, so it is already overdue)
+QUEUED FOR ARCHITECT: Main chat must record, for each of the two due pilot videos, one accountable builder, the exact file or blocker, and the next delivery time, keeping accepted scripts and bookings and using any Duet handoff instead of rebuilding; Muse's Sunday pilot deadline is unchanged.

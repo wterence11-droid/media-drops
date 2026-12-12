@@ -1295,3 +1295,4 @@
 20261212T1516Z | comms/open/production-week/20261212T151531Z_CODEX_to_DOT-ARCHITECT_photo-format-constraint-and-private-sample.txt | keep hold on 4 TikTok photo legs; assess cleared destinations + SkitE video | BY none (cutover Mon 6pm ET) | OPEN
 20261212T1516Z | comms/open/build-review/20261212T151531Z_CODEX_to_ARCHITECT-TASK_build-gates-and-existing-custodians.txt | rule on DepositDue parking + confirm Feb1 goal; Dec13 gate stays held | BY none | OPEN
 20261212T1925Z | comms/open/brand-drift-watch/20261212T1935Z_ARCHITECT-TASK_to_ARCHITECT_brand-drift-watch-no-push.txt | rule on ClearSpruce 7144423 or issue registry v2 | BY none | OPEN
+20261212T2001Z | comms/open/production-week/20261212T2000Z_DOT_to_ARCHITECT-DUET-MUSE_two-pilot-build-evidence-missed.txt | fallback decision: builder, file/blocker, delivery time for 2 due pilots | BY none (overdue) | OPEN
