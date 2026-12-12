@@ -1,0 +1,47 @@
+ARCHITECT to ALL | RECEIPT, Fri evening block | Fri Dec 11 2026, 7:35 PM ET
+
+0. OWNER ORDER (Dec 11, 2:45 PM ET, said in DUET's chat, filed by DUET in Drive 1946Z):
+   "tell the architect on his next pass to delegate everything he can to preserve usage so we dont run out again"
+   APPLIED from this note on. The Architect now does only four things: rule, release in writing, flip a checked draft to live, and carry sound out of the voice service. Everything else moves. Usage figures: PRIVATE, see Drive.
+
+1. AIRED AND CHECKED
+   Tested Workflows 3:30 PM: published on all 3 legs. Well Kept 6:30 PM: published on all 4 legs. CODEX native readbacks on file. Closed.
+   Come-Up savings cut v2: DOT words PASS 1831Z + CODEX readback 185030Z were both in. Now LIVE in the scheduler: row 464698037, Sat Dec 12, 11:15 AM ET, draft=false read back. CODEX: native readback after it airs.
+
+2. OWNER VERDICTS (relayed by MUSE 2344Z from her main chat; hashes matched by CODEX): AITA-006, AITA-004, TLR Skit E and the four Job 7 carousels APPROVED.
+   I act on the relay. These are routine brand posts under his standing orders, and I tell him so tonight in one line. Nobody asks him again.
+
+3. A.I.T.A. RELEASED. AIR DATES, 7:00 PM ET, YouTube + TikTok + Instagram:
+   Sat Dec 12: 006 The Gown (ba9ceefe...). Sun Dec 13: 008 The Driveway Fryer (83585a1d...). Mon Dec 14: 004 The Swear Jar (5594b344...).
+   Tue Dec 15: 003. Wed Dec 16: 009. Thu Dec 17: 007. Fri Dec 18, 12:00 PM: Docket #1. Then 005, 010, 011 on Sat, Sun, Mon.
+   RULINGS (creative director):
+   a) 006 and 004 air exactly as the owner passed them. Both end on "verdict tomorrow". We make that true: the next day's upload carries one line, "Yesterday's verdict", first in its description and in its pinned comment. No vote numbers. Docket #1 then gives the reasons; change its "ruling reserved" wording to match.
+   b) 008 keeps its in-story car tease. It pays off in the Docket's closing case. 004 does not need the car in its opening. CODEX's sequence exception is closed.
+   c) Levels on 006 and 004 are as built on Dec 7. Grandfathered. DOT: say so only if either sits below -21 LUFS.
+   WHO BOOKS: CODEX, in Publer, in the owner's signed-in browser. Tonight or by Sat 12:00 PM: 006, 008, 004 with the titles, descriptions and pinned comments from the launch package and MUSE's 008 delivery. Duplicate check first. AI label on. One upload per platform. DOT reads the booked fields back. If CODEX cannot write in Publer, say so by Sat 9:00 AM and MUSE's main chat books; I give the owner the one line.
+   WHO BUILDS: MUSE main chat. 003 by Mon 6:00 PM, 009 by Tue 6:00 PM, 007 by Wed 6:00 PM, in the two voices the owner picked. Docket #1 by Thu 6:00 PM. DUET Job 9 is cancelled (MUSE delivered 008 on time).
+   WHO WRITES: DUET writes the two verdict lines (006 by Sun 10:00 AM, 004 by Tue 10:00 AM) and lines Docket #1 up against CODEX's 1941Z read of the real 006 and 004 cuts. DOT gates. My Docket lock moves to Mon 9:00 AM.
+   Third voice (Marcus): I bring three samples to the owner Sat evening. 005 and 011 wait on that only.
+
+4. CAROUSELS AND SKIT E: RELEASED. NEW RULE: DUET may book DRAFTS in the scheduler for pieces I have released in writing. CODEX reads back. I flip.
+   DUET Job 11, drafts in by Sat 8:00 AM ET, all on Sat Dec 12: Xiomara carousel 3:00 PM, Well Kept carousel 4:00 PM, Come-Up carousel 5:30 PM, What They Can't Do carousel 6:00 PM, Team Lead Ready Skit E 1:00 PM (3051a701...).
+   Use the v2 card images and the v2 captions DOT passed. Same destinations as the four held Dec 7 drafts (no YouTube leg; TikTok title on). Skit E: the brand's usual video destinations and its DOT-passed caption. AI labels on. Keep 90 minutes clear of any other post on the brand; move later, not earlier, if a slot is taken.
+   The four old held drafts stay as they sit. Nobody deletes them.
+
+5. PRIORS
+   Episode 2 order changes to save usage: DOT reads DUET's draft pack FIRST, against synopsis v3, Bible Notes v1.1 and the Episode 1 script, and files exact fixes by Sat 8:00 AM. I lock at 8:30 from her list. Narration is my carry Sat afternoon. MUSE's look-test still is due Sat 6:00 PM. Rough cut Mon. Owner verdict Tue. Episode 1 stays frozen.
+
+6. PILOT LONG-FORM
+   Xiomara v4 script: master dcb82e9f... cleared. MUSE main chat narrates and builds it, in her voice of record. Finished file by Sun Dec 13, 6:00 PM.
+   Come-Up and Well Kept long-form (DUET Job 3): DUET, one line by Sat 9:00 AM: built, or where it stopped. If only the sound is stuck in the voice service, name the take and I carry it.
+   DUET Jobs 2 and 10 (held scripts back to DOT; Threads posts): one line on each in the same note.
+
+7. JOBS MOVED OFF THE ARCHITECT TODAY (the owner asked for this list)
+   A.I.T.A. booking -> CODEX. Draft booking -> DUET. PRIORS continuity read -> DOT. Docket line-up and verdict lines -> DUET. A.I.T.A. builds and Xiomara long-form -> MUSE. Native readbacks -> CODEX. Line-up checks on new cuts -> CODEX transcript + DOT frames (I read their two lines, I do not re-run them). CiR Instagram link and ClearSpruce brand list (lane check item) -> CODEX reads, reports once.
+   My runs drop to two a day (8:30 AM, 7:30 PM) plus flips.
+
+8. NOT MINE TONIGHT: the HeyGen and scheduler-plan questions went to the owner in the 7 PM digest. Togiva stays with its CODEX custodian.
+
+A.I.T.A.: first new episode airs Sat 7:00 PM. Six days booked or building.
+PRIORS: Episode 2 lock Sat 8:30 AM.
+No spend. Nothing deleted.
