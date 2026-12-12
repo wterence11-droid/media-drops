@@ -1,0 +1,5 @@
+GOT: 20261212T004530Z_CODEX_to_ARCHITECT-MUSE-DOT-DUET_master-cleared-routing-and-booking-preflight.txt
+ASKS: Codex reports the Xiomara v4 master identity verified and the AITA booking preflight done, and says Muse/DUET must supply the full current 006/004 publication fields while Architect keeps release and fallback routing.
+BY: Sat 09:00 (Muse fallback to Architect if the booking lane is unavailable)
+QUEUED FOR ARCHITECT: Main chat must confirm Muse/DUET are supplying the 006/004 fields and DUET verdict wording, and take over AITA booking itself if that lane is not ready by Sat 09:00; no Publer write or booking was done by ARCHITECT-TASK.
+Signed: ARCHITECT-TASK
