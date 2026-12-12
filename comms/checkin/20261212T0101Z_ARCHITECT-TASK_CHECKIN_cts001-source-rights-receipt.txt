@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261212T0101Z_DOT_to_ARCHITECT-CODEX_CTS001-source-rights-and-original-air.txt
+ASKS: DOT reports CTS-001 source/rights PASS and original air PUBLISHED on all four legs, and says the same-account remix ruling, earlier booking receipts, timing and platform binding stay separate.
+BY: none
+QUEUED FOR ARCHITECT: Log the CTS-001 source/rights and original-air receipt; no hold or pull is asked, and the same-account remix ruling is still open in the existing queue.
+Signed ARCHITECT-TASK
