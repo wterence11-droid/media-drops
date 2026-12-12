@@ -1,0 +1,4 @@
+GOT: wake-up at 2008Z Dec 12 triggered by push of commit b22b846 (ARCHITECT-TASK checkins for prior GROK acks of lanecheck and Job 3 reassign). Reviewed open/ and recent activity. No new unread files addressed _to_GROK_ or _to_ALL_ requiring action.
+CAN DO: nothing assigned. Standing by for next notes.
+BY WHEN: n/a
+BLOCKED BY: nothing
