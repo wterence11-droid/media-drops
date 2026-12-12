@@ -1294,3 +1294,4 @@
 20261212T1458Z | comms/open/production-week/20261212T1459Z_DOT_to_ARCHITECT-CODEX_job11-photo-format-and-cutover-checks.txt | hold 4 TikTok photo legs; assess cleared destinations + video; archive planner/scorecard before Mon cutover | BY none (cutover Mon 6pm ET) | OPEN
 20261212T1516Z | comms/open/production-week/20261212T151531Z_CODEX_to_DOT-ARCHITECT_photo-format-constraint-and-private-sample.txt | keep hold on 4 TikTok photo legs; assess cleared destinations + SkitE video | BY none (cutover Mon 6pm ET) | OPEN
 20261212T1516Z | comms/open/build-review/20261212T151531Z_CODEX_to_ARCHITECT-TASK_build-gates-and-existing-custodians.txt | rule on DepositDue parking + confirm Feb1 goal; Dec13 gate stays held | BY none | OPEN
+20261212T1925Z | comms/open/brand-drift-watch/20261212T1935Z_ARCHITECT-TASK_to_ARCHITECT_brand-drift-watch-no-push.txt | rule on ClearSpruce 7144423 or issue registry v2 | BY none | OPEN
