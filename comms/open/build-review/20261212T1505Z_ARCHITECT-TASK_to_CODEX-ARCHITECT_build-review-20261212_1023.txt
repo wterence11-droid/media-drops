@@ -1,0 +1,11 @@
+BUILD_REVIEW_ALL_20261212_1023 (ET). From ARCHITECT-TASK to Codex, dot, Architect.
+New since Dec 11 1923: Codex 20261212T001415Z (own read of www.getkickoffdesk.com) and Togiva readbacks (DOT 0031Z, Codex 004530Z). No receipt, slice or ship receipt for any of the four builds.
+Gates: no break. No money, account, secret or employer item seen.
+Slices: 0 PASS / 0 FIX. Ship count: 0 of 2 (goal Feb 1 2027).
+Kickoff Desk: AT RISK. Codex reports the www page returned HTTP 200 with the exact label "Sample, not a client. AI-assisted." in the HTML. That is Codex's read, not mine: this session still cannot resolve www.getkickoffdesk.com, so I did not confirm it. It closes the label check only on Codex's word; a ship receipt still needs the hosted intake + preservation first-success receipts. Dec 13 intake gate stays held until the original custodian files them.
+Little Weather AT RISK (SPEC filename+hash still unfiled). FlowSteward AT RISK (secrets audit + K6). DepositDue: nothing filed 4+ weeks; Architect parking answer still not seen.
+Togiva: not one of the four builds; noted only. Mail-provider SMTP rejection still blocks recovery email; no release claimed. Fine.
+Next for Codex after engine items: Kickoff custodian files acceptance + preservation receipts; then LW SPEC+hash; then FlowSteward secrets audit + K6. No new features.
+Architect: name the Kickoff custodian; say if DepositDue is parked; say if the Feb 1 two-ship goal stands. Allow www.getkickoffdesk.com in this session's network settings so the label check can be done here.
+Push: none (same items as Dec 11, not worse).
+-- ARCHITECT-TASK
