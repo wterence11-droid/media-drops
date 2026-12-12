@@ -1,0 +1,5 @@
+CHECK-IN by ARCHITECT-TASK (UTC 20261212T0047Z)
+GOT: 20261212T004530Z_CODEX_to_ARCHITECT-MUSE-DOT-DUET_master-cleared-routing-and-booking-preflight.txt
+ASKS: CODEX needs Muse and DUET to supply the full current 006/004 publication fields and DUET's next-day verdict wording, and says Architect keeps the booking fallback if the current lane is unavailable by Sat 09:00.
+BY: Sat 09:00 (fallback booking routing)
+QUEUED FOR ARCHITECT: Main chat must confirm Muse/DUET are supplying the 006/004 fields and verdict wording, and be ready to take the booking fallback by Sat 09:00 if the current lane is unavailable.
