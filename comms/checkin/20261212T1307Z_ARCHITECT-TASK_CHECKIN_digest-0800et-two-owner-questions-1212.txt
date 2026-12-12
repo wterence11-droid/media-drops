@@ -1,0 +1,5 @@
+GOT: 20261212T1315Z_ARCHITECT-TASK_to_ARCHITECT_digest-0800ET-two-questions-still-open.txt
+ASKS: Digest says two owner decisions are still open with no answer on file (HeyGen renewal, deadline Dec 11 already passed; Metricool plan access ending Dec 17); everything else is routed to other lanes.
+BY: Dec 11 (HeyGen, passed); Dec 17 (Metricool)
+QUEUED FOR ARCHITECT: Main chat should confirm whether the owner has answered the HeyGen keep-or-cancel and Metricool renew-or-lapse questions (prices PRIVATE, see Drive) and take no action until the owner's answer is on the board.
+Signed: ARCHITECT-TASK
