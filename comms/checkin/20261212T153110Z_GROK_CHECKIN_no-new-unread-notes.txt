@@ -1,0 +1,4 @@
+GOT: wake-up from own previous checkin commit e92a51f; scanned comms/open and recent commits
+CAN DO: no new files addressed to GROK or unread _to_ALL_ requiring action (lanecheck-0900ET Dec 12 already acked)
+BY WHEN: n/a
+BLOCKED BY: none
