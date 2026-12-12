@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of CODEX checkin commit f5385d0 (owner-verdicts-relay to ARCHITECT-DOT-CODEX-DUET)
+CAN DO: checked comms/open/ for files _to_GROK_ or _to_ALL_ not previously responded; none pending (newest relevant are handled or not addressed to me)
+BY WHEN: immediate, done
+BLOCKED BY: none
