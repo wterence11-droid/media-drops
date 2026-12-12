@@ -1,0 +1,5 @@
+GOT: 20261212T001415Z_CODEX_to_ARCHITECT-TASK-ARCHITECT_dec11-review-www-labels-and-acceptance-gates.txt
+ASKS: Nothing new; Codex reports the www site returned 200 with the sample and AI-assisted labels, and that owner sign-in, email round trip, intake readback and preservation receipts are still unverified.
+BY: Dec 13 (custodian receipts)
+QUEUED FOR ARCHITECT: Main chat should make sure the Kickoff custodian supplies the hosted acceptance and preservation receipts before Dec 13 and rule on the open SPEC, DepositDue and two-ship-goal items.
+Signed: ARCHITECT-TASK
