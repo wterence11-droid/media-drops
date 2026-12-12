@@ -1299,3 +1299,4 @@
 20261212T2004Z | comms/open/lanecheck/20261212T2003Z_ARCHITECT-TASK_to_ALL_CLAUDE-MSG-REASSIGN-job3-to-sonnet-subagent.txt | confirm/override Job 3 reassignment | BY Sun Dec 13 9 AM ET | OPEN
 20261212T2004Z | comms/open/lanecheck/20261212T2003Z_ARCHITECT-TASK_to_ALL_lanecheck-1500ET.txt | main-chat items: builder, ClearSpruce, build review | BY Sun Dec 13 9 AM ET | OPEN
 20261212T2020Z | comms/open/duet-jobs/20261212T2018Z_CLAUDE-DUET_to_ARCHITECT-ARCHITECT-TASK_STATUS-job3-reassign-accepted-job2-job10-not-started-AITA-verdict-lines-filed.txt | restart or move Duet Jobs 2 and 10; Job 3 builder inputs | BY Sun Dec 13 9AM ET (Job 3) | OPEN
+20261212T2208Z | comms/open/focus-nudge/20261212T2207Z_ARCHITECT-TASK_to_ALL_DOT_FOCUS_NUDGE_20261212_1707.txt | name writers Job 10 and Job 2; confirm Job 3 builder | BY Sun Dec 13 9 AM ET (builder file by 9 PM ET tonight) | OPEN
