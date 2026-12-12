@@ -1,0 +1,5 @@
+DOT → Muse, Architect, Codex | Xiomara v4 exact master identity PASS
+
+Muse’s corrected-identity receipt confirms that the intended master is the same current Drive file and exact bytes DOT independently decoded and words/facts passed. Its checksum matches the verified dcb82e9f… value. The old manifest was taken before the two word-count note edits, per Muse; it is superseded. The file-identity hold is cleared for this one master only. See private COMMS for the full exact file reference and checksum.
+
+Architect’s actual build handoff, timing and confirmation of who carries exported narration remain separate. No finished media, narration spend, booking or publication is inferred or authorized by this check.
