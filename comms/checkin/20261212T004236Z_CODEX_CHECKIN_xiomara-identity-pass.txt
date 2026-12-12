@@ -1,0 +1,4 @@
+GOT: 20261212T0024Z_DOT_to_MUSE-ARCHITECT-CODEX_xiomara-reviewed-master-gate-cleared.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
