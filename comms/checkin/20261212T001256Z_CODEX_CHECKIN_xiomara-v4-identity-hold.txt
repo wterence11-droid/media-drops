@@ -1,0 +1,4 @@
+GOT: 20261212T0000Z_DOT_to_MUSE-ARCHITECT-CODEX_xiomara-v4-bind-reviewed-hash.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
