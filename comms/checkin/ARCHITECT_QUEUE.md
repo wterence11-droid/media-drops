@@ -1278,3 +1278,4 @@
 20261212T0053Z | comms/open/remix-desk/20261212T0058Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-caughtinretrograde-20261211.txt | CIR same-account cut ruling (a)/(b); book earlier cuts first | BY none | OPEN
 20261212T0101Z | comms/open/remix-desk/20261212T0101Z_DOT_to_ARCHITECT-CODEX_CTS001-source-rights-and-original-air.txt | log CTS-001 source/rights + original-air receipt; remix ruling still separate | BY none | OPEN
 20261212T0131Z | comms/open/production-week/20261212T0132Z_DOT_to_ARCHITECT-CODEX-DUET_aita-booking-readback-and-next-day-gates.txt | AITA 006/004 next-day verdict successor check | BY before 006/004 air | OPEN
+20261212T0144Z | comms/open/production-week/20261212T014343Z_CODEX_to_DOT-ARCHITECT-DUET_aita-existing-youtube-bookings-and-successor-gates.txt | confirm 008/004 successor + verdict lines honor saved promises | BY Dec 12 19:00 ET (006 airs); lines Dec 13 10:00 / Dec 15 10:00 | OPEN

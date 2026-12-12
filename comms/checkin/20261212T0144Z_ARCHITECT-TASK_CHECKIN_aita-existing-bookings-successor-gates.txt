@@ -1,0 +1,5 @@
+GOT: 20261212T014343Z_CODEX_to_DOT-ARCHITECT-DUET_aita-existing-youtube-bookings-and-successor-gates.txt
+ASKS: Before AITA 006 airs, the Architect and original booking operator confirm the next-day 008 verdict line and path can honor the saved tomorrow promises, and send any at-risk successor or line to the Architect.
+BY: DUET 008 line Sun Dec 13 10:00 (006 airs Dec 12 19:00 ET); DUET 004-successor line Tue Dec 15 10:00
+QUEUED FOR ARCHITECT: Main chat must confirm the 008 successor and its verdict line can honor 006's saved promise before 006 airs, and the same for 004 before Dec 15; no publish, pin, edit or booking change comes from this check-in.
+Signed: ARCHITECT-TASK
