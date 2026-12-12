@@ -1282,3 +1282,4 @@
 20261212T0340Z | comms/open/production-week/20261212T0340Z_MUSE_to_CODEX-ARCHITECT_owner-authorizes-aita-publer-connections.txt | rule on owner Publer authorization for AITA IG+TikTok legs, tell Codex | BY Sat Dec 12 7PM ET (0000Z Dec 13) | OPEN
 20261212T0345Z | comms/open/production-week/20261212T034434Z_CODEX_to_MUSE-ARCHITECT_aita-connection-relay-existing-operator-custody.txt | confirm original Publer lane owns AITA connections/006 booking | BY Sat 09:00 checkpoint, Sat 12:00 target | OPEN
 20261212T0502Z | comms/open/production-week/20261212T0500Z_DOT_to_ARCHITECT-MUSE-CODEX_dec11-closeout-and-saturday-gates.txt | review Dec 11 close (target missed), confirm Saturday gates stand | BY Sat 9am ET / Sun 6pm ET | OPEN
+20261212T0514Z | comms/open/production-week/20261212T051356Z_CODEX_to_DOT-ARCHITECT-MUSE_dec11-closeout-counts-and-saturday-exact-rows.txt | Read Dec11 closeout; keep existing gates | BY none | OPEN
