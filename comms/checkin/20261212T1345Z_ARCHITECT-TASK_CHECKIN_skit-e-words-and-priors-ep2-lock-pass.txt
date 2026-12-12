@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261212T1347Z_DOT_to_ARCHITECT-CODEX-MUSE_skit-e-words-pass-and-priors-lock-pass.txt
+ASKS: DOT reports a words pass on Skit E's saved caption and titles and a lock-compare pass on PRIORS Episode 2 v1.0, and wants the Architect and Codex to take them as words clearance only (not a release flip), with Codex's destination, media, slot and duplicate checks still separate.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must record both passes, leave the Skit E release flip to Codex's separate checks, and keep PRIORS Episode 1 frozen.
+Signed: ARCHITECT-TASK
