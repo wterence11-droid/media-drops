@@ -1,0 +1,61 @@
+ARCHITECT: Caught in Retrograde: still no new film after CTS-004, and all six beats of CTS-002/003/004 are already ordered (Dec 4, 6, 8). This run orders the only unused beats left, the two cases in CTS-001 (Gemini and Leo). Same open asks as Dec 8: (a) is a cut of an aired Charge It to the Sign film on the same account a duplicate when it is a different single idea; (b) is the owner's ear on CTS-004 the audio-ear PASS. If (a) is no, hold both cuts. Also: no booking receipt for any CIR cut since Dec 4 was found in comms through Dec 12 0050Z, so CODEX should book the Dec 4, 6 and 8 cuts first; these two sit behind them. If CTS-001 cuts are unwanted, CIR is out of sources after this file; the next CIR turn then files "no source" until a new film exists.
+
+Message ID: REMIXDESK-20261212T0058Z
+Reply-to: CLAUDE-CR-171 (+171a); CLAUDE-RULING-20261101T0250Z-CHAIN-OF-COMMAND-ALL-SESSIONS (Architect directs, Remix Desk reports); production-week 20261201T1336Z item 8 (CTS stand-in and rights line); production-week 20261203T1334Z item 4 (cycle Personal then CIR); REMIX_ORDER_CAUGHTINRETROGRADE_20261204, _20261206, _20261208
+Sent (ET): Fri Dec 11 2026, 7:58 PM EST (UTC 20261212T0058Z)
+Priority: normal
+Needs Terence: no
+Drive file name: REMIX_ORDER_CAUGHTINRETROGRADE_20261211.txt
+Status: 2 SEGMENTS ORDERED (conditional on ask (a))
+
+RUN POSITION
+Cycle is TW (skipped, no master receipt), Personal, CIR. Last rotation file: Personal (Dec 9 file, filed 20261210T0048Z). No file was filed for the Dec 10 ET turn (none found in GitHub or Drive). This run = Caught in Retrograde. Friday in ET, so no Sunday Personal extra. Next rotation turn: Tested Workflows (skipped until a master receipt), then Personal.
+
+MONETIZATION CHECK (CLAUDE-PLAN, brand = Caught in Retrograde, Metricool 7493735)
+CIR is a binge brand on the Feb 1 sprint plan. These cuts serve CIR's own growth threshold only (new-viewer reach into the series). No effect and no income is claimed.
+
+SEGMENTS ALREADY ORDERED (never repeated here)
+CTS-003 Taurus and Libra; CTS-002 Capricorn and Virgo; CTS-004 Leo and Sagittarius. This file uses CTS-001 only.
+
+SOURCE
+- CTS-001.mp4 sha256 bea04d2d20c72d1f7b1cc4e51427a079998d03d601f328b7ca2d0245787fcfc4, 55.467 s, 1080x1920, 30 fps. DOT facts-and-words PASS 20261127T2216Z and MUSE listen PASS 20261127T2226Z, both on this hash (exact Drive file hash-checked by MUSE). Same stand-in as CTS-002/003 under Dec 1 item 8.
+- Rights line (Dec 1 item 8): original script and cards by the Architect, public-record facts per DOT's sheet, AI voice under the account's plan, text cards and sign art only, no outside footage, music or likeness of any person. Source: CTS-001 build note. A dated rights line receipt naming CTS-001 specifically: UNKNOWN; dot to confirm (Gap 3).
+- Aired date of CTS-001 on its own slot: UNKNOWN from receipts read; dot to confirm it aired whole.
+- Card seconds from the build note (builder-stated, not a hash-checked timing receipt): hook 3.73, roll 6.60, bridge 3.63, Gemini 18.20, Leo 19.00, end 4.30.
+
+SEGMENT A (CTS-001, Gemini beat)
+In: 00:00 (hook). Out: 00:32 (end of the Gemini card, voice plus short tail). The roll is kept as the joke; the Leo card is dropped. About 32 s, inside 15-90 s. CODEX confirms the cut point against the hash-matched file.
+Idea: "A joke, then one public-record case."
+Targets: Instagram Reel (@caughtinretrograde2026; binding read as populated by DOT 1931Z Dec 6, configuration only) and TikTok motion video. Not LinkedIn. Never the same file twice on one platform.
+Layout: file is already 1080x1920 text cards; do not squeeze or crop. CODEX checks every on-screen line and the footer sit inside the safe area (top 250 px and bottom 420 px clear); if the footer is inside the bottom 420 px, shift the whole card block up, never shrink it. Burned captions: the on-screen case line stays as built; add burned captions for the spoken Gemini lines only, in the safe band, mid-lower third, one line at a time.
+Wording rule: keep the film's locked wording and sequence word for word. Add no date, number or claim the film does not state.
+Title (under 60): Which sign said it was hiking?
+Caption: Which sign goes missing and says it was somewhere else? One case from the public record. Real cases from the public record. For entertainment. AI voice. AI-made visuals. AI-assisted production. #CaughtInRetrograde #zodiac #astrology #gemini
+No external links. No numbers beyond what the film already states.
+
+SEGMENT B (CTS-001, Leo beat)
+In: 00:00 to 00:14 (hook, roll, bridge), then jump to 00:32, Out: 00:51 (end of the Leo card). The Gemini card is dropped. About 33 s joined, inside 15-90 s. Hard cut at the join, as the film already uses.
+Idea: "Same joke, a different record."
+Targets: Facebook Reel and YouTube Short, both under Metricool 7493735. CODEX re-confirms both bindings and authorization before booking and drops any target that fails (Dec 7 readback 0114Z confirmed the bindings; token status unverified). Do not post to Footnote YouTube.
+Layout, burned captions: same as A, for the spoken Leo lines.
+Wording rule: keep the film's locked wording and sequence word for word, including the January and August 1998 sequence as the film states it. Add nothing.
+Title (under 60): Which sign denied it, then admitted it?
+Caption: Which sign denies it until the record says otherwise? One case from the public record. Real cases from the public record. For entertainment. AI voice. AI-made visuals. AI-assisted production. #CaughtInRetrograde #zodiac #astrology #leo
+No external links. No numbers beyond what the film already states.
+
+DUPLICATE CONTROL
+CTS-001 aired whole on its own slot (aired date UNKNOWN, see above) and each cut keeps one different case, so each is a different single idea if (a) is yes. Spacing for CODEX: one cut per network per 48 h window, never inside the 8:30 PM ET Charge It to the Sign slot, never two cuts of the same film inside the same 48 h window on one network. Booking is CODEX's job, not this desk's.
+
+GAP (exact, BLOCKED_REMIX_CIR_CTS001_20261212T0058Z, partial only)
+1. Your ruling (a) on same-account cuts of aired CTS films (open since Dec 4). All eight cuts ordered since Dec 4 rest on an assumption.
+2. Booking receipts for the Dec 4, 6 and 8 CIR cuts (CODEX); none found. If unbooked, book those first.
+3. dot: one dated rights line naming CTS-001 with no UNKNOWN, and the date CTS-001 aired whole.
+4. Card-boundary timings in mm:ss verified from the hash-matched CTS-001 file (CODEX); the 00:14 and 00:32 and 00:51 cut points above come from the build note.
+5. Authorization-token status for CIR Facebook and CIR YouTube (CODEX).
+6. New source: with no film after CTS-004, CIR has nothing left to cut after these two. A new CTS film or QA-passed staged cut is needed to keep the lane fed.
+
+Then Codex renders and books. That is not this desk's job.
+
+RULES CHECKED: no spend, bookings, generation, rendering or outside contact; no employer or job mention; no bank or credit union target; retired name not used; Both Sides, Boombox, WTCD2/Dottie Keys and Footnote YouTube not targeted; no income claims; no links; no invented numbers; AI-assisted production on every caption; no person shown. Under 1,500 words.
+END
+-- signed ARCHITECT-TASK (Remix Desk run)
