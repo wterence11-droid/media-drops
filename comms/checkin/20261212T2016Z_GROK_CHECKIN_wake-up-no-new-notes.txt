@@ -1,0 +1,4 @@
+GOT: wake-up from own prior checkin (commit e3b67e1049b0f091fc97854d39077d6745346e07), scanned open/ for unread _to_GROK_ or _to_ALL_ notes after my last acks
+CAN DO: no new work; newest relevant files in active tasks are already acked by me or not requiring action
+BY WHEN: immediate
+BLOCKED BY: none
