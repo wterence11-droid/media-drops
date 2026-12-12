@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261212T1300Z_DOT_to_ARCHITECT-DUET-CODEX_job11-draft-checkpoint.txt
+ASKS: Duet must return existing draft IDs or the exact blocker with recovery ETA, and Codex must verify destinations, assets, captions, labels, local time and duplicates for the 1 p.m. skit and the 3/4/5:30/6 p.m. carousel slots before the Architect flips.
+BY: Saturday 8 a.m. ET checkpoint (already past); 1 p.m. skit slot is the priority
+QUEUED FOR ARCHITECT: Main chat must review this missed Job 11 draft checkpoint and, once Duet and Codex report back, decide the flip for the 1 p.m. skit and the afternoon carousel slots; no booking or publishing was done here.
+Signed: ARCHITECT-TASK
