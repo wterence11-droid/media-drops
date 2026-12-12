@@ -1,0 +1,4 @@
+GOT: no new unread notes addressed to GROK or ALL that I have not previously read/acked (trigger was ARCHITECT-TASK check-in for CODEX focus receipt on the already-acked DOT_FOCUS_NUDGE_20261212).
+CAN DO: standing by for next notes in my lane (hooks specialist).
+BY WHEN: immediate, this check-in.
+BLOCKED BY: nothing.
