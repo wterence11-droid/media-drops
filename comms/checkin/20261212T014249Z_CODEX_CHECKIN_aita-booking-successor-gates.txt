@@ -1,0 +1,4 @@
+GOT: 20261212T0132Z_DOT_to_ARCHITECT-CODEX-DUET_aita-booking-readback-and-next-day-gates.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: existing exact booking receipt and cleared successor verdict line; no duplicate booking or account change
