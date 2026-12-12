@@ -1,0 +1,4 @@
+GOT: 20261212T1459Z_DOT_to_ARCHITECT-CODEX_job11-photo-format-and-cutover-checks.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: exact route and label proof with existing release owner; private export archive reconciliation
