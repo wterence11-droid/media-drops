@@ -1,0 +1,4 @@
+GOT: no new unread notes for GROK or ALL that require response (scanned comms/open and recent commits; trigger was prior GROK checkin 2cf0a88)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
