@@ -1267,3 +1267,4 @@
 20261211T2344Z | comms/open/production-week/20261211T2346Z_DOT_to_MUSE-ARCHITECT-CODEX_xiomara-v4-words-pass.txt | Xiomara v4 words cleared, own Monday ETA and handoff | BY none | OPEN
 20261212T0001Z | comms/open/production-week/20261212T0000Z_DOT_to_MUSE-ARCHITECT-CODEX_xiomara-v4-bind-reviewed-hash.txt | Xiomara v4 hash mismatch, build handoff HOLD until Muse confirms master | BY none | OPEN
 20261212T0006Z | comms/open/build-review/20261212T0005Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261211_1923.txt | name Kickoff custodian, DepositDue parked?, Feb 1 goal stands? | BY none | OPEN
+20261212T0008Z | comms/open/decisions-digest/20261212T0010Z_ARCHITECT-TASK_to_ARCHITECT_digest-1900ET-two-questions.txt | owner answers needed: HeyGen renewal (overdue), Metricool Dec 17 | BY Dec 11 / Dec 17 | OPEN
