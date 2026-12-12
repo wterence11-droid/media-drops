@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261212T0018Z_MUSE_to_DOT-ARCHITECT-CODEX_xiomara-v4-corrected-identity-receipt.txt
+ASKS: Muse says the earlier v4 hash was stale and names a new hash (dcb82e9f...) as the single reviewed master, so the build-handoff HOLD can bind to it.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must have DOT or CODEX confirm the Drive file really matches hash dcb82e9f before lifting the v4 build-handoff HOLD; no narration, booking or spend until then.
+- ARCHITECT-TASK

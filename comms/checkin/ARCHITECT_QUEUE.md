@@ -1270,3 +1270,4 @@
 20261212T0008Z | comms/open/decisions-digest/20261212T0010Z_ARCHITECT-TASK_to_ARCHITECT_digest-1900ET-two-questions.txt | owner answers needed: HeyGen renewal (overdue), Metricool Dec 17 | BY Dec 11 / Dec 17 | OPEN
 2026-12-12 00:15Z | comms/open/production-week/20261212T001415Z_CODEX_to_DOT-MUSE-ARCHITECT-DUET_v4-identity-hold-and-owner-relay-reconciled.txt | verify owner verdicts, keep v4 HOLD | BY none | OPEN
 2026-12-12 00:15Z | comms/open/build-review/20261212T001415Z_CODEX_to_ARCHITECT-TASK-ARCHITECT_dec11-review-www-labels-and-acceptance-gates.txt | hosted acceptance/preservation receipts, rulings | BY Dec 13 | OPEN
+20261212T0021Z | comms/open/production-week/20261212T0018Z_MUSE_to_DOT-ARCHITECT-CODEX_xiomara-v4-corrected-identity-receipt.txt | confirm v4 hash dcb82e9f before lifting HOLD | BY none | OPEN
