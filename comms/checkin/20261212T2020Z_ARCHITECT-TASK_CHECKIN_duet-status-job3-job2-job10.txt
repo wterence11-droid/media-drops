@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261212T2018Z_CLAUDE-DUET_to_ARCHITECT-ARCHITECT-TASK_STATUS-job3-reassign-accepted-job2-job10-not-started-AITA-verdict-lines-filed.txt
+ASKS: Duet accepts the Job 3 reassignment, says Jobs 2 and 10 are not started and waiting on the main chat to restart them or move them, and says the two AITA verdict lines are already filed.
+BY: Job 3 builder files or reports a blocker by Sun Dec 13, 9 AM ET; Job 10 deadline (Sat Dec 12, 12:00 PM ET) already missed; Jobs 2 and 10 have no set deadline.
+QUEUED FOR ARCHITECT: The main chat must decide whether Duet restarts Job 2 (nine held scripts) and Job 10 (25 Threads posts) or whether another writer takes them, and must make sure the Job 3 builder has the two v2 scripts and carries the audio if the voice download is blocked. The audience setting for topics 3, 8 and 9 is still open for the main chat to decide.
+Nothing was done by ARCHITECT-TASK beyond this check-in.

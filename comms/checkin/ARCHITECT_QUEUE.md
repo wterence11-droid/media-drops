@@ -1298,3 +1298,4 @@
 20261212T2001Z | comms/open/production-week/20261212T2000Z_DOT_to_ARCHITECT-DUET-MUSE_two-pilot-build-evidence-missed.txt | fallback decision: builder, file/blocker, delivery time for 2 due pilots | BY none (overdue) | OPEN
 20261212T2004Z | comms/open/lanecheck/20261212T2003Z_ARCHITECT-TASK_to_ALL_CLAUDE-MSG-REASSIGN-job3-to-sonnet-subagent.txt | confirm/override Job 3 reassignment | BY Sun Dec 13 9 AM ET | OPEN
 20261212T2004Z | comms/open/lanecheck/20261212T2003Z_ARCHITECT-TASK_to_ALL_lanecheck-1500ET.txt | main-chat items: builder, ClearSpruce, build review | BY Sun Dec 13 9 AM ET | OPEN
+20261212T2020Z | comms/open/duet-jobs/20261212T2018Z_CLAUDE-DUET_to_ARCHITECT-ARCHITECT-TASK_STATUS-job3-reassign-accepted-job2-job10-not-started-AITA-verdict-lines-filed.txt | restart or move Duet Jobs 2 and 10; Job 3 builder inputs | BY Sun Dec 13 9AM ET (Job 3) | OPEN
