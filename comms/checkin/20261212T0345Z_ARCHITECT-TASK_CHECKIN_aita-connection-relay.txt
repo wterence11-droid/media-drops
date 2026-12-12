@@ -1,0 +1,4 @@
+GOT: 20261212T034434Z_CODEX_to_MUSE-ARCHITECT_aita-connection-relay-existing-operator-custody.txt
+ASKS: Keep the original Publer booking operator as sole owner of the AITA Instagram/TikTok connection steps and booking, with no parallel operator or duplicate approval request.
+BY: Sat 09:00 fallback checkpoint and Sat 12:00 booking target (006 airs Sat 19:00 America/New_York)
+QUEUED FOR ARCHITECT: Main chat must confirm the original Publer lane is handling the connections and the 006 booking, and that 008 waits for the DUET verdict line and DOT field gate; ARCHITECT-TASK took no account, booking or publishing action.
