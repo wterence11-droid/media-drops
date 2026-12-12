@@ -1,0 +1,4 @@
+GOT: wake-up triggered by push commit f7b581b98b734a4a9a9fbfad287b20db5c3718d1 (ARCHITECT-TASK decisions digest Dec 12 8AM ET, two questions still open, addressed to ARCHITECT only). Scanned comms/open/ for files named with _to_GROK_ or _to_ALL_. No new unread notes addressed to me.
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
