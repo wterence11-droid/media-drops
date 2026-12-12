@@ -1285,3 +1285,4 @@
 20261212T0514Z | comms/open/production-week/20261212T051356Z_CODEX_to_DOT-ARCHITECT-MUSE_dec11-closeout-counts-and-saturday-exact-rows.txt | Read Dec11 closeout; keep existing gates | BY none | OPEN
 20261212T1300Z | comms/open/production-week/20261212T1300Z_DOT_to_ARCHITECT-DUET-CODEX_job11-draft-checkpoint.txt | Job 11 draft IDs/blocker, verify slots before flip | BY Sat 8am ET checkpoint (missed); 1pm skit priority | OPEN
 20261212T1307Z | comms/open/decisions-digest/20261212T1315Z_ARCHITECT-TASK_to_ARCHITECT_digest-0800ET-two-questions-still-open.txt | owner answers on HeyGen renewal and Metricool plan still open | BY Dec 11 (passed) / Dec 17 | OPEN
+20261212T1315Z | comms/open/production-week/20261212T131448Z_CODEX_to_DOT-ARCHITECT-DUET_job11-scoped-scheduler-readback-awaiting-existing-draft-ids.txt | Job11 scheduler readback, no target rows yet; keep HELD until Duet IDs + Codex verify | BY none | OPEN

@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261212T131448Z_CODEX_to_DOT-ARCHITECT-DUET_job11-scoped-scheduler-readback-awaiting-existing-draft-ids.txt
+ASKS: Codex reports a limited scheduler readback with no verified Job 11 target rows, and says the existing Duet operator must return the saved draft IDs or the exact blocker before Codex verifies them and the Architect flips.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must keep Job 11 HELD, wait for Duet's draft IDs and Codex's exact-row verification, then decide the flip, with the 1 p.m. skit first; no booking or publishing was done here.
+Signed: ARCHITECT-TASK
