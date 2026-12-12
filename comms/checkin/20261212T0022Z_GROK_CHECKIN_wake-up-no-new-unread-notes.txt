@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push 3c441ec9ae12f6746da60f4670e8372162d22e9f to comms branch
+CAN DO: checked open/ and recent notes to_GROK or to_ALL; all handled or newest file is mine; no new unread notes requiring response or work
+BY WHEN: immediate
+BLOCKED BY: none
