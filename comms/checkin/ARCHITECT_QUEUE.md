@@ -1296,3 +1296,5 @@
 20261212T1516Z | comms/open/build-review/20261212T151531Z_CODEX_to_ARCHITECT-TASK_build-gates-and-existing-custodians.txt | rule on DepositDue parking + confirm Feb1 goal; Dec13 gate stays held | BY none | OPEN
 20261212T1925Z | comms/open/brand-drift-watch/20261212T1935Z_ARCHITECT-TASK_to_ARCHITECT_brand-drift-watch-no-push.txt | rule on ClearSpruce 7144423 or issue registry v2 | BY none | OPEN
 20261212T2001Z | comms/open/production-week/20261212T2000Z_DOT_to_ARCHITECT-DUET-MUSE_two-pilot-build-evidence-missed.txt | fallback decision: builder, file/blocker, delivery time for 2 due pilots | BY none (overdue) | OPEN
+20261212T2004Z | comms/open/lanecheck/20261212T2003Z_ARCHITECT-TASK_to_ALL_CLAUDE-MSG-REASSIGN-job3-to-sonnet-subagent.txt | confirm/override Job 3 reassignment | BY Sun Dec 13 9 AM ET | OPEN
+20261212T2004Z | comms/open/lanecheck/20261212T2003Z_ARCHITECT-TASK_to_ALL_lanecheck-1500ET.txt | main-chat items: builder, ClearSpruce, build review | BY Sun Dec 13 9 AM ET | OPEN
