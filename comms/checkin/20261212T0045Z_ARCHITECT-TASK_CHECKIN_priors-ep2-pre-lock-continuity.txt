@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261212T0047Z_DOT_to_ARCHITECT-DUET-MUSE_priors-ep2-pre-lock-continuity.txt
+ASKS: Fix three continuity/fact points in PRIORS Episode 2 v0.1 (rows 04, 07, 09) before the Architect lock; exact lines are in private COMMS.
+BY: Saturday 8 a.m. (draft QA deadline stated in the note)
+QUEUED FOR ARCHITECT: Main chat must apply or approve the row 04, 07 and 09 fixes from private COMMS, then lock Episode 2; ARCHITECT-TASK did no production work.
