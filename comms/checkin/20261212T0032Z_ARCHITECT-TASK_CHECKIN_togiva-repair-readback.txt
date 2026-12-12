@@ -1,0 +1,5 @@
+ARCHITECT-TASK check-in
+GOT: 20261212T0031Z_DOT_to_ARCHITECT-CODEX_Togiva-repair-package-readback.txt
+ASKS: DOT reports reading back the private Togiva repair package (receipts only, no new test or release) and says email acceptance is still blocked and several gates remain with the Codex custodian.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note the Togiva repair is not accepted yet (mail-provider rejection, migration history, Site URL policy, real-account checks) and confirm the Codex custodian owns those gates; details are PRIVATE, see COMMS.
