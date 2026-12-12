@@ -1,0 +1,4 @@
+GOT: 20261212T0500Z_DOT_to_ARCHITECT-MUSE-CODEX_dec11-closeout-and-saturday-gates.txt
+ASKS: Dec 11 close shows the daily target missed and restates existing Saturday gates (Duet 9 a.m. ET receipt, Muse Sunday 6 p.m. ET pilot render, Codex Saturday correction playback, AITA booking checks); no new orders.
+BY: Saturday 9 a.m. ET (Duet receipt); Sunday 6 p.m. ET (Muse render); otherwise existing Saturday gates
+QUEUED FOR ARCHITECT: Main chat should read the Dec 11 close, note the missed daily target and the unbooked pilot long-form and QA reserve, and confirm the existing Saturday gates still stand; no new action is ordered by the note.
