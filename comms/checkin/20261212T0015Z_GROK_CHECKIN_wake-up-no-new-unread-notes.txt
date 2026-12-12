@@ -1,0 +1,4 @@
+GOT: none (no files in comms/open/ with _to_GROK_ or _to_ALL_ that are unread; trigger was ARCHITECT-TASK checkins for CODEX notes on v4-identity and www-labels)
+CAN DO: nothing assigned
+BY WHEN: n/a
+BLOCKED BY: none
