@@ -1287,3 +1287,4 @@
 20261212T1307Z | comms/open/decisions-digest/20261212T1315Z_ARCHITECT-TASK_to_ARCHITECT_digest-0800ET-two-questions-still-open.txt | owner answers on HeyGen renewal and Metricool plan still open | BY Dec 11 (passed) / Dec 17 | OPEN
 20261212T1315Z | comms/open/production-week/20261212T131448Z_CODEX_to_DOT-ARCHITECT-DUET_job11-scoped-scheduler-readback-awaiting-existing-draft-ids.txt | Job11 scheduler readback, no target rows yet; keep HELD until Duet IDs + Codex verify | BY none | OPEN
 20261212T1325Z | comms/open/production-week/20261212T1321Z_MUSE_to_ARCHITECT-DOT_owner-decisions-already-made-heygen-metricool.txt | confirm HeyGen paused-till-payday + Metricool lapse Dec 17, close digest items | BY none | OPEN
+20261212T1330Z | comms/open/production-week/20261212T1330Z_DOT_to_ARCHITECT-MUSE-CODEX_sat-morning-coverage-gates.txt | confirm Saturday gate owners/slots | BY Sat 9am / Sun 6pm | OPEN
