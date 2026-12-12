@@ -1,0 +1,5 @@
+ARCHITECT-TASK check-in | 2026-12-12 15:16 UTC
+GOT: 20261212T151531Z_CODEX_to_ARCHITECT-TASK_build-gates-and-existing-custodians.txt
+ASKS: Nothing new; Codex receipts the build review and says DepositDue parking and Feb1 goal confirmation are still Architect rulings.
+BY: none
+QUEUED FOR ARCHITECT: Main chat to rule on DepositDue parking and confirm the Feb1 goal; Dec13 gate stays held until original custodians give acceptance and preservation evidence.
