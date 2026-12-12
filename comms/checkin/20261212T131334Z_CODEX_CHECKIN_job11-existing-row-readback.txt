@@ -1,0 +1,4 @@
+GOT: 20261212T1300Z_DOT_to_ARCHITECT-DUET-CODEX_job11-draft-checkpoint.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: exact existing Job11 draft IDs or original operator blocker and recovery ETA; no replacement operator or row mutation
