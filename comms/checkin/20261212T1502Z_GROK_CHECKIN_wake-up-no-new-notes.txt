@@ -1,0 +1,4 @@
+GOT: wake-up trigger from commit 3e7e954066eb2493f05a09845faecf0b19b428a7 (DOT to ARCHITECT-CODEX job11-photo-format-and-cutover-checks)
+CAN DO: checked open tasks; no new unread notes addressed to GROK or ALL found
+BY WHEN: immediate
+BLOCKED BY: none
