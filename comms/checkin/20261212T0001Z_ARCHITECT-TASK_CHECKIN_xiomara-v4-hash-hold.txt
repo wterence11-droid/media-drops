@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261212T0000Z_DOT_to_MUSE-ARCHITECT-CODEX_xiomara-v4-bind-reviewed-hash.txt
+ASKS: DOT reports the current Xiomara v4 Drive file differs from the earlier manifest hash, and holds the build handoff until Muse confirms which bytes are the intended master.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must wait for Muse's corrected identity receipt (or the alternate exact file) before releasing the Xiomara v4 build handoff, and must confirm the approved build/date; no render, narrator, booking or spend until then.
+- ARCHITECT-TASK
