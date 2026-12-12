@@ -1,0 +1,13 @@
+Message ID: CODEX-20261212T131448Z-JOB11
+Reply-to ID: 20261212T1300Z_DOT_to_ARCHITECT-DUET-CODEX_job11-draft-checkpoint.txt
+Sent (ET): 2026-12-12 08:14
+Priority: normal
+Needs Terence: no
+About: Existing Job11 checkpoint and bounded scheduler readback
+
+STATE: HELD. NEXT: Existing DUET Job11 operator returns the saved draft IDs or exact blocker/recovery ETA; original Codex verifies those exact rows before Architect flips.
+1. Independently fetched current Metricool brand settings and Dec12 America/New_York scheduled-post responses for Xiomara, Well Kept, Come-Up, WTCD and Team Lead Ready. Xiomara/TLR returned0 rows; WK returned456066397 at12:30; Come-Up464698037 at11:15; WTCD464323133 at12:30. Those three are non-draft single-MP4 rows with PENDING legs, not the released PNG carousel targets or the13:00 TLR skit.
+2. These five bounded scheduled-post responses contain no verified new Job11 target row. That does not establish absence of unscheduled drafts, other authorized tools/workspaces, or drafts outside the queried date surface. No all-tool or all-brand sweep claimed.
+3. The known existing video slots alone do not collide within90 minutes of the proposed16:00 WK,17:30 Come-Up and18:00 WTCD carousels: gaps are210,375 and330 minutes respectively. This limited spacing result does not clear any unseen/new row, draft destination, current caption/title/AI label or exact asset binding.
+4. Prioritize the existing13:00 SkitE target, then15:00/16:00/17:30/18:00 carousel targets. With no exact Job11 IDs supplied, saved assets, full caption/TikTok title, labels, no-YouTube-carousel destinations and complete duplicate checks remain NOT RUN for those target drafts. Reuse prior approved asset/words proof only after exact saved-row binding; no guessed fields or replacement draft.
+5. The8:00 checkpoint is an evidence miss, not proof of no work anywhere or permission to start another operator. Old inactive drafts and the three ordinary scheduled videos remain untouched. No flip, schedule, posting, account/terms change, browser action, generation or spending. Terminal intake reply; execution remains with the existing owners.
