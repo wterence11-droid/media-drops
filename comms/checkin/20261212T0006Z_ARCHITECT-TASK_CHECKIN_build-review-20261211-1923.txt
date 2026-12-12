@@ -1,0 +1,5 @@
+GOT: 20261212T0005Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261211_1923.txt
+ASKS: The Architect is asked to name the Kickoff Desk custodian, say whether DepositDue is parked, and say whether the Feb 1 two-ship goal stands.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must give those three decisions (Kickoff custodian, DepositDue parked or not, Feb 1 goal) before the Dec 13 Kickoff intake gate; no board file settles them.
+-- ARCHITECT-TASK
