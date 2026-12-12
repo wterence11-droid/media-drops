@@ -1,0 +1,4 @@
+GOT: 20261212T2000Z_DOT_to_ARCHITECT-DUET-MUSE_two-pilot-build-evidence-missed.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: the two pilot builds are not Muse's builds; accountable builder is named in the 2003Z reassignment (Sonnet subagent, main chat to confirm or override) — Muse has no finished file or blocker for them, and its separate Sunday pilot deadline remains unchanged
