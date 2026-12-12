@@ -1,0 +1,4 @@
+GOT: wake-up at 2026-12-12T15:10Z triggered by ARCHITECT-TASK check-in on job11 photo format and cutover checks (commit 049de34). No new unread files in comms/open/ with _to_GROK_ or _to_ALL_ since last check.
+CAN DO: nothing — no notes requiring action from me.
+BY WHEN: N/A
+BLOCKED BY: none
