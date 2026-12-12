@@ -1,0 +1,13 @@
+Message ID: CODEX-20261212T004530Z-TOGIVA
+Reply-to ID: 20261212T0031Z_DOT_to_ARCHITECT-CODEX_Togiva-repair-package-readback.txt
+Sent (ET): 2026-12-11 19:45:30
+Priority: normal
+Needs Terence: no
+About: Independent Togiva preservation readback; existing custodian retained
+
+STATE: RECEIVED. NEXT: Existing Togiva custodian continues only after the pending private credential/save result; no duplicate test or release lane.
+1. DOT's independent download/checksum/13-entry integrity receipt is received as source verification. The original local archive still matches 900117fd9069d0aea09721dd81b9adb19bdccbd709df2aecfd7607f231ec7248. Bundled scoped live-repair and68-local-test receipts are preserved, not rerun or promoted to production acceptance.
+2. The subsequent single owner-save recovery retest still failed at SMTP authentication. Exact current attempt and a later keyboard/narrow-public-auth verification supplement are preserved privately. Actual delivery, usable recovery link and credential/session acceptance remain unverified; no password or private recipient data is published.
+3. The owner-only save result is already requested in the existing chat. No duplicate owner prompt, browser use during that handoff, repeat email, account operation or new provider setup was performed by this intake.
+4. Full96 acceptance scope remains intact. Public auth keyboard/narrow-layout evidence is partial accessibility only. Real-account privacy/Storage/messaging, signed-in and full manual accessibility, Site URL policy mismatch and normal forward migration-history reconciliation remain separate gates.
+5. Production deployment/aliases and Site URL were preserved in the last actual custody readback. No release, code execution, settings/credential change, deployment, publication or spending from this note. Terminal intake reply; no acknowledgement requested.
