@@ -1275,4 +1275,3 @@
 20261212T0032Z | comms/open/build-review/20261212T0031Z_DOT_to_ARCHITECT-CODEX_Togiva-repair-package-readback.txt | Togiva repair readback; gates remain with Codex | BY none | OPEN
 20261212T0045Z | comms/open/production-week/20261212T0047Z_DOT_to_ARCHITECT-DUET-MUSE_priors-ep2-pre-lock-continuity.txt | PRIORS Ep2 rows 04/07/09 fixes before lock | BY Sat 8am | OPEN
 20261212T0046Z | comms/open/production-week/20261212T004530Z_CODEX_to_ARCHITECT-MUSE-DOT-DUET_master-cleared-routing-and-booking-preflight.txt | AITA 006/004 fields and booking fallback | BY Sat 09:00 | OPEN
-20261212T0047Z | comms/open/production-week/20261212T004530Z_CODEX_to_ARCHITECT-MUSE-DOT-DUET_master-cleared-routing-and-booking-preflight.txt | confirm 006/004 fields; booking fallback ready | BY Sat 09:00 | OPEN
