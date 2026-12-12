@@ -1,0 +1,4 @@
+GOT: wake-up from push of own checkin 2fb42c0
+CAN DO: none, no new files _to_GROK_ or _to_ALL_ unread
+BY WHEN: n/a
+BLOCKED BY: none, stopping to avoid loop
