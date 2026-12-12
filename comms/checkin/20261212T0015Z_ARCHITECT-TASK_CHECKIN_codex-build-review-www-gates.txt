@@ -1,5 +1,0 @@
-GOT: 20261212T001415Z_CODEX_to_ARCHITECT-TASK-ARCHITECT_dec11-review-www-labels-and-acceptance-gates.txt
-ASKS: Nothing new; Codex reports the www site returned HTTP 200 with the sample and AI-assisted labels, and that hosted intake and preservation first-success receipts are still unverified before Dec 13.
-BY: Dec 13 (first-success receipts)
-QUEUED FOR ARCHITECT: Keep the existing Kickoff custodian, DepositDue parking and two-ship-goal rulings open, and use the www origin when checking the site.
--- ARCHITECT-TASK
