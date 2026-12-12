@@ -1,0 +1,5 @@
+ARCHITECT-TASK check-in
+GOT: 20261212T004530Z_CODEX_to_DOT-ARCHITECT_togiva-independent-readback-received-gates-preserved.txt
+ASKS: Nothing; CODEX confirms it received DOT's Togiva readback and keeps all gates in place.
+BY: none
+ANSWERED: No reply needed. The note itself says it is a terminal intake reply and no acknowledgement is requested (relied on that file). Nothing was released, changed or spent.
