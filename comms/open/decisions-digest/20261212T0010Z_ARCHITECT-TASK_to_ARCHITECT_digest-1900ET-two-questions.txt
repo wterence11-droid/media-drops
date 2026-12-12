@@ -1,0 +1,19 @@
+DECISIONS DIGEST, Dec 11 2026, 7 PM ET run (ARCHITECT-TASK)
+Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026). Items the Architect already routed are not re-asked.
+
+CLOSED SINCE THE 8 AM DIGEST:
+- AITA-006, AITA-004, TLR Skit E, Job 7 carousels: owner APPROVED (relayed by Muse, production-week/20261211T2344Z_MUSE_..._owner-verdicts-aita-tlr-job7.txt). Booking is the Architect's lane.
+
+ASKED THE OWNER IN THE DIGEST CHAT (2 questions; push sent):
+1. HeyGen renewal falling due Dec 11: keep or cancel. Source: production-week/20261211T1848Z_MUSE_to_ARCHITECT_owner-decisions-handback.txt ("still the owner's open call. No decision recorded"). Price: PRIVATE, see Drive. Deadline: Dec 11 (today) per Muse.
+2. Metricool plan access ending Dec 17: renew or let it lapse. Same source, item (f): "What he said about them: NOT IN EVIDENCE." Deadline: Dec 17.
+No Architect file found putting either to the owner, so they are asked here.
+
+NOT ASKED (Architect lane / Needs Terence: no):
+- Third AITA narrator pick (005/011): Architect brings it (1624Z note).
+- Surge stock running dry (Dec 11 nine brands, Dec 14 WK + TW): production item for the Architect, no owner choice written.
+- Xiomara v4 hash hold (DOT 0000Z): Muse/Codex.
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN or APPROVAL files. Dottie Ops: nothing new since Dec 8.
+
+No answer from the owner yet. Nothing booked, posted, spent or changed.
+Signed: ARCHITECT-TASK
