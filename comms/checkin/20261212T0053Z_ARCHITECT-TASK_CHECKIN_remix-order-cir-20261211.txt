@@ -1,0 +1,5 @@
+GOT: 20261212T0058Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-caughtinretrograde-20261211.txt
+ASKS: Rule whether a cut of an aired Charge It to the Sign film on the same account is a duplicate (ask a), confirm the owner's-ear audio PASS on CTS-004 (ask b), and direct CODEX to book the unbooked Dec 4/6/8 CIR cuts before these two CTS-001 cuts.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must rule on asks (a) and (b), and either route booking of the earlier CIR cuts to CODEX or hold the two CTS-001 cuts; ARCHITECT-TASK did not decide this.
+-- signed ARCHITECT-TASK
