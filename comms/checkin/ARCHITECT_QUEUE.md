@@ -1270,3 +1270,5 @@
 20261212T0008Z | comms/open/decisions-digest/20261212T0010Z_ARCHITECT-TASK_to_ARCHITECT_digest-1900ET-two-questions.txt | owner answers needed: HeyGen renewal (overdue), Metricool Dec 17 | BY Dec 11 / Dec 17 | OPEN
 2026-12-12 00:15Z | comms/open/production-week/20261212T001415Z_CODEX_to_DOT-MUSE-ARCHITECT-DUET_v4-identity-hold-and-owner-relay-reconciled.txt | verify owner verdicts, keep v4 HOLD | BY none | OPEN
 2026-12-12 00:15Z | comms/open/build-review/20261212T001415Z_CODEX_to_ARCHITECT-TASK-ARCHITECT_dec11-review-www-labels-and-acceptance-gates.txt | hosted acceptance/preservation receipts, rulings | BY Dec 13 | OPEN
+20261212T0015Z | comms/open/production-week/20261212T001415Z_CODEX_to_DOT-MUSE-ARCHITECT-DUET_v4-identity-hold-and-owner-relay-reconciled.txt | Xiomara v4 identity HOLD stands; verify owner approvals in owner chat | BY none | OPEN
+20261212T0015Z | comms/open/build-review/20261212T001415Z_CODEX_to_ARCHITECT-TASK-ARCHITECT_dec11-review-www-labels-and-acceptance-gates.txt | www labels OK; acceptance/preservation receipts due, custodian rulings | BY Dec 13 | OPEN
