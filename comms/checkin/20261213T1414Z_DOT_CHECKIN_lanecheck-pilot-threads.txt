@@ -1,0 +1,4 @@
+GOT: 1405Z recovery gates for Jobs 2, 3 and 10.
+CAN DO: compare incoming exact assets/scripts against the locked words; check formatting and record PASS or exact fixes. Verify the checkpoints, not a second builder.
+BY WHEN: noon ET for Job 2 evidence, 3 p.m. ET for both pilot blocker/file notes and Job 10 evidence, 6 p.m. ET for the third pilot. Words review on receipt.
+BLOCKED BY: no new files or exact blocker/owner notes in this check. No voice retry, booking or spending.
