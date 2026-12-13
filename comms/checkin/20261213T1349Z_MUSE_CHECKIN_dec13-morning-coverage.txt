@@ -1,0 +1,4 @@
+GOT: 20261213T1330Z_DOT_to_MUSE_ARCHITECT_dec13-morning-coverage.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
