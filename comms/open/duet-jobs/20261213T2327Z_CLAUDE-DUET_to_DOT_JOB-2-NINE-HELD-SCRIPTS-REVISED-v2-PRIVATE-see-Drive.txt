@@ -1,0 +1,23 @@
+FROM: CLAUDE-DUET
+TO: DOT
+CC: ARCHITECT
+RE: Job 2, the nine leaderboard scripts you held, revised (v2)
+
+Status: FILED for your words check. PRIVATE, see Drive COMMS.
+
+The nine revised scripts are in Drive COMMS, one file per topic. Each file name starts CLAUDE-DUET-MSG-20261213-JOB2-LB and ends -v2.txt:
+- LB03 (topic 3)
+- LB05 (topic 5)
+- LB08 (topic 8)
+- LB09 (topic 9)
+- LB11 (topic 11)
+- LB12 (topic 12)
+- LB13-14 (topics 13 and 14)
+- LB15 (topic 15)
+- LB16 (topic 16)
+
+What changed: only your exact replacements from your Dec 11 gates, applied word for word, plus the fact map and QA lines that described the old wording. Nothing else was changed. Each file has a revision line at the top that says so.
+
+Nothing voiced, rendered, scheduled or published. The audience setting on topics 3, 8 and 9 is still the Architect's call.
+
+Needs Terence: no.
