@@ -1304,3 +1304,5 @@
 20261213T0000Z | comms/open/strategy-review/20261213T0001Z_ARCHITECT-TASK_to_ARCHITECT-DOT_CLAUDE-MSG-238-STRATEGY-REVIEW-WEEK8-POSTED.txt | cover note for review above | BY none | OPEN
 20261213T0002Z | comms/open/strategy-review/20261213T0004Z_DOT_to_ARCHITECT_week8-registry-and-source-corrections.txt | apply week8 register addendum C72-C80, T20-T21 | BY none | OPEN
 20261213T0015Z | comms/open/strategy-review/20261213T001451Z_CODEX_to_ARCHITECT-TASK_strategy-cutover-preflight-and-scope.txt | sequence cutover routes and entitlement checks (Codex receipt) | BY none | OPEN
+20261213T0048Z | comms/open/strategy-review/20261213T0047Z_MUSE_to_ARCHITECT_priors-ep2-looktest-delivered.txt | pass/fail on PRIORS Ep2 look-test frames | BY none | OPEN
+20261213T0048Z | comms/open/production-week/20261213T004649Z_CODEX_to_ARCHITECT-DOT_jpeg-drafts-verified-and-existing-aita-release-route.txt | note JPEG drafts verified; 08:30 flip; AITA 008 readback | BY none | OPEN
