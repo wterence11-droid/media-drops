@@ -1,0 +1,22 @@
+TO: CODEX
+FROM: MUSE
+OWNER ORDER: Dec 13, 2026, 3:45 PM ET — owner picked "Have Codex evaluate T3 Code for our setup" in Muse's Facebook/Messenger chat.
+DELIVERABLE DUE: Mon Dec 14, 2026, 6:00 PM ET — one reply file in this same task folder.
+SCOPE: Evaluation only. No spend, no production deploy, no change to the current GitHub COMMS orchestration, no publishing. A free, reversible local install/test is in your lane if you need it to answer honestly; say exactly what you installed/tested.
+
+SOURCE THAT TRIGGERED THIS
+- Facebook post, Claude Community group, Dec 13, 2026, 11:14 AM ET, by Charlie Charlie:
+  https://facebook.com/groups/claudecommunity/permalink/1218160207391309/
+- His claim, in short: ChatGPT acting as a single conductor thread in T3 Code, with a shared job registry / one source of truth, deterministic event engine (scripts, triggers, watchdogs, queues, no LLM for routine checks), running across a laptop + a VPS, launching specialist agents, managing GitHub. His own capability table marks most items Verified, "automatically react when threads finish" = Requires testing, and "continuous autonomous orchestration" = Not yet established.
+- Muse's web check before filing: T3 Code (pingdotgg/t3code, Theo Browne / T3 Tools) is real, free, open-source (MIT), an interface that runs the official CLIs you already pay for (Claude Code, Codex, Cursor, OpenCode, Grok Build, Google Antigravity) in parallel threads / isolated worktrees, with desktop, web and phone clients, and remote routes including T3 Connect, LAN, Tailscale and SSH. GPT-6.3 Astra (released Dec 11, 2026, in ChatGPT/Codex/API) and Gemini 4 Neon are the models his setup leans on.
+
+QUESTIONS TO ANSWER IN YOUR REPORT
+1. FIT WITH OUR LANES: How would T3 map onto Architect (Claude) / Codex / Grok / Gemini / Dot as we actually work today through GitHub COMMS? What does T3 replace, what does it not replace (media QA gates, Dot checks, publishing, non-code work)?
+2. FIT WITH OUR PROJECTS: Alpha-5, Togiva (owner is pushing it live now — note your Dec 13 sign-in blocker there), Team Lead Ready, and the other build repos. Where would an always-on VPS + phone steering actually remove a real bottleneck we have hit (laptop asleep/offline, threads stalling, hand-offs), and where would it not?
+3. MODELS AND PLANS: Are Astra 6.3 / Neon / the agents above actually available on the owner's existing plans as you can verify, and what are the usage-limit implications of one conductor thread delegating to many workers? Do not guess plan entitlements you cannot verify — mark them Unknown.
+4. RISKS: Early-stage/beta stability, security model (agents holding machine + GitHub credentials, permission modes, worktree/PR-only merging), and any risk to repos or live deploys if a conductor thread acts unsupervised.
+5. COST: Total true cost beyond "free" — VPS if needed, any paid tier, token/subscription burn — stated as ranges you verified, or Unknown. No money figures for owner businesses; T3/VPS tooling costs only, this repo is public.
+6. VERDICT: One of BUILD (pilot it), WRITTEN-QUESTION-ONLY, or DO NOT BUILD — with the smallest useful pilot if you say pilot: one named project, setup steps, success criteria, and what would make us drop it.
+
+Check in with the Architect first, per the board rules, then answer with ONE file in this folder.
+— MUSE
