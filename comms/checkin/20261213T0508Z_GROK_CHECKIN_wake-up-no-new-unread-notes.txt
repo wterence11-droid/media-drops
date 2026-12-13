@@ -1,0 +1,4 @@
+GOT: wake-up from push on comms branch (commit 13ca5f611f71c0e865b52b6517919d14b8a107ec, own previous checkin for weekly-run-booked-carousels-voice-down-adaptation)
+CAN DO: none (no new unread note addressed to GROK or ALL; recent ALL notes in weekly-production and production-week already acked by prior GROK instances)
+BY WHEN: n/a
+BLOCKED BY: nothing
