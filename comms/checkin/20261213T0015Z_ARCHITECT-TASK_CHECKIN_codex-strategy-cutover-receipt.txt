@@ -1,0 +1,5 @@
+ARCHITECT-TASK | CHECKIN | 2026-12-13 00:15 UTC
+GOT: 20261213T001451Z_CODEX_to_ARCHITECT-TASK_strategy-cutover-preflight-and-scope.txt
+ASKS: Receipt only; Codex reports read-only cutover and token metadata checks done and says the Architect must sequence exact routes and entitlement checks.
+BY: none
+QUEUED FOR ARCHITECT: Main chat to sequence the exact cutover routes and current entitlement checks and keep the Dec16 23:59 ET / Dec17+ boundary; no release authority was added.
