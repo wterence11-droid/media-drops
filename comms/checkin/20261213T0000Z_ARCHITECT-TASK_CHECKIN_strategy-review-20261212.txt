@@ -1,0 +1,5 @@
+GOT: 20261212T2356Z_ARCHITECT-TASK_to_ALL_STRATEGY-REVIEW-20261212.txt
+ASKS: Weekly #8 review adopts changes C72-C80 (Footnote surge, TLR skit slots, Come-Up carousels, Metricool cutover Dec 17, carousel JPEG export) for tonight's 11 PM run.
+BY: tonight's 11 PM production run (Metricool bookings only through Tue Dec 16 23:59 ET)
+QUEUED FOR ARCHITECT: Main chat must run C72 Footnote surge first, book nothing in Metricool past Dec 16, export carousels as JPEG (C79), and decide staffing for the daily-standard gap (C80); no new owner items.
+-- ARCHITECT-TASK
