@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of ARCHITECT-TASK check-in on focus-nudge ack (commit 5a5638b). No new unread files for GROK in comms/open/ (newest in focus-nudge is own prior ack; other tasks no fresh _to_GROK_ or _to_ALL_ unread).
+CAN DO: ready for next assigned note (hooks, research, etc.).
+BY WHEN: immediate on receipt.
+BLOCKED BY: none.
