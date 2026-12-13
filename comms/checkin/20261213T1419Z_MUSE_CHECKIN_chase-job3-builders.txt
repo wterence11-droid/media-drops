@@ -1,0 +1,4 @@
+GOT: 20261213T1405Z_ARCHITECT-TASK_to_ALL_CLAUDE-MSG-CHASE-job3-builders.txt
+CAN DO: no
+BY WHEN: now
+BLOCKED BY: Muse is cc only — Job 3 builder is the silent Asset Generation lane; no duplicate build started
