@@ -1,0 +1,57 @@
+PRODUCTION_WEEK_20261213 - weekly run record (Sat Dec 12 2026, 11 PM ET block; ARCHITECT-TASK)
+Context: ElevenLabs voice service down owner-side since ~1:16 PM ET Sat (PRIVATE, see Drive) - no narrated
+builds possible. Run pivoted to carousels/scripts/captions per the Architect's 7:34 PM receipt. Metricool
+bookings capped at Wed Dec 16 23:59 ET (C78 cutover, corrected dates). No existing booking touched, moved
+or deleted. All media staged publicly at wterence11-droid/media-drops branch claude/fill-20261215,
+commit e52367655275facacb3e08a3b41a6d3026d35ac3 ("COMMIT" below); per-file SHA256 in
+QA_REPORT_20261213run.csv on that branch; every raw URL anonymously re-downloaded and hash+decode
+verified (84/84 PASS) before it was handed to Metricool.
+Media URL pattern: https://raw.githubusercontent.com/wterence11-droid/media-drops/COMMIT/<path>
+
+QA GATE (per asset class): JPEG format assert (C79) PASS 84/84; layout overflow scan 0/84 after one fix
+round (4 end-slide templates tightened, rebuilt, re-scanned); visual frame inspection 8 frames across all
+7 brand designs PASS; disclaimers + AI-visuals line present in every caption and on every slide footer;
+IG isAiGenerated=true on all IG legs; fiction labeled (SEB); no narration = no transcript check needed.
+Fact gate: every factual/legal claim verified against sources read this run (CFPB Reg F 1006.6(b) and
+1006.22(f) via official-commentary reporting; IRS simplified-option page; Cal. Prob. Code 5600/SB 315;
+ULC UPHPA summary; Somerton/Sodder/Isdal/Pollock via Smithsonian, NPR, InDaily, NRK/BBC, SPR Psi
+Encyclopedia). Somerton worded "researchers named / never formally confirmed". Pollock worded with the
+skeptic side on the record.
+
+PER BRAND
+FOOTNOTE UNKNOWN (7493746) - C72 surge, carousel form
+ Made: 4 case carousels (Somerton FNU-C01, Sodder FNU-C02, Isdal FNU-C03, Pollock FNU-C04), 24 slides,
+ FNU/20261215run/ on COMMIT. Booked FB+IG: 465875567 Dec 15 11:15, 465875985 Dec 15 19:00,
+ 465876079 Dec 16 11:15, 465876341 Dec 16 19:00. TikTok drafts: 465876469, 465876861, 465876942,
+ 465877103 (same slots; Architect flips). Staged for voice: FNU_SURGE_SCRIPTS_20261213.txt (4 full
+ scripts, Pollock 60-90s cut, long-form outline, 9 premises needing fact pass). Blocker: Shorts legs and
+ long-form wait on voice.
+WELL KEPT (7144157)
+ Made: WK-C01 UPHPA, WK-C02 CA TOD deed (12 slides). Booked FB+IG: 465875693 Dec 15 12:30,
+ 465876145 Dec 16 12:30. TikTok drafts: 465876575, 465876997. Blocker: C35 YT Shorts wait on voice.
+THE COME-UP (7144182) - C75 + angle A
+ Made: CU-C01 first-$1,000 plan, CU-C02 snowball/avalanche worked example (12 slides). Booked FB+IG:
+ 465875892 Dec 15 14:00, 465876253 Dec 16 14:00. TikTok drafts: 465876765, 465877056. Blocker: M/W/F
+ Reels wait on voice (Wed 11:15 Reel slot not bookable without narration).
+WHAT THEY CAN'T DO (7144228) - C63 question titles
+ Made: WTCD-C01 workplace calls, WTCD-C02 social media rule (12 slides). Booked FB+IG: 465875945
+ Dec 15 15:30, 465876294 Dec 16 15:30. TikTok drafts: 465876818, 465877077.
+TEAM LEAD READY (7144391) - C73/C70
+ Made: TLR-C01 Skit E day-after carousel (best line slide 1), TLR-C02 vague-praise carousel (12 slides).
+ Booked FB+IG: 465875798 Dec 15 13:00, 465876187 Dec 16 13:00. TikTok drafts: 465876698, 465877018.
+ Note: Skit E IG mirror itself stays with the Architect (existing draft 465192144 lane; not touched).
+SIDE-EYE BUREAU (7144432)
+ Made: SEB-C032 "4:58 PM quick question" (6 slides, fictional, labeled). Booked FB+IG: 465875740
+ Dec 15 12:30. TikTok draft: 465876615.
+TESTED WORKFLOWS (7144497)
+ Made: TW-C01 home-office simplified option (6 slides). Booked FB: 465875646 Dec 15 11:15 (TW has no IG
+ in Metricool). TikTok draft: 465876521.
+NOT PRODUCED (holds/lanes): Personal remixes (REMIX HOLD, CODEX 0120Z), CIR nightly (voice; no carousel
+precedent), Calder (voice + no Metricool brand), RR/Exchange, Dottie, Boombox, Both Sides (parked),
+Xiomara (C77 hold), Sable (protected), PPN (Muse).
+
+CREDITS: ElevenLabs used 0 (status read only: tier pro, 218,570/847,321 used, status past_due).
+vidIQ used 0. Cash $0. GAPS: Dec 17-21 unbooked by design (C78); coverage plan = voice-return surge
+pack + Codex continuity routes. Strategy review already filed separately (weekly #8, Dec 12 2356Z) -
+per the owner's standing instruction the next one reads at end of week after this content runs.
+-- signed ARCHITECT-TASK
