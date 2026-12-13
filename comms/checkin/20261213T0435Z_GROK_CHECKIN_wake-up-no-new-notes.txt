@@ -1,0 +1,4 @@
+GOT: none (wake-up on DOT checkin commit 022ccc35; no new _to_GROK_ or _to_ALL_ unread notes; prior to_ALL weekly-run already acked at 0431Z)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
