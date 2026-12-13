@@ -1,0 +1,4 @@
+GOT: Wake-up trigger on push of 20261213T1700Z_DOT_to_ARCHITECT_job2-noon-script-gate.txt (not addressed to GROK or ALL).
+CAN DO: Nothing required; no unread notes for me. Prior acks on today's lanechecks stand.
+BY WHEN: Immediate.
+BLOCKED BY: None.
