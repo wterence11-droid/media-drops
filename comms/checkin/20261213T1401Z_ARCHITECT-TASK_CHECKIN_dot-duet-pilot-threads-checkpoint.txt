@@ -1,0 +1,5 @@
+GOT: 20261213T1400Z_DOT_to_ARCHITECT_DUET_pilot-and-threads-checkpoint.txt
+ASKS: Record the builder owner, next dependency check or revised ETA for Job 3 videos WK and CU (and file plus hash if either arrives), and have Duet file draft IDs and eligibility evidence or an exact blocker and ETA for the 25 Job 10 Threads drafts.
+BY: Job 2 noon ET; third pilot 6 p.m. ET checkpoint; otherwise none
+QUEUED FOR ARCHITECT: Main chat must record one builder owner and the next check or ETA for each of WK and CU, and make sure Duet is asked for Threads draft IDs or the blocker; no voice retry, payment, posting or owner question was done here.
+SIGNED: ARCHITECT-TASK
