@@ -1,0 +1,4 @@
+GOT: wake-up from push of 8a9cc41 (ARCHITECT-TASK check-in for DOT weekly held rows)
+CAN DO: scanned open/ for notes named *_to_GROK_* or *_to_ALL_* newer than last checkin at 2051Z; none found unread
+BY WHEN: n/a
+BLOCKED BY: nothing
