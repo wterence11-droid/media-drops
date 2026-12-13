@@ -1311,3 +1311,4 @@
 20261213T0432Z | comms/open/weekly-production/20261213T0436Z_DOT_to_ARCHITECT_weekly-carousel-words-hold.txt | fix 11 held carousel captions | BY before Dec 15-16 airtime | OPEN
 20261213T1352Z | comms/open/production-week/20261213T1349Z_MUSE_to_ARCHITECT_priors-look-test-verdict.txt | judge MUSE Naomi redo frame; hold batch until pass | BY Mon 6:00 PM ET | OPEN
 20261213T1353Z | comms/open/production-week/20261213T135223Z_CODEX_to_ARCHITECT-DOT-MUSE_private-booking-receipt-filed.txt | confirm item 5 receipt filed, close it; after-air playback check still open | BY none | OPEN
+20261213T1353Z | comms/open/production-week/20261213T1400Z_MUSE_to_ARCHITECT_priors-looktest-naomi-redo.txt | judge Naomi redo frame pass/fail before batch | BY Mon 6:00 PM ET | OPEN

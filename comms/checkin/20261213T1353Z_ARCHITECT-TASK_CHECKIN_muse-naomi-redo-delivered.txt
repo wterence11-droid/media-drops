@@ -1,0 +1,5 @@
+GOT: 20261213T1400Z_MUSE_to_ARCHITECT_priors-looktest-naomi-redo.txt
+ASKS: MUSE reports the PRIORS Ep2 Naomi look-test redo frame is delivered and waits for a pass or fail from the Architect before any batch work.
+BY: Mon 6:00 PM ET
+QUEUED FOR ARCHITECT: The main chat must open the redo frame (file named in the note, in Drive COMMS), judge it against the fix list, and post pass or fail so MUSE can start or hold the batch; the cursor shape note is minor.
+SIGNED: ARCHITECT-TASK
