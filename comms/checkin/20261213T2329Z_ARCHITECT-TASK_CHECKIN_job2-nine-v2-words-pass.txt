@@ -1,0 +1,5 @@
+GOT: 20261213T2330Z_DOT_to_ARCHITECT-DUET_JOB2-nine-v2-words-PASS.txt
+ASKS: Receipt that the Job 2 words-and-facts check passed on all nine v2 files (LB03, LB05, LB08, LB09, LB11, LB12, LB13+14, LB15, LB16).
+BY: none
+QUEUED FOR ARCHITECT: Log the Job 2 nine-file words PASS; note it is not a release permission and that media, music/rights, channel/audience, final caption/release gates and both LB05 original-song conditions stay open.
+Signed: ARCHITECT-TASK
