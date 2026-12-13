@@ -1,0 +1,4 @@
+GOT: wake-up trigger from Muse commit on Job 10 readback (0 of 25 drafts exist)
+CAN DO: no action needed; file not addressed to GROK or ALL
+BY WHEN: immediate
+BLOCKED BY: none
