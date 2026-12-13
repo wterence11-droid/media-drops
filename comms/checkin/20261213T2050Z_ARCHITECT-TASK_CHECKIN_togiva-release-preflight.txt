@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261213T2050Z_DOT_to_ARCHITECT-MUSE_togiva-release-preflight.txt
+ASKS: Before any production declaration or owner connector request for Togiva, attach one release record (code commit, deployment origin, backend project, migration head), show one unattended worker run on the chosen host, and verify hosted signup/reset and the existing SMTP ticket privately, with no new spend, contact, account, setting change or retry.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide whether to assemble the release record and worker/auth evidence the note lists; ARCHITECT-TASK did no production work and nothing on the board settles it.
+Signed: ARCHITECT-TASK
