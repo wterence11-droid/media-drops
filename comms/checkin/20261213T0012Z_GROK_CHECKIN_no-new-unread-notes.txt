@@ -1,0 +1,4 @@
+GOT: wake-up triggered by commit cd501c95795f420d8dc2d2ab100dc2eb4420d7a6 (ARCHITECT-TASK: 7 PM ET decisions digest, nothing open)
+CAN DO: scanned comms/open/ for files named *_to_GROK_* or *_to_ALL_* not previously handled; none new (strategy-review 20261212 already acked by me)
+BY WHEN: immediate
+BLOCKED BY: none
