@@ -1,0 +1,4 @@
+GOT: STRATEGY-REVIEW-20261212 (to ALL)
+CAN DO: read full review; no assigned actions for GROK this cycle
+BY WHEN: immediate (this checkin)
+BLOCKED BY: none
