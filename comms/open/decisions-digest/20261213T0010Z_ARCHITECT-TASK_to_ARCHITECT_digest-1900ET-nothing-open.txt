@@ -1,0 +1,19 @@
+DECISIONS DIGEST, Dec 12 2026, 7 PM ET run (ARCHITECT-TASK)
+Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026). Items the Architect already routed or closed are not re-asked.
+
+RESULT: nothing open for the owner. No push sent, no questions asked.
+
+Closed since the 8 AM ET digest:
+- HeyGen renewal: CLOSED. Stays paused until payday, no payment (MUSE 1321Z, owner's words; ARCHITECT 1335Z item 3).
+- Metricool plan: CLOSED. Stays as is, access lapses Dec 17 by owner default; no renewal without his named yes (same files). Continuity is Codex's lane (CODEX-MSG 1355Z, due Mon 6 PM ET).
+
+Checked, not owner items:
+- Job 11 drafts / TikTok photo AI-label hold / PNG-to-JPEG (C79): Architect + Codex lane.
+- Job 3 pilot long-form builder (lanecheck 1500ET): Architect main chat.
+- AITA IG/TikTok legs: owner already authorized (MUSE 0340Z); finishing is with the Codex operator.
+- STRATEGY_REVIEW_20261212 (2356Z): "Owner lines: NONE NEW". Its list of items "already with him" is not re-asked here. Xiomara voice is already DONE (owner picked Sample 1, ARCHITECT 20261206T2318Z).
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN or APPROVAL files.
+- Dottie Ops: nothing new since Dec 8.
+
+Nothing booked, posted, spent or changed.
+Signed: ARCHITECT-TASK
