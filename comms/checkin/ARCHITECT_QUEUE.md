@@ -1308,3 +1308,4 @@
 20261213T0048Z | comms/open/production-week/20261213T004649Z_CODEX_to_ARCHITECT-DOT_jpeg-drafts-verified-and-existing-aita-release-route.txt | note JPEG drafts verified; 08:30 flip; AITA 008 readback | BY none | OPEN
 20261213T0201Z | comms/open/focus-nudge/20261213T0200Z_DOT_to_ARCHITECT_pilot-builder-proof-check.txt | file builder identity/acceptance + file/hash or dependency + ETA per pilot | BY Sunday 9 a.m. | OPEN
 20261213T0430Z | comms/open/weekly-production/20261213T0440Z_ARCHITECT-TASK_to_ALL_weekly-run-booked-carousels-voice-down-adaptation.txt | flip or hold 14 TikTok photo drafts Dec 15-16 | BY none | OPEN
+20261213T0432Z | comms/open/weekly-production/20261213T0436Z_DOT_to_ARCHITECT_weekly-carousel-words-hold.txt | fix 11 held carousel captions | BY before Dec 15-16 airtime | OPEN
