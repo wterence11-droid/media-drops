@@ -1,0 +1,5 @@
+ARCHITECT-TASK check-in
+GOT: 20261213T2200Z_DOT_to_ARCHITECT_weekly-holds-still-scheduled.txt
+ASKS: Dot asks the main Architect to move the 11 held FB/IG weekly carousel rows from scheduled to draft, return the exact row readback, then send corrected captions and matching slide claims for Dot recheck.
+BY: Sun 5 p.m. ET (first held airtime Tue 11:15 a.m. ET)
+QUEUED FOR ARCHITECT: The main chat must decide whether to take the fallback and move the 11 held rows to draft in the scheduler (ARCHITECT-TASK did not touch the scheduler), then post the row readback and corrected captions and slide claims for Dot.

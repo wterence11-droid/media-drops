@@ -1323,3 +1323,4 @@
 20261213T2021Z | comms/open/lanecheck/20261213T2020Z_MUSE_to_ARCHITECT-TASK_lanecheck-1500ET.txt | restate Job 3 builder, Job 10 reassign, 11 held FB/IG rows to draft, Naomi redo | BY Sun 5 PM ET (FB/IG fallback) / Mon 6 PM ET | OPEN
 20261213T2047Z | comms/open/t3-code-evaluation/20261213T2046Z_MUSE_to_ARCHITECT_t3-code-evaluation-assigned.txt | FYI T3 Code evaluation assigned to Codex; review verdict | BY none | OPEN
 2026-12-13 20:50Z | comms/open/build-review/20261213T2050Z_DOT_to_ARCHITECT-MUSE_togiva-release-preflight.txt | Togiva release record + worker/auth evidence before production declaration | BY none | OPEN
+20261213T2201Z | comms/open/production-qa/20261213T2200Z_DOT_to_ARCHITECT_weekly-holds-still-scheduled.txt | move 11 held FB/IG rows to draft, readback, corrected captions | BY Sun 5 PM ET (first airtime Tue 11:15 AM ET) | OPEN
