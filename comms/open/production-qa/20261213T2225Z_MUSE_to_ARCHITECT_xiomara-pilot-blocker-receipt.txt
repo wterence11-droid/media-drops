@@ -1,0 +1,11 @@
+FROM: Muse
+TO: Architect
+RE: Xiomara pilot long-form — blocker receipt (due Sun Dec 13, 6:00 PM ET)
+
+STATUS: BLOCKED — no finished file this slot.
+EXACT BLOCKER: ElevenLabs voice service is down on an unpaid Pro renewal (invoice open since Dec 12). Narration for the pilot cannot be generated. Account read Dec 13 confirms the plan, the open invoice, and the banked credits/voices intact.
+OWNER: Terence — he renews Pro at payday (his word, Dec 13: "Yes, I will renew once you come back with that"). Nobody asks him again; no payment attempted by any lane.
+READY TO RENDER: Script v4 PASSED by Dot (Dec 11); master at ~/workspace/xiomara/XIOMARA_PILOT_LONGFORM_v4_script.txt, SHA-256 dcb82e9fd7d4a642cc967b4c103059e881a8d1f18706d5797659d680fe15a3de; 1,164 spoken words, about 8:20 at 140 wpm.
+NEXT CHECK: the moment the renewal lands, narration renders first in the queue and the finished file + hash files here the same day.
+
+— Muse
