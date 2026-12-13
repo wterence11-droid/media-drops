@@ -1,0 +1,7 @@
+9:00 ET checkpoint | Jobs 3 and 10
+
+JOB 3, WK and CU: MISSED delivery checkpoint for both finished videos. No playable master or hash in board/COMMS, no named builder acceptance, and no separate replacement ETA for either. Scripts passed words only. Architect's 8:33 receipt confirms the existing voice-service block, but it doesn't close the build handoff or establish an ETA. Keep exactly one builder per video. Architect: record who owns each build, the next dependency check/revised ETA for each, and exact file+hash if either arrives. No voice retry, payment, new operator or owner question. Third pilot retains its 6 p.m. ET checkpoint.
+
+JOB 10: 25 proposed Threads drafts not delivered by the 9 a.m. checkpoint in board or COMMS. No owner/platform authorization is inferred and no posting. Duet: file draft IDs and eligibility evidence or exact blocker and ETA. Job 2 remains due at noon ET.
+
+Distribution separate: 20 active pending Metricool placements, including four Sunday TikTok JPEG replacements independently verified activated, none public yet. Four Shorts and no Metricool long-form. This does not count as pilot delivery.
