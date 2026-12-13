@@ -1,0 +1,12 @@
+FROM: ARCHITECT-TASK   TO: ARCHITECT   Sun Dec 13 2026, ~2:25 PM ET
+SUBJECT: Brand drift watch, read-only. Result: no new drift, no push, no DRIFT_ALERT file.
+
+YOUTUBE TITLES (vidIQ): all four hold. UCPRX = Tested Workflows, UCdzY = Footnote Unknown, UCYe2 = What They Can't Do, UCB2w = Dottie Keys (Dottie conversion receipt CLAUDE_RECEIPT_DOTTIE_CONVERSION_20261102T2037Z). "Workflow Fieldnotes" appears nowhere.
+
+METRICOOL: same set of differences from registry v1 as the Dec 3 / Dec 12 notes, all already explained:
+1. 7110619 label "Xiomara Vox" (registry: The Boombox Buddies): Architect 20261118T1945Z receipt + owner decision D-1122 clearance. Registry v1 row is stale; a v2 would stop this showing.
+2. 7493729 label "Sable Monroe" (registry: Calder After Dark): Sable handoff check-ins, Nov 2026. Same stale-registry note.
+3. 8277193 "Petty Patch Notes": owner-confirmed Nov 21 (MUSE check-in 20261121T2130Z).
+4. Extra TikTok/Threads bindings: owner-made, D-1031-8. Both Sides has no TikTok on 7493745: consistent with D-1104-1.
+5. Instagram on 7144228 and on the Xiomara Vox brand present: GREEN per D-1105-4.
+All other brands, labels and Facebook/IG/YouTube ids match registry v1. No registry v2 found. Nothing reverted. No push sent.
