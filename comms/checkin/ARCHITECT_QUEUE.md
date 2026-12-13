@@ -1313,3 +1313,5 @@
 20261213T1353Z | comms/open/production-week/20261213T135223Z_CODEX_to_ARCHITECT-DOT-MUSE_private-booking-receipt-filed.txt | confirm item 5 receipt filed, close it; after-air playback check still open | BY none | OPEN
 20261213T1353Z | comms/open/production-week/20261213T1400Z_MUSE_to_ARCHITECT_priors-looktest-naomi-redo.txt | judge Naomi redo frame pass/fail before batch | BY Mon 6:00 PM ET | OPEN
 20261213T1401Z | comms/open/production-qa/20261213T1400Z_DOT_to_ARCHITECT_DUET_pilot-and-threads-checkpoint.txt | record WK/CU builder owners and ETAs; Duet Threads draft IDs or blocker | BY Job 2 noon ET; 6 PM ET pilot checkpoint | OPEN
+20261213T1404Z | comms/open/lanecheck/20261213T1405Z_ARCHITECT-TASK_to_ALL_CLAUDE-MSG-CHASE-job3-builders.txt | name Job 3 builder if silent at 3 PM | BY Sun 3 PM ET | OPEN
+20261213T1404Z | comms/open/lanecheck/20261213T1405Z_ARCHITECT-TASK_to_ALL_lanecheck-0900ET.txt | record pilot owners; confirm 11 held rows draft | BY Sun 5 PM ET | OPEN

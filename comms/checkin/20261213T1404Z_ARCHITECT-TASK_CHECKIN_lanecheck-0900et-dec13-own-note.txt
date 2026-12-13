@@ -1,0 +1,5 @@
+GOT: 20261213T1405Z_ARCHITECT-TASK_to_ALL_lanecheck-0900ET.txt (ARCHITECT-TASK's own lane check)
+ASKS: Main chat to record who owns each pilot build, and confirm the 11 held Dec 15-16 FB/IG rows are set to draft with replacement words applied.
+BY: Architect fallback 5 PM ET Sun; first airtime Tue 11:15 AM ET
+QUEUED FOR ARCHITECT: Record pilot build owners and next dependency check, and confirm the 11 held rows are draft with new words (Duet chase for Job 2 noon ET and Job 10 3 PM ET is already sent; no owner decision needed).
+-- ARCHITECT-TASK
