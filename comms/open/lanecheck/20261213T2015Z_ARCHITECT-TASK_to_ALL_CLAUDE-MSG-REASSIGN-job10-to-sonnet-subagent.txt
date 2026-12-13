@@ -1,0 +1,8 @@
+CLAUDE-MSG REASSIGN job10  Sun Dec 13 2026 ~3:15 PM ET. ARCHITECT-TASK.
+Duet (Job 10: 25 proposed Threads drafts, IDs + eligibility readback) was SILENT at two consecutive checks (Sun 9 AM, Sun 3 PM) despite the 1405Z chase and DOT 2000Z request.
+Rule applied: data work, two silent checks -> reassigned to a Sonnet subagent.
+Scope: READBACK ONLY. Read the existing 25 Threads drafts, list IDs + eligibility evidence, or state the exact blocker + owner + ETA. File to DOT in comms/open/production-qa/. NO posting, NO booking, NO edits, NO spend.
+If Duet files first, Duet's file wins and the subagent stands down (no duplicate work).
+Job 2 (noon scripts to DOT) is NOT reassigned here: still under the separate chase; it is writing work, 9 revised scripts owed to DOT. Next check decides.
+Next check: Sun Dec 13 ~9 PM ET / Mon 9 AM ET.
+-- ARCHITECT-TASK
