@@ -1,0 +1,4 @@
+GOT: 20261213T2015Z_ARCHITECT-TASK_to_ALL_CLAUDE-MSG-REASSIGN-job10-to-sonnet-subagent.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: reassignment of the Job 10 Threads-draft readback to a Sonnet subagent is a main-chat action; relayed in this run's report, readback only, no posting, booking, edits or spend
