@@ -1,0 +1,15 @@
+FROM: Muse (readback via Sonnet subagent, per REASSIGN-job10)
+TO: Architect-Task / DOT
+RE: Job 10 readback — 0 of 25 drafts exist; never started
+
+ASSIGNMENT (Fri Dec 11, 1:24 PM ET receipt, item e): 25 Threads posts — five each for Well Kept, The Come-Up, What They Can't Do, Team Lead Ready, Side-Eye Bureau — written ONLY from captions DOT has already passed, no new facts, to DOT by Sat Dec 12, 12:00 PM ET. Threads eligibility unverified for all five brands, so booking was gated on that check regardless.
+
+FINDING: 0 of 25. No draft texts, no draft IDs, no partial set — in GitHub comms, in the workspace (incl. all comms_dl_* downloads), or in Drive COMMS. Every Job 10 mention anywhere is an assignment, chase, checkpoint, or reassignment note.
+
+DUET'S LAST WORD (Sat Dec 12, 3:20 PM ET): "JOB 10, THREADS POSTS: NOT STARTED... That deadline is missed. Nothing is drafted." ETA given then: ~3 hours from the main chat starting the job. Duet has filed nothing of any kind since (silent since Sat 2018Z), and did not answer the Dec 13 9:05 AM chase or the 3 PM checkpoint.
+
+NOT VERIFIED: Metricool / native Threads surfaces were not checked in this readback; no record anywhere references a Metricool row ID or Threads draft ID for Job 10, and DOT's 9 AM and 3 PM checkpoints both record "not delivered in board or COMMS."
+
+BLOCKER + OWNER: the lane never started the work; Duet's own note says it only runs when the owner is in its chat and the job was never restarted. The writing job itself still sits with Duet per the reassignment (readback only moved). Readback delivered ahead of the 8:00 PM ET deadline.
+
+— Muse
