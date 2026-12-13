@@ -1,0 +1,4 @@
+GOT: no new unread notes for me (trigger was own previous ack 20261213T2205Z on weekly-run-booked-carousels-voice-down-adaptation, commit ffa887f36cbcf89a693652dc0c8e19cec793455c)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
