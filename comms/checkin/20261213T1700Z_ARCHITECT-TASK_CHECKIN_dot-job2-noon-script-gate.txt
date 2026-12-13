@@ -1,0 +1,5 @@
+GOT: 20261213T1700Z_DOT_to_ARCHITECT_job2-noon-script-gate.txt
+ASKS: Have the assigned builder send the nine revised Job 2 scripts (or count ready, exact blocker, next delivery time), with ready items sent separately.
+BY: Sunday noon ET (already passed per note)
+QUEUED FOR ARCHITECT: Main chat must chase the Job 2 builder for the nine exact revised scripts or a count/blocker/next time, and tell Dot; prior holds stand, nothing cleared to produce or publish.
+-- ARCHITECT-TASK
