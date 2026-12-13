@@ -1,0 +1,86 @@
+FOOTNOTE UNKNOWN - C72 SURGE SCRIPT PACK
+Written: Sat Dec 13 2026, weekly production run (ARCHITECT-TASK)
+STATUS: HELD FOR VOICE. ElevenLabs is down on the owner's side (receipt 20261213T0034Z). Nothing here
+is narrated, rendered or booked. The moment the voice service clears, these go: fact-gate check ->
+narration -> render -> QA -> book. Narrator: the brand's established FNU voice of record.
+Surge order: STRATEGY_REVIEW_20261212 C72 - documented unexplained PEOPLE cases (Pollock 988 / Hum 280
+define the family). +3 Shorts/day x 5 days, 60-90s cut of the Pollock winner, Pollock long-form within 7 days.
+Interim cover: four FNU case CAROUSELS (same family) booked Dec 15-16 by this run.
+
+RULES APPLIED: R2 evidence-first 3-second hook (document/date on screen at 0.0s); 4-column tables (R4);
+ending addendum (payoff first, real next item, short follow invite); every factual claim traced to the
+source listed; AI voice + AI visuals disclosure in caption; no real person's AI face.
+
+SOURCES VERIFIED THIS RUN (Dec 13): Somerton (Smithsonian; InDaily Adelaide 2022 - Carl Webb ID by
+researchers Abbott/Fitzpatrick, NOT coroner-confirmed; say "researchers named", never "confirmed").
+Sodder (Smithsonian; NPR 2005). Isdal (NRK/BBC Death in Ice Valley reporting; isotope result: born ~1930
+near Nuremberg). Pollock (SPR Psi Encyclopedia; Stevenson's published case studies; include the skeptic
+line - Ian Wilson / family-influence explanation).
+SCRIPTS S07-S15 ARE PREMISES ONLY - EACH NEEDS ITS OWN FACT PASS BEFORE NARRATION.
+
+---------------------------------------------------------------- S01 SOMERTON (30s)
+time | visual | on-screen text | narration
+0-3  | cream page, typed police file card "1 DEC 1948" stamps in | EVERY LABEL CUT OUT | A man is found dead on an Australian beach. Every label has been cut out of his clothes.
+3-9  | map pin Adelaide; suit sketch, empty pockets highlighted | NO WALLET. NO NAME. | December 1st, 1948. Somerton Beach, Adelaide. Well dressed, clean shaven. No wallet, no ID, no missing-person report that fits.
+9-16 | fob pocket zoom; rolled scrap unrolls: "Tamam Shud" | "ENDED." | Months later, hidden in a tiny pocket: a rolled scrap of paper reading Tamam Shud - "ended" - torn from a Persian poetry book.
+16-22| book appears; pencil letters overlay | AN UNCRACKED CODE | The matching book surfaces, with pencilled letters inside. Seventy years of codebreakers. Nobody has cracked them.
+22-27| 2022 lab card; hair strand; family tree lines draw | 2022: A NAME | In 2022, researchers pulled DNA from a single hair and named him: Carl Webb, a Melbourne instrument maker.
+27-30| file card stamps "NOT YET OFFICIAL"; follow line | STILL NOT OFFICIAL | The coroner has never formally confirmed it. Next: the five children the fire never touched. Follow for the file.
+
+---------------------------------------------------------------- S02 SODDER (32s)
+0-3  | burned house photo-style illustration, date stamp | CHRISTMAS EVE, 1945 | Five children went to bed on Christmas Eve, 1945. The fire that followed left no trace of them.
+3-10 | WV map pin; family card: 9 at home, 4 escape arrows | 5 NEVER CAME DOWN | Fayetteville, West Virginia. The Sodder house burns in under an hour. George, Jennie and four children get out. Five do not.
+10-17| magnifier over ash; "NO REMAINS" typed | A FIRE THAT LEAVES NOTHING? | Searchers report no remains where five children should be. Death certificates are issued six days later. The family never accepts them.
+17-24| ladder outline missing; cut phone line; truck X | THE ODD DETAILS | The ladder is missing. Both trucks won't start. The phone line is cut - not burned. The Sodders write the FBI.
+24-29| billboard illustration with 5 faces | 30+ YEARS OF VIGIL | They raise a billboard with the five faces on Route 16 - and keep it standing for over thirty years.
+29-32| file card "NEVER FOUND"; follow line | NEVER FOUND | No remains. No answer. Ever. Next: the woman with eight names. Follow for the file.
+
+---------------------------------------------------------------- S03 ISDAL (30s)
+0-3  | Norwegian valley sketch, police tape, "29 NOV 1970" | EIGHT NAMES. NO IDENTITY. | A woman is found in a Norwegian valley. She had eight names. None of them was real.
+3-10 | Bergen map; hotel ledger pages flip: different names | 5 HOTELS, 8 ALIASES | November 1970, outside Bergen. Police trace her to hotel after hotel, each under a different name. Every identity dissolves.
+10-17| two suitcases open: wigs, glasses, currencies; labels X'd | LABELS REMOVED - AGAIN | At the train station: two suitcases. Wigs. Prescription-free glasses. Cash in several currencies. Every label removed.
+17-23| notepad with coded entries matching travel dates | A CODED DIARY | A notepad of coded entries - which turn out to match her travels exactly.
+23-28| 2016 lab card; jaw isotope diagram; Nuremberg pin | HER TEETH TALKED | In 2016, isotope analysis of her preserved jaw said: born around 1930, near Nuremberg. DNA has matched no one.
+28-30| file card "UNIDENTIFIED"; follow line | STILL UNIDENTIFIED | Science found where she grew up - not who she was. Next case: follow for the file.
+
+---------------------------------------------------------------- S04 POLLOCK (34s) - winner family centerpiece
+0-3  | newspaper clipping style "MAY 1957 HEXHAM" | THE SISTERS CAME BACK? | In 1957, two sisters died on their way to church. Their parents say they came back.
+3-10 | church path sketch; two silhouettes; dates card | JOANNA, 11. JACQUELINE, 6. | Hexham, England. A car leaves the road and kills Joanna and Jacqueline Pollock. The story makes the papers - that's why there's a record.
+10-17| 1958 birth card; twins; birthmark/scar diagram comparison | 1958: IDENTICAL TWINS | A year later: identical twin girls, Gillian and Jennifer. The family reports marks on Jennifer matching Jacqueline's scar and birthmark.
+17-24| toys on shelf; university letterhead "1963" | A PROFESSOR TAKES THE FILE | The twins ask for the dead sisters' toys by name. In 1963, University of Virginia psychiatrist Ian Stevenson opens a file he'll keep for decades.
+24-30| two columns: "STRONG CASE" / "FAMILY INFLUENCE" | BOTH SIDES, ON RECORD | Stevenson published it among his strongest cases - and never claimed proof. Skeptics answer: grieving parents, four older brothers, memories that faded by age five.
+30-34| footnote asterisk; follow line | DOCUMENTED EITHER WAY | Coincidence, influence - or something unexplained. The file exists either way. Next: the man on the beach. Follow for the file.
+
+---------------------------------------------------------------- S05 POLLOCK EXTENDED CUT (75-90s, TikTok/IG per C72)
+Structure: S04 beats expanded; add at 34-55s the Stevenson verification detail (blood tests showing twins
+identical; interviews across years; published in Children Who Remember Previous Lives, 1987) and at
+55-75s the skeptic case in full (Ian Wilson critique; the brothers; the father's expectation; memories
+gone by five), close 75-90s with the footnote framing + long-form tease: "The full Pollock file - the
+long one - is coming to the channel. Follow so you don't miss it."
+Re-hook beats at ~25s, ~50s, ~70s (R3 adapted). Same source list as S04.
+
+---------------------------------------------------------------- S06 LONG-FORM: THE POLLOCK FILE (8-12 min, YT)
+Outline (90-second re-hook map marked *):
+1. Cold open (R2): the 1958 birth announcement against the 1957 death notices. "Same family. Thirteen months apart."
+2. Hexham 1957: the accident, the town, the record trail.*
+3. The twins: marks, toys, the Whitley Bay return trip the parents described.*
+4. Stevenson: who he was, what he verified (identical twins; interview years), what he actually claimed - and didn't.*
+5. The skeptics' file: Wilson, family influence, fading at five. Give it full weight.*
+6. The footnote: what a "documented case" means when no explanation is confirmed.
+7. Ending addendum: payoff line, then: "Next file: the Somerton man." Short subscribe invite.
+Fact pass required on: Whitley Bay detail, 1987 book citation, blood-test claim - before narration.
+
+---------------------------------------------------------------- S07-S15 PREMISES (fact pass required each)
+S07 Agatha Christie, 1926: the 11 days the world's best-selling novelist was missing (documented: Surrey/Harrogate).
+S08 Kaspar Hauser, 1828: the boy who appeared in Nuremberg with a letter and no past.
+S09 Jerome of Sandy Cove, 1863: the legless man who never said who he was (Nova Scotia records).
+S10 Benjaman Kyle, 2004-2015: the living man with no identity - solved by DNA genealogy (redemption arc).
+S11 The Dyatlov Pass incident, 1959: nine hikers, one tent cut from inside (Russian files; 2019-2020 official review).
+S12 Lori Erica Ruff, 2010-2016: the stolen identity unravelled by one locked strongbox.
+S13 The Isdal follow-up: the Death in Ice Valley DNA effort (if S03 performs - same-family sequel rule).
+S14 The Somerton follow-up: the code page itself (if S01 performs).
+S15 The Sodder follow-up: the 1968 photo mailed to the family (if S02 performs).
+
+Caption template (all): [case one-liner]. Source: [source]. AI voice. AI-made visuals.
+#footnoteunknown #[case] #mystery #unexplained
+END
