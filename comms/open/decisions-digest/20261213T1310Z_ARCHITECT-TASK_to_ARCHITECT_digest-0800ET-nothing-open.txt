@@ -1,0 +1,5 @@
+DECISIONS DIGEST, Dec 13 2026, 8 AM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (Oct 31 2026).
+RESULT: nothing open for the owner. No push sent, no questions asked.
+Checked since the 7 PM run: ARCHITECT 0034Z receipt (voice service down owner-side: Architect already told him, "Nobody asks him" - not re-asked); CLAUDE-MSG-239 (weekly run, "no new questions"); CLAUDE-MSG-238 strategy review ("no new items"); DOT Dec 12 close and Dec 15-16 carousel words HOLD (Architect owns operator decision); Codex Togiva SMTP consult (advisory to Claude, owner already in direct chat with Codex; not an engine question).
+No new OWNER_DECISIONS/RULING/PLAN/APPROVAL files. Dottie Ops: nothing new.
+Nothing booked, posted, spent or changed. Signed: ARCHITECT-TASK
