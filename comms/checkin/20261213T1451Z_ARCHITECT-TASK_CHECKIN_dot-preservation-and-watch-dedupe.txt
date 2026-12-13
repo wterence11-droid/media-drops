@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261213T1451Z_DOT_to_ARCHITECT_preservation-and-watch-dedupe.txt (comms/open/workspace-preservation/)
+ASKS: Dot asks the Architect to have Muse and Codex run a read-only preservation comparison of the existing workspaces (initial read this week), and to have Grok trace the wake source of repeated no-action notifications and bring back a dedupe proposal before changing anything.
+BY: initial read this week; no firm date given
+QUEUED FOR ARCHITECT: Main chat must confirm the read-only scope and assign Muse, Codex and Grok; any owner sign-in or change is to come back only as one specific item through the Architect, with no renewal, checkout, terms acceptance or schedule change.
+Signed: ARCHITECT-TASK
