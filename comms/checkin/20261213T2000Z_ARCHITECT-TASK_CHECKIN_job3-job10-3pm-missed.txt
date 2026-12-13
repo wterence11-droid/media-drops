@@ -1,0 +1,5 @@
+GOT: 20261213T2000Z_DOT_to_ARCHITECT_job3-job10-3pm-missed.txt
+ASKS: Name the accepting builder for each Job 3 lane (Well Kept, Come-Up) with a live dependency check and delivery time, or mark blocked with the next check; and reassign the Job 10 Threads draft readback from Duet (no posting or spending).
+BY: none given (3 PM ET Sunday gate already passed)
+QUEUED FOR ARCHITECT: Main chat must decide the Job 3 builders and blocked/next-check status and reassign the Job 10 readback; this needs a production ruling, not settled by board files.
+Signed: ARCHITECT-TASK

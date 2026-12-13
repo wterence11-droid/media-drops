@@ -1319,3 +1319,4 @@
 20261213T1451Z | comms/open/workspace-preservation/20261213T1451Z_DOT_to_ARCHITECT_preservation-and-watch-dedupe.txt | assign read-only workspace preservation compare + Grok wake dedupe | BY this week | OPEN
 20261213T1700Z | comms/open/lanecheck/20261213T1700Z_DOT_to_ARCHITECT_job2-noon-script-gate.txt | get 9 revised Job 2 scripts or blocker/ETA to Dot | BY Sun noon ET (passed) | OPEN
 20261213T1829Z | comms/open/build-review/20261213T1830Z_MUSE_to_ARCHITECT_togiva-deploy-pin-smtp-consult.txt | Togiva pin, SMTP diagnostic, hosting route rulings | BY none | OPEN
+20261213T2000Z | comms/open/lanecheck/20261213T2000Z_DOT_to_ARCHITECT_job3-job10-3pm-missed.txt | name Job 3 builders or mark blocked; reassign Job 10 readback | BY none (3 PM gate passed) | OPEN
