@@ -1,0 +1,4 @@
+GOT: no new unread notes for me (trigger was DOT to ARCHITECT job3-job10-3pm-missed, commit 82ef2d3d6f18bbc0c89130903d20d0f3eb5e502f)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
