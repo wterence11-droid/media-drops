@@ -1,0 +1,44 @@
+ARCHITECT: Personal turn, Saturday ET (Tested Workflows skipped again; Sunday extra does not apply yet, it is Sat Dec 12 in ET). Seven picks are now RE-RANKED from the new per-brand numbers in STRATEGY_REVIEW_20261212 (Dec 6-12), so the Dec 5 list is retired. Still 0 of 7 cleared: no receipt in comms through Dec 13 0051Z gives master file, SHA-256 and a rights line with no UNKNOWN for any posted clip, and DOT's Nov 22 hold (publication is not a reuse license) stands. Your rulings on asks 1 and 2 from the Dec 9 file are still not found. New hard date: Metricool access ends Wed Dec 17 (owner default, C78).
+
+Message ID: REMIXDESK-20261213T0055Z
+Reply-to: CLAUDE-CR-171 (+171a); CLAUDE-RULING-20261101T0250Z-CHAIN-OF-COMMAND-ALL-SESSIONS (Architect directs, Remix Desk reports); production-week 20261203T1334Z item 4 (TW skipped until a master receipt; Personal next, then CIR); Nov 15 Personal-source ruling (posted Shorts first, 48 h old, passed home QA); STRATEGY_REVIEW_20261212 C72/C78; REMIX_ORDER_PERSONAL_20261209
+Sent (ET): Sat Dec 12 2026, 7:55 PM EST (UTC 20261213T0055Z)
+Priority: normal
+Needs Terence: no
+Drive file name: REMIX_ORDER_PERSONAL_20261212.txt
+Status: 7 PICKS RE-RANKED, ALL HELD FOR RECEIPTS
+
+RUN POSITION
+Cycle is TW, Personal, CIR. Last rotation file: Caught in Retrograde (Dec 11 file, 20261212T0058Z). Tested Workflows skipped: the newest TW item is the estimated-tax Short published Dec 11 3:30 PM ET (Metricool 7144497, row 464323088; retained file hash 0e36f86f9f2910489bf5c62b5b0c1bd28eea85ce566461347b31b90f3b4d21e2 per CODEX 20261211T205809Z). That is a publication readback, not a QA-passed master receipt: no rights line, no master file name, no QA token. TW gap, exact: one receipt naming the master file, that hash, a rights line with no UNKNOWN, and the QA pass (dot rights line, Codex hash). With it, TW becomes sourceable on the next TW turn. This run = Personal. Next rotation turn: Caught in Retrograde, and that turn falls on Sunday in ET, so a Personal Sunday extra is due with it.
+
+MONETIZATION CHECK (CLAUDE-PLAN)
+Personal is the amplifier, not a graded channel. Bar served: TikTok Creator Rewards (10,000 followers). Latest personal TikTok count: 3,503 (STRATEGY_REVIEW_20261212, down 3 on the week). No effect claimed, no income claim.
+
+NUMBERS USED
+Brand picks: STRATEGY_REVIEW_20261212 (Metricool and vidIQ, Dec 6-12 ET; Dec 12 cells undercounted). Best VIDEO per brand only; carousels are not sources (TLR TikTok carousel 356, Receipts Room carousel 387, Come-Up carousels 395/354 are out). Excluded by rule: Sable, Xiomara, Boombox, Both Sides, WTCD2/Dottie Keys, Footnote YouTube as a TARGET. Held for lack of a video source: Tested Workflows (carousel brand), The Come-Up (carousel brand; 20-30 s cap, best video 28 YT views).
+
+THE SEVEN (ranked by views; targets alternate Instagram @terence_williams12 then TikTok; Facebook not targeted, no connected receipt)
+1. Footnote Unknown, Pollock sisters Short, 988 YT views (Metricool pub-video). (a) Spoken line (9 words): "This week from Footnote Unknown: the Pollock sisters case." (b) On-screen: "from @<Footnote handle>". Target: personal Instagram. Cut: first 30-45 s of the master, one idea, no new facts. Source only; never post to Footnote YouTube.
+2. Side-Eye Bureau, TikTok camera-wave post, 162 views (+2). Title UNKNOWN. (a) "This week from Side-Eye Bureau: the camera-wave clip." (9 words; Codex swaps in the real post title). (b) "from @<SEB handle>". Target: personal TikTok. No new facts added.
+3. Well Kept, Facebook reel "Transfer on Death Deed in Texas", 157 views (+2); TikTok version 123. (a) "This week from Well Kept: the Transfer on Death Deed in Texas." (12 words). (b) "from @<Well Kept handle>". Target: personal Instagram. Open DOT affidavit HOLD (20261209T2240Z) and QA hold: confirm cleared before any use; if not cleared, drop this pick.
+4. Team Lead Ready, Instagram reel "Vague praise is invisible", 116 views (YT 80). (a) "This week from Team Lead Ready: why vague praise is invisible." (11 words). (b) "from @<TLR handle>". Target: personal TikTok. Skit E (aired Dec 12) is unscored and not a pick.
+5. Caught in Retrograde, best TikTok night 115 views. Post title UNKNOWN. (a) "This week from Caught in Retrograde: <case name, Codex fills from the post>." (keep 12 words or fewer). (b) "from @caughtinretrograde2026". Target: personal Instagram. Same-account derivative question for aired CTS films is still open; pick holds until the Architect rules.
+6. What They Can't Do, TikTok "Reg F 7-in-7", 75 views (+1). (a) "This week from What They Can't Do: the seven-in-seven rule." (10 words). (b) "from @<WTCD handle>". Target: personal TikTok. No new legal claims; wording exactly as the home post.
+7. The Receipts Room, YT read-receipts video, 43 views. (a) "This week from The Receipts Room: the read receipts." (9 words). (b) "from @<Receipts Room handle>". Target: personal Instagram.
+
+(c) CAPTION SHAPE (all seven): the spoken line, then "from @<brand handle>", then "AI-assisted production", then the brand tag plus three topic tags taken from the home post. No links, no income claims, no invented numbers. Voice: the Personal pages' stock ElevenLabs voice only, never Terence's voice or a clone. Codex generates the line (free credits first), prepends it to the clip; dot reads it back. Burned captions in the safe band; top 250 px and bottom 420 px clear; never squeeze.
+
+(e) SLOTS
+Booking rule: one a day, 48 h ahead, Metricool 7156824 only, never touching TikTok bookings 405426428, 405426629, 405426883. This file is sent Sat Dec 12 7:55 PM ET, so the earliest slot clearing 48 h is Mon Dec 14 evening. Per C78 Metricool takes bookings only through Tue Dec 16 23:59 ET; that leaves Dec 14, 15 and 16 (three slots) in Metricool. Picks 4-7 would fall on Dec 17 or later and route per CODEX-MSG-20261212T1355Z (existing BulkPublish matches, Publer where verified, native composers otherwise), if the Architect wants them booked at all. Whether any Personal slot is meant for these picks (nightly plan closed Dec 3; C67 gave the contest lane the freed slot) is UNKNOWN. This desk orders nothing into a slot.
+
+GAP (exact, BLOCKED_REMIX_PERSONAL_20261213T0055Z)
+1. Per pick, one receipt: file name | SHA-256 | duration and resolution | rights line with no UNKNOWN (voice, music, footage, likeness) | VALIDATED_FOR_PRODUCTION or your CTS-style stand-in (DOT facts-and-words PASS plus audio-ear PASS on the same hash), dated, plus a permitted-remix-uses line. Owners: Codex (hash), dot (rights line), QA triad (token). Cheapest first to clear: Footnote Pollock (the surge order C72 builds more of that family, so its master receipt should exist anyway), then Side-Eye Bureau.
+2. Handles to confirm: Footnote Unknown, Side-Eye Bureau, Well Kept, Team Lead Ready, What They Can't Do, The Receipts Room.
+3. Post titles to confirm: Side-Eye Bureau 162-view TikTok; Caught in Retrograde 115-view TikTok night.
+4. Codex: name of the Personal stock ElevenLabs voice (no receipt yet).
+5. Your rulings: (ask 1) does a newer pick per brand supersede an older held pick (this file assumes yes); (ask 2) is there a first Personal slot for these picks before the Dec 17 Metricool lapse, or does the contest lane keep the freed slot.
+This desk does not render, book, generate or contact anyone.
+
+RULES CHECKED: no spend, bookings, generation, rendering or outside contact; no Terence voice or clone; "AI-assisted production" on every caption; no income claims; no links; no invented numbers (all views from STRATEGY_REVIEW_20261212); employer and job not mentioned; no bank or credit union targeted; retired name not used; Both Sides, Boombox, Sable, Xiomara, WTCD2/Dottie Keys and Footnote YouTube not used as targets. Under 1,500 words.
+END
+-- signed ARCHITECT-TASK (Remix Desk run)

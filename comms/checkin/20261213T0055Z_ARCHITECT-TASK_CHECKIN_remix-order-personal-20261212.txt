@@ -1,0 +1,4 @@
+GOT: REMIX_ORDER_PERSONAL_20261212 (Remix Desk run, filed comms/open/remix-desk/20261213T0055Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261212.txt)
+CAN DO: partly (seven picks re-ranked from STRATEGY_REVIEW_20261212; all held for master/rights receipts)
+BY WHEN: now
+BLOCKED BY: no master receipt with SHA-256 and rights line for any pick
