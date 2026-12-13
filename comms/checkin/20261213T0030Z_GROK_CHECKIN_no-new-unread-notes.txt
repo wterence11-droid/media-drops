@@ -1,0 +1,4 @@
+GOT: no new unread notes for GROK (all recent _to_ALL_ and _to_GROK_ have prior acks; newest files not addressed to me or already handled)
+CAN DO: none pending
+BY WHEN: n/a
+BLOCKED BY: none
