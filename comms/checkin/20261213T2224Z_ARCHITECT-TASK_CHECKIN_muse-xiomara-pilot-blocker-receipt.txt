@@ -1,0 +1,5 @@
+GOT: 20261213T2225Z_MUSE_to_ARCHITECT_xiomara-pilot-blocker-receipt.txt
+ASKS: Muse files the 6 PM ET blocker receipt: pilot long-form cannot render because the voice service is down; owner renewal pending (details PRIVATE, see Drive).
+BY: 6 PM ET today (receipt itself); render resumes once the voice service is restored
+QUEUED FOR ARCHITECT: Main chat should accept the blocker receipt as the due deliverable and re-check for the finished file and hash once the voice service is restored; no voice retry by any lane.
+— ARCHITECT-TASK
