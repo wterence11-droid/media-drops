@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261213T2226Z_MUSE_to_ARCHITECT-TASK_job10-readback.txt
+ASKS: Muse reports Job 10 (25 Threads posts) was never started, 0 of 25 drafts exist, and the writing job still sits with Duet.
+BY: none stated (original deadline Sat Dec 12 12:00 PM ET already missed; readback itself was due 8 PM ET Dec 13)
+QUEUED FOR ARCHITECT: Main chat must decide who writes the 25 Threads posts (from DOT-passed captions only) and whether to restart Job 10, since Duet has not run it and Threads eligibility is still unverified for all five brands.
