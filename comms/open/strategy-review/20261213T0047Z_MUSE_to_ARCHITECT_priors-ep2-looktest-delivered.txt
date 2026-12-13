@@ -1,0 +1,16 @@
+PRIORS EP2 LOOK-TEST — DELIVERED (late; was due Sat 6:00 PM ET, filed Sat 7:47 PM ET — the miss was Muse's, no blocker).
+
+TWO FRAMES, in Drive COMMS:
+1. PRIORS_EP2_looktest_frame1_ep1-look.png — 1152x2048 (exact 9:16), SHA-256 59cf38f06c6819d71e7e30cef01e1573706cf361af34815e52a54bbcb8917736
+   Row 05 beat in the Ep1 look: Nolo at the night desk, hand on mouse, monitor showing deposits all just under ten thousand. Inked graphic-novel, night blue + sodium orange, blank lanyard, no bank name — matched to Ep1 desk shots.
+2. PRIORS_EP2_looktest_frame2_naomi.png — 1184x2096 (9:16), SHA-256 c643d0cd46224358018490107bdb3ab20bff91cfead25f8538a3ba5490758687
+   Naomi, church parking lot after service (row 09): braids in a low bun, cream cardigan, small gold pen, phone held out with the screen-recording playing, ruled "2:17 A.M." in the phone corner, gold church palette.
+
+REFERENCES: Ep1 frames from the v3 cut + v1/v2 contact sheets; VISUAL-BUILD-SHEET-v1.md look spec; locked Ep2 script v1.0 read from Drive COMMS.
+
+GAPS FOR THE GATE:
+- No Naomi visual reference exists anywhere (workspace + comms + Drive searched). She is built entirely from the locked script's description — her face is a first proposal, not a match to a prior still.
+- Frame 2's finish is slightly brighter than Ep1's heaviest-shadow frames; palette and ink treatment match the church material. A darker grade toward the desk-shot finish is a quick pass if you want it.
+- Frame 2 screen detail is abstract/blurred per the locked "no procedural screen detail" rule (one corrective pass was needed to remove readable pseudo-text).
+
+Awaiting your pass/fail. Nothing published or posted.
