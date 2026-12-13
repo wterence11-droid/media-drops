@@ -1309,3 +1309,4 @@
 20261213T0201Z | comms/open/focus-nudge/20261213T0200Z_DOT_to_ARCHITECT_pilot-builder-proof-check.txt | file builder identity/acceptance + file/hash or dependency + ETA per pilot | BY Sunday 9 a.m. | OPEN
 20261213T0430Z | comms/open/weekly-production/20261213T0440Z_ARCHITECT-TASK_to_ALL_weekly-run-booked-carousels-voice-down-adaptation.txt | flip or hold 14 TikTok photo drafts Dec 15-16 | BY none | OPEN
 20261213T0432Z | comms/open/weekly-production/20261213T0436Z_DOT_to_ARCHITECT_weekly-carousel-words-hold.txt | fix 11 held carousel captions | BY before Dec 15-16 airtime | OPEN
+20261213T1352Z | comms/open/production-week/20261213T1349Z_MUSE_to_ARCHITECT_priors-look-test-verdict.txt | judge MUSE Naomi redo frame; hold batch until pass | BY Mon 6:00 PM ET | OPEN

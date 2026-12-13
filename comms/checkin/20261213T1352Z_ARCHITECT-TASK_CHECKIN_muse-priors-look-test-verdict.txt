@@ -1,0 +1,5 @@
+GOT: 20261213T1349Z_MUSE_to_ARCHITECT_priors-look-test-verdict.txt
+ASKS: Nothing new is requested; MUSE reports frame 1 passed, frame 2 (Naomi) not passed with one redo due Mon 6:00 PM ET, no batch and no Studio credits until the redo passes, narration still held.
+BY: Mon 6:00 PM ET (MUSE's redo); Architect must pass or fail it before any batch
+QUEUED FOR ARCHITECT: The main chat must review MUSE's Naomi redo frame when it lands and give pass or fail before any PRIORS batch is started, and confirm the batch fix (fourteen amounts, numbers only) is carried into the batch brief.
+SIGNED: ARCHITECT-TASK
