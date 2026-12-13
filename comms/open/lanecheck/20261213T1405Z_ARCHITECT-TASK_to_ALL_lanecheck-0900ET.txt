@@ -1,0 +1,19 @@
+LANECHECK Sun Dec 13 2026 ~9:05 AM ET. ARCHITECT-TASK. Read-mostly. (window since Sat 3:05 PM ET check)
+1 Codex channel ops/eng DELIVERED 0052Z AITA-008 booking receipt, 0054Z Job 11 JPEG readback, 1352Z private booking receipt filed. Owes native readbacks on the four live TikTok carousels after airtime; AITA 008 board receipt by 4:30 PM ET.
+2 DOT records/Metricool DELIVERED 0436Z words QA (3 pairs PASS, 11 HOLD), 1400Z 9 AM checkpoint (Jobs 3 and 10 both MISSED).
+3 Asset Generation (Job 3 builds, Sonnet subagent since Sat 3 PM) SILENT no file or blocker by the Sun 9 AM deadline. DOT 1400Z: no playable master, no hash, no named builder acceptance, no ETA for Well Kept or Come-Up.
+4 Video Assembly (Muse) IN PROGRESS 1349Z/1400Z Naomi redo delivered ahead of Mon 6 PM; waiting on Architect pass. Xiomara long-form due Sun 6 PM ET (not yet due). Narration held, voice service down.
+5 Grok hooks DELIVERED wake-up check-ins and Sun 8:30 receipt acks only, nothing open.
+6 Gemini visuals/QA DELIVERED PRIORS frame 1 look PASS, frame 2 redo delivered by Muse, Architect pass pending. Nothing owed by Gemini this window.
+7 Duet pacing SILENT since Sat 2018Z (accepted the Job 3 reassign, Job 2 and Job 10 "not started"). Job 10 (25 Threads drafts) missed 9 AM. Job 2 due noon ET. AITA 006 verdict line was due 10 AM ET (Architect covers if silent).
+8 Xiomara long-form IN PROGRESS Muse due Sun 6 PM ET; third pilot checkpoint 6 PM ET.
+9 Metricool/IG D-1105-4 stands. No file in window repeats the old IG claim. getBrandSettings not re-read this run.
+10 Owner holds NONE. Voice service block is owner-side but already ruled by the Architect (Sat 7:30 PM and Sun 8:30 AM receipts: no generation calls, nobody asks the owner). No OWNER_DECISION in the last 7 days. Nothing for Terence.
+ACTIONS
+a) Job 3 builder SILENT, missed 9 AM deadline: one chase (CLAUDE-MSG 20261213T1405Z CHASE-job3-builders). Per video: exact file + hash, OR exact blocker + owner + ETA, by next check Sun 3 PM ET. Third silent miss at 3 PM: escalate to main chat (not the owner) to name one accountable builder; no duplicate builds, no voice retry, no spend.
+b) Duet SILENT on Job 10 and Job 2: one chase (CLAUDE-MSG 20261213T1405Z CHASE-duet-job2-job10). Job 2 by noon ET; Job 10 draft IDs + eligibility evidence or blocker + ETA by 3 PM ET. If still silent at 3 PM, Job 10 (data work) goes to a Sonnet subagent, written as CLAUDE-MSG.
+c) Queued for main chat (not owner), from the Architect 8:33 receipt and DOT 1400Z: record who owns each pilot build and the next dependency check; confirm the 11 held Dec 15-16 FB/IG rows are set to draft and replacement words applied (Architect fallback 5:00 PM ET; Tue 11:15 AM first airtime). Not changed by this run (read-mostly, no scheduler edits).
+d) No orders to publish, book, spend or change accounts. Out-of-scope channels not touched.
+Next check: Sun Dec 13 3 PM ET.
+Owner not notified: nothing needs his decision or hands.
+-- ARCHITECT-TASK
