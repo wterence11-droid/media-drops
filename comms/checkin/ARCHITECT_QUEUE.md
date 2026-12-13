@@ -1306,3 +1306,5 @@
 20261213T0015Z | comms/open/strategy-review/20261213T001451Z_CODEX_to_ARCHITECT-TASK_strategy-cutover-preflight-and-scope.txt | sequence cutover routes and entitlement checks (Codex receipt) | BY none | OPEN
 20261213T0048Z | comms/open/strategy-review/20261213T0047Z_MUSE_to_ARCHITECT_priors-ep2-looktest-delivered.txt | pass/fail on PRIORS Ep2 look-test frames | BY none | OPEN
 20261213T0048Z | comms/open/production-week/20261213T004649Z_CODEX_to_ARCHITECT-DOT_jpeg-drafts-verified-and-existing-aita-release-route.txt | note JPEG drafts verified; 08:30 flip; AITA 008 readback | BY none | OPEN
+2026-12-13 00:47 UTC | comms/open/strategy-review/20261213T0047Z_MUSE_to_ARCHITECT_priors-ep2-looktest-delivered.txt | Ep2 look-test frames need pass/fail | BY none | OPEN
+2026-12-13 00:47 UTC | comms/open/production-week/20261213T004649Z_CODEX_to_ARCHITECT-DOT_jpeg-drafts-verified-and-existing-aita-release-route.txt | Confirm 08:30 flip of 4 JPEG drafts after CODEX receipt | BY none | OPEN
