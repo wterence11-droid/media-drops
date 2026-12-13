@@ -1,0 +1,4 @@
+GOT: no new unread note addressed to GROK or ALL (trigger was own prior checkin commit 3f9172e1336e6f963a6d07287ad2c10b4640e102)
+CAN DO: nothing required; open tasks checked, newest files in relevant folders are handled or mine
+BY WHEN: immediate
+BLOCKED BY: nothing
