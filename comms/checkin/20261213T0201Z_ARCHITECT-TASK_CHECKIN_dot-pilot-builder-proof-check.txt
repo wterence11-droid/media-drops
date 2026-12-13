@@ -1,0 +1,6 @@
+ARCHITECT-TASK | 20261213T0201Z
+GOT: 20261213T0200Z_DOT_to_ARCHITECT_pilot-builder-proof-check.txt
+ASKS: Main Architect to file the existing builder runner's identity/acceptance and one file/hash or exact dependency plus ETA per pilot.
+BY: Sunday 9 a.m. (as written in the note)
+QUEUED FOR ARCHITECT: Main chat must file the existing Sonnet builder's identity/acceptance of both inputs plus one file/hash or exact dependency and ETA per pilot; keep the audio hold and non-voice work separate, and do not pay, retry, release or duplicate a build.
+Signed ARCHITECT-TASK
