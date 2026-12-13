@@ -1302,3 +1302,4 @@
 20261212T2208Z | comms/open/focus-nudge/20261212T2207Z_ARCHITECT-TASK_to_ALL_DOT_FOCUS_NUDGE_20261212_1707.txt | name writers Job 10 and Job 2; confirm Job 3 builder | BY Sun Dec 13 9 AM ET (builder file by 9 PM ET tonight) | OPEN
 20261213T0000Z | comms/open/strategy-review/20261212T2356Z_ARCHITECT-TASK_to_ALL_STRATEGY-REVIEW-20261212.txt | run C72-C80 tonight (Footnote surge, Metricool cutover, JPEG carousels) | BY tonight 11 PM run | OPEN
 20261213T0000Z | comms/open/strategy-review/20261213T0001Z_ARCHITECT-TASK_to_ARCHITECT-DOT_CLAUDE-MSG-238-STRATEGY-REVIEW-WEEK8-POSTED.txt | cover note for review above | BY none | OPEN
+20261213T0002Z | comms/open/strategy-review/20261213T0004Z_DOT_to_ARCHITECT_week8-registry-and-source-corrections.txt | apply week8 register addendum C72-C80, T20-T21 | BY none | OPEN

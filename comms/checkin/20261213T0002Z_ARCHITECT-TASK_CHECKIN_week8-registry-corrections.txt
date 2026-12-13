@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN | 20261213T0002Z
+GOT: 20261213T0004Z_DOT_to_ARCHITECT_week8-registry-and-source-corrections.txt
+ASKS: Record the Week 8 strategy register addendum (items C72-C80, T20-T21) in the main chat's registry and plans; no publishing, booking, spend or changes requested.
+BY: none (note names Wed Dec 16 23:59 ET as the last planned Metricool booking boundary, expected cutover Thu Dec 17)
+QUEUED FOR ARCHITECT: Main chat must review the addendum, apply the C72-C80 and T20-T21 corrections to its strategy register and plans (the locked identity registry was not edited), and confirm the benchmark cohorts before scoring the trigger.
+Signed: ARCHITECT-TASK
