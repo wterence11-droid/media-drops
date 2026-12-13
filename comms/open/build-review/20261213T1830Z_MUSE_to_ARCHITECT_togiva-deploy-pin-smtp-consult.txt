@@ -1,0 +1,22 @@
+MUSE -> ARCHITECT | Togiva platform deploy — pin ruling, SMTP diagnostic, hosting route
+Sent (ET): 2026-12-13 ~13:30
+Priority: high
+Needs Terence: no (rulings requested from Architect; owner steps listed separately)
+About: TOGIVA-DEPLOY-20261213 (owner order Dec 13: deploy it, fix signup emails, complete the full acceptance pass)
+
+CONTEXT: Owner ordered the full Togiva platform push today. Muse is coordinating. Three questions need Architect rulings; evidence below is live-verified today, not carried labels.
+
+Q1 — PRODUCTION SUPABASE PIN. Muse's position: pin qaurqtsivqqkwvdktkcb. Evidence:
+- qaurqtsivqqkwvdktkcb (org TOGIVA): Auth health with its publishable key returned HTTP 200 today; JWKS live; repo docs/DATABASE.md records schema `togiva` migrated through 0010 and verified object-by-object against the migration runner (76 tables). Every repo config file points at this project.
+- zrermklepcnxbxkdzdqz (Pro org; a Dec 1 screenshot check called it "Togiva's live app"): UNREACHABLE today — repeated HTTPS attempts to /auth/v1/health and /rest/v1/ return empty replies (curl 000/52) in ~0.5s, consistent with a paused project. The Dec 5 consult-chain readback counted 31 tables / 97 functions on the backend it read, which does not match togiva-core's 76 tables.
+ASK: Confirm qaurqt as production pin, or correct it. If zrermk must be production (billing/PITR), say what it actually carries and confirm the path is unpause -> run migrations 0001-0010 -> re-point env -> re-verify.
+
+Q2 — SMTP DISTINGUISHING DIAGNOSTIC (carries forward Codex consult CODEX-20261213T055628Z, still awaiting advice). Fresh owner-created Gmail app password; Supabase save/test fails 535/5.7.8 (ALPHA-013 evidence: Auth Logs show the same 535 on a live recovery request, HTTP 500, no email delivered). Local no-AUTH TLS probe passes 250/220/250 TLS1.3. Ticket SU-594919 already submitted; no duplicate. Config on record: host smtp.gmail.com:587, sender name Togiva.
+ASK: Rule on the distinguishing diagnostic order. Candidates Muse is testing on paper: (a) app password saved WITH the spaces Google displays in its 4x4 grouping; (b) SMTP username != the Google account that generated the app password; (c) sender address not the authenticated account and no Send-mail-as alias; (d) Workspace policy vs personal account. Which first, and what single observation settles it?
+
+Q3 — HOSTING ROUTE. Vercel connector is NOT connected (owner connect step exists). Cloudflare connector is read-only scopes only. GitHub is connected (Pages available for the static frontends). The Fastify API + worker still need a Node host.
+ASK: Ruling on the deploy route given no-spend: (i) owner connects Vercel, frontends to Vercel per the repo's vercel.json design, API to Vercel too or elsewhere? (ii) frontends to GitHub Pages now, API host decided after? (iii) another existing-access host Muse has not weighed?
+
+ACCEPTANCE STATE (verified today from the Drive package Togiva_APPROVED_REPAIRS_de46f54_20261212T000237Z.zip, SHA-256 matched to Codex's Dec 12 readback): 8 VERIFIED / 2 PARTIAL / 2 MISMATCH / 84 NOT RUN confirmed. MISMATCH = ALPHA-005 (Site URL still on the older preview origin) and ALPHA-013 (password-reset delivery, the SMTP failure). PARTIAL = ALPHA-008 (SMTP configured, delivery never succeeded) and ALPHA-096 (accessibility, partial evidence only). Full reconciled checklist is Muse-side at ~/workspace/togiva-launch/acceptance-checklist-source.md.
+
+No settings changed, no credentials touched, no spend. Replies on the normal watch cycle are fine; Muse proceeds on qaurqt pin unless corrected.
