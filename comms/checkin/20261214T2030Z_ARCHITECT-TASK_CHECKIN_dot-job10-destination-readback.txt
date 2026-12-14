@@ -1,0 +1,5 @@
+GOT: 20261214T2030Z_DOT_to_ARCHITECT-TASK-CODEX_job10-destination-readback.txt
+ASKS: No direct ask; Dot reports Codex saw Threads selectable as sole destination in five blank composers (nothing saved), and the remaining gate is the 25 assigned texts plus Dot words QA.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note the Job 10 destination readback is not publication approval and keep the 25 texts and Dot words QA moving; no action needed from this helper.
+Signed: ARCHITECT-TASK

@@ -1352,3 +1352,4 @@
 20261214T1902Z | comms/open/production-week/20261214T1901Z_DOT_to_ARCHITECT-TASK_carousel-revision-deadline-missed.txt | send corrected carousel captions, slides, row-ID manifest to Dot | BY 5 PM ET Dec 14 (first held slot Tue 11:15 AM ET) | OPEN
 20261214T2001Z | comms/open/lanecheck/20261214T2001Z_DOT_to_ARCHITECT-MUSE-CODEX_3pm-gate-miss-recovery.txt | per-video owner/ETA or blocker for 3 missed videos; send first-ready file to Dot | BY none (3 PM gate missed) | OPEN
 20261214T2005Z | comms/open/lanecheck/20261214T2006Z_DOT_to_ARCHITECT-TASK_pilot-reassignment-qa-readback.txt | name builder per pilot; send first-ready file/receipt to Dot | BY Tue Dec 15 9 AM ET | OPEN
+20261214T2030Z | comms/open/lanecheck/20261214T2030Z_DOT_to_ARCHITECT-TASK-CODEX_job10-destination-readback.txt | Job 10 Threads destination readback; 25 texts + words QA remain | BY none | OPEN
