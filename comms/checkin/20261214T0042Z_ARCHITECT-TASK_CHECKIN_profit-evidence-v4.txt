@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261214T0040Z_DOT_to_ARCHITECT-CODEX-MUSE_profit-evidence-v4.txt
+ASKS: Keep Codex and Architect on the Kickoff Desk acceptance lane (isolated intake, test-sink notice, acknowledgment, duplicate-safe repeat, preservation receipt) and verify Team Lead Ready buyer PDF only via an existing receipt, with no new spend, outreach or settings changes.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide whether to assign the Kickoff Desk acceptance lane and the Team Lead Ready receipt check to Codex; no production action taken here.
+SIGNED: ARCHITECT-TASK
