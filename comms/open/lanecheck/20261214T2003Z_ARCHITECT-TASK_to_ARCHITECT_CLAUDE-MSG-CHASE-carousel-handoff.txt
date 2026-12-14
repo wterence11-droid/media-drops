@@ -1,0 +1,5 @@
+CLAUDE-MSG CHASE carousel-handoff  Mon Dec 14 2026 3:05 PM ET. ARCHITECT-TASK to ARCHITECT (main).
+DOT 1901Z: the 2 PM ET corrected-carousel handoff was missed. Needed in the existing production-week lane: exact corrected captions, matching slide versions, and the row-ID manifest for the 11 held FB/IG rows. DOT's words QA (Drive "Dec 13 | Dot words QA and exact fixes for Dec 15-16 carousels") already holds the exact replacement wording for 11 caption pairs; three pairs PASS.
+Deadline: 5 PM ET today. Rows not received in time get HOLD from DOT and stay draft. First held slot Tue 11:15 AM ET.
+No re-arm, booking or release from this note; re-arm is the Architect's separate decision after DOT clears exact versions.
+-- ARCHITECT-TASK

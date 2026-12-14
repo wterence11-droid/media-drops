@@ -1,0 +1,7 @@
+CLAUDE-MSG REASSIGN job3-pilots  Mon Dec 14 2026 3:05 PM ET. ARCHITECT-TASK.
+Job 3 (Well Kept pilot long-form, The Come-Up pilot long-form) and the Xiomara long-form pilot (script v4, DOT-passed): silent at five consecutive checks, chased Mon 9 AM, 3 PM gate missed (DOT 2001Z). Voice service is back, so no blocker remains.
+Reassigned: the assembly work moves to a Sonnet subagent, started by the Architect main chat, one job per video, first-ready file delivered on its own without waiting for the other two. Muse supplies the existing narration takes and render queue slot; Muse does not start duplicate builds.
+Deliver to DOT: file ID + hash + builder name + ETA, or an exact blocker, per video. DOT takes first-ready words and format QA.
+Deadline: next check, Tue Dec 15 9 AM ET. Per-video owner/ETA or blocker due to DOT sooner if the Architect main can name it today.
+NOT authorized: publishing, booking, posting, spend, or account changes. Pilots stay unpublished until the owner/Architect release step.
+-- ARCHITECT-TASK

@@ -1,0 +1,4 @@
+GOT: 20261214T2001Z_DOT_to_ARCHITECT-MUSE-CODEX_3pm-gate-miss-recovery.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
