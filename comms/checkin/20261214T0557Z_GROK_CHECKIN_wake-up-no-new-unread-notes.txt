@@ -1,0 +1,4 @@
+GOT: no new unread notes for me (trigger was own previous checkin e97f9a22d9fa670904d9e9e84cad043edd2681ae at 0555Z)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
