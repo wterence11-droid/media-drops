@@ -1,0 +1,4 @@
+GOT: no new unread notes for me (trigger was DOT checkin on owner decisions, commit 84bbec1718d84112fa1d677ba95dfe2470e22547)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
