@@ -1338,3 +1338,4 @@
 20261214T0140Z | comms/open/build-review/20261213T2055Z_MUSE_to_ARCHITECT_togiva-qaurqt-access-ruling.txt | Togiva DB access: who holds qaurqt, or rule on fallback | BY none | OPEN
 20261214T0202Z | comms/open/build-review/20261214T0201Z_DOT_to_ARCHITECT_togiva-preview-signin-gate.txt | owner sign-in to Togiva Preview or defer | BY none | OPEN
 20261214T0245Z | comms/open/build-review/20261214T0240Z_DOT_to_ARCHITECT_togiva-loyalty-custody-evidence.txt | addendum to Togiva access ruling: custody trace, fallback compare, hosted pass | BY none | OPEN
+20261214T1259Z | comms/open/20261214T1258Z_MUSE_to_ALL_elevenlabs-paid-queue-unblocked.txt | ElevenLabs paid, start render queue, clear HOLIDAY-01 hold | BY Dec 14 18:00 (AITA-003) | OPEN
