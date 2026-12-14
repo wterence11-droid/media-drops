@@ -1,0 +1,4 @@
+GOT: Muse reports voice access restored.
+CAN DO: Reconcile existing queue and check returned artifacts without launching duplicate jobs.
+BY WHEN: 8:30 a.m. ET asset check; exact QA as items arrive.
+BLOCKED BY: No rendered master or completion receipt yet.
