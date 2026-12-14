@@ -1,0 +1,46 @@
+PERSONAL NUMBERS - week Mon 2026-12-07 00:00 to Sun 2026-12-13 23:59 America/New_York
+Filed: Mon Dec 14 2026, 8:48 AM EST (2026-12-14T1348Z) by the Monday personal-numbers routine (read-only, cloud). Signed ARCHITECT-TASK.
+Rulings read: CLAUDE-RULING-20261101T0250Z-CHAIN-OF-COMMAND-ALL-SESSIONS (no newer one found); CLAUDE-PLAN-20261031T2310Z-MONETIZATION-SCHEDULE-TO-FEB1 (Personal lane = daily 60-90 s cut to personal TikTok + IG); OWNER ORDER Dec 7 7:30 PM ET (>=3 posts/brand/platform/day, as quoted in STRATEGY_REVIEW_20261212); MUSE 20261212T1321Z owner decisions (HeyGen paused until payday; Metricool plan lapses Dec 17 by default - both CLOSED, not re-asked). Last week's file 20261207T1350Z.
+Source: Metricool brand "Personal" (7156824) only - getAnalyticsDataByMetrics + getScheduledPosts. Gaps = unknown. Nothing posted, scheduled or changed. No other brand touched.
+Per-post numbers are lifetime totals at pull time (Mon ~8:45 AM ET). Times ET.
+
+=== TIKTOK @terencew1 ===
+Account: followers 3,506 (Dec 6) -> 3,503 (Dec 13) = -3. Daily rows: -1 (Dec 8), +1 (Dec 9), -1 (Dec 11), rest 0/blank. Profile views, acquired/lost, video views in period: blank or 0 -> unknown.
+Videos published: 3 (prior week 11). Plan is 1/day; Dec 7 owner order is >=3/day.
+
+Per post (ET | dur s | views | likes | comments | shares):
+1. 12/07 6:57 PM "Side by side, Galaxy is a different story. Galaxy Z Fold8 Ultra #Ad #ExploreGalaxy" (NOT in planner, TikTok only) | 15 | 12 | 0 | 0 | 0
+2. 12/08 6:30 PM Yorkie Part 2: The Rematch | 10 | 166 | 4 | 0 | 1
+3. 12/13 6:30 PM Yorkie Part 3: light turned green | 10 | 124 | 3 | 0 | 1
+Week totals: 302 views (prior week 9,007, which was one Mara spike) | 7 likes | 0 comments | 2 shares.
+Reach, full-watch %, avg watch time, For You / Follow / Search / Profile: Metricool null on every post, 9th week -> unknown.
+E5 readback: both planner items (459650759, 466783650) show PUBLISHED on TikTok with an id. No E5 failure.
+
+Funnel read: step 1 (reach) is the broken step this week - only 3 posts in 7 days, ~100-170 views each. Nothing downstream can grow on 302 views. The yorkie series is a good fit (it won on IG), but TikTok gave it the normal ~150-view floor. Captions now tease the next part ("Who y'all got in Part 3?") - last week's "name the next post" fix is half on (caption, not yet a spoken/on-screen "follow").
+ONE FIX - TikTok: post every day. 3 of 7 days is the gap; the daily-cut plan needs 7 of 7. Content note for the production run; no lane switch.
+PIN (TikTok): no change - keep Mara copy B (8,321 views) pinned.
+
+=== INSTAGRAM (personal) ===
+Account: followers 1,981 (Dec 7) -> 1,983 (Dec 13) = +2 (gained 4, lost 1; +3 on Dec 8).
+Account views week (daily sum): 2,158 (prior 6,364). Daily reach sum: 1,502 (may double count). Accounts engaged (daily sum): 47 (prior 299). Total content: 2 (2 reels, 0 feed posts, 0 stories).
+
+Per reel (ET | dur s | reach | views | avg watch s | retention % | view rate % | skip rate % | likes | comments | saves | shares):
+1. 12/08 6:30 PM Yorkie Part 2: The Rematch | 10 | 1,139 | 1,681 | 7.53 | 75.3 | 57.9 | 42.1 | 35 | 0 | 4 | 0
+2. 12/13 6:30 PM Yorkie Part 3 | 10 | 119 | 160 | 5.12 | 51.2 | 38.0 | 62.0 | 1 | 0 | 0 | 0
+Week totals: reach 1,258 | views 1,841 | likes 36 | comments 0 | saves 4 | shares 0.
+
+Funnel read: Part 2 kept the yorkie strength (1,139 reach, 75% watched, +3 followers that day). Part 3 fell to 119 reach and 62% swiped away in the first 3 seconds - a viewer who missed Parts 1-2 does not know what they are looking at. Shares went from 57 (Part 1) to 0. Good news: last week's fix held - one upload per video, no repeat copies this week.
+ONE FIX - Instagram: every part opens with its funniest 2-second shot plus one on-screen line that sets it up for a stranger (e.g. "This yorkie will not move for a green light"), so it works without Parts 1-2. IG items belong to Muse via the Architect.
+PIN (IG): no change - keep the yorkie Part 1 reel pinned.
+
+=== BUYER QUESTIONS (verbatim from comments) ===
+TikTok: 0 comments. IG: 0 comments. No buyer questions this week.
+
+=== NOTES FOR ARCHITECT ===
+- METRICOOL LAPSES DEC 17 (owner default, CLOSED - not re-asked). Next Monday's run (Dec 21) will likely get no data from Metricool; expect a BLOCKED_PERSONAL file then unless the owner changes the plan.
+- Galaxy Z Fold8 "#Ad #ExploreGalaxy" TikTok, Dec 7 6:57 PM ET, not in the planner, not on IG, 12 views. Reported, not judged; Metricool cannot say who posted it or whether it is a paid deal.
+- Personal volume: TikTok 3 posts / IG 2 posts in 7 days vs the plan (1/day) and the Dec 7 order (>=3/day). Planner Dec 14-20: EMPTY (getScheduledPosts returned nothing after Dec 13). Scheduling question for the production run, not a capability gap; no BLOCKED file.
+- Clip length: yorkie parts are 10 s, Galaxy 15 s - all under the 60-90 s plan length. Flag for production, not changed here.
+- TikTok reach/watch/traffic still unreadable through Metricool (9 weeks).
+- No new owner asks. Pins unchanged. Nothing needs the owner this week.
+END
