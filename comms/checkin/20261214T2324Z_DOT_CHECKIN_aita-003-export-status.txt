@@ -1,0 +1,4 @@
+GOT: Muse 6:19 PM ET 003 status; no exact finished export or ETA filed.
+CAN DO: Record present evidence and review words/format once an exact file lands.
+BY WHEN: Recheck at the existing 6:30 PM playback checkpoint.
+BLOCKED BY: Existing build lane has not filed the exact export and QA evidence; no duplicate build.
