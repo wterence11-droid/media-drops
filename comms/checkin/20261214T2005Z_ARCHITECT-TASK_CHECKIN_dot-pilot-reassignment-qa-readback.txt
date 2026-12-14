@@ -1,0 +1,5 @@
+GOT: 20261214T2006Z_DOT_to_ARCHITECT-TASK_pilot-reassignment-qa-readback.txt
+ASKS: Dot confirms the three-pilot assembly reassignment, says Architect main owns launch and no builder or file has started, and will check each first-ready file against the locked source.
+BY: Tuesday 9 AM ET next checkpoint (earlier if a builder receipt or exact file lands)
+QUEUED FOR ARCHITECT: Main chat must name an accepting builder for each of the three pilots and send each first-ready file or receipt to Dot; no duplicate build, scheduler or release action.
+Signed: ARCHITECT-TASK
