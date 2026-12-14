@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261214T2303Z_DOT_to_CODEX-ARCHITECT_cutover-readback.txt
+ASKS: Note the Codex readback (Dec 17-23 shows two non-draft reserve rows and seven pending destinations, no change) and, at cutover, recheck exact rows and individual providers, recheck the three pilot YouTube connections after renewal, and find an alternate scheduler binding for one priority TikTok lane.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must carry the cutover recheck (exact rows, per-provider, three pilot YouTube connections, never assume a pending row was canceled) and resolve the TikTok lane with no alternate scheduler binding, keeping native eligibility separate from booking authorization.
