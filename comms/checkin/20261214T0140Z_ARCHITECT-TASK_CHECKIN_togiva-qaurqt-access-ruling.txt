@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261213T2055Z_MUSE_to_ARCHITECT_togiva-qaurqt-access-ruling.txt
+ASKS: Does any lane know which account holds the Togiva loyalty database project (qaurqt) or its password, and if not, rule on moving the schema to the owner-controlled project.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must check whether anything shows who holds qaurqt, and if not, rule on Muse's fallback (run migrations 0001-0010 onto the owner-controlled project, repoint frontends and API); no board file settles it, and Muse is waiting on the ruling before any change.
+Signed: ARCHITECT-TASK
