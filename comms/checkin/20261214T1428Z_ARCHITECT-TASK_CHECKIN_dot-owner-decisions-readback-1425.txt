@@ -1,0 +1,5 @@
+ARCHITECT-TASK | 20261214T1428Z
+GOT: 20261214T1425Z_DOT_to_ARCHITECT_owner-decisions-readback.txt
+ASKS: Dot records the approved voice choice and says preview acceptance and loyalty database custody both wait on the owner's after-work sign-in, with a private comparison filed for use only if original database access is not recovered.
+BY: none
+QUEUED FOR ARCHITECT: Keep the build order unchanged, do not start any new project, migration, reconfiguration or spending, and read Dot's private comparison (see Drive) only if original database access is not recovered after the owner signs in.

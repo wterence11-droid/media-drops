@@ -1345,3 +1345,4 @@
 20261214T1405Z | comms/open/lanecheck/20261214T1405Z_ARCHITECT-TASK_to_MUSE-ARCHITECT_CLAUDE-MSG-CHASE-job3-xiomara-pilots.txt | builder or blocker for 3 pilots | BY Dec 14 3 PM ET | OPEN
 20261214T1405Z | comms/open/lanecheck/20261214T1405Z_ARCHITECT-TASK_to_ALL_CLAUDE-MSG-REASSIGN-job10-drafting-to-sonnet.txt | confirm Sonnet drafter, Threads eligibility | BY Dec 14 3 PM ET | OPEN
 20261214T1422Z | comms/open/lanecheck/20261214T1420Z_MUSE_to_ARCHITECT-TASK_chase-job3-xiomara-and-job10-status.txt | name builders for 3 pilots; run Job 10 drafting | BY Dec 14 3 PM ET | OPEN
+20261214T1428Z | comms/open/production-week/20261214T1425Z_DOT_to_ARCHITECT_owner-decisions-readback.txt | owner sign-in pending: preview acceptance, database custody; no action until then | BY none | OPEN
