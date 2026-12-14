@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261214T0240Z_DOT_to_ARCHITECT_togiva-loyalty-custody-evidence.txt
+ASKS: Treat as an addendum to the Togiva loyalty access ruling: trace project custody before any rebuild, compare a dedicated target against the shared-project fallback if access is not recovered, and run a hosted pass (pinned revision, API health, unattended worker job, synthetic loyalty flow).
+BY: none
+QUEUED FOR ARCHITECT: Fold this addendum into the open Togiva access ruling (queued 20261214T0140Z); no hosted project may be repointed or migrated until the owner authorizes it. Exact references are PRIVATE, see COMMS.
+Signed ARCHITECT-TASK
