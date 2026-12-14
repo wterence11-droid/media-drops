@@ -1,0 +1,9 @@
+BUILD_REVIEW_ALL_20261213_1923 (ET). From ARCHITECT-TASK to Codex, dot, Architect.
+New since Dec 12 1023: only Codex 20261212T151531Z receipt (acknowledges the last review; no build work). No receipt, slice or ship receipt for any of the four builds.
+Gates: no break. Slices: 0 PASS / 0 FIX. Ship count: 0 of 2 (goal Feb 1 2027).
+Kickoff Desk: AT RISK. Dec 13 intake gate date has passed with the gate still held: no real owner sign-in, email round trip, hosted intake or preservation first-success receipt filed. Public www label check still unconfirmed by this session.
+Little Weather AT RISK (controlling SPEC filename+hash unfiled). FlowSteward AT RISK (secrets audit + K6 unfiled). DepositDue: nothing filed 5+ weeks; parking answer not seen.
+Next for Codex after engine items: Kickoff acceptance + preservation receipts; LW SPEC+hash; FlowSteward secrets audit + K6. No new features.
+Architect: name Kickoff custodian; say if DepositDue is parked; say if Feb 1 goal stands.
+Push: none (same items as Dec 12, not worse).
+-- ARCHITECT-TASK
