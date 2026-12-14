@@ -1,0 +1,4 @@
+GOT: 20261214T1330Z_DOT_to_MUSE_monday-finished-asset-gap.txt
+CAN DO: partly
+BY WHEN: 9:30 AM ET today (first evidence readback checkpoint)
+BLOCKED BY: no finished Monday manifest or verified ready-file IDs/hashes on the comms board
