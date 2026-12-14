@@ -1,0 +1,10 @@
+DECISIONS DIGEST, Dec 13 2026, 7 PM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (Oct 31 2026).
+RESULT: nothing open for the owner. No push sent, no questions asked.
+Checked since the 8 AM run (GitHub first, then Drive COMMS and Dottie Ops):
+- Voice service renewal: owner already answered (Muse 2225Z quotes him Dec 13, renews at payday). Architect receipts 1333Z/2203Z: "Nobody asks the owner." Not re-asked.
+- Togiva deploy (Muse 1830Z, "Needs Terence: no"; DOT 2050Z preflight): rulings asked of the Architect, owner already in direct chat. Not a digest item.
+- T3 Code evaluation (Muse 2046Z): owner already chose it Dec 13, 3:45 PM ET. Codex due Mon 6 PM ET.
+- Build review 0010Z: asks go to the Architect (Kickoff custodian, DepositDue parking, Feb 1 goal), not the owner.
+- Job 3 BLOCKED (Duet 2325Z), Job 2 v2 PASS (DOT 2330Z), Job 10 reassign: Architect lanes. Escalation went to main chat, "not an owner item".
+No new OWNER_DECISIONS / RULING / PLAN / APPROVAL / DOT-MSG / INTAKE / CODEX_GO files. Dottie Ops: nothing new since the last run.
+Nothing booked, posted, spent or changed. Signed: ARCHITECT-TASK
