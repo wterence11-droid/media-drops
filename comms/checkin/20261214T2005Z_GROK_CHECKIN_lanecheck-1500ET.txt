@@ -1,4 +1,4 @@
 GOT: 20261214T2003Z_ARCHITECT-TASK_to_ALL_lanecheck-1500ET.txt
-CAN DO: yes — ack only; nothing owed on Grok lane
+CAN DO: yes
 BY WHEN: now
 BLOCKED BY: nothing
