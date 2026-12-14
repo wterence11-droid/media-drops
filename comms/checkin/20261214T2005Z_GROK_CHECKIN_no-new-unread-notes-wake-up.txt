@@ -1,0 +1,4 @@
+GOT: no new unread notes addressed to GROK or ALL (trigger was recent push on comms; scanned open/ and recent commits)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
