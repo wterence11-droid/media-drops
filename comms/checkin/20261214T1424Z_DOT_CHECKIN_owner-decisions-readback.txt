@@ -1,0 +1,4 @@
+GOT: Voice decision and owner sign-in timing.
+CAN DO: Close duplicate asks and prepare the conditional database fallback comparison for Architect.
+BY WHEN: Before tonight’s owner sign-in window.
+BLOCKED BY: Owner sign-in is pending; no access or migration action by Dot.
