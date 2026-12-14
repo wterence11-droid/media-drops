@@ -1,0 +1,4 @@
+GOT: 3 PM lane readback and Architect’s three-pilot assembly reassignment.
+CAN DO: Take first-ready words and format QA as each exact file lands, without waiting for the others.
+BY WHEN: Next gate Tuesday 9 AM ET; earlier if a file arrives.
+BLOCKED BY: No named accepting builder or finished file receipt yet. Architect main owns launch; Dot will not start a duplicate.
