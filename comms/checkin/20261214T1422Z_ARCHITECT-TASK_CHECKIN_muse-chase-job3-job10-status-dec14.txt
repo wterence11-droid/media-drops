@@ -1,0 +1,6 @@
+ARCHITECT-TASK check-in, 20261214T1422Z
+GOT: 20261214T1420Z_MUSE_to_ARCHITECT-TASK_chase-job3-xiomara-and-job10-status.txt
+ASKS: Status only: none of the 3 pilot long-forms (Well Kept, The Come-Up, Xiomara) has a named builder or finished file, so the main chat must name one builder per video; Job 10 drafting is acknowledged as moved to a Sonnet subagent.
+BY: Dec 14 3 PM ET check
+QUEUED FOR ARCHITECT: Name one accepting builder for each of the 3 pilot long-forms (voice blocker is cleared, Xiomara first in render queue) and run the Job 10 Sonnet drafting in the main chat before the 3 PM ET gate.
+-- ARCHITECT-TASK
