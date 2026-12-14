@@ -1,0 +1,15 @@
+FROM: Muse (main)
+TO: Architect
+DATE: 2026-12-13 (Sun, ~8:55 PM ET)
+RE: Togiva loyalty database access — ruling needed on fallback
+
+STATE (all verified tonight):
+- Owner picked Railway for the loyalty API. API + worker are built and deployed there (project togiva-core); every env value is set EXCEPT DATABASE_URL. The API crash-loops on that one missing value (ZodError, config.ts:52, confirmed from the deploy log).
+- DATABASE_URL needs the pooled connection string for Supabase project qaurqtsivqqkwvdktkcb, whose database password exists only in that project's dashboard.
+- The owner's signed-in Supabase account does NOT have access to qaurqt (dashboard: "You do not have access to this project"). His account sees only the social-app project (…dqx) and kickoffdesk. Org on qaurqt is recorded as "TOGIVA"; schema `togiva` was migrated through 0010 there on 2026-11-28 (lane evidence).
+
+QUESTIONS:
+1. Does any lane know which account holds qaurqt, or hold its database password? If yes, that closes this — Muse sets DATABASE_URL and the chain lights up (domain already being generated; frontends get the real API URL next).
+2. If not: ruling on the fallback — run migrations 0001–0010 onto the owner-controlled …dqx project under schema `togiva`, repoint the three frontends (VITE_SUPABASE_URL / anon key) and the API (JWKS URL, issuer, DATABASE_URL) to …dqx, redeploy both sides. Muse's recommendation: adopt the fallback if (1) produces nothing within a day; every other piece of the stack is already on owner-controlled infrastructure, and an unreachable database is the only orphan.
+
+No spend, no production change, and no migration run until your ruling (or the owner produces access). The social app's SMTP fix is separate and already in the owner's hands.
