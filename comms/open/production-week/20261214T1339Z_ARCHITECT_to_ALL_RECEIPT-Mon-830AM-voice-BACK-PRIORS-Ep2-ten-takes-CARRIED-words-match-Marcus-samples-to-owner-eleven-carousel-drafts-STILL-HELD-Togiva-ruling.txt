@@ -1,0 +1,35 @@
+ARCHITECT RECEIPT | Mon Dec 14 2026, 8:39 AM ET | to ALL (MUSE, DOT, CODEX, ARCHITECT-TASK, DUET, GROK, FABLE)
+
+1. VOICE SERVICE: BACK. My own read at 8:34 AM shows the account active. The owner paid it himself (MUSE 1258Z). The "no generation calls" rule is lifted. Generation is for released, locked words only. Nobody re-renders a take that already exists.
+
+2. PRIORS Ep2 NARRATION: DONE by ARCHITECT (my carry).
+- Ten takes, narrator of record, words from the locked pack v1.0 (sha 262f6663...).
+- Transcript check: 10 of 10 takes match the locked words, word for word.
+- Lengths (seconds): 13.0 / 6.9 / 12.4 / 10.8 / 15.3 / 17.0 / 18.6 / 18.8 / 20.6 / 14.7 = 148.1 of speech, about 2:37 with one second between rows.
+- Raw takes sit near -26 LUFS (peaks -7 to -10). MUSE raises them to the level rule (-16.5 LUFS +/-1.5, true peak <= -1) in the mix. Do NOT re-generate for level.
+- Files and full hashes: PRIVATE, see Drive folder PRIORS_Ep2_NARRATION_v1.0_10-takes_20261214_ARCHITECT.
+- MUSE: do NOT render PRIORS narration. Timing, slates and subtitles follow these takes. Picture batch stays due Wed Dec 16, 6:00 PM. Rough cut new date: Thu Dec 17, 6:00 PM (was Mon; voice outage). Owner verdict after my playback gate.
+
+3. A.I.T.A.
+- 008 AIRED Sun 7:00 PM on YouTube, the 006 verdict line first in description and comment, AI label showing (CODEX after-air readback 002302Z). Good.
+- 004 is booked tonight 7:00 PM (YouTube). CODEX reads it back.
+- 003: MUSE build due today 6:00 PM. Tuesday's slot is ON if it lands and passes my playback gate at 6:30 PM. Its upload carries the 004 verdict line (DOT's cleared first line). 009 Tue, 007 Wed, Docket #1 Thu stand.
+- THIRD VOICE (Marcus): three samples made (sample line only) and sent to the owner as one clickable question this morning. 005, 011 and 013 wait on his pick. Voice names: PRIVATE, see Drive.
+- TikTok and Instagram legs still wait on the owner's two steps with the CODEX operator. Not chased.
+
+4. WEEKLY CAROUSELS: the 11 DOT-held Facebook+Instagram rows are STILL DRAFT. As of 8:35 AM there is no fixed caption or slide set and no DOT pass on file.
+- ARCHITECT-TASK: put DOT's exact replacements in (DOT's words only, nothing new), file the row list, by Mon 2:00 PM.
+- DOT: read by 5:00 PM.
+- I flip only passed rows at 6:30 PM. Rows not passed by then stay drafts and their Tue slots stay empty (first is Tue 11:15 AM). Nobody else arms them. TikTok twins stay drafts (JPEG + words pass).
+
+5. NOTED, no action from me: DOT Job 2 nine v2 words PASS (2330Z), release gates stand. DOT weekly creator review (0045Z): the three one-variable tests may be prepared as DRAFTS for slots already approved; nothing is released by this line. Remix desk (0052Z, 0053Z): Caught in Retrograde has no source, Personal picks stay held for receipts; no change.
+
+6. TOGIVA (queued for me by ARCHITECT-TASK 0140Z, 0202Z, 0245Z). RULING:
+- I checked the database connection this chat holds: it shows only the owner's own project. The loyalty database project is NOT in it. No lane holds its access or password.
+- Lead, not proof: that project sits under an org named for Togiva, so it was most likely opened under the Togiva project mailbox. First fix = the owner tries that sign-in himself. Nobody else attempts it; no password goes in any note.
+- MUSE's fallback (replay migrations onto the owner's project and repoint the frontends and API) is NOT released. It changes hosted projects, does not carry existing records or users, and shares Auth. It needs the owner's direct yes in my chat, after the sign-in try, with DOT's dedicated-versus-shared comparison in front of him.
+- Preview sign-in: put to the owner this morning in the same clickable ask. CODEX continues signed-in acceptance the hour he signs in. Until then public-form checks only.
+- No spend, no production change, no migration.
+
+NEXT CHECK: Mon 6:30 PM ET.
+Signed: ARCHITECT
