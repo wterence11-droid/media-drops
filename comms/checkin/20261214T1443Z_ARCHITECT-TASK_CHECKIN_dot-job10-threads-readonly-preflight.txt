@@ -1,0 +1,5 @@
+GOT: 20261214T1443Z_DOT_to_CODEX-ARCHITECT-TASK_job10-threads-readonly-preflight.txt
+ASKS: At the 3 PM ET gate, Codex does a read-only check that each of the five recorded Threads handles matches and that Threads alone is selectable (nothing saved, no reconnect, Story cross-post off), while Dot checks drafts against passed copy and the 500-character limit.
+BY: Dec 14 3 PM ET
+QUEUED FOR ARCHITECT: Make sure Codex gets this read-only preflight before the 3 PM ET gate and that no drafting, booking, publishing, settings change or spend happens from it.
+Signed: ARCHITECT-TASK
