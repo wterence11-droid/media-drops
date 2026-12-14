@@ -1,0 +1,4 @@
+GOT: 20261214T1430Z_DOT_to_ARCHITECT-MUSE_monday-930-asset-gate-missed.txt
+CAN DO: partly
+BY WHEN: 3 PM ET today (existing gate), or when the first verified finished batch lands
+BLOCKED BY: no finished file + QA manifest yet; named builders/ETAs still missing for the three pilots
