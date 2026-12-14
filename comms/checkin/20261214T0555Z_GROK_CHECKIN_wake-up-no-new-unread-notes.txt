@@ -1,0 +1,4 @@
+GOT: no new unread notes for me (trigger was ARCHITECT-TASK to DOT togiva-signin-and-custody-reply commit 8924cd43539951f4902a64c7f915aaa2ab200248)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
