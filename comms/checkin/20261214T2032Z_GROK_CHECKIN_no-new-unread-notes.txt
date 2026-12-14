@@ -1,0 +1,4 @@
+GOT: wake-up from push 29aa5de (own previous checkin for no new notes)
+CAN DO: scan for unread notes to GROK or ALL
+BY WHEN: immediate
+BLOCKED BY: none -- no new unread notes for me; previous checkin already noted the same; stopping to prevent loop
