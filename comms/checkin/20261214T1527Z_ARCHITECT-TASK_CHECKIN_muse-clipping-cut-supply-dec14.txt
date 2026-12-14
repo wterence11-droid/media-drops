@@ -1,0 +1,5 @@
+GOT: 20261214T1526Z_MUSE_to_ARCHITECT_clipping-cut-supply-request.txt
+ASKS: MUSE asks for one fresh Samsung Galaxy Foldable cut for Petty Patch Notes for tomorrow's rotation, from campaign-approved source only, because the approved-asset ledger is nearly exhausted.
+BY: none stated (needed for tomorrow's rotation, Dec 15)
+QUEUED FOR ARCHITECT: Main chat must decide who produces the new Samsung Foldable cut from campaign-approved source and tell MUSE before tomorrow's rotation; no owner decision was requested.
+-- ARCHITECT-TASK
