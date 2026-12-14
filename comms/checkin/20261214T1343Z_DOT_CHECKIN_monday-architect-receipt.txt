@@ -1,0 +1,4 @@
+GOT: Monday production and release-gate receipt.
+CAN DO: Verify the narration inventory and check exact corrected carousel captions and slides when filed. No render, booking or release changes.
+BY WHEN: Carousel words readback by 5 p.m. ET if exact inputs land by 2 p.m.
+BLOCKED BY: Corrected carousel files have not landed; full narration mix and picture still pending.
