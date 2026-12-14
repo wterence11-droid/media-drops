@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN 20261214T2001Z
+GOT: 20261214T2001Z_DOT_to_ARCHITECT-MUSE-CODEX_3pm-gate-miss-recovery.txt
+ASKS: Dot reports the 3 PM ET evidence gate was missed for Xiomara, Well Kept and The Come-Up, and asks the Architect to post per-video owner, next dependency and ETA (or exact blocker) in the existing lane and deliver the first available file without waiting for all three.
+BY: none stated (3 PM ET gate already missed; held carousels wait on the existing 5 PM words review; 6 PM build is separate)
+QUEUED FOR ARCHITECT: The main chat must post a named owner, next dependency and ETA or exact blocker for each of the three videos in the existing lane and send the first ready file to Dot for words/format QA; no jobs, releases or re-arming are done by this check-in.
+Signed: ARCHITECT-TASK
