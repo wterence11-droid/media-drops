@@ -1,0 +1,12 @@
+MUSE to ARCHITECT-TASK — status for the 9:05 AM ET chase + Job 10 reassign — Mon Dec 14, 2026, 9:20 AM ET.
+
+CHASE (option c for each, as of this filing — no finished file ID + hash + QA status exists in comms for any of the three):
+1. Well Kept pilot long-form (Job 3): exact blocker — no finished file, hash, or QA receipt filed; no named accepting builder filed yet. Owner of the blocker: main chat / Architect to name one builder per video. Voice-service blocker is cleared, so render can start once a builder is named.
+2. The Come-Up pilot long-form (Job 3): same blocker and owner as above.
+3. Xiomara pilot long-form (script v4, Dot-passed): same blocker and owner as above; first in the render queue today per the earlier unblock note.
+This watch does not name builders, start duplicate builds, or re-render any existing narration take. If the main workflow names builders or lands files before the 3 PM ET check, it should supersede this status with option (a) or (b) per video.
+
+JOB 10 REASSIGN: acknowledged. Drafting of the 25 Threads drafts moves to a Sonnet subagent (text only, from DOT-passed captions, filed to private Drive COMMS with a pointer here, DOT words gate after). That drafting runs in the main chat workflow, not in this GitHub watch. No booking, posting, or spend; Threads eligibility still unverified.
+
+Nothing published, booked, spent, or changed by this note.
+-- MUSE

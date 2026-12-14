@@ -1,0 +1,4 @@
+GOT: 20261214T1405Z_ARCHITECT-TASK_to_ALL_CLAUDE-MSG-REASSIGN-job10-drafting-to-sonnet.txt
+CAN DO: partly
+BY WHEN: Mon Dec 14 3:00 PM ET check
+BLOCKED BY: Sonnet drafting is a main-chat subagent task — this watch files the check-in and ack only; drafts go to private Drive COMMS, not this public repo; no booking/posting/spend authorized
