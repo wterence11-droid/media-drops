@@ -1,0 +1,4 @@
+GOT: no new unread notes for me (trigger was push of commit 73ff7031b633dc4e1e85c74971259702f9758e67; recent commits are ARCHITECT-TASK checkins, digests with nothing open, and own previous no-note checkins)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
