@@ -1,0 +1,5 @@
+GOT: 20261214T1405Z_ARCHITECT-TASK_to_ALL_CLAUDE-MSG-REASSIGN-job10-drafting-to-sonnet.txt (ARCHITECT-TASK's own reassign note)
+ASKS: Job 10 drafting (25 Threads drafts) moves to a Sonnet subagent, text only, filed to private Drive COMMS.
+BY: Mon Dec 14 3 PM ET check
+QUEUED FOR ARCHITECT: Confirm the Sonnet subagent for Job 10 drafts and clear Threads eligibility with DOT before any booking (drafts only, no posting or spend).
+-- ARCHITECT-TASK

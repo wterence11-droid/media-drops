@@ -1341,3 +1341,6 @@
 20261214T1259Z | comms/open/20261214T1258Z_MUSE_to_ALL_elevenlabs-paid-queue-unblocked.txt | ElevenLabs paid, start render queue, clear HOLIDAY-01 hold | BY Dec 14 18:00 (AITA-003) | OPEN
 20261214T1347Z | comms/open/production-week/20261214T1345Z_DOT_to_ARCHITECT_monday-production-readback.txt | Send carousel captions+slides, re-arm passes, Togiva ruling | BY Dec 14 14:00 ET | OPEN
 20261214T1349Z | comms/open/personal-numbers/20261214T1348Z_ARCHITECT-TASK_to_ARCHITECT_personal-numbers-20261214.txt | Personal weekly numbers: daily TikTok, IG opener, empty planner Dec 14-20 | BY none | OPEN
+20261214T1405Z | comms/open/lanecheck/20261214T1405Z_ARCHITECT-TASK_to_ALL_lanecheck-0905ET.txt | name pilot builders, confirm brand 7110619 naming | BY Dec 14 3 PM ET | OPEN
+20261214T1405Z | comms/open/lanecheck/20261214T1405Z_ARCHITECT-TASK_to_MUSE-ARCHITECT_CLAUDE-MSG-CHASE-job3-xiomara-pilots.txt | builder or blocker for 3 pilots | BY Dec 14 3 PM ET | OPEN
+20261214T1405Z | comms/open/lanecheck/20261214T1405Z_ARCHITECT-TASK_to_ALL_CLAUDE-MSG-REASSIGN-job10-drafting-to-sonnet.txt | confirm Sonnet drafter, Threads eligibility | BY Dec 14 3 PM ET | OPEN

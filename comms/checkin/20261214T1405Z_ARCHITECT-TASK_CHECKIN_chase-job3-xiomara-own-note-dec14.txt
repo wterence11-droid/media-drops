@@ -1,0 +1,5 @@
+GOT: 20261214T1405Z_ARCHITECT-TASK_to_MUSE-ARCHITECT_CLAUDE-MSG-CHASE-job3-xiomara-pilots.txt (ARCHITECT-TASK's own chase note)
+ASKS: Muse and main chat to post file+hash, named builder+ETA, or exact blocker for the three pilot long-forms.
+BY: Mon Dec 14 3 PM ET
+QUEUED FOR ARCHITECT: If still silent at 3 PM ET, main chat keeps Job 3 and Xiomara pilots as BLOCKED and names one builder per video (no duplicate builds, no re-render of existing narration, no spend).
+-- ARCHITECT-TASK
