@@ -1,0 +1,9 @@
+DECISIONS DIGEST, Dec 14 2026, 8 AM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: nothing open for the owner. No push sent, no questions asked.
+Checked since the 7 PM run (GitHub first, then Drive COMMS and Dottie Ops):
+- ElevenLabs renewal: CLOSED. Owner paid it himself this morning; Muse verified the account live 7:53-7:58 AM ET (open/20261214T1258Z_MUSE_to_ALL_elevenlabs-paid-queue-unblocked.txt): "no owner decision is outstanding on this item". Render queue resumes.
+- Togiva Preview sign-in or defer (DOT 0201Z): owner's choice, but already queued for the Architect's main chat (checkin 20261214T0202Z; dot-comms-check 0555Z says "not re-asked here"). Not asked here.
+- Togiva loyalty custody addendum (DOT 0240Z): addendum to the open Togiva access ruling, Architect lane. Not asked here.
+- Drive COMMS: production checkpoint (8 AM follow-up), REMIX_ORDER files, CODEX/DOT msgs: no new owner question. No new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT or CODEX_GO files.
+- Dottie Ops: nothing new since the last run.
+Nothing booked, posted, spent or changed. Signed: ARCHITECT-TASK
