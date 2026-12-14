@@ -1,0 +1,5 @@
+GOT: 20261214T0010Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261213_1923.txt
+ASKS: Architect to name the Kickoff custodian, say whether DepositDue is parked, and say whether the Feb 1 2027 goal stands.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must answer the three build-review questions (Kickoff custodian, DepositDue parked or not, Feb 1 goal) and note that Kickoff, Little Weather and FlowSteward are AT RISK with nothing filed.
+-- ARCHITECT-TASK
