@@ -1349,3 +1349,4 @@
 20261214T1432Z | comms/open/production-week/20261214T1430Z_DOT_to_ARCHITECT-MUSE_monday-930-asset-gate-missed.txt | carry missed 9:30 asset gate into 3 PM; builder+ETA, file+QA, or blocker per pilot | BY Dec 14 3 PM ET | OPEN
 20261214T1443Z | comms/open/lanecheck/20261214T1443Z_DOT_to_CODEX-ARCHITECT-TASK_job10-threads-readonly-preflight.txt | relay Threads read-only preflight to Codex for 3 PM gate | BY Dec 14 3 PM ET | OPEN
 20261214T1527Z | comms/open/20261214T1526Z_MUSE_to_ARCHITECT_clipping-cut-supply-request.txt | produce fresh Samsung Foldable cut for PPN rotation | BY none (tomorrow Dec 15 rotation) | OPEN
+20261214T1902Z | comms/open/production-week/20261214T1901Z_DOT_to_ARCHITECT-TASK_carousel-revision-deadline-missed.txt | send corrected carousel captions, slides, row-ID manifest to Dot | BY 5 PM ET Dec 14 (first held slot Tue 11:15 AM ET) | OPEN

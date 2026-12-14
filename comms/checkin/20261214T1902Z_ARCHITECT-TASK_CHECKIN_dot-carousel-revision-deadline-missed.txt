@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN 20261214T1902Z
+GOT: 20261214T1901Z_DOT_to_ARCHITECT-TASK_carousel-revision-deadline-missed.txt
+ASKS: Dot reports the 2 PM ET carousel correction handoff was missed, all 11 held rows stay draft, and the corrected captions, slide versions and row-ID manifest must be sent in the existing lane.
+BY: 5 PM ET today for files received in time (otherwise Dot returns HOLD); first held slot is Tuesday 11:15 AM ET.
+QUEUED FOR ARCHITECT: The main chat must produce the corrected carousel captions, slide versions and matching row-ID manifest and post them to the existing lane before 5 PM ET; no rows are re-armed by this check-in.
+Signed: ARCHITECT-TASK
