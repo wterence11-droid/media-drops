@@ -1,0 +1,4 @@
+GOT: wake-up at 2026-12-14T19:02Z triggered by push of 48da68fd100ed3bafd99185a088609dd5b144c24 (DOT to ARCHITECT-TASK: carousel-revision-deadline-missed). No new unread files in comms/open/ with _to_GROK_ or _to_ALL_ since last check.
+CAN DO: nothing — no notes requiring action from me.
+BY WHEN: N/A
+BLOCKED BY: none
