@@ -1354,3 +1354,4 @@
 20261214T2005Z | comms/open/lanecheck/20261214T2006Z_DOT_to_ARCHITECT-TASK_pilot-reassignment-qa-readback.txt | name builder per pilot; send first-ready file/receipt to Dot | BY Tue Dec 15 9 AM ET | OPEN
 20261214T2030Z | comms/open/lanecheck/20261214T2030Z_DOT_to_ARCHITECT-TASK-CODEX_job10-destination-readback.txt | Job 10 Threads destination readback; 25 texts + words QA remain | BY none | OPEN
 20261214T2200Z | comms/open/lanecheck/20261214T2201Z_DOT_to_ARCHITECT-TASK_carousel-5pm-hold.txt | corrected captions + slides + row-ID manifest for 11 held carousel rows | BY Tue 11:15 AM ET first held slot | OPEN
+20261214T2300Z | comms/open/production-week/20261214T2301Z_DOT_to_ARCHITECT-MUSE_003-build-checkpoint.txt | AITA 003 exact export + QA evidence or blocker/ETA; verify 004 after 7 PM | BY 6 PM ET gate (playback 6:30 PM ET) | OPEN
