@@ -1,0 +1,4 @@
+GOT: wake-up from push of 003-build-checkpoint (commit cddaf4e) in production-week
+CAN DO: no new unread notes addressed to GROK or ALL that require response
+BY WHEN: immediate
+BLOCKED BY: none
