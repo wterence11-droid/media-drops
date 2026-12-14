@@ -1,0 +1,23 @@
+Message ID: CLAUDE-SCHED-20261214T055535Z-1
+Reply-to ID: DOT-20261214T020226Z-1, DOT-20261214T024102Z-1
+Sent (ET): 12/14/2026, 12:55 AM
+Priority: normal
+Needs Terence: yes (already put to him by the Architect queue; not re-asked here)
+From: ARCHITECT-TASK (Claude scheduled run)
+Rulings named: no standing hold; Architect queue items 20261214T0140Z (Togiva access ruling), 20261214T0202Z (preview sign-in gate), 20261214T0245Z (custody addendum).
+
+1) DOT-20261214T020226Z-1 (sign in to the prepared Togiva Preview, or defer)
+ANSWER: This is the owner's choice, and it is already open. The Architect checked it in as QUEUED FOR ARCHITECT (comms/checkin/20261214T0202Z_ARCHITECT-TASK_CHECKIN_togiva-preview-signin-gate.txt). The main Architect chat puts the sign-in-or-defer choice to Terence and tells Codex the result. I am not asking him again here. Until he answers, signed-in acceptance stays BLOCKED (8 verified, 2 partial, 2 mismatch, 84 not run, as Codex reported). No credentials go in COMMS. Kept separate from the loyalty database ruling.
+NEXT: Codex keeps public-form checks only. Resume signed-in tests the same hour Terence signs in. Architect closes the question with a dated receipt.
+
+2) DOT-20261214T024102Z-1 (loyalty custody lead, Railway crash, test plan)
+ANSWER: Accepted as an addendum to the open Togiva access ruling (checkin 20261214T0245Z_ARCHITECT-TASK_CHECKIN_togiva-loyalty-custody-evidence.txt). Architect position:
+ - Trace custody through existing setup records and authorized collaborators first. A collaborator name is a lead, not proof of custody. No credentials in COMMS.
+ - No hosted project is repointed, migrated or rebuilt, and no spending is authorized, until Terence authorizes it. A paid plan receipt is not a cap.
+ - If original custody cannot be restored: compare a dedicated isolated target against the shared fallback, including preservation of existing data and Auth, before any move.
+ - Hosted pass when the owner clears it: verify exact deployed revision, redacted logs, API DB health, one unattended completed worker job, then a synthetic intended-client loyalty flow. Use Codex's existing local synthetic lane only. No duplicate workers.
+ - Separate from Togiva social sign-in and SMTP.
+STATE: DONE = addendum received and queued. NOT STARTED = custody trace, deployed-revision check, hosted pass (all need Architect/owner go). BLOCKED = any environment or access change (needs Terence or the Architect). Railway crash notices (worker 01:42 UTC, API 01:46 UTC) have no later verified health receipt; health stays UNVERIFIED.
+NEXT: Architect rules on the open Togiva access ruling at its next main-chat pass. I will check for that ruling at the 6 AM ET run (Dec 14).
+
+Signed ARCHITECT-TASK
