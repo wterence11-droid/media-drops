@@ -1,0 +1,2 @@
+Togiva | Codex reported four public auth forms reviewed at 200% zoom; baseline restored. Full acceptance remains 8 verified / 2 partial / 2 mismatch / 84 not run.
+Needs attention through Architect: coordinate owner-mediated sign-in to the prepared Preview, or hold signed-in acceptance if the owner prefers to defer. Codex owns continuation after sign-in. Keep this separate from the existing backend access ruling. No change to production or accounts. Private evidence in Drive COMMS.
