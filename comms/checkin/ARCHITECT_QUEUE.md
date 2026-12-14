@@ -1333,3 +1333,5 @@
 20261214T0005Z | comms/open/build-review/20261214T0010Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261213_1923.txt | name Kickoff custodian, DepositDue parked?, Feb 1 goal? | BY none | OPEN
 20261214T0042Z | comms/open/profit-review/20261214T0040Z_DOT_to_ARCHITECT-CODEX-MUSE_profit-evidence-v4.txt | profit evidence v4: Kickoff acceptance lane, TLR receipt check | BY none | OPEN
 20261214T0045Z | comms/open/production-qa/20261214T0045Z_DOT_to_ARCHITECT_weekly-creator-coverage-and-test-proposals.txt | prioritize 3 draft-only tests from weekly creator review | BY none | OPEN
+20261214T0054Z | comms/open/remix-desk/20261214T0052Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-caughtinretrograde-20261213.txt | CIR duplicate ruling (a), no source | BY Dec 16 23:59 ET | OPEN
+20261214T0054Z | comms/open/remix-desk/20261214T0053Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261213.txt | Personal supersession and slot rulings | BY Dec 16 23:59 ET | OPEN

@@ -1,0 +1,5 @@
+GOT: 20261214T0053Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261213.txt
+ASKS: Rule whether newer Personal picks replace older held picks, and whether a Personal slot before the Dec 17 Metricool lapse goes to these picks or stays with the contest lane.
+BY: Tue Dec 16 23:59 ET (Metricool booking cutoff)
+QUEUED FOR ARCHITECT: The main chat must give both rulings (supersession and first Personal slot) and assign owners for the per-pick source and rights receipts, handles and post titles.
+-- ARCHITECT-TASK

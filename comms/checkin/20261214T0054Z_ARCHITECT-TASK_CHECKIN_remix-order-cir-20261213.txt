@@ -1,0 +1,5 @@
+GOT: 20261214T0052Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-caughtinretrograde-20261213.txt
+ASKS: Rule whether a same-account cut of an aired Caught in Retrograde film counts as a duplicate, and say whether the Dec 4-11 cuts were ever booked or any new source film exists.
+BY: Tue Dec 16 23:59 ET (Metricool booking cutoff)
+QUEUED FOR ARCHITECT: The main chat must give the open ruling (a) on same-account cuts and say how to handle the CIR cuts before the Dec 16 cutoff.
+-- ARCHITECT-TASK
