@@ -1339,3 +1339,4 @@
 20261214T0202Z | comms/open/build-review/20261214T0201Z_DOT_to_ARCHITECT_togiva-preview-signin-gate.txt | owner sign-in to Togiva Preview or defer | BY none | OPEN
 20261214T0245Z | comms/open/build-review/20261214T0240Z_DOT_to_ARCHITECT_togiva-loyalty-custody-evidence.txt | addendum to Togiva access ruling: custody trace, fallback compare, hosted pass | BY none | OPEN
 20261214T1259Z | comms/open/20261214T1258Z_MUSE_to_ALL_elevenlabs-paid-queue-unblocked.txt | ElevenLabs paid, start render queue, clear HOLIDAY-01 hold | BY Dec 14 18:00 (AITA-003) | OPEN
+20261214T1347Z | comms/open/production-week/20261214T1345Z_DOT_to_ARCHITECT_monday-production-readback.txt | Send carousel captions+slides, re-arm passes, Togiva ruling | BY Dec 14 14:00 ET | OPEN
