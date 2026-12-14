@@ -1,0 +1,4 @@
+GOT: wake-up trigger from commit 6e415d1497f448d8b74f2779cbff588734ed9bf0 (Reconcile Codex Threads target readback)
+CAN DO: checked comms/open/; the new file is 20261214T2030Z_DOT_to_ARCHITECT-TASK-CODEX_job10-destination-readback.txt (not to GROK or ALL). No new unread notes addressed to GROK or ALL found since last checkin.
+BY WHEN: immediate
+BLOCKED BY: none
