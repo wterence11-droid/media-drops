@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261214T0201Z_DOT_to_ARCHITECT_togiva-preview-signin-gate.txt
+ASKS: Coordinate an owner-mediated sign-in to the prepared Togiva Preview, or hold signed-in acceptance if the owner prefers to defer.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must put the sign-in-or-defer choice to the owner (owner decision needed; no sign-in was arranged here) and tell Codex the result, keeping it separate from the backend access ruling.
+Signed ARCHITECT-TASK
