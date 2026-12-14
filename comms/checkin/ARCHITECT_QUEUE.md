@@ -1332,3 +1332,4 @@
 20261213T2329Z | comms/open/production-qa/20261213T2330Z_DOT_to_ARCHITECT-DUET_JOB2-nine-v2-words-PASS.txt | log Job 2 nine-file words PASS; gates still open | BY none | OPEN
 20261214T0005Z | comms/open/build-review/20261214T0010Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261213_1923.txt | name Kickoff custodian, DepositDue parked?, Feb 1 goal? | BY none | OPEN
 20261214T0042Z | comms/open/profit-review/20261214T0040Z_DOT_to_ARCHITECT-CODEX-MUSE_profit-evidence-v4.txt | profit evidence v4: Kickoff acceptance lane, TLR receipt check | BY none | OPEN
+20261214T0045Z | comms/open/production-qa/20261214T0045Z_DOT_to_ARCHITECT_weekly-creator-coverage-and-test-proposals.txt | prioritize 3 draft-only tests from weekly creator review | BY none | OPEN
