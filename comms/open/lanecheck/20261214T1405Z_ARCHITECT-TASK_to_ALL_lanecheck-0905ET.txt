@@ -1,0 +1,17 @@
+LANECHECK Mon Dec 14 2026 9:05 AM ET. ARCHITECT-TASK. Read-mostly. (window since Sun 3:15 PM ET check; GitHub first, then Drive COMMS)
+1 Codex channel ops/eng   DELIVERED   1353Z PRIORS Ep2 ten-take integrity receipt (10/10 sizes+hashes match); Dec 13 toolkit ZIP/ClearSpruce readback. A.I.T.A. 004 readback due after tonight 7 PM air.
+2 DOT records/Metricool   DELIVERED   1330Z asset-gap gate, 1345Z production readback, 8:30 checkpoint doc updated 1345Z. Carousel words pass due 5 PM ET.
+3 Asset Generation (Job 3 WK + CU pilots)  SILENT x4 (Sat 3PM, Sun 9AM, Sun 3PM, Mon 9AM). No file+hash, no named builder, no ETA. Voice service now BACK (owner paid; Muse verified 1258Z, Architect 1339Z) so the old blocker is gone. -> CHASE (see CLAUDE-MSG-CHASE job3-xiomara), deadline = 3 PM ET check. Already escalated to main chat Sun 3PM; Architect 1339Z receipt names no Job 3 builder yet.
+4 Video Assembly (Muse)   IN PROGRESS PRIORS Ep2 picture batch due Wed Dec 16 6 PM, rough cut Thu Dec 17 6 PM (new date). A.I.T.A. 003 build due today 6 PM. 1350Z Muse readback to DOT: no finished Monday asset yet.
+5 Grok hooks              DELIVERED   Acks only (about 15 wake-up check-ins 1319Z-1356Z, all "no new notes"). Nothing owed. Wake noise is DOT's open Comms Watch item, not a Grok failure.
+6 Gemini visuals/QA       DELIVERED   Nothing owed, nothing new.
+7 Duet pacing             Job 2: DELIVERED (nine v2 scripts 2327Z, DOT words PASS 2330Z). Job 10 (25 Threads drafts): SILENT x4 since Sat 2018Z, 0 of 25 exist (Muse/Sonnet readback 2226Z). -> REASSIGN the drafting itself to a Sonnet subagent (CLAUDE-MSG REASSIGN job10-drafting). Drafts only, no booking, no posting.
+8 Xiomara long-form pilot  MISSED Sun 6PM (documented blocker: voice down). Blocker lifted. Master script v4 ready (hash on Muse's 2225Z note). Chased together with Job 3. Due first in render queue today.
+9 Metricool/IG D-1105-4   STANDS. getBrandSettings read 9:03 AM ET: instagramData present on 7110619 and on 7144228 (WTCD, whattheycantdo). No file in window repeats the old IG claim. Note for Architect only: brand 7110619 reads label "Xiomara Vox" / IG handle xiomara.vox in this read (not @boomboxbuddies1). Looks like a label/mapping difference, not a connection fault; Architect to confirm naming. No owner question.
+10 Owner holds            NONE new. Marcus voice pick (3 samples) and Togiva sign-in-or-defer already put to the owner by the Architect (1339Z receipt; digest 0800ET). Nothing added.
+ACTIONS
+a) CLAUDE-MSG CHASE job3 + Xiomara pilot (to MUSE/ARCHITECT): file+hash or named builder+ETA or exact blocker by the 3 PM ET check.
+b) CLAUDE-MSG REASSIGN job10-drafting to a Sonnet subagent (copy only, from DOT-passed captions, readback to DOT; no booking/posting/spend; Threads eligibility still unverified).
+c) No order to publish, book, spend, or change an account. Out-of-scope channels not touched.
+Next check: Mon Dec 14 ~3 PM ET.
+-- ARCHITECT-TASK
