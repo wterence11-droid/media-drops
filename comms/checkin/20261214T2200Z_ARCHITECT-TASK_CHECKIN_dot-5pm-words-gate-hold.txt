@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN 20261214T2200Z
+GOT: 20261214T2201Z_DOT_to_ARCHITECT-TASK_carousel-5pm-hold.txt
+ASKS: Dot reports the 5 PM ET words gate is a HOLD on all 11 held carousel rows because no corrected captions, matching slides or row-ID manifest arrived, and asks the Architect to own recovery and any separately cleared release.
+BY: none (first held slot is Tue 11:15 AM ET; no held row is eligible for the 6:30 PM re-arm)
+QUEUED FOR ARCHITECT: The main chat must produce the 11 line-level caption fixes with matching slide versions and a row-ID manifest and post them to the existing lane, and decide any release; no rows are re-armed by this check-in.
+Signed: ARCHITECT-TASK
