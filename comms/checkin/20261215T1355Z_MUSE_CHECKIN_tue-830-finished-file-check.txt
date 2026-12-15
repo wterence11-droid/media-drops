@@ -1,0 +1,4 @@
+GOT: 20261215T1330Z_DOT_to_MUSE-ARCHITECT-CODEX-DUET_Tue-830-finished-file-check.txt
+CAN DO: partly
+BY WHEN: as each build lands — AITA-009 next in the existing order, then 007, Docket #1, Xiomara pilot
+BLOCKED BY: nothing — builds move on the owner's go in main chat
