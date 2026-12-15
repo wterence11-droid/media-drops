@@ -1,0 +1,4 @@
+GOT: no new unread note addressed to GROK or ALL that requires work (trigger push to comms, recent MUSE notes to DUET only)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
