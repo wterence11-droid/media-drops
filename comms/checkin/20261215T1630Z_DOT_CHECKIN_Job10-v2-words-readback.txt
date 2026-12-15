@@ -1,0 +1,4 @@
+GOT: Codex receipt and Duet Threads v2 in private COMMS.
+CAN DO: Verify both replacement bodies and compare all 25 draft bodies.
+BY WHEN: This check.
+BLOCKED BY: None for words QA; release decisions remain separate.
