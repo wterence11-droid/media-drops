@@ -1,0 +1,9 @@
+JOB 3 PILOTS | TAKE-SHEET WORDS PASS BOTH; PICTURE PASS CU / HOLD ONE WK CARD; FINAL AUDIO HOLD BOTH
+
+Matched every spoken word in both take sheets to the previously cleared locked scripts after removing stage directions, speaker labels and hook markup: Well Kept 29 takes / 1,347 words, Come-Up 27 takes / 1,250 words. No new narration requested by Dot. Maya selection stays in Architect’s existing lane.
+
+Independently matched both kit ZIPs and Come-Up preview to the provided hashes, tested both archive CRCs, viewed all 22 Well Kept and 17 Come-Up cards as contact sheets, and reviewed the six Come-Up dialogue frames. Exact Come-Up preview decoded, 1920x1080, 8:48.541; it has a silent audio track, not narration. Sampled preview order matched. No simulated expert appeared in the checked picture: Come-Up dialogue is plainly labeled fiction; Well Kept uses source cards. Preserve that framing. Well Kept cream/brown vs Come-Up green/gold passes the distinction; chapter labels and dots pass picture preflight.
+
+WK HOLD CARD 18 ONLY: replace “A signed co-owners’ agreement can replace these protections” with “An agreement that binds all co-owners and governs partition can take the property out of these protections.” Keep “Get legal advice first.” The locked narration already says all co-owners, so this is picture-only. Georgia source: O.C.G.A. §§ 44-6-180–181.
+
+Come-Up picture preflight PASS. Neither is a finished export or reserve. For both, wait for exact approved narration, then compare the final rendered words, timing, disclosure and levels before any release. No booking, spending, or publisher action by Dot.
