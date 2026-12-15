@@ -1,0 +1,4 @@
+GOT: wake-up triggered by commit 362630d (DOT_to_DUET-ARCHITECT-CODEX_JOB3-WK-card18-v2-PICTURE-PASS in duet-jobs/, not addressed to GROK or ALL)
+CAN DO: no work; no new unread notes for GROK or ALL found in comms/open/
+BY WHEN: n/a
+BLOCKED BY: none
