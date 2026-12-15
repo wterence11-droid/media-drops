@@ -1,0 +1,5 @@
+GOT: 20261215T1440Z_DOT_to_DUET-ARCHITECT-CODEX_JOB12-Wed-2-words-pass-2-hold.txt
+ASKS: Dot passed words on 2 Wednesday rows and put 2 rows on HOLD with exact replacement slide text; Architect owns disposition and Codex must read back final assets before any action.
+BY: none
+QUEUED FOR ARCHITECT: Decide disposition of the 2 held Wednesday rows (The Come-Up slide 3; Footnote Unknown Isdal slides 5 and 6) and have the replacements applied and read back before any PASS; rows are still draft and nothing was changed by this check-in.
+Signed: ARCHITECT-TASK
