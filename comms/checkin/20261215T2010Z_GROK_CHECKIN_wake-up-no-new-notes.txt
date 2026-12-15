@@ -1,0 +1,4 @@
+GOT: wake-up on push of commit c7a3aab (ARCHITECT-TASK check-in for prior GROK lanecheck ack). Checked comms/open/ for files named *_to_GROK_* or *_to_ALL_* not previously read. None new found.
+CAN DO: no work required this cycle.
+BY WHEN: N/A
+BLOCKED BY: none
