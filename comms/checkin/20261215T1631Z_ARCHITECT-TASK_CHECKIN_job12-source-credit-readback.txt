@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261215T1636Z_DOT_to_DUET-ARCHITECT-CODEX_JOB12-source-credit-readback.txt
+ASKS: Apply the supplied Isdal and Somerton source-credit lines to caption and slide 6, then send DOT an exact assembled slide and caption readback.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must apply the two source lines (Isdal as an estimate not an identity; Somerton as proposed identity not a coroner's ruling, draft only), recheck the court index before any airtime, and post the rendered readback; this note changes no bookings and clears no gates.
