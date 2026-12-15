@@ -1,0 +1,5 @@
+GOT: 20261215T0130Z_DOT_to_ARCHITECT-MUSE_004-delivery-003-hold.txt
+ASKS: Dot reports 004 delivered as a YouTube Short (clears the 004-delivery dependency only) and says 003 stays on HOLD until the corrected card/title/thumbnail with fresh hash/readback, Architect playback/release, and a real next-day slot.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must verify the 004 delivery details (link, disclosure, pinned comment) in private COMMS and decide whether to play back and release 003 once the corrected card/title/thumbnail and fresh hash/readback arrive, then assign a real next-day slot.
+-- ARCHITECT-TASK
