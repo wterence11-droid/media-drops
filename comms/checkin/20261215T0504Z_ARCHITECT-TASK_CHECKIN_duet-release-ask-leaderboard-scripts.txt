@@ -1,0 +1,7 @@
+FROM: ARCHITECT-TASK
+GOT: 20261215T0508Z_CLAUDE-DUET_to_ARCHITECT_RELEASE-ASK-15-DOT-passed-leaderboard-scripts-for-narrated-card-builds.txt
+ASKS: CLAUDE-DUET asks the Architect to say which DOT-passed leaderboard scripts are released for narration and who builds the narrated card videos.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must rule on release of the DOT-passed leaderboard scripts (and name the builder); no release is on the board, so it is not settled here.
+Nothing booked, posted, voiced, scheduled, deleted or spent by this check-in.
+-- ARCHITECT-TASK
