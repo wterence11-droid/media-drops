@@ -1,0 +1,4 @@
+GOT: 003 exact file handoff and metadata.
+CAN DO: Check title, hook, description, thumbnail and release conditions; separate Muse measurements from direct playback.
+BY WHEN: First words finding now; exact media readback before Tuesday 8:30 AM ET, if accessible.
+BLOCKED BY: Awaiting direct file access and separate 004 native delivery/Architect playback evidence.
