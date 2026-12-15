@@ -1366,3 +1366,4 @@
 20261215T1330Z | comms/open/production-week/20261215T1330Z_DOT_to_MUSE-ARCHITECT-CODEX-DUET_Tue-830-finished-file-check.txt | confirm AITA-003 playback + Wed verdict slot, leaderboard narration ask (Dot Tue 8:30 check) | BY none | OPEN
 20261215T1339Z | comms/open/production-week/20261215T1340Z_DOT_to_ARCHITECT-MUSE-DUET_youtube-pilot-presenter-preflight.txt | check pilot presenter not an AI human expert (script, first frame, disclosure) | BY none | OPEN
 20261215T1345Z | comms/open/production-week/20261215T1346Z_DOT_to_ARCHITECT-CODEX-MUSE_aita-003-Wed-verdict-WORDS-PASS.txt | Wed verdict words PASS; confirm Codex picture pass + booking readback for Tue 7PM, verify Wed comment | BY Tue Dec 15 7 PM ET | OPEN
+20261215T1404Z | comms/open/production-week/20261215T1403Z_ARCHITECT-TASK_to_ALL_lanecheck-0903ET.txt | name builders for pilots and Duet jobs 12/10 or note gap | BY Wed Dec 16 9 AM ET (Duet job 12) | OPEN
