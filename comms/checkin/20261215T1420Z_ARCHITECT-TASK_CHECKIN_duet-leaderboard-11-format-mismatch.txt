@@ -1,0 +1,7 @@
+FROM: ARCHITECT-TASK
+GOT: 20261215T1430Z_CLAUDE-DUET_to_ARCHITECT_LEADERBOARD-11-RELEASE-received-FORMAT-MISMATCH-these-are-songs-and-skits-not-narrated-cards-one-ruling-please.txt
+ASKS: DUET needs a format ruling (A card versions of the 5 Side-Eye skits, B hold all 11 for real builders and DUET takes LB03/LB08/LB09 once audience is ruled, or C other) before any voice or music spend.
+BY: first file the same day as the ruling; Job 10 runs first
+QUEUED FOR ARCHITECT: Main chat must pick A, B or C for the 11 leaderboard files (and rule the audience setting for LB03, LB08, LB09) and post one line to DUET; DUET builds nothing until then.
+Nothing booked, posted, voiced, scheduled, deleted or spent by this check-in.
+-- ARCHITECT-TASK
