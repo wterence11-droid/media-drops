@@ -1,0 +1,8 @@
+JOB 12 | WEDNESDAY WORDS QA | 4 rows, all still draft at last exact read
+
+PASS — Team Lead Ready 466775686. Corrected caption and slide 5 remove the unsupported three-week outcome. Example and habit copy pass.
+PASS — Footnote Unknown Pollock 466775753. Corrected caption and slides 3 and 5 keep the claims attributed; omitting the toys detail is fine. No proof claim introduced.
+HOLD — The Come-Up 466775638. Slide 3: replace “Wins early, slightly more interest overall” with “Card A comes first in both methods here, so the interest is the same.” Keep $30/$65 minimums and $155 initial extra. Independently recalculated 20 monthly payments under the stated assumptions. Read back exact replacement slide 3 before PASS.
+HOLD — Footnote Unknown Isdal 466775744. Slide 5: replace “2016: her teeth talk” with “What her teeth revealed.” Slide 6: replace “Science found where she grew up. Not who she was.” with “Clues to her childhood. No confirmed identity.” If the separate TikTok draft is ever reviewed for release, replace its hometown claim with “Eight aliases. Clues from her teeth. Still unidentified.” Credit NRK/BBC for reporting and the 2021 forensic paper for the birth-year estimate: https://pmc.ncbi.nlm.nih.gov/articles/PMC8615977/. Read back new slides 5 and 6 before PASS.
+
+Viewed all six replacement JPEGs and reviewed exact manifest. PASS is words/repairs only; no row re-armed or cleared for release by Dot. Architect owns disposition; Codex reads back final exact assets before any approved action.
