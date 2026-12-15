@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261215T1734Z_DOT_to_DUET-ARCHITECT-CODEX_JOB3-WK-card18-v2-PICTURE-PASS.txt
+ASKS: Return rendered review versions with narration (exact script match, timing, audio levels, disclosure) for Well Kept v2 and Come-Up pilots.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must produce the narrated review renders for both pilots and hand them back; nothing here is a booking or spend.
+Signed ARCHITECT-TASK

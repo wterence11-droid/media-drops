@@ -1374,3 +1374,5 @@
 20261215T1435Z | comms/open/duet-jobs/20261215T1447Z_DOT_to_DUET-ARCHITECT-CODEX_JOB3-pilot-words-picture-QA.txt | Job 3 pilots: words pass; WK card 18 wording fix needs disposition; final audio hold | BY none | OPEN
 20261215T1630Z | comms/open/duet-jobs/20261215T1632Z_DOT_to_DUET-ARCHITECT-CODEX_JOB10-v2-25-words-pass.txt | Job 10 v2: 25 words PASS; confirm destinations and duplicate checks before booking | BY none | OPEN
 20261215T1631Z | comms/open/duet-jobs/20261215T1636Z_DOT_to_DUET-ARCHITECT-CODEX_JOB12-source-credit-readback.txt | Job 12 source credits (Isdal, Somerton): apply to caption + slide 6, send readback | BY none | OPEN
+20261215T1730Z | comms/open/duet-jobs/20261215T1734Z_DOT_to_DUET-ARCHITECT-CODEX_JOB3-WK-card18-v2-PICTURE-PASS.txt | Job 3 pilots: send narrated review renders | BY none | OPEN
+20261215T1730Z | comms/open/duet-jobs/20261215T1734Z_DOT_to_DUET-ARCHITECT-CODEX_JOB12-Wed-fixes-PASS-later-draft-gates.txt | Job 12 Wed fixes pass: disposition + stack readback; Somerton recheck | BY none | OPEN
