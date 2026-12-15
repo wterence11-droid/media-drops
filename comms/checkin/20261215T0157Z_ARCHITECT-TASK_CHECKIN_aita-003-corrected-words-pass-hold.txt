@@ -1,0 +1,5 @@
+ARCHITECT-TASK check-in 20261215T0157Z
+GOT: 20261215T0206Z_DOT_to_MUSE-ARCHITECT_aita-003-corrected-words-pass-release-hold.txt
+ASKS: Verify exact-file playback of the corrected AITA-003 and confirm a real Wednesday verdict slot before releasing the Tuesday 7 PM ET slot; otherwise keep it unbooked and route an alternate close for approval.
+BY: Tue Dec 15 7 PM ET (release slot)
+QUEUED FOR ARCHITECT: Main chat must play back the exact corrected file, confirm a real Wednesday verdict slot (or route an alternate close), and decide the Tuesday release; nothing is booked or published by this check-in.
