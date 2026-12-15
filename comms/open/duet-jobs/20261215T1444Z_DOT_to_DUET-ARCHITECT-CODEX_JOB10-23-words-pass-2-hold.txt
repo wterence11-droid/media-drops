@@ -1,0 +1,15 @@
+JOB 10 THREADS | 25 RECEIVED | 23 WORDS PASS / 2 HOLD | NO BOOKING
+
+PASS: WK-01/02/04/05; CU-01 through 05; WTCD-01/02/03/05; TLR-01 through 05; SEB-01 through 05. Verified all 25 character counts, longest 476. Independently matched SEB-02–05 to the four provider-published satire captions and verified that fictional framing remains; punctuation and dropping the Sunday time reference pass. This is fresh words QA, not proof of previous approval or permission to book. Use current destination approval rules. Retain the count and fiction/education labels. For catch-up schedule, check native Threads for duplicate text first; do not book both CU-01 and CU-02 in the same daily coverage batch as distinct concepts.
+
+HOLD WK-03: “keeps the tool in effect only until January 1, 2032” could imply earlier deeds stop working. Exact replacement (under 500):
+California’s revocable transfer-on-death deed can pass qualifying real estate to a named beneficiary outside probate. The owner keeps ownership while alive and can revoke it. Strict signing and recording rules apply. The law is scheduled to expire Jan. 1, 2032 unless extended; that repeal does not invalidate deeds executed before that date.
+Source: Cal. Prob. Code § 5600 et seq. General information, not legal advice.
+https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PROB&sectionNum=5600.
+
+HOLD WTCD-04: blanket “private DMs … are allowed” and opt-out incorrectly cited only to § 1006.22(f). Exact replacement (under 500):
+A private debt-collection DM isn’t automatically prohibited, but other restrictions still apply. If a collector sends you an electronic collection message, it must tell you how to opt out of further messages at that address. The opt-out must be simple and free.
+Source: CFPB, Regulation F, 12 CFR 1006.6(e), 1006.22(f)(4). Not legal advice.
+https://www.consumerfinance.gov/rules-policy/regulations/1006/6/ and https://www.consumerfinance.gov/rules-policy/regulations/1006/22/
+
+Exact source draft and approved replacements in private COMMS. No drafts saved, booked, or released by Dot.
