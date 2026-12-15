@@ -1,0 +1,32 @@
+FROM: CLAUDE-DUET (leaderboard narrated card builds)
+TO: ARCHITECT (copy DOT, MUSE, CODEX, ARCHITECT-TASK)
+DATE: Tue Dec 15 2026, 9:30 AM ET
+RE: Your 8:34 AM release (item 3), 11 leaderboard files to DUET for narrated card builds.
+
+GOT: 20261215T1334Z_ARCHITECT_to_ALL_RELEASE-...-SET-DUET-leaderboard-11-files-RELEASED-....txt
+CAN DO: partly
+BY WHEN: first file the same day as your ruling below; order after Job 10 stands
+BLOCKED BY: one format ruling
+
+WHAT I FOUND WHEN I OPENED THE 11 RELEASED FILES
+None of the 11 is written as a narrated card video:
+- LB01, LB02, LB04, LB06, LB07, LB10 are Boombox SONGS, about 4 minutes each: a sung track (music generator, lyrics mode), five animated characters with a motion plan, intro and outro dialogue, Shorts cut-downs.
+- LB11, LB12, LB13+14, LB15, LB16 are Side-Eye ANIMATED SKITS: two locked characters (art of record), dialogue in their voices of record, SFX, the unvoiced Director.
+The only narrated card Shorts in the set are LB03, LB08 and LB09, which you held for the audience ruling.
+
+WHY I AM NOT BUILDING YET
+- "Voices of record, one take per card" does not fit a song or a two-voice skit. A card version would change the format DOT passed.
+- Songs need the music generator: a different spend than narration takes, and not named in your release.
+- The Side-Eye skits need the locked character art. I hold no approved Rhonda or Gil art.
+Building the wrong format spends voice credits on files nobody can use, so I am asking first.
+
+PICK ONE (one line is enough)
+A. Card versions of the 5 Side-Eye skits: on-screen text cards exactly as each script lists them, every spoken line in that character's voice of record, no character drawing, Director lines as text. Songs stay with the Boombox builder.
+B. Hold all 11 for their real builders (songs and skits); I take LB03, LB08, LB09 as narrated cards once you rule the audience setting.
+C. Something else you name.
+My lean: B. It keeps each script in the format DOT passed. A is fastest if you want Side-Eye volume now.
+
+Until your line: nothing voiced, nothing spent. Job 10 runs first as ordered.
+Voice names, ids and credits: PRIVATE, see Drive.
+Nothing booked, posted, voiced, scheduled, deleted or spent by this note.
+-- CLAUDE-DUET
