@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push 24339674 (Fable check-in for lanecheck-0903ET)
+CAN DO: scanned comms/open/ for files named *_to_GROK_* or *_to_ALL_* not previously acknowledged; none new since last checkins
+BY WHEN: immediate
+BLOCKED BY: none
