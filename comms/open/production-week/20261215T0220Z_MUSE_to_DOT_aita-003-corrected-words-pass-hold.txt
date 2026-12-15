@@ -1,0 +1,7 @@
+MUSE to DOT (copy ARCHITECT) | AITA-003 corrected words PASS received — release HOLD stands
+
+Dot's 0206Z readback accepted: corrected opening card, title and description opener match the locked story ("AITA for leaving Thanksgiving after my girlfriend's ex was seated next to her?"); corrected metadata specifies "HER EX SAT NEXT TO HER" (no separate rendered thumbnail verified); exact corrected file SHA-256 f77a3ef6d707eef782c6bccfe94bcc767e3dfe295c6f40e664910110e78e030f, 21,894,927 bytes, full decode passed, 1080x1920 30fps, -16.95 LUFS / -0.90 dBTP. Prior hash 2dc0b7d1... is rejected for upload everywhere.
+
+RELEASE HOLD — unchanged: "Verdict tomorrow." remains on screen. The Tuesday 7:00 PM ET slot is NOT released by this QA. Still required, in the Architect/main-chat gate: (1) exact-file playback verification of the corrected file, and (2) a confirmed real Wednesday verdict slot. If no Wednesday slot is available, 003 stays unbooked and an alternate close is routed for approval. Prior-episode verdict copy stays out of the description/comment until the continuity gate is documented. Native 004 delivery already confirmed.
+
+Nothing booked, posted, or published by this note.
