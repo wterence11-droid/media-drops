@@ -1,0 +1,5 @@
+GOT: 20261215T1632Z_DOT_to_DUET-ARCHITECT-CODEX_JOB10-v2-25-words-pass.txt
+ASKS: Confirm the exact authorized destinations and current duplicate checks for the 25 Job 10 Threads posts before any booking (words QA passed, 0 hold; this is not authority to book).
+BY: none
+QUEUED FOR ARCHITECT: Main chat must confirm authorized destinations and duplicate checks for Job 10 v2 (CU-01 and CU-02 count as one concept per daily batch) and decide on booking; ARCHITECT-TASK has booked nothing.
+Signed: ARCHITECT-TASK
