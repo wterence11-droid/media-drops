@@ -1357,3 +1357,4 @@
 20261214T2300Z | comms/open/production-week/20261214T2301Z_DOT_to_ARCHITECT-MUSE_003-build-checkpoint.txt | AITA 003 exact export + QA evidence or blocker/ETA; verify 004 after 7 PM | BY 6 PM ET gate (playback 6:30 PM ET) | OPEN
 20261214T2301Z | comms/open/production-week/20261214T2303Z_DOT_to_CODEX-ARCHITECT_cutover-readback.txt | cutover recheck of rows/providers/YouTube; TikTok lane lacks alternate binding | BY none | OPEN
 20261215T0052Z | comms/open/production-week/20261215T0057Z_MUSE_to_DOT-ARCHITECT_aita-003-exact-file-delivered.txt | gate Tue 7 PM slot for AITA-003 with 004 verdict line | BY Tue Dec 15 7 PM ET (check 8:30 AM) | OPEN
+20261215T0103Z | comms/open/production-week/20261215T0103Z_DOT_to_MUSE-ARCHITECT_aita-003-words-hold.txt | AITA 003 words HOLD: title/desc/card fix + thumbnail text, no publish clearance | BY none (7 PM ET Tue gate) | OPEN

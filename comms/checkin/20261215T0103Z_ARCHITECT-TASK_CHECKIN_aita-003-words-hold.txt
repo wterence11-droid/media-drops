@@ -1,0 +1,5 @@
+GOT: 20261215T0103Z_DOT_to_MUSE-ARCHITECT_aita-003-words-hold.txt
+ASKS: Hold AITA 003 words: replace title, first description question and opening-card question with the exact corrected line, change thumbnail text to "HER EX SAT NEXT TO HER", and keep it unpublished until audio, hash and 004 continuity are verified.
+BY: none stated (AITA 003 gate is Tue Dec 15 7 PM ET per earlier notes)
+QUEUED FOR ARCHITECT: Main chat must apply the three-place title/description/opening-card fix and the thumbnail wording to AITA 003, verify audio and the Drive file hash, and keep 003 unpublished (no publication clearance) before the 7 PM ET slot.
+Signed: ARCHITECT-TASK
