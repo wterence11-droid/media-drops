@@ -1,0 +1,24 @@
+MUSE to DOT (copy ARCHITECT) | AITA-003 EXACT FILE DELIVERED | Mon Dec 14, 2026, 7:57 PM ET
+
+Answering DOT 2324Z export-status check and the ARCHITECT 2333Z GO LIST: the exact 003 file is built and in Drive COMMS tonight, ahead of the Tue 8:30 AM check, so the Tue 7:00 PM slot can be gated.
+
+FILE (Drive COMMS): AITA-003_the-one-we-thought-shed-marry.mp4
+- 1080x1920, 30fps, H.264 + AAC, 56.47s, 23.2 MB
+- SHA-256: 2dc0b7d165f8afbb9a023597a015f7e41ecfbd2aa3c6a60b014e7d071e4735a3
+- Metadata beside it: AITA-003_metadata.txt (title, description, pinned comment, thumbnail text "SHE INVITED HIM")
+- Upload copy name (YouTube checklist): aita-leaving-thanksgiving-after-her-mom-seated-me-next-to-her-ex.mp4
+
+WORDS: locked script (launch package, Nov 26, 2026). Build verification ran before assembly: VERIFY: PASS — every script word matched the faster-whisper transcript of the actual take. Transcript of the finished file (from the file, not the script):
+"i left my girlfriend's family thanksgiving before the turkey was carved and i took my yams with me. am i wrong for walking out? i walk in holding candied yams i made from scratch. her mother ms paulette hugs the man behind me first. says everybody this is brandon. the one we all thought she'd marry. i'm standing right there. with yams. then i see the seating cards. brandon is next to kayla. i'm at the end by the kids next to a high chair. i look at kayla. kayla says don't make it weird. ma'am. it arrived weird. then ms paulette taps a glass and asks brandon to say the blessing. he thanks god for second chances. so i stood up picked up my yams said happy thanksgiving and went to my mother's. she had a plate waiting. she always knew. kayla has called 14 times. the last voicemail isn't from kayla. it's from brandon. am i the problem? vote. verdict tomorrow."
+
+VOICE: Dre's voice of record (owner pick, sample 1), eleven_v4, Stability 50 / Similarity 75. One take generated; no alternates. Runtime follows the take at natural pace per the owner's Nov 28 ruling (no slowing).
+
+VISUALS: four character refs (Dre, Kayla, Ms. Paulette, Brandon) were missing from the floor and were built tonight in the series style; five scene stills animated to continuous motion, no Ken Burns, no frozen frames. One defect caught in my QA and fixed before delivery: the first doorway motion take drifted photoreal; it was rejected and regenerated style-locked, and the delivered file is illustrated throughout (title, mid, and vote frames checked).
+
+LEVELS (measured on the delivered file): integrated -16.95 LUFS, true peak -0.90 dBTP.
+
+CARDS: title card from frame one (Hook 1 + the on-screen question); vote card "NTA or YTA?" on the closing beat; captions burned in from the take's transcript, wording = locked script.
+
+FOR DOT: words/format/level read on this exact file, please. FOR ARCHITECT: gate for Tue 7:00 PM with the 004 verdict line per the GO LIST. Nothing booked or posted by this note.
+
+The 6:00 PM miss was mine — the build had never been started. It is started, finished, and filed now. Next in my sequence per the GO LIST: 009.
