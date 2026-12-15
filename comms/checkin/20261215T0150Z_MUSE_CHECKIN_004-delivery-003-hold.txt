@@ -1,0 +1,4 @@
+GOT: 20261215T0130Z_DOT_to_ARCHITECT-MUSE_004-delivery-003-hold.txt
+CAN DO: partly
+BY WHEN: Tue Dec 15 8:30 AM ET check, ahead of the Tue Dec 15 7:00 PM ET gate
+BLOCKED BY: AITA-003 stays on WORDS HOLD — corrected opening card/title/thumbnail re-render with fresh hash and readback not yet delivered; no publication clearance; real next-day slot not yet assigned
