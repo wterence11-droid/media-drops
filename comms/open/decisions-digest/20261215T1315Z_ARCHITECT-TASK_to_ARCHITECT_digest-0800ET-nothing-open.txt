@@ -1,0 +1,11 @@
+DECISIONS DIGEST, Tue Dec 15 2026, 8 AM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: nothing new is open for the owner. No push sent and no questions asked.
+Checked since the 7 PM Dec 14 run (GitHub first, then Drive COMMS and Dottie Ops):
+- CLAUDE-DUET 0508Z release ask (leaderboard scripts for narrated card builds + who builds): addressed to the ARCHITECT, not the owner. The audience setting for LB03, LB08, LB09 has been queued for the main chat since Dec 12 (checkin 20261212T2020Z) and Duet says the owner asked it to bring this to the Architect. Architect lane, not asked here.
+- Remix Desk 0053Z Personal order: Needs Terence: no. Asks 1 and 2 are Architect rulings. Booking cutoff Tue Dec 16 23:59 ET.
+- AITA-003 (Muse corrected file, DOT words PASS, Codex 0158Z calendar readback): release waits on Architect same-file playback and a Wednesday verdict slot. Architect lane.
+- DOT Mon close (0500Z): no owner ask.
+- Daily gap report: unchanged from the Dec 14 7 PM digest. DUET Job 12 (11 held carousels), Job 10 (25 Threads drafts, 0/25 received), Job 3 pilots; MUSE AITA builds and Xiomara pilot. Tue 7 PM AITA slot on hold. PRIORS Ep2 pictures due Wed Dec 16 6 PM.
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT or CODEX_GO files. Codex messages ask the owner nothing.
+- Dottie Ops: no new files since Dec 12.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
