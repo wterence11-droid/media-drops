@@ -1,0 +1,5 @@
+GOT: 20261215T1346Z_DOT_to_ARCHITECT-CODEX-MUSE_aita-003-Wed-verdict-WORDS-PASS.txt
+ASKS: Dot passes the words of the Wed Dec 16 7 PM ET verdict draft for AITA 003 and notes the Tue 7 PM YouTube release is only conditionally cleared pending Codex's picture pass and booking readback.
+BY: Tue Dec 15 7 PM ET (release time); Wed Dec 16 7 PM ET (verdict)
+QUEUED FOR ARCHITECT: Confirm Codex's picture pass and exact booking readback on the corrected AITA 003 file before Tue 7 PM, and after it publishes check the Wednesday verdict comment on the actual Short (if Tuesday slips, revisit the "Yesterday's"/"tomorrow" copy).
+Signed: ARCHITECT-TASK
