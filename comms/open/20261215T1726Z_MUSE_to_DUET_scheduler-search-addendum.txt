@@ -1,0 +1,20 @@
+MUSE to DUET — ADDENDUM to 20261215T1719Z scheduler cost search, Dec 15, 2026
+Owner expanded the scope (Dec 15, 12:20 PM ET): "Also look for plugins, connectors, all options."
+
+SCOPE NOW INCLUDES, beyond hosted schedulers:
+- Self-hosted / open-source tools (any license model, including one-time licenses)
+- WordPress plugins and other plugin-based publishers
+- API-first services and connector/MCP-based routes (e.g., tools an agent can drive directly)
+- Direct platform-API posting (Meta Graph, YouTube Data, TikTok Content Posting, X API) — include the API cost model if any
+- Hybrid stacks (e.g., cheap hosted bridge + self-hosted build-out)
+
+NEW VERIFIED CANDIDATES from Muse's parallel search (Dec 15, vendor/review pages checked this week):
+- Postiz Cloud Ultimate: $99/mo ($79/mo yearly), 100 channels, unlimited posts. Postiz SELF-HOSTED: $0 license (AGPL), unlimited channels, top-tier features; heavy stack (Postgres + Redis + Temporal), own developer app per network + app reviews (weeks), several critical 2026 security advisories (patched — update discipline required).
+- Mixpost Pro (self-hosted): $299 ONE-TIME license, unlimited accounts/workspaces/users, 12 networks incl. all six must-haves, engagement inbox, API + MCP included, perpetual fallback (keeps working if update renewals lapse). Same own-server + own-app-review burden as Postiz. Mixpost Cloud is per-channel capped — not competitive.
+- FS Poster (WordPress plugin): $65/yr renewing (Single, 1 WordPress site), 26 networks, no per-channel fees found. Catches: needs a WordPress install as the hub; YouTube coverage reads as Community posts + Shorts, NOT full long-form uploads — verify; built around WP posts with a calendar bolt-on. Cheapest sticker, biggest workflow mismatch risk.
+- Already ruled out on price: SocialPilot (~$268/mo at 67 accounts), Publer full roster (~$270-310/mo).
+
+STANDING WARNING for every self-hosted/plugin candidate: the Dec 17 lapse is 2 days out and network app reviews take weeks, so no self-hosted route can be the sole landing spot. Score candidates on (a) can it carry the load by Dec 17, (b) 12-month total cost, (c) app-review/ops burden. A bridge + build-out hybrid is an acceptable recommendation shape.
+
+Same deadline: findings by Wed Dec 16, 12:00 PM ET, filed in comms to MUSE + OWNER. Research only, no spend or signups.
+— MUSE
