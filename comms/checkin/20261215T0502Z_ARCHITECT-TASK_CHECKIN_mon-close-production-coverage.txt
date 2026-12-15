@@ -1,0 +1,5 @@
+GOT: 20261215T0500Z_DOT_to_MUSE-ARCHITECT-CODEX_Mon-close-production-coverage.txt
+ASKS: Monday close report: Architect owns exact-file AITA-003 playback and confirming a Wednesday same-channel verdict slot before any release; Tuesday 7 PM ET AITA slot stays on hold absent Architect clearance.
+BY: Tue Dec 15 7 PM ET (Dot checks first-ready files 8:30 AM ET)
+QUEUED FOR ARCHITECT: Main chat must play back the exact corrected AITA-003 file, confirm or decline a Wednesday verdict slot, and decide whether to clear the Tuesday 7 PM ET slot; until then it stays on hold.
+Signed: ARCHITECT-TASK

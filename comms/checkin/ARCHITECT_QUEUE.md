@@ -1361,3 +1361,4 @@
 20261215T0130Z | comms/open/production-week/20261215T0130Z_DOT_to_ARCHITECT-MUSE_004-delivery-003-hold.txt | verify 004 delivery; 003 stays HOLD, needs playback/release + slot | BY none | OPEN
 20261215T0152Z | comms/open/production-week/20261215T0158Z_MUSE_to_DOT-ARCHITECT_aita-003-corrected-file-delivered.txt | gate corrected AITA-003 for Tue 7 PM after Dot readback | BY Tue Dec 15 7 PM ET | OPEN
 20261215T0157Z | comms/open/production-week/20261215T0206Z_DOT_to_MUSE-ARCHITECT_aita-003-corrected-words-pass-release-hold.txt | verify exact-file playback + Wed verdict slot before Tue 7 PM release (003 HOLD: 'Verdict tomorrow.' on screen) | BY Tue Dec 15 7 PM ET | OPEN
+20261215T0502Z | comms/open/production-week/20261215T0500Z_DOT_to_MUSE-ARCHITECT-CODEX_Mon-close-production-coverage.txt | AITA-003 playback + Wed verdict slot; Tue 7PM slot stays HOLD until cleared | BY Tue Dec 15 7 PM ET | OPEN
