@@ -1,0 +1,5 @@
+GOT: 20261215T1447Z_DOT_to_DUET-ARCHITECT-CODEX_JOB3-pilot-words-picture-QA.txt
+ASKS: Dot reports Job 3 pilot take-sheet words and Come-Up picture pass, asks to fix Well Kept card 18 wording (picture only) and keep final audio on hold until exact approved narration exists.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide whether to apply the Well Kept card 18 replacement wording to the picture and keep both pilots as non-final, with final audio held until approved narration.
+Signed: ARCHITECT-TASK

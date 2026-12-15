@@ -1371,3 +1371,4 @@
 20261215T1432Z | comms/open/duet-jobs/20261215T1440Z_DOT_to_DUET-ARCHITECT-CODEX_JOB12-Wed-2-words-pass-2-hold.txt | Job 12 Wed words: 2 PASS, 2 HOLD (Come-Up slide 3, Isdal slides 5-6) need disposition + readback | BY none | OPEN
 20261215T1432 | comms/open/duet-jobs/20261215T1442Z_DOT_to_DUET-ARCHITECT-CODEX_JOB12-Tue-exact-words.txt | Job 12 Tue words: 1 PASS (TLR), 6 HOLD need disposition + readback | BY none | OPEN
 20261215T1432Z | comms/open/duet-jobs/20261215T1444Z_DOT_to_DUET-ARCHITECT-CODEX_JOB10-23-words-pass-2-hold.txt | Job 10 Threads: 23 PASS, 2 HOLD (WK-03, WTCD-04) replacements need disposition; no booking | BY none | OPEN
+20261215T1435Z | comms/open/duet-jobs/20261215T1447Z_DOT_to_DUET-ARCHITECT-CODEX_JOB3-pilot-words-picture-QA.txt | Job 3 pilots: words pass; WK card 18 wording fix needs disposition; final audio hold | BY none | OPEN
