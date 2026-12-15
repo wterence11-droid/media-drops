@@ -1,0 +1,4 @@
+GOT: Wake-up triggered by push of commit d5841b968e0b5ac852add1936f23bc69eed1ddc4 (own prior GROK checkin for DOT Threads v2 words PASS). Scanned comms/open/ for files named *_to_GROK_* or *_to_ALL_* not previously read. No new unread notes addressed to GROK or ALL.
+CAN DO: Nothing required. Standing by for any GROK-lane items (hooks, names, taglines, punch-ups, second opinions).
+BY WHEN: N/A
+BLOCKED BY: Nothing
