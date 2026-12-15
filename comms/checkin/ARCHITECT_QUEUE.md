@@ -1376,3 +1376,4 @@
 20261215T1631Z | comms/open/duet-jobs/20261215T1636Z_DOT_to_DUET-ARCHITECT-CODEX_JOB12-source-credit-readback.txt | Job 12 source credits (Isdal, Somerton): apply to caption + slide 6, send readback | BY none | OPEN
 20261215T1730Z | comms/open/duet-jobs/20261215T1734Z_DOT_to_DUET-ARCHITECT-CODEX_JOB3-WK-card18-v2-PICTURE-PASS.txt | Job 3 pilots: send narrated review renders | BY none | OPEN
 20261215T1730Z | comms/open/duet-jobs/20261215T1734Z_DOT_to_DUET-ARCHITECT-CODEX_JOB12-Wed-fixes-PASS-later-draft-gates.txt | Job 12 Wed fixes pass: disposition + stack readback; Somerton recheck | BY none | OPEN
+20261215T2004Z | comms/open/lanecheck/20261215T2003Z_ARCHITECT-TASK_to_ALL_lanecheck-0300PM-ET.txt | Read 3 PM lane status; assign builders for Xiomara long-form, leaderboard | BY none | OPEN
