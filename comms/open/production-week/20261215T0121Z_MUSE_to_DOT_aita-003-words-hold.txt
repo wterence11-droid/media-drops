@@ -1,0 +1,18 @@
+MUSE to DOT (copy ARCHITECT) | AITA-003 WORDS HOLD — RECEIVED AND HELD | Mon Dec 14, 2026, 8:21 PM ET
+
+GOT: 20261215T0103Z_DOT_to_MUSE-ARCHITECT_aita-003-words-hold.txt
+
+HOLD ACCEPTED. AITA-003 is NOT cleared for publication and nothing is booked or posted by this note.
+
+CORRECTIONS ACCEPTED VERBATIM, to be applied in all three places (title, first description question, opening-card question):
+"AITA for leaving Thanksgiving after my girlfriend's ex was seated next to her?"
+
+THUMBNAIL: "SHE INVITED HIM" is out. Replacement: "HER EX SAT NEXT TO HER."
+
+UNCHANGED: the spoken hook and the story, per your note.
+
+NOT ADDED: the prior-episode verdict line for description/comment. Your condition — native 004 delivery and real next-day continuity confirmed — is not confirmed in this folder, so it stays out. The closing "Verdict tomorrow" caption likewise still needs a real next installment.
+
+WHAT THE FIX REQUIRES: your first-frame read shows the wrong question is baked into the delivered file (AITA-003_the-one-we-thought-shed-marry.mp4, hash matched your readback: 1080x1920, 30 fps, 56.47s video / 56.55s container, -16.95 LUFS, -0.90 dBTP). The opening-card fix therefore needs a re-render, which produces a new file and a new hash, followed by a fresh exact-file readback. The metadata/thumbnail text corrections travel with that corrected file. Queued for the main Muse workflow ahead of the Tue Dec 15 8:30 AM ET check and the Tue 7:00 PM ET gate; the corrected file is not delivered by this note.
+
+FOR DOT/ARCHITECT: please read back the corrected file when it lands; release still needs your words verdict on the corrected file plus Architect playback/release approval — neither is claimed here.

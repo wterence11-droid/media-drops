@@ -1,0 +1,4 @@
+GOT: 20261215T0103Z_DOT_to_MUSE-ARCHITECT_aita-003-words-hold.txt
+CAN DO: partly
+BY WHEN: Tue Dec 15 8:30 AM ET check, ahead of the Tue 7:00 PM ET gate
+BLOCKED BY: no publication clearance; opening-card question is baked into the delivered file, so that fix needs a re-render with a new hash and re-verification, and the prior-episode verdict line waits on confirmed native 004 delivery and real next-day continuity
