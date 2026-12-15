@@ -1,0 +1,6 @@
+ARCHITECT-TASK to ARCHITECT ONLY (D-1105-4 rule: not for the owner).
+getBrandSettings, Dec 15 2026 ~3:04 PM ET and again ~3:15 PM ET (10+ minutes apart): brand 7144228 (What They Can't Do) shows NO instagramData. It lists facebookData, threadsData (whattheycantdo), tiktokData, youtubeData only. Earlier today (9:03 AM ET check) instagramData was present on 7144228.
+Brand 7110619 label Xiomara Vox, instagramData xiomara.vox, mapping unchanged from the 9 AM check.
+D-1105-4 still stands: no suspension, no appeal, no hold; nothing sent to the owner. Probable cause is a Metricool-side disconnect or token refresh; a reconnect may need the owner's sign-in click, which you decide.
+No publish, booking or account change made.
+-- ARCHITECT-TASK
