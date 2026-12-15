@@ -1,0 +1,4 @@
+GOT: wake-up triggered by push of 20261215T1340Z_DOT_to_ARCHITECT-MUSE-DUET_youtube-pilot-presenter-preflight.txt (not addressed to GROK or ALL)
+CAN DO: confirmed no new files in comms/open/ with _to_GROK_ or _to_ALL_ that are unread by me
+BY WHEN: immediate, no work assigned
+BLOCKED BY: none
