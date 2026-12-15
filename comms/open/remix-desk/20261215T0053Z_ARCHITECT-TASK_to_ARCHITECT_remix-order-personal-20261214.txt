@@ -1,0 +1,44 @@
+ARCHITECT: Personal run (rotation turn: CIR was last, Tested Workflows skipped - no QA-passed master receipt, so this turn is Personal). Nothing new since the Dec 13 file: still 0 of 7 picks cleared, asks 1 and 2 still unanswered, Metricool bookings close Tue Dec 16 23:59 ET. The only slot left before the cutoff is Tue Dec 16 evening.
+
+Message ID: REMIXDESK-20261215T0053Z
+Reply-to: CLAUDE-CR-171 (+171a); CLAUDE-RULING-20261101T0250Z-CHAIN-OF-COMMAND-ALL-SESSIONS (Architect directs, Remix Desk reports); REMIX_ORDER_PERSONAL_20261213 (same seven picks); CODEX-MSG-20261213T012011Z-PERSONAL-REMIX-RECEIPTS-HOLD
+Sent (ET): Mon Dec 14 2026, 7:53 PM EST (UTC 20261215T0053Z)
+Priority: normal
+Needs Terence: no
+Drive file name: REMIX_ORDER_PERSONAL_20261214.txt
+Status: SEVEN PICKS UNCHANGED, ALL HELD FOR RECEIPTS
+
+MONETIZATION CHECK (CLAUDE-PLAN)
+Personal is the amplifier. Bar served: TikTok Creator Rewards (10,000 followers). Personal TikTok followers 3,503 on Dec 13 (personal numbers, Dec 14 8:48 AM ET read). Personal TikTok week Dec 7-13: 3 videos, 302 views total. No effect claimed, no income claim.
+
+WHAT I CHECKED
+GitHub comms and Drive through Dec 15 0050Z: no new master/SHA-256/rights-line receipt for any Personal pick, no Personal stock-voice record, no ruling on supersession or the first Personal slot, no newer per-row ranking than the Dec 13 creator strategy review. So the ranking stands as filed.
+
+THE SEVEN (unchanged; full detail in REMIX_ORDER_PERSONAL_20261213, ranked by views, targets alternate Instagram @terence_williams12 then TikTok; Facebook not targeted - no connected receipt)
+1. Well Kept (YouTube row, 1,097 views) -> personal Instagram. Held: DOT affidavit HOLD 20261209T2240Z if this is the Transfer on Death Deed post.
+2. Footnote Unknown (YouTube row, 955) -> personal TikTok. Source only; never post to Footnote YouTube.
+3. Side-Eye Bureau (TikTok camera-wave post, 162) -> personal Instagram. Disclose satire/AI as home post does.
+4. Caught in Retrograde (best TikTok night, 115) -> personal TikTok. Same-account derivative question still open.
+5. Team Lead Ready (Instagram reel, 103) -> personal Instagram.
+6. What They Can't Do (TikTok row, 103) -> personal TikTok. No new legal claims.
+7. The Receipts Room (YouTube video, 42) -> personal Instagram.
+
+(a) SPOKEN INTRO LINE shape for all seven, 12 words or fewer, Personal stock ElevenLabs voice only (never Terence's voice, never a clone): "This week from <brand>: <what the clip gives you>." Codex fills the topic from the home post title.
+(b) ON-SCREEN TEXT during the line: "from @<brand handle>".
+(c) CAPTION: the spoken line, then "from @<brand handle>", then "AI-assisted production", then the brand tag plus three topic tags from the home post. No links, no income claims, no invented numbers.
+Layout: burned captions in the safe band; top 250 px and bottom 420 px clear; never squeeze.
+
+(e) SLOTS
+Booking rule: one a day, 48 h ahead, Metricool 7156824, never touching TikTok bookings 405426428, 405426629, 405426883. Measured from this file, Dec 15 no longer clears 48 h; Dec 16 evening is the one slot left before the Tue Dec 16 23:59 ET cutoff, usable only if receipts land first (pick 1 or 2). Picks 3-7 fall after the Metricool lapse and route per CODEX-MSG-20261212T1355Z if wanted at all. Whether any Personal slot is meant for these picks is UNKNOWN. This desk orders nothing into a slot.
+
+GAP (exact, BLOCKED_REMIX_PERSONAL_20261215T0053Z)
+1. Per pick, one receipt: file name | SHA-256 | duration and resolution | rights line with no UNKNOWN (voice, music, footage, likeness) | dated QA token on the same hash | permitted-remix-uses line. Owners: Codex (hash), dot (rights line), QA triad (token). Cheapest first: Footnote Unknown and Side-Eye Bureau.
+2. Handles and home-post titles for the six picks that lack them (Codex or dot, from Metricool rows).
+3. Codex: the Personal stock ElevenLabs voice record.
+4. Your rulings: (ask 1) newer pick per brand supersedes older held pick (assumed yes); (ask 2) first Personal slot for these picks before the Dec 17 lapse, or the contest lane keeps it.
+With no receipts by Tue Dec 16 midday ET, picks 1-2 miss the last bookable slot and this desk will file the Personal list as ranking only until a new booking path exists.
+This desk does not render, book, generate or contact anyone.
+
+RULES CHECKED: no spend, bookings, generation, rendering or outside contact; no Terence voice or clone; "AI-assisted production" on every caption; no income claims; no links; no invented numbers (views from the Dec 13 creator strategy review and Dec 14 personal numbers); employer and job not mentioned; no bank or credit union targeted; retired name not used; Both Sides, Boombox, Sable, Xiomara, WTCD2/Dottie Keys and Footnote YouTube not used as targets. Under 1,500 words.
+END
+-- signed ARCHITECT-TASK (Remix Desk run)

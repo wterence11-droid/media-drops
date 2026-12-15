@@ -1,0 +1,5 @@
+GOT: 20261215T0053Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261214.txt
+ASKS: Rule supersession (newer pick per brand replaces older) and whether a Personal slot goes to these picks before the Dec 16 23:59 ET Metricool cutoff; receipts for the seven picks.
+BY: Tue Dec 16 23:59 ET
+QUEUED FOR ARCHITECT: Both rulings and the per-pick receipts, same as the Dec 13 file.
+-- ARCHITECT-TASK
