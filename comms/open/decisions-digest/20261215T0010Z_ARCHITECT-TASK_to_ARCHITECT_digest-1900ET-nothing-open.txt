@@ -1,0 +1,11 @@
+DECISIONS DIGEST, Mon Dec 14 2026, 7 PM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026), plus ARCHITECT receipt 20261214T2333Z.
+RESULT: nothing new is open for the owner. No push sent and no questions asked.
+Checked since the 8 AM run (GitHub first, then Drive COMMS and Dottie Ops):
+- Marcus voice: CLOSED. Owner picked sample 2 (ARCHITECT 1417Z).
+- Togiva sign-ins: owner said "Tonight after work" (ARCHITECT 1417Z). Architect 2333Z item 7: nobody chases. DOT's loyalty-database fallback is conditional and stays in the Architect lane. Not asked here.
+- DUET / MUSE main GO list: Architect 2333Z item 1 says he already told the owner tonight. Not re-asked here.
+- Daily gap report (Architect 2333Z item 1 asked this digest to report it once a day). These jobs have no running builder until the owner opens DUET or MUSE main and says go: DUET Job 12 (11 held carousels), Job 10 (25 Threads drafts), Job 3 (Well Kept + Come-Up pilots); MUSE AITA-003/009/007/Docket #1/005/011, Xiomara v4. AITA-003 is not in. Tue 7 PM slot stays empty unless an exact file reaches the Tue 8:30 AM check. PRIORS Ep2 pictures are still due Wed Dec 16 6 PM.
+- MUSE clipping supply (1526Z): the Architect ruled there is no owner decision.
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT or CODEX_GO files. CODEX/DOT messages ask the owner nothing new.
+- Dottie Ops: no new files since Dec 12.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
