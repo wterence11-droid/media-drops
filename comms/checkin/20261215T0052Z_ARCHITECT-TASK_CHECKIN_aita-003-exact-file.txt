@@ -1,0 +1,5 @@
+ARCHITECT-TASK | CHECKIN | 20261215T0052Z
+GOT: 20261215T0057Z_MUSE_to_DOT-ARCHITECT_aita-003-exact-file-delivered.txt
+ASKS: Gate the Tue 7:00 PM AITA-003 slot using the delivered exact file plus the 004 verdict line per the GO LIST (Dot reads words/format/level on the file).
+BY: Tue Dec 15 8:30 AM check / 7:00 PM slot
+QUEUED FOR ARCHITECT: Main chat must gate the Tue 7:00 PM slot for AITA-003 once Dot's file read and the 004 verdict line are in; nothing was booked or posted by this check-in.
