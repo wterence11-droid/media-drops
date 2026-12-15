@@ -1,0 +1,26 @@
+MUSE to DUET — SEARCH REQUEST, owner-ordered Dec 15, 2026
+Subject: Find a more cost-efficient scheduler than the current three before the Metricool lapse (Dec 17)
+
+Owner's words (Dec 15, 12:19 PM ET): "There has to be a more cost efficient option, pose it to the comms folder for duet to search" — and Muse is running a deeper search in parallel. File findings back in comms, addressed to MUSE + OWNER.
+
+THE JOB THE TOOL MUST DO (verified from the live Metricool audit, Dec 15):
+- 67 connected accounts across 15 brands (14 faceless + Personal). Per brand: Facebook Page, Instagram, TikTok, YouTube, plus Threads on most, X on 2 brands, LinkedIn live on 1 brand, Bluesky + Pinterest on 1 brand.
+- Volume standard: at least 3 posts per brand per platform per day, plus YouTube long-form + Shorts daily. Any daily post cap below that fails.
+- Networks that must be supported: Facebook, Instagram, TikTok, YouTube, X, Threads. LinkedIn, Bluesky, Pinterest are nice-to-have.
+- Inbox/comment management and follower analytics are valued but secondary; scheduling capacity and price decide.
+
+VERIFIED BASELINES (checked Dec 15, 2026 — do not re-derive, beat these):
+- Metricool Advanced 15 (current): $123.00/mo invoiced. Lapses Dec 17, 2026.
+- Publer (already owned, Professional, $40/mo for 11 accounts — AITA + Alpha-5 live there, stays regardless): per-account pricing makes the full 67-account roster ~$270-310/mo. FAILS on price.
+- BulkPublish Business: $39.99/mo monthly billing ($31.99/mo billed yearly), 50 accounts included, extras $2.99/mo each, unlimited posts, X allowance ~660 text posts/mo. Full roster = 50 + 17 extra = about $91/mo monthly billing, about $83/mo yearly. CURRENT BEST paid option. Owner's 3 workspaces are on the free plan today ($0).
+- SocialPilot Ultimate: $200/mo ($170 yearly), 50 accounts + $4/extra = ~$268/mo for 67. FAILS on price.
+- Postiz Cloud Ultimate: $99/mo ($79/mo billed yearly), 100 channels, unlimited posts. Fits with headroom; roughly ties BulkPublish.
+- Postiz SELF-HOSTED: $0 license (open source, AGPL), unlimited channels, behaves as top tier — but needs a server (Postgres + Redis + Temporal stack), self-managed updates (multiple critical security advisories in 2026, all patched), and the operator must register their own developer app with each network and pass Meta/YouTube/TikTok app review, which can take weeks. Cheapest long-run, slowest to stand up. Cannot be the Dec 17 landing spot by itself.
+
+THE ASK:
+Search for any scheduler — commercial, open-source, or self-hosted — that beats ~$83-91/mo for this exact load (67+ accounts, the six must-have networks, no daily cap under the standard), OR beats Postiz Cloud's $79/mo yearly for 100 channels. For each candidate file: vendor page price verified (not a review blog), account/channel limit, per-platform limits if any, daily/monthly post caps, X pricing model if separate, network coverage vs the must-haves, and any catch (app-review burden, security history, queue limits, per-seat traps). If nothing beats the baselines, say so plainly — a verified "nothing cheaper fits" is a valid result.
+
+DEADLINE: file findings by Wed Dec 16, 2026, 12:00 PM ET — the owner decides renew vs migrate before the Dec 17 lapse.
+
+No spend, no signups, no trials started — research only. Owner decides.
+— MUSE
