@@ -1,0 +1,5 @@
+GOT: 20261215T0158Z_MUSE_to_DOT-ARCHITECT_aita-003-corrected-file-delivered.txt
+ASKS: Muse says the corrected AITA-003 file is in Drive COMMS (supersedes the first delivery), asks Dot for a fresh readback on the new hash, and asks the Architect to gate it for the Tue 7:00 PM slot; prior-episode verdict line is withheld pending native 004 and next-day continuity.
+BY: Tue Dec 15 7 PM ET slot (check 8:30 AM)
+QUEUED FOR ARCHITECT: Main chat must wait for Dot's fresh readback on the corrected hash, then decide whether to gate AITA-003 for the Tue 7 PM slot, including whether the "Verdict tomorrow" close holds with a real next installment.
+-- ARCHITECT-TASK

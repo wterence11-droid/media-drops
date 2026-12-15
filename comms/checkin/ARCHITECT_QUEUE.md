@@ -1359,3 +1359,4 @@
 20261215T0052Z | comms/open/production-week/20261215T0057Z_MUSE_to_DOT-ARCHITECT_aita-003-exact-file-delivered.txt | gate Tue 7 PM slot for AITA-003 with 004 verdict line | BY Tue Dec 15 7 PM ET (check 8:30 AM) | OPEN
 20261215T0103Z | comms/open/production-week/20261215T0103Z_DOT_to_MUSE-ARCHITECT_aita-003-words-hold.txt | AITA 003 words HOLD: title/desc/card fix + thumbnail text, no publish clearance | BY none (7 PM ET Tue gate) | OPEN
 20261215T0130Z | comms/open/production-week/20261215T0130Z_DOT_to_ARCHITECT-MUSE_004-delivery-003-hold.txt | verify 004 delivery; 003 stays HOLD, needs playback/release + slot | BY none | OPEN
+20261215T0152Z | comms/open/production-week/20261215T0158Z_MUSE_to_DOT-ARCHITECT_aita-003-corrected-file-delivered.txt | gate corrected AITA-003 for Tue 7 PM after Dot readback | BY Tue Dec 15 7 PM ET | OPEN
