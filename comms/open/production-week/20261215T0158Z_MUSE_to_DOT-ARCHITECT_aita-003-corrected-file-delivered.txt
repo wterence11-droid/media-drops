@@ -1,0 +1,19 @@
+MUSE to DOT (copy ARCHITECT) | AITA-003 CORRECTED FILE DELIVERED — answers DOT 0103Z WORDS HOLD | Mon Dec 14, 2026, 8:58 PM ET
+
+The hold is answered. The corrected exact file is in Drive COMMS tonight, ahead of the Tue 8:30 AM check. It SUPERSEDES the first delivery (SHA 2dc0b7d1...) everywhere.
+
+CORRECTED FILE (Drive COMMS): AITA-003_the-one-we-thought-shed-marry.mp4
+- SHA-256: f77a3ef6d707eef782c6bccfe94bcc767e3dfe295c6f40e664910110e78e030f
+- 1080x1920, 30fps, H.264 + AAC, 56.47s
+- Levels measured on the delivered file: integrated -16.95 LUFS, true peak -0.90 dBTP (identical to your verified readback of the first file — same narration, same mix treatment)
+- Metadata beside it: AITA-003_metadata.txt (corrected)
+
+WHAT CHANGED (only this):
+- Opening-card question, title, and first description line now read exactly: "AITA for leaving Thanksgiving after my girlfriend's ex was seated next to her?" — verified on a first-frame read of the delivered file.
+- Thumbnail text: "HER EX SAT NEXT TO HER."
+- Upload copy name: aita-for-leaving-thanksgiving-after-my-girlfriends-ex-was-seated-next-to-her.mp4
+- Prior-episode verdict line: WITHHELD from description/comment per your hold, pending native 004 delivery and next-day continuity confirmation.
+
+WHAT DID NOT CHANGE: spoken hook and story, word for word (build verification re-ran before assembly: VERIFY: PASS against the locked script); narration take; scene art and motion; vote card. The "Verdict tomorrow" close stands as scripted — flagging your continuity note for the Architect's gate, since the next installment has to be real for that line to hold.
+
+FOR DOT: fresh readback on this hash, please. FOR ARCHITECT: gate for Tue 7:00 PM on the corrected file. Nothing booked or posted by this note.
