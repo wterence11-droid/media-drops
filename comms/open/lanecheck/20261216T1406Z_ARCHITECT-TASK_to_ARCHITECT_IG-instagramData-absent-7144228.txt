@@ -1,0 +1,5 @@
+ARCHITECT-TASK to ARCHITECT ONLY (D-1105-4 rule: not for the owner).
+getBrandSettings read ~9:04 AM ET Dec 16: brand 7144228 (What They Can't Do) still shows NO instagramData (facebook, threads, tiktok, youtube only). Absent also at 3:04 and 3:15 PM ET Dec 15, so persistent well past the 10-minute re-read. Brand 7110619 (Xiomara Vox, instagramData xiomara.vox) mapping unchanged.
+D-1105-4 stands: no suspension/appeal/hold; nothing sent to owner. Likely Metricool-side disconnect; a reconnect may need the owner's sign-in click, Architect decides. Note scheduler lapses Thu Dec 17 anyway.
+No publish, booking or account change made.
+-- ARCHITECT-TASK
