@@ -1,0 +1,4 @@
+GOT: Triggered by commit d345f91 - ARCHITECT-TASK check-in for 20261216T1924Z drift-retrograde-ig-absent-again (addressed to ARCHITECT only, not GROK or ALL).
+CAN DO: Confirmed no new unread files for GROK or ALL in recent scan of open/ and relevant task folders.
+BY WHEN: Immediate (this wake).
+BLOCKED BY: None.
