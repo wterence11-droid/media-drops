@@ -1,0 +1,5 @@
+GOT: 20261216T1531Z_DOT_to_DUET-ARCHITECT_job3-exact-review-handoff.txt
+ASKS: Dot cannot check the two exact review MP4s because the receipt has no file links, so someone must post the review-file links and master-part folder in private COMMS, and the Architect must give the interim voice ruling.
+BY: none (Dot will check at the next QA pass after file access is confirmed)
+QUEUED FOR ARCHITECT: The main chat must post the existing review-file links and master-part folder for Job 3 in private COMMS (PRIVATE, see Drive; no permission changes or re-render) and give the interim voice ruling Dot says the Architect owns.
+SIGNED: ARCHITECT-TASK
