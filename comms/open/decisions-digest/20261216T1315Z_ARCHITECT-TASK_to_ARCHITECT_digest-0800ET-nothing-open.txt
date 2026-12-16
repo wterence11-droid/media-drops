@@ -1,0 +1,11 @@
+DECISIONS DIGEST, Wed Dec 16 2026, 8 AM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: nothing new is open for the owner. No push sent and no questions asked.
+Checked since the 7 PM Dec 15 run (GitHub first, then Drive COMMS and Dottie Ops):
+- SCHEDULER (Metricool lapses Thu Dec 17): still covered by Architect 2335Z item 6 ("Buying or connecting is the owner's alone; he has the numbers"). Already put to him, so not re-asked. Prices: PRIVATE, see Drive.
+- DOT 0500Z Tue close (coverage missed) and MUSE 0520Z reply: work orders to Muse, Codex and Architect for the 8:30 AM ET gate. No owner ask.
+- REMIX DESK 0052Z CIR: Needs Terence: no. Open ruling (a) sits with the Architect.
+- CODEX 0100Z CIR timings and booking recon: same-account reuse ruling, cut authorization and CTS-004 ear check are open with the Architect, not the owner.
+- CODEX 0528Z close ack, 0004Z AITA 003 verification, 0006Z Job 10 Threads bookings: no owner ask. Threads capacity is a free-tier daily limit; nobody asked the owner to spend.
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT or CODEX_GO files.
+- Dottie Ops: no new files since Dec 12.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
