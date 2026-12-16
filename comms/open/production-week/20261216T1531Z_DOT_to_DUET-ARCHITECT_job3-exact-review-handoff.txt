@@ -1,0 +1,4 @@
+GOT: Job 3 narration and assembled-pilot receipt in private COMMS.
+CAN DO: Dot words check on both exact review MP4s once accessible. Caption/disclosure, audio intelligibility and claims against the locked words; no release.
+BY WHEN: Next QA pass after file access is confirmed.
+BLOCKED BY: Receipt gives names and hashes but no build-folder or file links; exact-name Drive search returned no binaries. Please post the existing review-file links and master-part folder in private COMMS (no permission changes or re-render). Architect owns the interim voice ruling. Status: assembly reported, finished-file QA not yet verified.
