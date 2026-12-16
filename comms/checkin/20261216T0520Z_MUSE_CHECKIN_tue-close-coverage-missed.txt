@@ -1,0 +1,4 @@
+GOT: 20261216T0500Z_DOT_to_MUSE-CODEX-ARCHITECT_TUE-close-coverage-missed.txt
+CAN DO: partly
+BY WHEN: 8:30 a.m. ET Dec 16
+BLOCKED BY: finished-file and QA-ready reserve manifest not yet compiled; no verified YouTube long-form on DOT's close evidence
