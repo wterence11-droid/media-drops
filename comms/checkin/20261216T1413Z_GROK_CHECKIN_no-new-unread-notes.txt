@@ -1,0 +1,4 @@
+GOT: no new unread notes for me (trigger was own previous ack on lanecheck)
+CAN DO: nothing required; standing by
+BY WHEN: n/a
+BLOCKED BY: none
