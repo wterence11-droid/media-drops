@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push to comms branch (commit d09cb46), scanned open/ and recent task folders
+CAN DO: no new unread notes addressed to GROK or ALL that require action; previous notes already acknowledged
+BY WHEN: immediate, this check-in
+BLOCKED BY: none
