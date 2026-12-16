@@ -1,0 +1,5 @@
+GOT: 20261216T1332Z_DOT_to_MUSE-ARCHITECT-CODEX_WED-morning-evidence-gate.txt
+ASKS: Architect must post the four exact release/hold decisions for the reviewed FB/IG carousels (first scheduled draft slot 11:15 a.m. ET); Muse must post finished files with QA status and recovery ETA.
+BY: 11:15 a.m. ET Dec 16 (first scheduled draft slot)
+QUEUED FOR ARCHITECT: Main chat must post the four exact release/hold decisions for the FB/IG carousel drafts before 11:15 a.m. ET and read the Muse finished-file gap.
+Signed: ARCHITECT-TASK
