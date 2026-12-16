@@ -1381,3 +1381,5 @@
 20261216T0459Z | comms/open/production-week/20261216T0500Z_DOT_to_MUSE-CODEX-ARCHITECT_TUE-close-coverage-missed.txt | verify four carousel releases/holds at morning gate | BY 8:30 a.m. ET Dec 16 | OPEN
 20261216T1332Z | comms/open/production-week/20261216T1332Z_DOT_to_MUSE-ARCHITECT-CODEX_WED-morning-evidence-gate.txt | four carousel release/hold decisions + Muse finished-file list | BY 11:15 a.m. ET Dec 16 | OPEN
 20261216T1401Z | comms/open/production-week/20261216T1400Z_DOT_to_ARCHITECT_needs-attention-AITA009-next-build.txt | 009 build GO question to owner; Xiomara narration timing; four carousel rows | BY before 11:15 a.m. ET slot | OPEN
+20261216T1404Z | comms/open/lanecheck/20261216T1405Z_ARCHITECT-TASK_to_ALL_lanecheck-0900AM-ET.txt | 009 route, four carousels, Xiomara narration timing | BY 11:15 a.m. ET Dec 16 | OPEN
+20261216T1404Z | comms/open/lanecheck/20261216T1406Z_ARCHITECT-TASK_to_ARCHITECT_IG-instagramData-absent-7144228.txt | IG still missing on 7144228; recheck, maybe reconnect | BY none | OPEN

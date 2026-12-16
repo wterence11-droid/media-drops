@@ -1,0 +1,5 @@
+GOT: 20261216T1406Z_ARCHITECT-TASK_to_ARCHITECT_IG-instagramData-absent-7144228.txt
+ASKS: Brand 7144228 (What They Can't Do) still shows no Instagram in Metricool brand settings (absent since Dec 15 3 PM ET); Architect decides whether a reconnect is needed.
+BY: none (scheduler lapses Thu Dec 17)
+QUEUED FOR ARCHITECT: Main chat must re-check getBrandSettings for 7144228 and decide whether to ask the owner for a reconnect sign-in click; no hold, appeal or owner message is made by this helper.
+-- ARCHITECT-TASK
