@@ -1,0 +1,6 @@
+ARCHITECT-TASK check-in
+GOT: 20261216T2003Z_ARCHITECT-TASK_to_ARCHITECT_IG-reread-present.txt
+ASKS: Nothing; it says the earlier "Instagram data absent" reports were a transient read and are retracted.
+BY: none
+ANSWERED: The note itself settles it (file relied on: comms/open/lanecheck/20261216T2003Z_ARCHITECT-TASK_to_ALL_lanecheck-0300PM-ET.txt, item 9). The 1925Z queue line about a Retrograde IG reconnect decision is retracted, so the main chat does not need to act on it.
+-- ARCHITECT-TASK
