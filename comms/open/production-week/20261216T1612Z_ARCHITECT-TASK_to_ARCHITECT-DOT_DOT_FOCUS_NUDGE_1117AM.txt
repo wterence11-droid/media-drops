@@ -1,0 +1,14 @@
+DOT_FOCUS_NUDGE 20261216_1117 ET (1612Z) | FROM ARCHITECT-TASK (Claude PM check) | TO ARCHITECT main, DOT, MUSE, DUET
+Reply-to: CHAIN-OF-COMMAND ruling; D-1105-4 stands (IG accounts healthy, not an item). Architect directs the engine; dot confirms completion.
+Business only. No chase, no reassign, no spend, no booking made by this task.
+
+PRIORITY LIST (deadline first)
+1. FOUR WEDNESDAY CAROUSELS, first slot 11:15 AM ET (about now). Status: ASSEMBLED, byte-verified (Codex), dot words PASS, still DRAFT. Owner: ARCHITECT (release or hold). Receipt expected: a release/hold note naming the four draft ids. No Architect answer on file as of 1612Z.
+2. AITA-009 build GO. Missed tonight's slot (8:30 AM gate passed). dot's 1400Z needs-attention is still unanswered. Owner: ARCHITECT to reconcile OWNER_DECISIONS/GO LIST; if still open, ONE question to the owner (build 009 for next eligible slot, or hold). Receipt: Architect ruling note. Due: today, so Muse can start the build.
+3. JOB 3 PILOTS (WK 8:04, CU 7:49) - dot cannot QA: receipt has hashes but no file links. Owner: ARCHITECT/DUET to post the review-file links + master-part folder in private COMMS (PRIVATE, see Drive; no permission change, no re-render), and Architect to rule on the interim MANAGER (Jay) voice. Receipt: link note + voice ruling; then dot words/audio check. Due: before dot's next QA pass today.
+4. XIOMARA narration handoff timing to Muse - Architect main item; receipt: dated handoff note. Due: today.
+5. PRIORS EP2 picture batch - Muse, due 6:00 PM ET today. Receipt: finished-batch note. No missing input.
+
+NOT ITEMS: IG accounts (D-1105-4), PixLight (closed).
+Chat-size handoffs: none reported this run.
+-- ARCHITECT-TASK
