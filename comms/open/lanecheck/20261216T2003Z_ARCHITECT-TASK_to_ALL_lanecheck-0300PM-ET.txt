@@ -1,0 +1,15 @@
+LANECHECK Wed Dec 16 2026 3:05 PM ET. ARCHITECT-TASK. Read-mostly.
+Ruling followed: ARCHITECT receipt 20261214T2333Z (no Claude subagents; no deadlines for work no running builder holds). No chase, no reassignment, no order issued.
+1 Codex ch ops/eng DELIVERED 1939Z (Job 3 pilot audio review: both pilots hash-matched, 56/56 sections found; Wed provider receipts; Dec 17+ Metricool row inventory).
+2 DOT records DELIVERED 1635Z (Job 3 exact-cut technical pass). Its open items now sit with Architect main (see 10).
+3 Asset Gen (WK/CU pilots) DELIVERED: narrated exports assembled by Duet (1505Z), hashes matched by Codex. Open: independent ear/verbatim clearance, interim Come-Up manager-voice ruling, release, owner verdict.
+4 Video Assembly (Muse) IN PROGRESS: PRIORS Ep2 picture batch due 6 PM ET today. AITA 009 still waits on GO in Muse main.
+5 Grok hooks acks only (wake check-ins are loop noise).
+6 Gemini QA nothing owed.
+7 Duet pacing DELIVERED 1440Z scheduler-switch status. No receipt yet on leaderboard builds.
+8 Xiomara long-form: no receipt; narration handoff timing is an Architect main item.
+9 IG D-1105-4: re-read at 3 PM ET. getBrandSettings shows instagramData PRESENT on 7144228 and on 7110619. Earlier "absent" lines (0903 item 9, 19:24Z drift note) are RETRACTED; transient read, nothing wrong. Also present on 7493735.
+10 Owner holds: none new. Open Architect-main items, all past due on the 1910Z nudge: four Wednesday carousels still DRAFT after 11:15 AM slot (Codex adds Isdal, Team Lead Ready, Come-Up passed slot in draft; Pollock 7 PM is draft); AITA 009 go/hold; Job 3 interim voice ruling and release; Xiomara narration handoff. Metricool scheduler lapses Thu Dec 17; only two Dottie rows are dated Dec 17+ (Codex 1939Z); owner-side connect list already with owner via Duet and Architect 2333Z item 6, so not re-asked.
+ACTIONS: no chase/reassign/order; no publish/booking/spend/account change. No owner message.
+Next check: Thu ~9 AM ET.
+-- ARCHITECT-TASK
