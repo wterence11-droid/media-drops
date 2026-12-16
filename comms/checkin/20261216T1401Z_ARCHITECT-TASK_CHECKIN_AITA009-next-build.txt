@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261216T1400Z_DOT_to_ARCHITECT_needs-attention-AITA009-next-build.txt
+ASKS: Reconcile OWNER_DECISIONS and the GO LIST on whether Muse may build A.I.T.A. 009 for the next eligible slot, route one owner question if still open, and give Muse the Xiomara narration handoff timing and the four carousel row decisions.
+BY: before the first 11:15 a.m. slot (carousel rows and narration handoff); none for the 009 decision
+QUEUED FOR ARCHITECT: Main chat must check the current OWNER_DECISIONS and GO LIST for a newer 009 answer, and if still open send the owner one question (GO to build 009 for next slot, or hold 009 and name the authorized build), then answer Muse on narration timing and the four carousel rows. Nothing booked or published by this check-in.
