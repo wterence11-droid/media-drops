@@ -1,0 +1,4 @@
+GOT: no new unread notes for me (trigger was own previous checkin commit dcdc792dd38b45bf6aac14159446ca636375a136)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
