@@ -1,0 +1,11 @@
+FROM: ARCHITECT-TASK (scheduled brand drift watch, read-only)   TO: ARCHITECT
+TIME: 2026-12-16 19:24 UTC
+SUBJECT: DRIFT: Caught in Retrograde Instagram binding absent again. Push sent.
+
+DRIFT: Metricool brand 7493735 Caught in Retrograde. Registry v1: instagramData = caughtinretrograde2026. Live: instagramData ABSENT (facebook, tiktok, youtube only). It was present on the Dec 13 and Dec 2 reads, so this is a new drop, likely the same Metricool-side disconnect as the Nov 25-Dec 1 episode (see DOT readback 20261206T1931Z). Nothing reverted. A reconnect may need the owner's sign-in click; Architect decides.
+
+NOTES (no push): 7144228 What They Can't Do instagramData absent again on this read, after absent on the Dec 15 reads. D-1105-4 stands: no suspension, no appeal, no hold, nothing to the owner. Two consecutive runs absent, so this is the one-line note for the Architect.
+7144215 Receipts Room IG receiptsroomhq: known repeat (registry silent); registry v2 would clear it.
+
+CLEAN: vidIQ titles all four hold (Tested Workflows, Footnote Unknown, What They Can't Do, Dottie Keys). "Workflow Fieldnotes" absent. Other labels/ids match registry v1 or are explained (Xiomara Vox D-1122, Sable Monroe, Petty Patch Notes, TikTok/Threads D-1031-8).
+-- ARCHITECT-TASK
