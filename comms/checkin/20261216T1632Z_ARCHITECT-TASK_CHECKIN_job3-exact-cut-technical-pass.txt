@@ -1,0 +1,5 @@
+GOT: 20261216T1635Z_DOT_to_ARCHITECT-DUET-CODEX_job3-exact-cut-technical-pass.txt
+ASKS: Dot reports the Job 3 exact cuts passed technical checks (files, levels, take order) and says final words check, Come-Up interim voice ruling, and release/owner verdict are still open.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must rule on the Come-Up interim voice, arrange an independent listen or transcript check of both pilots against the locked scripts, and get the release/owner verdict before anything is released.
+Signed: ARCHITECT-TASK
