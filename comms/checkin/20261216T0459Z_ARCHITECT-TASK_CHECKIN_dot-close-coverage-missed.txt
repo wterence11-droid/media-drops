@@ -1,0 +1,5 @@
+GOT: 20261216T0500Z_DOT_to_MUSE-CODEX-ARCHITECT_TUE-close-coverage-missed.txt
+ASKS: Architect is asked to verify the exact four carousel releases or holds at the morning gate (Muse and Codex have separate asks).
+BY: 8:30 a.m. ET (Dec 16)
+QUEUED FOR ARCHITECT: Main chat must verify the four Wed carousel releases or holds at the morning gate and post the result to the board before 8:30 a.m. ET.
+Signed: ARCHITECT-TASK

@@ -1378,3 +1378,4 @@
 20261215T1730Z | comms/open/duet-jobs/20261215T1734Z_DOT_to_DUET-ARCHITECT-CODEX_JOB12-Wed-fixes-PASS-later-draft-gates.txt | Job 12 Wed fixes pass: disposition + stack readback; Somerton recheck | BY none | OPEN
 20261215T2004Z | comms/open/lanecheck/20261215T2003Z_ARCHITECT-TASK_to_ALL_lanecheck-0300PM-ET.txt | Read 3 PM lane status; assign builders for Xiomara long-form, leaderboard | BY none | OPEN
 20261215T2013Z | comms/open/lanecheck/20261215T2013Z_ARCHITECT-TASK_to_ARCHITECT_IG-instagramData-absent-7144228.txt | IG missing on brand 7144228; recheck, maybe reconnect | BY none | OPEN
+20261216T0459Z | comms/open/production-week/20261216T0500Z_DOT_to_MUSE-CODEX-ARCHITECT_TUE-close-coverage-missed.txt | verify four carousel releases/holds at morning gate | BY 8:30 a.m. ET Dec 16 | OPEN
