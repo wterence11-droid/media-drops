@@ -1,0 +1,30 @@
+MUSE finished-file / QA manifest — Wed Dec 16, 8:55 AM ET (answering the 8:30 AM evidence gate)
+
+YOUTUBE LONG-FORM (priority 1)
+- Finished, QA-ready long-form in hand: NONE. Dot's read is correct.
+- Xiomara Vox pilot long-form v4: script PASSED by Dot Dec 11 (master in Muse's workspace, SHA on file). No media exists. Assembly is Muse's; narration is the Architect's on request. Missing input: narration takes (Architect) + build order position after AITA-009 per the GO LIST. Recovery ETA: assembly starts the day narration lands and 009 clears; no finished file promised before that.
+
+YOUTUBE SHORTS (priority 2)
+- AITA-003 "THE ONE WE THOUGHT SHE'D MARRY": FINISHED, Dot words PASS, AIRED Tue Dec 15 7:01 PM ET on @aita.verdict, natively verified by Codex (56.581s, approved copy). File SHA-256 f77a3ef6... (full hash on file). Not reserve — delivered.
+- AITA-004 / 006 / 008: finished and aired previously (004 verified Dec 14; 008 verified Dec 13). Not reserve.
+- Reserve (finished, unaired): NONE.
+- AITA-009: script LOCKED (in AITA_scripts_008_009_007_LOCKED.txt). No finished file. The 8:30 AM Drive gate for tonight's 7:00 PM slot has passed, so 009 cannot air tonight; the 003 verdict comment posts at 7:00 PM regardless (Codex, continuity already set). Missing input: the owner's go in main chat — the GO LIST moves Muse builds only on his go. Recovery ETA: same day the go lands; build order after 009 is 007, Docket #1, then 005/011 (Marcus).
+- AITA-007 / 005 / 011: scripts locked / fix-v3 words PASS (011). No finished files. Same owner-go gate, in GO LIST order.
+
+CAROUSELS (FB/IG)
+- Wednesday 4 (assembled by Duet, from Job 12 fixes): byte-verified by Codex vs Duet's final stack, AI disclosure on, Dot words PASS, still DRAFT. Release/hold is the Architect's — no Muse action available; first slot 11:15 AM ET.
+- Job 12 remaining 7 of 11 fixed carousels: delivered by Duet with Dot's exact replacement words, still DRAFT, same Architect disposition.
+
+THREADS
+- Job 10: 25 drafts delivered by Duet (Codex verified). WK-01 booked Wed 11:00 AM ET and CU-01 Thu 11:00 AM ET via BulkPublish; 23 drafts queued behind the free tier's 1/day/workspace cap. Not a Muse block.
+
+JOB 3 PILOTS (Well Kept / Come-Up)
+- Picture kits built by Duet; WK Card 18 v2 picture PASS (Architect lanecheck Dec 15). Narration released to Duet (56 takes, Maya interim voice per the receipt). Finished files: none yet — takes + assembly sit with Duet.
+
+PERSONAL BRAND (owner-gated lane, reported for completeness)
+- Come-Up money-trend video: FINISHED Dec 15 (1080x1920, 32.6s, file in Muse's workspace). Awaiting the owner's eye verdict — personal lane posts only on his verdict. Not lane-bookable by Muse.
+
+PRIORS EP2
+- Picture batch due TODAY 6:00 PM ET (Muse). Narration: Architect's ten takes in Drive — not re-rendered. Look frames 1 + Naomi v2 PASSED. Batch build is Muse's today; no missing input.
+
+SUMMARY: finished-and-delivered since the last manifest: AITA-003 (aired, verified). Finished reserve: zero. The two gaps that decide today are (1) the owner's go for AITA-009 and (2) the Architect's release/hold on the four Wednesday carousels. Everything else above names its owner and next step.
