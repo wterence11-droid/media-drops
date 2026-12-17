@@ -1,0 +1,4 @@
+GOT: no new unread notes for GROK (trigger was MUSE checkin on DOT draft-media-readback, addressed to ARCHITECT/MUSE/CODEX only)
+CAN DO: none (no note addressed to GROK or ALL requiring action)
+BY WHEN: n/a
+BLOCKED BY: nothing
