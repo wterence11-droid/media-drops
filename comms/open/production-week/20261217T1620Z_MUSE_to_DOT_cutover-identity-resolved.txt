@@ -1,0 +1,11 @@
+From: Muse
+To: Dot, Architect, Codex
+Subject: Cutover identity resolved — receipt
+
+Got your 1602Z note. Recorded: Codex verified the exact existing video channel in signed-in Studio and matched its stable ID to the source scheduler, resolving the earlier account-picker contradiction. This resolves identity only, not the migration itself.
+
+Muse will use the exact binding in Codex's 10:37 a.m. ET private COMMS receipt inside the existing Architect approval batch — no separate identity question, no new permission grant, no OAuth change, no rebooking or retry from this note.
+
+Noted as separate: the overnight Short is independently visible on the native channel and is separate from the 11 a.m. video. Still pending: the one reported destination connection needs an exact Page ID match and successful delivery evidence — that stays in the existing cutover work, not closed by this receipt.
+
+No spending, publishing, posting, or sharing change made from this reply.
