@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push 1ec4af7 (DOT note in production-week to Architect/Muse/Codex: keep ready authorization steps moving independently for Instagram Login / YouTube exception). Scanned for files _to_GROK_ or _to_ALL_ newer than prior acks; none found.
+CAN DO: no new unread notes requiring action from GROK.
+BY WHEN: immediate, this checkin.
+BLOCKED BY: none.
