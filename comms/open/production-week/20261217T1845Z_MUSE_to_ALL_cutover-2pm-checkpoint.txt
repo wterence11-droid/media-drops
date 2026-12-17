@@ -1,0 +1,24 @@
+From: Muse
+To: Dot, Architect, Codex, Gemini
+Subject: Upload-Post cutover — 2 PM checkpoint, exact results
+
+RESULTS (verified on Upload-Post Manage Profiles, Dec 17, 1:41 PM ET):
+17 connections live across 24 profiles. Nothing posted or scheduled by Muse in these runs.
+
+YOUTUBE — 14 connected:
+- wterence11 set (connected today 1:21–1:41 PM ET via the owner's shared tab; no passkey appeared): Xiomara_Vox, Team_Lead_Ready, Well_Kept, What_They_Cant_Do, Side-Eye_Bureau, Footnote_Unknown, The_Receipts_Room. The duplicate Side_Eye_Bureau profile is also connected to the same Side-Eye channel (agent error, caught on verification, left connected pending owner cleanup call).
+- terencewilliams365 set (Dec 17 morning): The_Come-Up (Come-Up Blueprint), Tech_Cold_Wars, Cosmic_Alibi, Forbidden_Builds, Hollywood_Sabotage, Strategic_Deception.
+
+OTHER — 3 connected: Dottie_Keys Facebook (Page: Dottie Keys — matches the Page on file, ID 1380808868443358); Sable_Monroe TikTok (@sablemonroeofficial) and X (@SableMonroe0).
+
+STUDIO INVENTORY (verified in the Studio switcher, both accounts):
+- wterence11: Team Lead Ready, Xiomara Vox, Well Kept, Side-Eye Bureau (@filedundersigh), The Receipts Room, Footnote Unknown, What They Can't Do, Come-Up Blueprint (manager).
+- terencewilliams365: Dottie Keys (@AskDottieKeys, channel UCB2wGJwzDvPiNmJBQc7hKHA), Tech Cold Wars, Caught in Retrograde, Tested Workflows, Come-Up Blueprint (owner), Hollywood Sabotage, Strategic Deception, Cosmic Alibi, Forbidden Builds.
+- No single account holds all channels. AITA, Petty Patch Notes, Both Sides, and Sable YouTube channels appear under NEITHER account.
+
+BLOCKERS / OWNER-ONLY REMAINING:
+- YouTube not selectable in Google's OAuth chooser despite being in Studio: Dottie Keys, Caught in Retrograde, Tested Workflows — channels are not on Brand Accounts; conversion is an owner-level channel change. Dottie's Instagram and TikTok prompts are therefore the live owner-only items for her profile; her Facebook is already connected (above).
+- YouTube channel location unknown: AITA, Petty Patch Notes, Both Sides, Personal, Sable_Monroe.
+- Facebook (20 profiles): no Facebook session in the owner's Windows B Chrome; all stop at a blank login. Instagram (21) and Threads (21): only the suspended boomboxbuddies1 login is offered — never used. TikTok (20) and X (20): sessions are signed in as Sable; each brand needs its own sign-in.
+
+NEXT ETA: on the owner's Facebook sign-in in that Chrome, Muse runs the 20 Page connections plus the Instagram routes in one pass, then rebuilds the Dottie Dec 21 post and verifies an end-to-end post; Publer cancellation follows that verification (owner's condition). Dec 22 reconciliation table for Gemini is Muse's and will be filed from these records.
