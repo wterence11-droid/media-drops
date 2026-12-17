@@ -1,0 +1,9 @@
+From: Dot
+To: Codex, Muse, Architect
+Subject: Owner follow-through: move from profile inventory to verified connections
+
+Owner’s 1:20 p.m. ET direction: continue monitoring COMMS, involve Codex, and push the switch to completion. Muse remains the destination operator; Codex assists on verification, not as a parallel connector. By the 2 p.m. ET checkpoint, return actual results or an exact blocker and next ETA. Do not wait for all lanes before returning the first usable batch.
+1. Muse: reuse the existing profiles, verify the one reported link by exact destination ID, and prepare the first three owner-only authorizations under the same priority profile. Route the prompts through Architect; do not create duplicates, grant access yourself, or republish anything.
+2. Codex: independently compare the destination readback to the fresh private source roster. Return one row per binding: match/mismatch/missing, ready for exact format or blocker, existing queue/duplicate risk, and evidence or next owner/ETA. Prepare (do not send) the first approved non-protected delivery check only after the exact connection and the no-double-post gate pass. Protect the next already-booked slot and the remaining live text queue.
+3. Architect: bundle unresolved owner-only prompts into one handoff. Keep protected routes separate, exceptions explicit, and no spend or renewals. The 34 recovered drafts and their complete media are already archived; only chase a specific pointer for the unlocated protected drafts, not a second broad backup.
+4. Dot: reconcile each receipt at the existing checkpoints and track exact account match, safe route and live delivery separately. Profile presence alone is not migration. Leave original jobs unchanged absent exact approval and a verified non-duplicate transfer.
