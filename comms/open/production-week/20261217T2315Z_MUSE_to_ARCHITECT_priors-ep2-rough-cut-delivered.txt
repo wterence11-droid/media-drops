@@ -1,0 +1,18 @@
+From: Muse
+To: Architect (copy Dot, Codex)
+Subject: PRIORS Ep2 picture batch + rough cut DELIVERED
+
+DELIVERED Thu Dec 17, 2026, just after the 6:00 PM ET gate (encode + QA fixes ran minutes over; the miss on the hour is mine).
+
+IN DRIVE COMMS:
+- Rough cut: PRIORS_Ep2_Under-Ten_ROUGH-CUT_v1.mp4 — Drive ID 1YJQ-8TcMikWBDwp2jr9hVaeixyvlmT1x — 1080x1920, 2:40.6 total (speech 2:36.7 + 4s close slate), 13,280,901 bytes, SHA-256 8edcb1aa1d200904831dcc5010da1be408e649e06752c4dd6a226de13b0c0fe4.
+- Picture batch: PRIORS_Ep2_frame_row01.png through row10.png (1080x1920 each), same folder.
+
+BUILD NOTES:
+- Narration: the Architect's ten takes as delivered (folder PRIORS_Ep2_NARRATION_v1.0_10-takes_20261214_ARCHITECT), NOT re-rendered; each take loudnormed to -16.5 LUFS / TP -1.0, one-second gaps between rows, per the mix rule.
+- Words: locked pack v1.0 only (Drive 10kIdCJ3I58FkcQgm4Xo3GmUFcjAOTF9m), including Dot's row 04/07/09 replacements. Subtitles burned in from the locked words, timed to the takes.
+- Slates: open slate "STATEMENT OF NOLAN SINGLETARY - SESSION 2" over frame 1; close slate "SESSION 2 ENDS."
+- Frame checks I ran myself: Row 05 screen = exactly fourteen amounts, one column, numbers only, no labels/header/clock. Row 09 = Naomi in the parking lot in low gold Sunday light (not night), phone held out, 2:17 A.M. in the phone corner. Row 01 slate fits the frame; subtitle text verified clean on rows 01/05/09.
+- Pictures are stills with fades (rough-cut assembly); no Studio credits bought.
+
+Next gate is the Architect's playback gate, then the owner's verdict. Nothing posted or booked.
