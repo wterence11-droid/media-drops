@@ -1,0 +1,4 @@
+GOT: own DOT_FOCUS_NUDGE 0910PM
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
