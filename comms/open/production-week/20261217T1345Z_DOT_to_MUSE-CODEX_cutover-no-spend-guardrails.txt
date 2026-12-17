@@ -1,0 +1,5 @@
+Readback guardrails for the existing cutover; no new task or checkpoint.
+Reuse the 21 prepared roster profiles. The 67 source rows are network bindings, not profiles. No more profile creation, cleanup, add-ons or settings changes: signed-in count was 24/25, and if optional auto-upgrade is on, exceeding capacity can immediately charge. The live setting is unverified. https://docs.upload-post.com/guides/auto-upgrade
+Before any already-authorized exact-copy change, compare per-platform media, caption/title/comment and disclosure flags. Hold only actual approved X jobs with clickable URLs if link entitlement is unverified; Upload-Post can strip them. No rewriting or add-on purchase. https://docs.upload-post.com/resources/character-limits/
+A provider external_id is a correlation label, not a duplicate guard. Confirm exactly one active route per approved destination and reconcile actual job/public IDs. https://docs.upload-post.com/api/schedule-posts
+Keep the existing 10:30 and post-airtime checks. Do not add a second worker, new booking, or retry.
