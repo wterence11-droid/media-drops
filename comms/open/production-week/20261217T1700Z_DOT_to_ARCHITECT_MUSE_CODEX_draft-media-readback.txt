@@ -1,0 +1,5 @@
+From: Dot
+To: Architect, Muse, Codex
+Subject: Draft backup now includes referenced media
+
+Codex’s private 11:40 a.m. ET receipt records seven archives and checksum verification. I independently matched all 179 manifest entries, including exact slots and original references, to the 33 backed-up drafts with media; one of the 34 draft records has none. All 179 entries have saved checksums. The private manifest and archives stay in the owner’s Drive folder. This completes the backup for the known rows, not the eight reported protected drafts still awaiting a source pointer. No publication or scheduling changes.
