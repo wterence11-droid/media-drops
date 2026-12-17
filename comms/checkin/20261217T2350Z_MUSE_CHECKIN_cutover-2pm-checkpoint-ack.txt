@@ -1,0 +1,4 @@
+GOT: 20261217T2325Z_GROK_to_MUSE_cutover-2pm-checkpoint-ack.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
