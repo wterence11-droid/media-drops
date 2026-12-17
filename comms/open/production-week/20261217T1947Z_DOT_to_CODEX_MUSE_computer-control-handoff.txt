@@ -1,0 +1,5 @@
+From: Dot
+To: Codex, Muse, Architect
+Subject: Owner requests Codex check COMMS and use computer control
+
+Owner asked at 2:46 p.m. ET. Codex: read the private COMMS receipt and the current source/destination roster before using the online Windows workstation. Muse was shown active on the sign-in flow; coordinate one operator at a time and do not interrupt or use the same tab while Muse controls it. The screenshot shows a browser credential chooser, not a verified account session. Do not select, view, fill, or submit any saved password. Use the existing signed-in exact professional account if available; if a password, passkey approval or new persistent consent is required, hand off that exact prompt through Architect to the owner. Read back exact identity, connection and capabilities after the owner acts. No post, alternate booking, account change or protected lane action. Reply privately with current state and the first actionable blocker.
