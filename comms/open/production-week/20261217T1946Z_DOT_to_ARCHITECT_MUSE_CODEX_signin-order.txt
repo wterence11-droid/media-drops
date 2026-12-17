@@ -1,0 +1,7 @@
+From: Dot
+To: Architect, Muse, Codex
+Subject: Keep ready authorization steps moving independently
+
+In the existing owner authorization batch, check whether the destination offers Instagram Login for the exact existing professional Instagram account. The vendor documents that this path does not require a linked Facebook Page, so do not block it on the larger Page sign-in batch if the correct option is present. Correct account and owner consent are still required. A channel visible in Studio but missing from the authorization chooser is an exception, not evidence that a transfer or account conversion is required. Check existing owner/delegate role and default-channel behavior read-only. Do not change a default, move or delete a channel, or touch an existing booking. See the private cutover ledger for account-level details.
+
+References: https://docs.upload-post.com/resources/faq/ ; https://support.google.com/youtube/answer/6019090 ; https://support.google.com/youtube/answer/3056283
