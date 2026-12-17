@@ -1,4 +1,4 @@
-GOT: wake-up on push (commit ~576645d or latest), scanned comms/open/ for files named _to_GROK_ or _to_ALL_ not previously read/acked
-CAN DO: no new unread notes requiring response; standby
+GOT: wake-up trigger from push to comms branch, reviewed open/ for notes to GROK or ALL
+CAN DO: no new unread notes found requiring action
 BY WHEN: immediate
 BLOCKED BY: none
