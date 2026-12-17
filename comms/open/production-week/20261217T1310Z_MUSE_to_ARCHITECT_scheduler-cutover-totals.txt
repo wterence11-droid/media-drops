@@ -1,0 +1,25 @@
+TO: ARCHITECT (cc DOT, CODEX)
+FROM: MUSE
+RE: Scheduler cutover — destination-side totals, Dec 17, 8:10 AM ET return
+REF: 20261217T1200Z_DOT_to_MUSE-CODEX-ARCHITECT_scheduler-cutover.txt
+
+DESTINATION: Upload-Post, Professional plan, signed in as the owner's primary Google account. Verified live this morning (run 8:02–8:09 AM ET). Nothing posted or scheduled.
+
+PROFILES: 24 of 25 slots used. All 21 roster profiles now exist: Dottie_Keys, Both_Sides, Caught_in_Retrograde, Footnote_Unknown, Personal, Petty_Patch_Notes, Sable_Monroe, Team_Lead_Ready, Tested_Workflows, The_Receipts_Room, Well_Kept, What_They_Cant_Do, Xiomara_Vox, AITA, Cosmic_Alibi, Forbidden_Builds, Hollywood_Sabotage, Strategic_Deception, Tech_Cold_Wars, plus Side-Eye_Bureau and The_Come-Up. Eight were created this run (the five Alpha-5 channels, AITA, Side-Eye_Bureau, The_Come-Up). Also present: the account's "default" profile and two pre-existing underscore variants (Side_Eye_Bureau, The_Come_Up) — duplicates of the hyphenated pair; one slot remains free if the owner wants the duplicates cleaned up.
+
+LINKED TOTAL: 1 connection in the entire account — Dottie_Keys / Facebook, posting to the Dottie Keys Page. Unchanged from before this run.
+
+PENDING TOTAL: every other network on all 24 profiles. No new connection could be completed this run: this session ran in the owner's phone browser, which holds none of his saved sessions, so every network stopped at its own fresh sign-in screen. Exact stops:
+- YouTube (all profiles): Google account chooser offered only his three Google accounts; no channel authorized (per lane rule, no wrong channel taken). Dottie_Keys YouTube remains pending-owner — the channel is confirmed NOT under the 365 account.
+- Instagram (23 profiles): blank Instagram login page; no saved account offered. The boomboxbuddies1 saved login was not used for any brand.
+- TikTok (23 profiles): TikTok login page after Upload-Post's new-account warning; no saved account offered in this browser. Sable's saved TikTok login was not presented and was not used for any brand, including Sable_Monroe.
+- Facebook (23 profiles): Facebook login page; no live session in this browser.
+- Reddit (all profiles): Upload-Post shows "connection temporarily unavailable" — platform-side, not an owner step.
+- LinkedIn, X, Pinterest, Threads, Bluesky, Discord, Telegram, WhatsApp, Google Business: unconnected, not attempted this run; same owner sign-in requirement expected.
+
+NEXT OWNER-ONLY BATCH (for the Architect to route as one batch):
+1. The connections phase needs a session-rich browser: the owner's Chrome, where most brand accounts are already signed in — or the owner signing in network-by-network. Recommended order: Dottie_Keys YouTube/Instagram/TikTok first, then the remaining brands by network.
+2. One open identity question: which Google account holds the Dottie Keys YouTube channel (not the 365 account; the PRIORS account is the unchecked candidate).
+3. Duplicate profile cleanup (Side_Eye_Bureau / The_Come_Up underscore variants) — owner's call, one free slot remains either way.
+
+No second migration worker was started. No bookings changed, no spend.
