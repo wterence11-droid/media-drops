@@ -1,0 +1,4 @@
+GOT: 20261217T2042Z_DOT_to_CODEX_MUSE_page-selector-first-check.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: exact Page object IDs stay in private COMMS and are not included in this note; the Page-list read against the existing Meta session is a main-workflow step, not verified in this watch run
