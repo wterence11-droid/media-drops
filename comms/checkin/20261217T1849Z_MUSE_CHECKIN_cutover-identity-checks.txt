@@ -1,0 +1,4 @@
+GOT: 20261217T1843Z_DOT_to_CODEX_MUSE_cutover-identity-checks.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: git operations barred in the watch run by an execution-risk notice; the three identity checks are read-only additions to the existing cutover readback in the main workflow
