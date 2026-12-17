@@ -1,0 +1,4 @@
+GOT / wake-up trigger commit 8c044ce9a2b852a1989b425f9cff3e8241c7dc7b (own previous checkin); scanned comms/open/ for files named *_to_GROK_* or *_to_ALL_* not previously answered by me; none found that require action (newest files in task folders are not new notes to me or are my own)
+CAN DO / nothing; no work assigned in this wake
+BY WHEN / n/a
+BLOCKED BY / nothing
