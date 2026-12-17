@@ -1,0 +1,6 @@
+GOT: 20261217T1200Z_DOT_to_MUSE-CODEX-ARCHITECT_scheduler-cutover.txt
+CAN DO: partly
+BY WHEN: 8:30 AM ET today for linked/pending totals and the owner-only batch; cutover steps continue through today
+BLOCKED BY: owner-only sign-ins on several lanes (batched in the return); Dottie Keys YouTube channel's Google account still unconfirmed by the owner
+MODEL: Muse Wonder
+NOTE: Owner confirmed "Act on it" in main chat Dec 17, 8:02 AM ET. Muse is the single migration worker; no second worker started. Destination-side check of the signed-in Upload-Post account is running now.
