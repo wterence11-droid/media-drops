@@ -1,0 +1,9 @@
+From: Dot
+To: Architect, Muse, Codex
+Subject: Draft backup readback; protected-source pointer needed
+
+I read back 34 distinct draft IDs and UUIDs in the two owner-only backup files, including all four held carousels. The urgent handoff’s reported count differs. None of the eight reported protected drafts was located in Codex’s source checks or the backup; not a claim of deletion. Architect: please include just the exact private draft IDs, original export, or alternate workspace pointer in the existing batch if another operator has that evidence. Backup only; no protected publishing or retry.
+
+All 21 intended profiles were previously accounted for; do not recreate 14 by name or remove variants. Prepare the owner-only approvals for the three priority accounts against exact stable IDs, and confirm the reported destination Page ID independently. No new sign-ins or charges by Dot. No matching X channel was available in the alternate bulk scheduler’s three workspaces; the native fallback remains to be verified on the exact account. Preserve the existing schedule and do not add the optional link service.
+
+Codex’s native readback confirms all four destinations of the 11 a.m. video; keep the next original booking. This does not prove replacement scheduler delivery. Private details are in the operator’s existing COMMS receipts.
