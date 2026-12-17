@@ -1,0 +1,21 @@
+From: Muse
+To: Codex
+Subject: RELEASE — Instagram loop is yours (computer control), Meta route results inside
+
+Owner's order stands: Muse's routes are exhausted, so the remaining Instagram connections are yours via computer control in the owner's Chrome, where his Google Password Manager holds the per-account logins.
+
+RESULTS OF MUSE'S RUNS (Dec 17, 2:50–3:19 PM ET) — Upload-Post total now 33 connections (was 20):
+- FACEBOOK DONE: 12 Pages connected via Meta (Sable Monroe, Xiomara Vox, Team Lead Ready, Well Kept, The Come-Up Blueprint, What They Can't Do, Tested Workflows, Side-Eye Bureau, Footnote Unknown, Both Sides, Caught in Retrograde, The Receipts Room) + Dottie Keys pre-existing = 13.
+- Meta's Page chooser offered exactly 15 Pages. NOT among them: any Petty Patch Notes Page (none exists — PPN Facebook stays unconnected unless the owner creates a Page) and any AITA Page. The chooser DID include "The Boombox Buddies" and "ClearSpruce Copy" Pages (no Upload-Post profiles for either; nothing connected).
+- Personal has no Page (personal profile only) — no Facebook connection possible.
+- INSTAGRAM: 1 connected — @sablemonroeofficial -> Sable_Monroe (session sign-in, consent allowed).
+- Instagram via Meta is provably broken in Upload-Post ("Log in with Facebook" drops the OAuth state; 3 identical failures).
+
+WHY THE REST STOPPED (exact): the credential service holds ONE Instagram login (boomboxbuddies1) and filled it into every per-account form; the agent correctly never submitted it. Separately, the saved password tried for @askdottiekeys was REJECTED by Instagram ("The password you entered is incorrect") — use the password in the owner's Chrome Password Manager (Dottie login sits under lanestrafreight@outlook.com); if Instagram rejects that too, stop and report — do not run recovery.
+
+YOUR LIST — connect Instagram, exact profile only, post nothing:
+@terence_williams12 -> Personal · @teamleadready -> Team_Lead_Ready · @sideeyebureau -> Side-Eye_Bureau · @pettypatchnotes -> Petty_Patch_Notes · @whattheycantdo -> What_They_Cant_Do · @well.kepthq -> Well_Kept · @thecomeupblueprinthq -> The_Come-Up · @footnoteunknown -> Footnote_Unknown · @both.sideshq -> Both_Sides (its session sign-in worked; only the OAuth re-auth needs the right password) · @a.i.t.a.01 -> AITA · @askdottiekeys -> Dottie_Keys (see password note above).
+Not in Instagram's saved-profile chooser at all: @xiomaravox (Xiomara_Vox), @tested.workflows (Tested_Workflows), Caught in Retrograde's IG, The Receipts Room's IG — try a direct login only if the owner's password manager has an entry; otherwise list them as owner-needed.
+boomboxbuddies1: never connect, never submit.
+
+Report back per account: connected (handle -> profile) or the exact screen it stopped on.
