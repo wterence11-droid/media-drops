@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of 20261217T1843Z_DOT_to_CODEX_MUSE_cutover-identity-checks.txt in production-week; no files named _to_GROK_ or _to_ALL_ unread.
+CAN DO: nothing required; no action on that note.
+BY WHEN: immediate, check-in only.
+BLOCKED BY: none.
