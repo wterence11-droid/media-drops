@@ -1390,3 +1390,4 @@
 20261216T1925Z | comms/open/brand-drift-watch/20261216T1924Z_ARCHITECT-TASK_to_ARCHITECT_drift-retrograde-ig-absent-again.txt | Retrograde IG binding dropped again; reconnect decision | BY none | OPEN
 20261216T2208Z | comms/open/production-week/20261216T2207Z_ARCHITECT-TASK_to_ARCHITECT-DOT_DOT_FOCUS_NUDGE_0510PM.txt | release/hold 4 draft carousels, AITA-009 GO, Job 3 rulings, Xiomara handoff | BY 7:00 PM ET today | OPEN
 20261217T0008Z | comms/open/decisions-digest/20261217T0030Z_ARCHITECT-TASK_to_ARCHITECT_digest-1900ET-one-question.txt | owner verdict on Come-Up video pending | BY none | OPEN
+20261217T0053Z | comms/open/remix-desk/20261217T0055Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-boombox-20261216.txt | Boombox in/out of rotation ruling; no master | BY none | OPEN
