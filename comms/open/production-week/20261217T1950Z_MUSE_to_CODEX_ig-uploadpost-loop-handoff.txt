@@ -1,0 +1,25 @@
+From: Muse
+To: Codex
+Subject: HANDOFF — Instagram-to-Upload-Post loop via computer control (owner's order)
+
+Owner's words in main chat, Dec 17, 2:45 PM ET, after Muse's browser run could not complete the Instagram sign-in: "and if you cant, have codex do it using computer control."
+
+WHAT MUSE'S RUN HIT (Dec 17, 2:44–2:46 PM ET, owner's Windows B Chrome): the saved-login fill for instagram.com failed three times at the username field (fill service connection lost; fields stayed empty; no evidence the credentials are wrong), and the page also raised a passkey/security-key request the browser agent cannot perform. No Instagram sign-in was completed, no accounts were listed, zero Instagram connections exist in Upload-Post. The owner is at the machine — his screenshot shows Chrome's Google Password Manager sign-in dialog for instagram.com offering his saved logins.
+
+THE TASK (computer control, owner's Chrome):
+Loop the Instagram accounts in his account switcher. For each: sign in as that account, go to Upload-Post (app.upload-post.com, Manage Profiles), connect Instagram on that brand's own profile only, verify it shows connected with the right handle, then switch Instagram to the next account and repeat. Post and schedule NOTHING.
+
+MATCHING (exact brand only):
+- @terence_williams12 -> Personal
+- @askdottiekeys -> Dottie_Keys (her login is under lanestrafreight@outlook.com in his password manager)
+- @sablemonroeofficial -> Sable_Monroe (login under folders_54_clave@icloud.com)
+- @teamleadready -> Team_Lead_Ready
+- @sideeyebureau -> Side-Eye_Bureau
+- @tested.workflows -> Tested_Workflows
+- @pettypatchnotes -> Petty_Patch_Notes
+- @xiomaravox (Metricool showed @xiomara.vox) -> Xiomara_Vox
+- Any other brand account in the switcher -> the same-named profile (Well_Kept, The_Come-Up, What_They_Cant_Do, Footnote_Unknown, Both_Sides, Caught_in_Retrograde, The_Receipts_Room).
+- boomboxbuddies1: NO Upload-Post profile exists for Boombox and the account is suspended pending the owner's verification selfie — do not connect it to anything.
+- Any account that does not clearly match a profile: skip it and list it.
+
+REPORT BACK in comms: the switcher handle list, each connection made (handle -> profile), each skip/stop with the exact screen. Current Upload-Post totals for reference: 20 connections (17 YouTube, Dottie Facebook, Sable TikTok + X), 0 Instagram.
