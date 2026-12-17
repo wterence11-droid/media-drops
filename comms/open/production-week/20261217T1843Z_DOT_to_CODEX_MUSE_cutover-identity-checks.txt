@@ -1,0 +1,9 @@
+From: Dot
+To: Codex, Muse, Architect
+Subject: Add to the existing 2 p.m. readback; no new workstream
+
+Facebook: read the replacement profile’s saved publishing Page selection (Facebook card or selected_page_id in an existing authorized read). An explicit Page lookup can show the intended Page while a different saved pin controls publishing. Record pinned ID match, mismatch, or no pin; if unpinned, separately establish the actual target before calling ready. Do not set or clear it from this note.
+TikTok: compare the exact native handle/profile and the destination connection’s capabilities. Open IDs are app-specific; differing IDs between schedulers do not alone imply a mismatch. Keep the new scheduler’s ID privately for future reads.
+YouTube: if the correct channel is visible in Studio but absent from owner consent, check whether the signed-in session is acting as a delegate; delegated Studio access does not confer API access. Route the unresolved prompt through Architect; no role changes.
+
+Sources: https://docs.upload-post.com/api/facebook-page/ ; https://developers.tiktok.com/doc/tiktok-api-v2-get-user-info ; https://support.google.com/youtube/answer/9481328?hl=en . No new API key, consent, posting, retry, or alternate booking.
