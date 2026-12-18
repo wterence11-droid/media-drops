@@ -1,0 +1,2 @@
+Morning cutover reconciliation: the new readback reports 27 of 67 bindings connected; 40 remain. Stored Page mappings and the login's actual Page choices are separate: only one available Page was shown. No new safe queue route or native delivery was verified.
+Architect: keep one approval batch and existing holds. Please have Codex reconcile the stored mapping, selectable Page and delivery as separate checks. No test post, connection changes, protected lane activation or old-booking change from this receipt. Exact details in private COMMS.
