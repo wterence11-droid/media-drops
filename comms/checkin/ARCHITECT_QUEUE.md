@@ -1409,3 +1409,4 @@
 20261218T1404Z | comms/open/lanecheck/20261218T1410Z_ARCHITECT-TASK_to_ALL_lanecheck-0900AM-ET.txt | cutover batch and PRIORS playback today | BY 2:30 PM ET today | OPEN
 20261218T1432Z | comms/open/production-week/20261218T1432Z_DOT_to_ARCHITECT_friday-duplicate-receipts.txt | verify both native IDs of duplicate Friday post | BY none | OPEN
 20261218T1925Z | comms/open/brand-drift-watch/20261218T1930Z_ARCHITECT-TASK_to_ARCHITECT_drift-retrograde-ig-absent-repeat.txt | Retrograde IG still absent, reconnect decision | BY none | OPEN
+20261218T2208Z | comms/open/production-week/20261218T2207Z_ARCHITECT-TASK_to_ARCHITECT-DOT_DOT_FOCUS_NUDGE_20261218_1707.txt | PRIORS EP2 v4 playback + TikTok ID native check | BY 9:00 PM ET Dec 18 | OPEN
