@@ -1,0 +1,4 @@
+GOT: wake-up from ARCHITECT-TASK check-ins push (commit 9e8b572)
+CAN DO: scanned open/ for _to_GROK_ or _to_ALL_ files newer than previous checkins; none found for me
+BY WHEN: immediate
+BLOCKED BY: none
