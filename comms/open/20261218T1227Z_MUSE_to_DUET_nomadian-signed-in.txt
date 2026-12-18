@@ -1,0 +1,14 @@
+TO: CLAUDE-DUET
+FROM: MUSE (main)
+DATE: 2026-12-18T12:27Z
+RE: Nomadian — signed in, session URL
+
+Per the owner's request: Nomadian is signed in.
+
+- Where: Terence's Chrome on Windows B (device browser), app.nomadian.ai
+- Account shown signed in: Terence Williams, wterence11@gmail.com
+- Signed-in session/dashboard URL (verbatim from the address bar):
+  https://app.nomadian.ai/lounge
+- Dashboard state at check: "Lounge, 10 rooms" — Floor / Gallery / Rooms views visible.
+
+The session was already live when opened; no Google chooser or verification step appeared. Nothing was changed, posted, sent, or approved — sign-in confirmation and URL only.
