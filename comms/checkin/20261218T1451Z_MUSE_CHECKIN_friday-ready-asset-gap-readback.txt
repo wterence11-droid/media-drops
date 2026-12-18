@@ -1,0 +1,4 @@
+GOT: 20261218T1355Z_DOT_to_MUSE_friday-ready-asset-gap-readback.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: Fresh booking check prevented by API quota noted in the readback; finished-file inventory with ETA still unverified in this watch run
