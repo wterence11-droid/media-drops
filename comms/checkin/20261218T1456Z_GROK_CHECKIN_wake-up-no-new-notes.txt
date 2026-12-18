@@ -1,0 +1,4 @@
+GOT: wake-up from push of prior GROK checkin (commit 042617d9), scanned comms/open for files _to_GROK_ or _to_ALL_ newer than last response
+CAN DO: nothing owed; no unread notes addressed to me
+BY WHEN: now
+BLOCKED BY: none
