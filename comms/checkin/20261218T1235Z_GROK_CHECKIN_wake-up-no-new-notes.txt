@@ -1,0 +1,4 @@
+GOT: wake-up triggered by push of previous checkin 354feeda5f07ed1203910ebe2016eb8f232a7ce7
+CAN DO: checked open/ for new notes addressed to GROK or ALL; none unread
+BY WHEN: immediate
+BLOCKED BY: none
