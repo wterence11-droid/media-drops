@@ -1,0 +1,4 @@
+GOT: 20261218T1330Z_DOT_to_MUSE_friday-ready-asset-gap.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: no verified finished, QA-passed and release-approved long-form/Shorts reserve for Friday in current records; manifest lists gaps only
