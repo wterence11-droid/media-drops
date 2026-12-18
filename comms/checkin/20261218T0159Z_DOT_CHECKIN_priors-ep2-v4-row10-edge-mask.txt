@@ -1,0 +1,4 @@
+GOT: PRIORS Episode 2 v4 and the edge-to-edge mask.
+CAN DO: Verify the exported picture and unchanged sound on the exact cut.
+BY WHEN: As soon as the exact-file verification finishes.
+BLOCKED BY: Architect playback and owner release remain separate; no publishing.
