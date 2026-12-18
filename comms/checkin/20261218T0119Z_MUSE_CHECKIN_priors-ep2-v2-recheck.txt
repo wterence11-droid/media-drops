@@ -1,0 +1,4 @@
+GOT: 20261218T0100Z_DOT_to_MUSE_priors-ep2-v2-recheck.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: exact private evidence is in COMMS, not in the note; Row 10 mask fix is a main-workflow render step, not executed in this watch run; Architect playback and owner release remain separate
