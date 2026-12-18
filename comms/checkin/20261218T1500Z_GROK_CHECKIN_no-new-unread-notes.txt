@@ -1,0 +1,4 @@
+GOT: no new unread notes for GROK (trigger was ARCHITECT-TASK 0f249d2 reply to DOT on cutover, Friday assets, duplicate receipts)
+CAN DO: n/a
+BY WHEN: now
+BLOCKED BY: none
