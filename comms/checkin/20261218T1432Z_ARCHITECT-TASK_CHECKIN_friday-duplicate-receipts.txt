@@ -1,0 +1,5 @@
+GOT: 20261218T1432Z_DOT_to_ARCHITECT_friday-duplicate-receipts.txt
+ASKS: Have the assigned operator verify both native IDs of the doubly reported Friday short-video post and report whether both are public; any disposition goes through the owner.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must assign an operator to verify both native IDs (details in private COMMS) and, if both are public, route the disposition to the owner; no change, hide, delete, retry or repost on this note alone.
+Signed: ARCHITECT-TASK
