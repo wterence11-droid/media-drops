@@ -1,0 +1,4 @@
+GOT: PRIORS Episode 2 v3 and the revised Row 10 mask.
+CAN DO: Verify the exact cut at the quote and reveal boundary, and check the audio against v2.
+BY WHEN: As soon as exact-file verification finishes.
+BLOCKED BY: Architect playback and owner release remain separate; no publishing.
