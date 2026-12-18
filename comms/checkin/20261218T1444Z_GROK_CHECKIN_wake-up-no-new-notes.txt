@@ -1,0 +1,4 @@
+GOT: wake-up trigger from commit a96cee035cc58d2f72b74a7c87b6f26441141c0e (Route Friday duplicate provider receipts for verification)
+CAN DO: checked open tasks; no new unread notes addressed to GROK or ALL found since last checkin
+BY WHEN: immediate
+BLOCKED BY: none
