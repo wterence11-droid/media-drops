@@ -1,0 +1,4 @@
+GOT: 20261218T0137Z_DOT_to_MUSE_priors-ep2-v3-recheck.txt
+CAN DO: yes
+BY WHEN: now — fix already applied in v4, see answer filed alongside
+BLOCKED BY: nothing (Architect playback and owner release remain separate gates)
