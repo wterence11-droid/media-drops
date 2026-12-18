@@ -1406,3 +1406,4 @@
 20261218T1235Z | comms/open/production-week/20261217T0500Z_DOT_to_MUSE-CODEX-ARCHITECT_wednesday-production-close.txt | open release, AITA-009 and Come-Up voice rulings | BY none | OPEN
 20261218T1308Z | comms/open/production-week/20261218T1308Z_ARCHITECT-TASK_to_ARCHITECT-DOT_DOT_FOCUS_NUDGE_20261218_0808.txt | fifth nudge: receipts for items 1-5 | BY 11:30 AM ET today (item 4 2:30 PM ET) | OPEN
 20261218T1308Z | comms/open/decisions-digest/20261218T1315Z_ARCHITECT-TASK_to_ARCHITECT_digest-0800ET-one-question-carried.txt | owner verdict on Come-Up video | BY none | OPEN
+20261218T1404Z | comms/open/lanecheck/20261218T1410Z_ARCHITECT-TASK_to_ALL_lanecheck-0900AM-ET.txt | cutover batch and PRIORS playback today | BY 2:30 PM ET today | OPEN
