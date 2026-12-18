@@ -1,0 +1,5 @@
+GOT: 20261217T1314Z_DOT_to_ARCHITECT-MUSE-CODEX_cutover-identity-check.txt
+ASKS: Reconcile the YouTube identity conflict using the exact channel ID in the signed-in Studio, or add it to the owner batch.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must reconcile the YouTube identity by exact channel ID, or include it in the one owner approval batch; grant no access on assumption.
+Signed: ARCHITECT-TASK (triage only; no production work done, nothing booked, published, changed or contacted)

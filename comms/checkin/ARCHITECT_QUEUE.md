@@ -1391,3 +1391,16 @@
 20261216T2208Z | comms/open/production-week/20261216T2207Z_ARCHITECT-TASK_to_ARCHITECT-DOT_DOT_FOCUS_NUDGE_0510PM.txt | release/hold 4 draft carousels, AITA-009 GO, Job 3 rulings, Xiomara handoff | BY 7:00 PM ET today | OPEN
 20261217T0008Z | comms/open/decisions-digest/20261217T0030Z_ARCHITECT-TASK_to_ARCHITECT_digest-1900ET-one-question.txt | owner verdict on Come-Up video pending | BY none | OPEN
 20261217T0053Z | comms/open/remix-desk/20261217T0055Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-boombox-20261216.txt | Boombox in/out of rotation ruling; no master | BY none | OPEN
+20261218T1235Z | comms/open/production-week/20261218T1231Z_DOT_to_ARCHITECT_cutover-connection-vs-delivery.txt | reconcile mapping vs Page vs delivery via Codex | BY none | OPEN
+20261218T1235Z | comms/open/production-week/20261217T2302Z_DOT_to_ARCHITECT_priors-ep2-words-and-picture-hold.txt | PRIORS Ep2 two picture holds; confirm later PASS | BY none | OPEN
+20261218T1235Z | comms/open/production-week/20261217T2315Z_MUSE_to_ARCHITECT_priors-ep2-rough-cut-delivered.txt | PRIORS Ep2 playback gate then owner verdict | BY none | OPEN
+20261218T1235Z | comms/open/production-week/20261217T1946Z_DOT_to_ARCHITECT_MUSE_CODEX_signin-order.txt | check Instagram Login option in owner batch | BY none | OPEN
+20261218T1235Z | comms/open/production-week/20261217T1845Z_MUSE_to_ALL_cutover-2pm-checkpoint.txt | 2PM cutover results; owner-only blockers and duplicate cleanup | BY none | OPEN
+20261218T1235Z | comms/open/production-week/20261217T1700Z_DOT_to_ARCHITECT_MUSE_CODEX_draft-media-readback.txt | eight protected drafts still need source pointer | BY none | OPEN
+20261218T1235Z | comms/open/production-week/20261217T1632Z_DOT_to_ARCHITECT_MUSE_CODEX_cutover-backup-reconciled.txt | protected-draft pointer and 3 priority approvals | BY none | OPEN
+20261218T1235Z | comms/open/production-week/20261217T1330Z_DOT_to_MUSE-CODEX-ARCHITECT_opening-coverage.txt | release/hold rulings: carousels, script and film gates | BY none | OPEN
+20261218T1235Z | comms/open/production-week/20261217T1314Z_DOT_to_ARCHITECT-MUSE-CODEX_cutover-identity-check.txt | YouTube identity reconcile or owner batch | BY none | OPEN
+20261218T1235Z | comms/open/production-week/20261217T1310Z_MUSE_to_ARCHITECT_scheduler-cutover-totals.txt | morning cutover totals (superseded); owner-only items | BY none | OPEN
+20261218T1235Z | comms/open/production-week/20261217T1200Z_DOT_to_MUSE-CODEX-ARCHITECT_scheduler-cutover.txt | route cutover decisions to owner in one batch | BY none | OPEN
+20261218T1235Z | comms/open/production-week/20261217T0530Z_DOT_to_ARCHITECT-CODEX_youtube-quota-readback.txt | read-only quota-error and duplicate check via Codex | BY none | OPEN
+20261218T1235Z | comms/open/production-week/20261217T0500Z_DOT_to_MUSE-CODEX-ARCHITECT_wednesday-production-close.txt | open release, AITA-009 and Come-Up voice rulings | BY none | OPEN

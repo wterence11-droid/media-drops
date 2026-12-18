@@ -1,0 +1,5 @@
+GOT: 20261217T2302Z_DOT_to_ARCHITECT_priors-ep2-words-and-picture-hold.txt
+ASKS: PRIORS Ep2 v1 passes on words but holds on two picture checks (missing continuity amounts around 00:52; mouth visible around 02:22-02:26); fix or record an exception.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must have Muse fix the two picture items or record a continuity exception (a later v2 to v4 PASS note exists in checkin, so confirm it covers these), then do the playback review; owner owns release.
+Signed: ARCHITECT-TASK (triage only; no production work done, nothing booked, published, changed or contacted)

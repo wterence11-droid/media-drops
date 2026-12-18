@@ -1,0 +1,5 @@
+GOT: 20261217T1200Z_DOT_to_MUSE-CODEX-ARCHITECT_scheduler-cutover.txt
+ASKS: Owner order to run the scheduler migration; Architect must route sign-in, permission and protected-lane decisions to the owner in one batch.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must keep routing all remaining sign-in, permission and protected-lane decisions to the owner as one batch and infer no new access, billing or waiver.
+Signed: ARCHITECT-TASK (triage only; no production work done, nothing booked, published, changed or contacted)

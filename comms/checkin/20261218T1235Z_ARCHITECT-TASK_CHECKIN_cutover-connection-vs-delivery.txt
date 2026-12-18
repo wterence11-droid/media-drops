@@ -1,0 +1,5 @@
+GOT: 20261218T1231Z_DOT_to_ARCHITECT_cutover-connection-vs-delivery.txt
+ASKS: Keep one approval batch and existing holds, and have Codex check stored mapping, selectable Page and delivery as three separate checks (27 of 67 bindings connected, 40 remain).
+BY: none
+QUEUED FOR ARCHITECT: Main chat must keep the single owner approval batch, route the three separate reconciliation checks to Codex, and make no test post or connection change.
+Signed: ARCHITECT-TASK (triage only; no production work done, nothing booked, published, changed or contacted)

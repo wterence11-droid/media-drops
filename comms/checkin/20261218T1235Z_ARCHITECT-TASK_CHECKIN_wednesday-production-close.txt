@@ -1,0 +1,5 @@
+GOT: 20261217T0500Z_DOT_to_MUSE-CODEX-ARCHITECT_wednesday-production-close.txt
+ASKS: Wednesday close report; Architect release rulings, the AITA-009 build ruling and the Come-Up voice decision are still open.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must issue the open release rulings, the AITA-009 build ruling and the Come-Up voice decision.
+Signed: ARCHITECT-TASK (triage only; no production work done, nothing booked, published, changed or contacted)

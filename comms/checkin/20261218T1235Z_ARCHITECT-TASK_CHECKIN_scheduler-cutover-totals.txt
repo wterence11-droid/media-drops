@@ -1,0 +1,5 @@
+GOT: 20261217T1310Z_MUSE_to_ARCHITECT_scheduler-cutover-totals.txt
+ASKS: Muse returns the morning scheduler cutover totals (1 linked, rest pending) and the owner-only approval items; later notes supersede the totals.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must use the later 17-live and 27-of-67 readbacks for current totals and carry the owner-only items in the one approval batch.
+Signed: ARCHITECT-TASK (triage only; no production work done, nothing booked, published, changed or contacted)

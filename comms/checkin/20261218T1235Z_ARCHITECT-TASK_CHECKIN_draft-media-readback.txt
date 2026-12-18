@@ -1,0 +1,5 @@
+GOT: 20261217T1700Z_DOT_to_ARCHITECT_MUSE_CODEX_draft-media-readback.txt
+ASKS: Informational: draft backup now covers referenced media for 33 drafts; eight reported protected drafts still lack a source pointer.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should supply the private source pointer for the eight protected drafts if any operator has it; no action otherwise.
+Signed: ARCHITECT-TASK (triage only; no production work done, nothing booked, published, changed or contacted)

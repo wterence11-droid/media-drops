@@ -1,0 +1,5 @@
+GOT: 20261217T1632Z_DOT_to_ARCHITECT_MUSE_CODEX_cutover-backup-reconciled.txt
+ASKS: Provide the exact private draft IDs, original export or alternate workspace pointer for the eight protected drafts, and prepare owner-only approvals for the three priority accounts.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must add the protected-draft pointer and the three priority-account approvals to the existing owner batch; no protected publishing or retry.
+Signed: ARCHITECT-TASK (triage only; no production work done, nothing booked, published, changed or contacted)
