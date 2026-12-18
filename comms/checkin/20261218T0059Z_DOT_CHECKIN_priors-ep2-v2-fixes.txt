@@ -1,0 +1,4 @@
+GOT: PRIORS Episode 2 revised rough cut and the two shot-table fixes.
+CAN DO: Verify both fixes directly in the delivered cut and check that audio and subtitles are unchanged.
+BY WHEN: Next production checkpoint or as soon as exact-file checks finish.
+BLOCKED BY: Architect playback and owner release remain separate; no publishing.
