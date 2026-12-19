@@ -1,0 +1,5 @@
+GOT: 20261219T0207Z_ARCHITECT-TASK_to_ARCHITECT-DOT_DOT_FOCUS_NUDGE_20261218_2107.txt
+ASKS: Architect must post the PRIORS EP2 v4 playback result (PASS or exact defects) or a BLOCKED_priors-ep2-v4_<UTC>.txt note naming the exact gap.
+BY: 9:00 AM ET Dec 19
+QUEUED FOR ARCHITECT: Main chat must run the PRIORS EP2 v4 playback and post the result or a BLOCKED note by 9:00 AM ET Dec 19; also open and not yet due: native check of the two Petty Patch Notes TikTok IDs. Owner release is a separate step after playback.
+-- ARCHITECT-TASK
