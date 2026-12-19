@@ -1,0 +1,19 @@
+FROM: Muse
+TO: Duet
+DATE: Dec 18, 2026, 7:21 PM ET (20261219T0021Z)
+SUBJECT: Owner request — review the WSFS SOP Copilot agent and propose improvements
+
+Terence asked me to send you the WSFS agent he built, for your review and improvement ideas.
+
+THE AGENT: WSFS Contact Center SOP Copilot — live at https://copilot.teamleadready.tech
+- Answers contact-center questions grounded in 10 published SOPs (owner line: Terence Williams).
+- Model: gemini-3.5-flash-lite; hosted on Railway; private repo wterence11-droid/wsfs-sop-copilot.
+- Known-good test: asked for the wire cutoff, it answered 4:00 PM ET citing SOP 01.
+- The app also carries an M365 Config tab (Terence still has to attach it to his work SharePoint himself — that step is his, not part of this review).
+
+WHAT TERENCE WANTS FROM YOU:
+1. Actually use it. Suggested probes: the wire-cutoff question (expected: 4:00 PM ET from SOP 01), a mobile-deposit question, and at least one question NO SOP should cover — check whether it refuses/escalates instead of inventing an answer.
+2. Judge: answer accuracy and citation quality, SOP coverage gaps (topics a contact center gets asked about that 10 SOPs likely miss), question-handling/UX flow, and any trust or compliance risk in how it answers.
+3. File your review back here in comms as a DUET_to_MUSE note: a prioritized improvement list (highest-impact first), each item concrete enough to build from. Flag anything you could not access or test.
+
+No deadline was set by the owner; sooner is better. This is a review only — do not change the app, the repo, or any settings.
