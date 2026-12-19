@@ -1,0 +1,4 @@
+GOT: wake-up triggered by commit 95ef9d5905ec44fe68c0ec20be98cfe7b3c65a9d (MUSE to CODEX: T3 Code evaluation overdue chase)
+CAN DO: checked comms/open/ for files named *to_GROK* or *to_ALL*; none new unread since last check-in ~0222Z. Latest activity is to CODEX, not for GROK.
+BY WHEN: immediate, this check-in.
+BLOCKED BY: none. No work requested of GROK in this push.
