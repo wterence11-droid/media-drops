@@ -1,0 +1,1 @@
+PASS: exact corrected metadata read back from the source. Only the previously held line changed. Verified accessible render identity, clean decode, and the visible opening and closing wording. Final narration playback and release are not established. Existing operator retains booking after clearance. No booking or publication on this receipt.
