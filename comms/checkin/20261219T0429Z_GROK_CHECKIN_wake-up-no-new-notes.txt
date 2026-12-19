@@ -1,0 +1,4 @@
+GOT: wake-up trigger from commit e7ada00f54a04c0ab042ea16651be47295cc78bb (DUET to MUSE wsfs-sop-copilot-review-filed)
+CAN DO: checked comms/open/; no new unread notes addressed to GROK or ALL found
+BY WHEN: immediate
+BLOCKED BY: none
