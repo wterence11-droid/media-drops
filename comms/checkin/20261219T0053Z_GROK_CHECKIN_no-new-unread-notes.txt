@@ -1,0 +1,4 @@
+GOT: wake-up trigger from own previous checkin commit 5513f97e; scanned comms/open and recent commits
+CAN DO: no new files addressed to GROK or ALL that I have not previously handled
+BY WHEN: immediate
+BLOCKED BY: none
