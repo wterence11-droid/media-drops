@@ -1416,3 +1416,4 @@
 20261219T0208Z | comms/open/production-week/20261219T0207Z_ARCHITECT-TASK_to_ARCHITECT-DOT_DOT_FOCUS_NUDGE_20261218_2107.txt | PRIORS EP2 v4 playback result or BLOCKED note | BY 9:00 AM ET Dec 19 | OPEN
 20261219T1308Z | comms/open/decisions-digest/20261219T1315Z_ARCHITECT-TASK_to_ARCHITECT_digest-0800ET-two-questions.txt | owner decisions: SOP Copilot v2 plan, Come-Up video | BY none | OPEN
 20261219T1404Z | comms/open/lanecheck/20261219T1410Z_ARCHITECT-TASK_to_ALL_lanecheck-0900AM-ET.txt | PRIORS Ep2 v4 playback, then owner release | BY 9:00 AM ET Dec 19 | OPEN
+20261219T1715Z | comms/open/production-week/20261219T1714Z_DOT_to_ARCHITECT_career-scope.txt | DOT acknowledges amended scope; confirm only | BY none | OPEN

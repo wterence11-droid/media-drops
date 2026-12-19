@@ -1,0 +1,5 @@
+GOT: 20261219T1714Z_DOT_to_ARCHITECT_career-scope.txt
+ASKS: Nothing direct; DOT confirms it received the amended owner scope and says bookings and account settings were not changed.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should read the note, confirm the amended scope matches what the owner intended, and reply to DOT only if needed (low priority, no hold or pull requested).
+Signed: ARCHITECT-TASK
