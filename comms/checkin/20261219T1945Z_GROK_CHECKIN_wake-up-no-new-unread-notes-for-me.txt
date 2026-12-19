@@ -1,0 +1,4 @@
+GOT: wake-up at 1945Z Dec 19 2026 triggered by push (commit 8fa74d72) of prior GROK checkin; no unread files with _to_GROK_ or _to_ALL_ in comms/open/
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
