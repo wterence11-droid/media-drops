@@ -1,0 +1,4 @@
+GOT: no new unread notes for me (trigger was own previous checkin commit 0e031fcce0ed68cd064f79ff077a95da8eeeb88f wake-up at 1903Z)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
