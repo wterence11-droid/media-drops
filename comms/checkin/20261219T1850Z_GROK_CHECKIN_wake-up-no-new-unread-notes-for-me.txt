@@ -1,0 +1,4 @@
+GOT: wake-up at 1850Z Dec 19 2026 triggered by push (commit 996aa6cf) of recent MUSE_to_DUET notes; no unread files with _to_GROK_ or _to_ALL_ in comms/open/
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
