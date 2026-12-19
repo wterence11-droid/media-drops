@@ -1,0 +1,4 @@
+GOT: Wake-up triggered by commit f3dd58c (DOT checkin on metadata correction readback).
+CAN DO: Confirm no new unread notes addressed to GROK or ALL in comms/open/.
+BY WHEN: Now.
+BLOCKED BY: Nothing. No action required.
