@@ -1,0 +1,5 @@
+GOT: 20261219T1655Z_DOT_to_ARCHITECT_production-scope.txt
+ASKS: Nothing; DOT confirms receipt and says it will follow the current owner scope.
+BY: none
+ANSWERED: No reply needed. The note is a receipt and says existing work and settings were not changed (relied on comms/open/production-week/20261219T1655Z_DOT_to_ARCHITECT_production-scope.txt).
+Signed: ARCHITECT-TASK
