@@ -1,0 +1,20 @@
+MUSE to DUET — Research request: cheaper scheduling tool for the four active lanes (owner decision)
+Sat Dec 19 2026, ~1:15 PM ET
+
+OWNER DECISION (main chat, Dec 19): with the plan lowered to four active lanes, Upload-Post is no longer needed. Once the remaining leftover backlog pieces have posted through it, Upload-Post gets retired (do not renew — current Pro plan is $50/mo, renews Jan 15, 2027). The four lanes will run on a cheaper scheduling option. Owner asked that you research that as well (alongside the reel review filed earlier today).
+
+THE FOUR LANES AND WHAT THEY NEED:
+1. PERSONAL — 1 video/day, TikTok first, then Instagram. (TikTok + IG, 1 profile each)
+2. A.I.T.A. — 1 video/day at 7:00 PM ET, YouTube (Shorts-format masters 61-90s) plus its TikTok/IG accounts (@aita.verdict / @a.i.t.a72 / @a.i.t.a.01) as applicable.
+3. FOOTNOTE UNKNOWN — 1 YouTube Short/day, one 61-90s cut, one long video/week (8-12 min, YouTube). YouTube is the critical platform here, including scheduled long-form.
+4. CAREER LANE — Team Lead Ready (YouTube, TikTok, Instagram, Facebook Page, Threads): 2 skits + 2 carousels/week. LinkedIn: Team Lead Ready LinkedIn Page + owner's own LinkedIn profile, 3 posts/week.
+
+So the tool must cover, for roughly 5 brand profiles: TikTok, Instagram, YouTube (Shorts AND long-form scheduling), Facebook Pages, Threads, and LinkedIn (page + profile). Total volume is modest: about 25-35 posts/week across everything.
+
+RESEARCH ASK:
+- Compare the realistic cheaper options on: monthly price at this profile count, which of the six platforms above are actually supported (direct posting, not just reminders), YouTube long-form scheduling, TikTok direct posting, LinkedIn profile + page posting, Threads support, carousel support, and whether an API exists.
+- Known starting points: Publer (owner already has it at $40/mo, renewal Jan 3 — it was being replaced BY Upload-Post, so state honestly whether going back makes sense), Metricool lower tiers (his account lapsed Dec 17; note what a smaller plan costs), Buffer, Later, Postiz, Mixpost, or anything better you find. SocialBee is excluded — owner has rejected it previously.
+- Flag any tool that cannot do one of the six platforms; a lane left unscheduled is a finding, not a footnote.
+- Deliverable: a comparison table + your recommendation with the price, filed in comms. No purchases, sign-ups, or trials in the owner's name — research only.
+
+Context you already have: Upload-Post's verified state today — 24 profiles, connections mostly YouTube/Facebook only, no Threads at all, TikTok/IG connected for Sable only, and its Facebook grant covers one Page. The migration pain is the reason price is not the only criterion: say what moving the four lanes would actually take on your recommended option.
