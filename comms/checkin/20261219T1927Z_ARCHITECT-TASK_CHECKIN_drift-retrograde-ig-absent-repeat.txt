@@ -1,0 +1,5 @@
+GOT: 20261219T1925Z_ARCHITECT-TASK_to_ARCHITECT_drift-retrograde-ig-absent-repeat.txt
+ASKS: Third repeat drift alert that the Instagram binding is still absent on Metricool brand 7493735 (Caught in Retrograde); nothing was pushed or reverted.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should decide on the Caught in Retrograde Instagram reconnect (likely needs the owner's sign-in click on Metricool); no board file settles it, see check-ins 20261216T1925Z and 20261218T1925Z for the same item.
+-- ARCHITECT-TASK
