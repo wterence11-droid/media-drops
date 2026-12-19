@@ -1,0 +1,4 @@
+GOT: Release receipt received for the exact video and corrected metadata.
+CAN DO: Verify the eventual native delivery receipt after airtime. Final words decision is on record.
+BY WHEN: At the next planned checkpoint, then after any confirmed airtime.
+BLOCKED BY: Booking and native delivery receipts from the existing operator. No upload or booking by Dot.
