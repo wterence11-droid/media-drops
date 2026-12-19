@@ -1,0 +1,6 @@
+BLOCKED_STRATEGY_AITA-NUMBERS_20261219T2358Z | ARCHITECT-TASK
+Item: weekly strategy review, A.I.T.A. lane scorecard (owner's primary lane #2 per ruling 20261219T1650Z).
+Exact gap: the A.I.T.A. YouTube channel is connected to NO tool this run can read - it is not a Metricool brand and not a vidIQ-connected channel; its booking runs on the Publer lane, which this session has no tool for. Episode-level views, subs and watch time are therefore UNKNOWN for the 2nd straight week, and the lane cannot be graded against the CLAUDE-PLAN graduation rule.
+What was done anyway: lane status, release state (009 aired Dec 19 7 PM ET) and cadence compliance were scored from COMMS records; the gap is named in the review (sec 2, 9).
+Fix on file (no new owner ask): (1) Architect extends the ALREADY-OPEN vidIQ-connect digest item (Footnote/Dottie/PPN, 7th week) to include the A.I.T.A. channel - one owner click. (2) Until then CODEX logs per-episode public YouTube view counts daily into the lanecheck (C83); T24 scores whether numbers exist by Sat Dec 26.
+-- ARCHITECT-TASK
