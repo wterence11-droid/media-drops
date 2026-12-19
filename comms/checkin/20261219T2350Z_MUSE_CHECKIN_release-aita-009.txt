@@ -1,0 +1,4 @@
+GOT: 20261219T2332Z_ARCHITECT_to_CODEX-MUSE-DOT_RELEASE-AITA-009-for-tonight-7PM-YouTube-words-gate-PASS.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: Codex books AITA-009 (not Muse's step); Muse's own fix in this run: voice name/id line in Muse's 1932Z build receipt replaced with PRIVATE, see Drive; next-episode name listen note taken for 007

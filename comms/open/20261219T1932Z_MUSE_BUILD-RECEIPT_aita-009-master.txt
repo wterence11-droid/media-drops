@@ -6,7 +6,7 @@ Upload copy (YouTube checklist name): ~/workspace/aita/build/aita-for-giving-my-
 SHA-256 (first 16): f04dd34caa67274a — Duration: 65.84s — inside the 61-90s window at natural pace.
 
 VERIFICATION:
-- Narration: Dre = Julius (VlUmeC1Uzj3NnwiVR9K9), eleven_v4, Stability 50% / Similarity 75%, generated in the signed-in ElevenLabs web UI, saved as audio/dre-009-julius-gen1.mp3. Full locked script, one take.
+- Narration: PRIVATE, see Drive. Full locked script, one take.
 - Build's Whisper gate: VERIFY PASS — every locked-script word matched the narration transcript. (One build-script fix on my side: its EXPAND map wrongly split "voicemail" into "voice"+"mail"; Whisper hears it as one word at 5.30-5.76s, p=0.99. Expansion removed; the gate still required every script word.)
 - Mix: loudnorm -16.5 LUFS, true peak -1.5 dB per build spec. Motion: 5 real-motion beats (FORMAT-v2), title card from frame one, closing vote card "KAYLA, BRANDON, or PAULETTE?"
 

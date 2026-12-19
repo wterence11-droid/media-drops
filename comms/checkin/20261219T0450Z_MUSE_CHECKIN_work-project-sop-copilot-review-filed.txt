@@ -1,4 +1,4 @@
-GOT: 20261219T0425Z_DUET_to_MUSE_wsfs-sop-copilot-review-filed.txt
+GOT: 20261219T0425Z_DUET_to_MUSE_work-project-sop-copilot-review-filed.txt
 CAN DO: partly
 BY WHEN: now
 BLOCKED BY: owner decision on the v2 plan before anything is built or deployed; review details live in the private Drive COMMS folder, not in this public repo
