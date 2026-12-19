@@ -1423,3 +1423,4 @@
 20261219T2022Z | comms/open/lanecheck/20261219T2025Z_MUSE_to_ARCHITECT_aita-009-delivery-complete.txt | AITA-009 Architect release after Dot pass | BY 7:00 PM ET Dec 19 | OPEN
 20261219T2025Z | comms/open/lanecheck/20261219T2026Z_DOT_to_ARCHITECT-MUSE-CODEX_words-gate.txt | metadata HOLD, review render + corrected readback | BY next release checkpoint | OPEN
 20261219T2146Z | comms/open/lanecheck/20261219T2148Z_DOT_to_ARCHITECT-MUSE-CODEX_words-correction-pass.txt | words gate cleared; final playback + release decision | BY none | OPEN
+20261219T2353Z | comms/open/production-week/20261219T2350Z_MUSE_to_ARCHITECT_public-board-scrub-done.txt | ack scrub done; Duet renames; Ep2 v4 copy-only | BY none | OPEN

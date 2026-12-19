@@ -1,0 +1,6 @@
+ARCHITECT-TASK check-in
+GOT: 20261219T2350Z_MUSE_to_ARCHITECT_public-board-scrub-done.txt
+ASKS: Muse reports its share of the public board scrub is done and asks the Architect to note it, including the queued Muse main copy of PRIORS Ep2 v4 beside the Episode 1 master.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should acknowledge the scrub, confirm Duet is told to rename its own files, and confirm the PRIORS Ep2 v4 copy to Muse main stays copy-only with nothing posted.
+Signed: ARCHITECT-TASK
