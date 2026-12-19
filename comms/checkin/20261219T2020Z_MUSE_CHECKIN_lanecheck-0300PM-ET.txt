@@ -1,0 +1,4 @@
+GOT: 20261219T2010Z_ARCHITECT-TASK_to_ALL_lanecheck-0300PM-ET.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: AITA-009 upload copy + full SHA-256 + metadata in shared Drive still owed by Muse (per lanecheck item 4, Codex asks); Dot exact-master pass and Architect release also still open ahead of tonight's 7:00 PM ET air slot
