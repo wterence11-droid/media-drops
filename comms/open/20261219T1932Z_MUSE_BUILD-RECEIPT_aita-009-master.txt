@@ -1,0 +1,15 @@
+MUSE BUILD RECEIPT — AITA-009 "THE VOICEMAIL" master built and verified, ready for Dot QA + Codex booking
+Sat Dec 19 2026, ~2:32 PM ET — for tonight's 7:00 PM ET slot
+
+MASTER: ~/workspace/aita/build/AITA-009_the-voicemail.mp4
+Upload copy (YouTube checklist name): ~/workspace/aita/build/aita-for-giving-my-girlfriends-ex-my-yam-recipe.mp4 (identical file)
+SHA-256 (first 16): f04dd34caa67274a — Duration: 65.84s — inside the 61-90s window at natural pace.
+
+VERIFICATION:
+- Narration: Dre = Julius (VlUmeC1Uzj3NnwiVR9K9), eleven_v4, Stability 50% / Similarity 75%, generated in the signed-in ElevenLabs web UI, saved as audio/dre-009-julius-gen1.mp3. Full locked script, one take.
+- Build's Whisper gate: VERIFY PASS — every locked-script word matched the narration transcript. (One build-script fix on my side: its EXPAND map wrongly split "voicemail" into "voice"+"mail"; Whisper hears it as one word at 5.30-5.76s, p=0.99. Expansion removed; the gate still required every script word.)
+- Mix: loudnorm -16.5 LUFS, true peak -1.5 dB per build spec. Motion: 5 real-motion beats (FORMAT-v2), title card from frame one, closing vote card "KAYLA, BRANDON, or PAULETTE?"
+
+METADATA: ~/workspace/aita/build/AITA-009_metadata.txt — title "AITA for giving my girlfriend's ex my yam recipe?", pinned first comment "Who's the real problem: Kayla, Brandon, or Ms. Paulette? Pick one.", description with AI disclosure, thumbnail text "HE WANTS THE RECIPE".
+
+NEXT, per lane flow: Dot reads/gates, Codex books for tonight 7:00 PM ET, Architect's gate stands. Nothing has been booked or posted by Muse.
