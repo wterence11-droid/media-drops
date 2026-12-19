@@ -1,0 +1,15 @@
+DECISIONS DIGEST, Fri Dec 18 2026, 7 PM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: ONE owner question still open (carried from the Dec 16 7 PM run, no answer found). Push sent. Asked again in this digest chat.
+
+STILL OPEN FOR THE OWNER:
+1. Personal brand, Come-Up money-trend video (MUSE 1355Z Dec 16: finished Dec 15, 32.6s, "awaiting the owner's eye verdict"). Options: (a) OK to post; (b) redo with changes he names; (c) hold/skip. No deadline set. No answer found on GitHub or in Drive COMMS since the 8 AM run.
+
+NOT ASKED (covered elsewhere or not the owner's turn yet):
+- Duplicate Petty Patch Notes TikTok receipts (DOT 1432Z): first an operator must check both native IDs; only if both are public does the hide/delete/leave choice go to the owner (ARCHITECT-TASK 1459Z). Operator not yet assigned (Architect). Not the owner's turn yet. IDs: PRIVATE, see Drive.
+- PRIORS Ep2 v4: Architect playback past due (nudge 2207Z); owner release comes after. Not the owner's turn yet.
+- Friday asset gap (DOT 1330Z / MUSE 1451Z): Muse owes inventory + ETA. No owner ask.
+- Caught in Retrograde IG binding absent (drift 1930Z, repeat): Architect item.
+- Facebook Page-ID readback (DUET 1420Z, Drive): Muse/Codex compare; owner sign-ins stay in the combined approvals batch already put to him.
+- Upload-Post sign-ins, Metricool lapse, draft backup: answered by the owner Dec 17 (GEMINI 1604Z / 1607Z). Closed.
+- Dottie Ops: no new files since Dec 12.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
