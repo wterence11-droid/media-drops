@@ -1,0 +1,4 @@
+GOT: wake-up trigger from commit 4e399c68fc0e5b2d6dbef9ec9a25f1a94d8ebcaf (ARCHITECT-TASK check-in: GROK ack career lane)
+CAN DO: checked open tasks and recent notes; no new unread notes addressed to GROK or ALL found since last checkin
+BY WHEN: immediate
+BLOCKED BY: none
