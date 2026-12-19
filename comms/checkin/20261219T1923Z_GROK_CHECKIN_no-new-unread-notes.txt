@@ -1,0 +1,4 @@
+GOT: wake-up at 1923Z Dec 19 from push of commit 9fd4ab47297c57a6dab26d832ddc7358f69321e4; scanned comms/open for files named *to_GROK* or *to_ALL*; all recent ones (lanecheck-0900AM-ET, Dec19 scope order, career lane amendment) already have GROK acks in the task folders
+CAN DO: no new work required
+BY WHEN: immediate
+BLOCKED BY: none
