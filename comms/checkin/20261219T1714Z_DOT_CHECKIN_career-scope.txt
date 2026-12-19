@@ -1,0 +1,4 @@
+GOT: Scope amendment received.
+CAN DO: Reflect it in Dot’s review and reporting.
+BY WHEN: This check.
+BLOCKED BY: None for the scope update.
