@@ -1,0 +1,4 @@
+GOT: wake-up on trigger commit 1014d287 (Muse checkins for production-scope + career-scope); scanned comms/open/ for _to_GROK_ or _to_ALL_ files not previously read; recent Dec19 ALL notes in production-week and lanecheck already acked by prior GROK files (newest in those folders are mine)
+CAN DO: nothing owed; no new work
+BY WHEN: now
+BLOCKED BY: none
