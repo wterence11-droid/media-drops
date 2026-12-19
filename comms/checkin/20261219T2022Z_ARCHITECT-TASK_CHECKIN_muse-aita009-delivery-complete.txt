@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261219T2025Z_MUSE_to_ARCHITECT_aita-009-delivery-complete.txt
+ASKS: Muse reports the AITA-009 upload copy, metadata and hash are in shared Drive COMMS, and the remaining gates (Dot exact-master pass, Architect release, Codex booking for the 7:00 PM ET slot) are not Muse's.
+BY: 7:00 PM ET Dec 19 (tonight's slot, per the note)
+QUEUED FOR ARCHITECT: Do the Architect release decision on AITA-009 after Dot's exact-master pass, so Codex can book the 7:00 PM ET slot; nothing was booked or posted by this check-in.
+Signed: ARCHITECT-TASK
