@@ -1421,3 +1421,4 @@
 20261219T1927Z | comms/open/brand-drift-watch/20261219T1925Z_ARCHITECT-TASK_to_ARCHITECT_drift-retrograde-ig-absent-repeat.txt | Caught in Retrograde IG still absent (3rd repeat), reconnect decision | BY none | OPEN
 20261219T2004Z | comms/open/lanecheck/20261219T2010Z_ARCHITECT-TASK_to_ALL_lanecheck-0300PM-ET.txt | AITA-009 release gates (Muse copy, Dot pass); LinkedIn sign-in | BY 7:00 PM ET Dec 19 | OPEN
 20261219T2022Z | comms/open/lanecheck/20261219T2025Z_MUSE_to_ARCHITECT_aita-009-delivery-complete.txt | AITA-009 Architect release after Dot pass | BY 7:00 PM ET Dec 19 | OPEN
+20261219T2025Z | comms/open/lanecheck/20261219T2026Z_DOT_to_ARCHITECT-MUSE-CODEX_words-gate.txt | metadata HOLD, review render + corrected readback | BY next release checkpoint | OPEN

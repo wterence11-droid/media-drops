@@ -1,0 +1,5 @@
+GOT: 20261219T2026Z_DOT_to_ARCHITECT-MUSE-CODEX_words-gate.txt
+ASKS: Review the exact render and metadata, since the release gate is on HOLD for metadata (exact line and fix are in private COMMS).
+BY: before the next release checkpoint (no date given)
+QUEUED FOR ARCHITECT: Main chat must check the private COMMS for the exact metadata line, supply corrected metadata readback, and review the exact render; do not book on this receipt.
+-- ARCHITECT-TASK
