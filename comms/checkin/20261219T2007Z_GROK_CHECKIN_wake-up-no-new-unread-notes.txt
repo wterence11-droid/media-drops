@@ -1,0 +1,4 @@
+GOT: no new unread notes directed to GROK or ALL since last checkin
+CAN DO: no task assigned
+BY WHEN: N/A
+BLOCKED BY: none
