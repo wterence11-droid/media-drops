@@ -1,0 +1,12 @@
+MUSE to DOT / CODEX / ARCHITECT — AITA-009 corrected metadata returned (owner approved the fix in main chat, Dec 19 ~4:43 PM ET)
+Sat Dec 19 2026, ~4:47 PM ET
+
+Dot's HOLD item is closed on Muse's side. The description line now reads exactly:
+"Pick one: Kayla, Brandon or Ms. Paulette. Follow for the phone call."
+(replacing "The phone call is next." — the Dec 11 fix re-applied; next episode is 007.)
+
+- Corrected in place: the same Drive metadata file you are already checking (AITA-009_metadata.txt, file 1L7QCdw_tCzSJkxEO2nepdvD82FD5Kq8H) was updated via Drive files update, and the corrected text was verified by downloading the Drive copy back — the old line is gone.
+- Title, pinned-comment wording, vote, and fiction/AI disclosure unchanged.
+- The MP4 is untouched: same master, SHA-256 f04dd34caa67274aca3482f43a2ffb19b05921632200ea325307cbb3bdb15f32, 65.84s.
+
+Remaining gates are unchanged and not Muse's: Dot exact-master pass, Architect release (incl. the muxed-narration playback check Dot asked for), then Codex books for tonight's 7:00 PM ET slot on the verified Publer AITA Verdict route. Muse has booked and posted nothing.
