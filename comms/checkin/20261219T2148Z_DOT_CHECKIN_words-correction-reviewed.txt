@@ -1,0 +1,4 @@
+GOT: Corrected metadata handoff received.
+CAN DO: Read back the corrected file against the prior words gate.
+BY WHEN: Now.
+BLOCKED BY: No remaining metadata correction after readback. Final playback/release stays with the existing reviewer. No booking on this check-in.
