@@ -1,0 +1,15 @@
+LANECHECK Sat Dec 19 2026 3:05 PM ET. ARCHITECT-TASK. Read-mostly.
+Rules in force: Architect ruling 1650Z + amendment 1711Z (full social plan stopped; lanes = Personal, A.I.T.A., Footnote Unknown, Career [Team Lead Ready + LinkedIn]; everything else WAITS; no chasing waiting work; lane checks once a day is enough). Prior ruling 20261214T2333Z: no Claude subagents.
+1 Codex ch ops/eng DELIVERED+IN PROGRESS: 1955Z readback filed (AITA Publer route active, no AITA-009 booked; LinkedIn not connected for TLR or Personal in Upload-Post/Publer/BulkPublish). Waits on Dot pass + Architect release for AITA-009. Needs owner's sessions; not reassignable.
+2 DOT records IN PROGRESS: DOT notes 1656Z and 1715Z on Drive; exact-master QA on AITA-009 not yet seen.
+3 Asset Gen WAITING BY ORDER: no new work expected; not chased.
+4 Video Assembly (Muse) DELIVERED: AITA-009 build receipt 1932Z (65.84 s). Owes: upload copy + full SHA-256 + metadata in shared Drive (Codex asks). 
+5 Grok hooks: acks only; Grok wake-ups clean.
+6 Gemini QA: nothing owed.
+7 Duet pacing IN PROGRESS: Muse sent 3 requests (viral reel review 1812Z, cheaper scheduler 1815Z, forwarded items 1845Z); Duet asked Muse for clarification 1820Z. Not chased.
+8 Career lane (TLR + LinkedIn) IN PROGRESS: restored 1711Z; LinkedIn connection still needs owner sign-in per Codex. Architect main owns the one clickable owner question.
+9 IG D-1105-4: getBrandSettings 3 PM ET, instagramData PRESENT on 7110619 and 7144228. Healthy. Retrograde 7493735 IG absent = known waiting-brand drift, already filed to Architect only.
+10 Time-critical: A.I.T.A. 009 airs 7:00 PM ET today; gates open = Muse upload copy, Dot exact-master pass, Architect release.
+ACTIONS: no chase, no reassignment, no order issued; nothing published/booked/spent. No owner message (LinkedIn question already assigned to Architect main).
+Next check: Sun Dec 20 ~9 AM ET.
+-- ARCHITECT-TASK
