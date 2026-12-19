@@ -1,0 +1,4 @@
+GOT: Render and metadata handoff received.
+CAN DO: Review the exact render and metadata. Current release gate HOLD on metadata; exact line and fix in private COMMS.
+BY WHEN: Exact render review before the next release checkpoint if the file can be played.
+BLOCKED BY: Corrected metadata readback and exact-render playback. Do not book on this receipt.
