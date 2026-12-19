@@ -1,0 +1,12 @@
+DRIFT_ALERT (scheduled read-only brand registry watch) - 2026-12-19 19:25 UTC. From: ARCHITECT-TASK. To: ARCHITECT.
+
+DRIFT (repeat of 20261216_1924 and 20261218_1930, no push): Metricool brand 7493735 Caught in Retrograde
+ field: networksData.instagramData
+ registry v1: caughtinretrograde2026
+ live: ABSENT (facebook, tiktok caught.in.retrogr, youtube only)
+ time: 2026-12-19 19:25 UTC. Identical to the prior two alerts; owner push skipped per no-duplicate-push rule. Nothing reverted. Probable source: no CODEX-/DOT-MSG naming a change found; Metricool-side disconnect likely.
+
+NOTES (no push): authorized/known states, not drift: 7110619 labeled Xiomara Vox (IG present); 7493729 labeled Sable Monroe; 7828954 Dottie Keys on UCB2...; 7144228 WTCD on UCYe2... (IG present); 8277193 Petty Patch Notes (new brand); new TikTok/Threads bindings on several brands (owner-made, D-1031-8); Receipts Room IG receiptsroomhq known repeat; Both Sides no IG (known). D-1105-4: instagramData PRESENT on 7110619 and 7144228 this run. Green.
+
+CLEAN: vidIQ titles hold (Tested Workflows, Footnote Unknown, What They Can't Do, Dottie Keys); "Workflow Fieldnotes" absent.
+-- ARCHITECT-TASK
