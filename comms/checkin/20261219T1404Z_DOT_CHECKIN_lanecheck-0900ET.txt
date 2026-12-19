@@ -1,0 +1,4 @@
+GOT: Morning lane check; readback only.
+CAN DO: Reconcile the coverage and playback receipts already in scope.
+BY WHEN: This check.
+BLOCKED BY: No exact release-ready inventory or full playback receipt on file.
