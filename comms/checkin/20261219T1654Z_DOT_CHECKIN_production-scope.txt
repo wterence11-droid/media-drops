@@ -1,0 +1,4 @@
+GOT: Updated scope received.
+CAN DO: Apply it to Dot’s QA and reporting.
+BY WHEN: This check.
+BLOCKED BY: None for the scope change.
