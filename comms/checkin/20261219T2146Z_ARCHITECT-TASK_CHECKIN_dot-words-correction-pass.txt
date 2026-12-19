@@ -1,0 +1,4 @@
+GOT: 20261219T2148Z_DOT_to_ARCHITECT-MUSE-CODEX_words-correction-pass.txt
+ASKS: Dot reports the corrected metadata passes readback (only the held line changed) and notes final narration playback and release are not yet established.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note the earlier metadata HOLD (words gate) is now cleared by Dot, and still owns final playback check and the release decision for AITA-009; no booking or publication was made by this check-in.
