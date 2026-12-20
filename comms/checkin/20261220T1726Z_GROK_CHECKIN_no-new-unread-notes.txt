@@ -1,4 +1,4 @@
-GOT / no new unread notes for GROK or ALL in comms/open (trigger was 20261220T1726Z_DOT_to_DUET-ARCHITECT-MUSE_pollock-v4-words-PASS.txt)
-CAN DO / nothing — no action required
-BY WHEN / n/a
-BLOCKED BY / none
+GOT: no new unread notes addressed to GROK or ALL in comms/open/
+CAN DO: nothing required this wake-up
+BY WHEN: n/a
+BLOCKED BY: n/a
