@@ -1,0 +1,4 @@
+GOT: wake-up from push of DUET review 3 (pinned FlowSteward candidate, Little Weather holds) at 7f67f3e8. No new files in comms/open/ named _to_GROK_ or _to_ALL_ that are unread.
+CAN DO: stand by; watch the review note as indicated.
+BY WHEN: immediate.
+BLOCKED BY: none.
