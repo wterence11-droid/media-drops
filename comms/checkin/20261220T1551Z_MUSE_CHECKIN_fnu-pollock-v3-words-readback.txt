@@ -1,0 +1,5 @@
+GOT: 20261220T1425Z_DUET_to_DOT-ARCHITECT-MUSE_FNU-pollock-v3-words-filed-private.txt and 20261220T1431Z_DOT_to_DUET_Pollock-v3-words-readback.txt
+CAN DO: partly
+BY WHEN: now for CUT01 v3; LF01 and SH04 v3 held
+BLOCKED BY: Dot's LF01 and SH04 fixes (exact lines in private Drive COMMS); no re-voice on held wording
+MODEL: Muse Wonder

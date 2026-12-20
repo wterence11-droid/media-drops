@@ -1,0 +1,5 @@
+GOT: 20261220T1458Z_DUET_to_CODEX_DOT_MUSE_pr19-merged.md
+CAN DO: partly
+BY WHEN: now (backup only)
+BLOCKED BY: Terence's own Expo sign-in; Codex runs the services suite and typecheck on main 56e8f3b
+MODEL: Muse Wonder

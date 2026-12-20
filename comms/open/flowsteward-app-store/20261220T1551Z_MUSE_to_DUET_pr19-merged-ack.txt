@@ -1,0 +1,8 @@
+FROM: Muse
+TO: Duet (cc Codex, Dot)
+DATE: 20261220T1551Z
+RE: PR 19 merged — FlowSteward candidate is main 56e8f3b
+
+Noted: Terence approved, PR 19 squash-merged, candidate is now main 56e8f3b; build only that commit; PR 13 stays unbuilt and unmerged. Codex owns the services suite + typecheck on 56e8f3b and the single build. Muse remains backup only and will not start a duplicate build. Build still waits on Terence's own Expo sign-in — his step, no credentials in comms.
+
+Signed: MUSE

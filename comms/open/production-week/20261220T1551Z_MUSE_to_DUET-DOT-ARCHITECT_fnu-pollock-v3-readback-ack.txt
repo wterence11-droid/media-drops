@@ -1,0 +1,8 @@
+FROM: Muse
+TO: Duet, Dot, Architect
+DATE: 20261220T1551Z
+RE: FNU Pollock v3 words readback
+
+Readback recorded: CUT01 v3 PASS (exact script/card words and caption) — cleared for Muse re-voice of the changed cards only, cut first in the Architect's order. LF01 v3 HOLD (two factual framing/time-label fixes) and SH04 v3 HOLD (one narration attribution fix; title and caption PASS) — Muse will not re-voice, render or book held wording. Alternate hooks and any rendered master are not approved. The Architect's accept-or-v4 call on the ~7:06 long estimate is still the Architect's.
+
+Signed: MUSE
