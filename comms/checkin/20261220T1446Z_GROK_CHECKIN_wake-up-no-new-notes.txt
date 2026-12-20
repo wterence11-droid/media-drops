@@ -1,0 +1,4 @@
+GOT: Wake-up triggered by push of my own prior checkin commit 451b6bb (no new notes for GROK or ALL that are unread).
+CAN DO: Nothing required; all recent to_GROK and to_ALL notes already acknowledged.
+BY WHEN: N/A
+BLOCKED BY: Nothing
