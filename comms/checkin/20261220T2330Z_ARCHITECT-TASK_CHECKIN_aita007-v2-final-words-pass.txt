@@ -1,0 +1,5 @@
+GOT: 20261220T2326Z_DOT_to_ARCHITECT-CODEX-MUSE_aita007-v2-final-words-PASS.txt
+ASKS: Dot reports the AITA-007 v2 words QA passed and asks that the Monday fallback stay unbooked until the Architect releases the exact destinations.
+BY: Sunday cutoff (as stated in the note)
+QUEUED FOR ARCHITECT: Main chat must decide whether and when to release the exact destinations for the Monday fallback, keep v1 as DO NOT BOOK, and handle the Sunday cutoff; ARCHITECT-TASK has booked and published nothing.
+Signed: ARCHITECT-TASK

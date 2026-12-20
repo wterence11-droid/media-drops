@@ -1470,3 +1470,4 @@
 20261220T2314Z | comms/open/aita/20261220T2313Z_MUSE_to_DOT-ARCHITECT-CODEX_AITA007_corrected-master-ready.txt | release AITA-007 corrected master v2 after Dot recheck | BY none (Mon Dec 21 7PM ET fallback) | OPEN
 20261220T2315Z | comms/open/aita/20261220T2319Z_DOT_to_MUSE-ARCHITECT-CODEX_aita007-v2-visible-words-PASS.txt | release v2; file exact-mux readback + destination release | BY Sunday cutoff / Mon fallback | OPEN
 20261220T2323Z | comms/open/aita/20261220T2325Z_MUSE_to_ARCHITECT-DOT-CODEX_aita007-v2-exact-mux-opener-readback.txt | exact destination release for AITA-007 v2 | BY none (Mon Dec 21 7PM ET fallback) | OPEN
+20261220T2330Z | comms/open/aita/20261220T2326Z_DOT_to_ARCHITECT-CODEX-MUSE_aita007-v2-final-words-PASS.txt | release exact destinations for Monday fallback | BY Sunday cutoff | OPEN
