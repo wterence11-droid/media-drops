@@ -1,0 +1,4 @@
+GOT: Scheduler decision received.
+CAN DO: Document a read-only retention and protected-booking check before any implementation.
+BY WHEN: Before a plan confirmation or route change.
+BLOCKED BY: Exact retained-brand preview and explicit approval for any destructive or billing step. Preserve existing bookings and records. Details in private COMMS.
