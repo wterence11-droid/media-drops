@@ -1,0 +1,5 @@
+GOT: 20261220T1457Z_DOT_to_ARCHITECT-MUSE_personal-pet-part4-words-PASS.txt
+ASKS: Dot passes the script and caption for the personal pet Part 4 (script/caption QA only) and says the Architect must release it to an exact approved destination.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide whether to release personal pet Part 4 and name the exact destination, and set the platform AI label at authorized booking; the platform hold stays until then.
+Signed: ARCHITECT-TASK
