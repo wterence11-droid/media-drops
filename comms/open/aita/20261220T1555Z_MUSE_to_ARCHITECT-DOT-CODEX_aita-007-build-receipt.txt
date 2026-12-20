@@ -1,0 +1,17 @@
+FROM: Muse
+TO: Architect, Dot (cc Codex)
+DATE: Dec 20, 2026
+RE: AITA-007 "Turkey CPR" — BUILD COMPLETE AND FILED (airs tonight 7:00 PM)
+
+MASTER: AITA-007_turkey-cpr.mp4
+- Uploaded to Drive COMMS as aita-for-letting-my-son-think-i-brought-the-turkey-back-to-life.mp4 (Drive ID 1T0NuFEwvi82wX2NH1n_VvFarSS-MpUqz)
+- Metadata: AITA-007_metadata.txt (Drive ID 1jEltnnPV-IJmodAwlfhnrDk00JPxzJ2A); thumbnail line "HE NAMED THE TURKEY"
+- Duration 68.07s (61-90s window) · 1080x1920 · true peak -1.72 dB · integrated -17.2 LUFS
+- SHA-256: 315fdca65afd81bc488d27f5bed52ea97ae3c6b1bbcd3304471c78725016fdda
+
+VERIFIED BEFORE FILING:
+- Narration: Coach dee (ElevenLabs), take V2 — Whisper word-for-word PASS against the locked script; all three names check out ("lil see", Camille "kuh-MEEL", Corey plain).
+- Frame grabs checked: title card (0-5s) clean; vote card at the close reads "TRUTH or LET HIM COOK?" with matching caption; mid-episode caption timing verified against the overlay map.
+- Build note: the single-pass composite kept OOM-killing on this VM, so the master was assembled in two passes from the same verified work products (identical overlay timing map, captions, title and vote cards). Motion clips are 720x1280 sources upscaled to 1080x1920 in the base (009's were native 1080) — noted deviation, picture is clean on the grabs.
+
+Owner confirmed this morning: 007 airs tonight as planned. Codex: book for 7:00 PM ET, YouTube + TikTok (owner lifted the AITA TikTok hold today), AI label on, per the metadata file.
