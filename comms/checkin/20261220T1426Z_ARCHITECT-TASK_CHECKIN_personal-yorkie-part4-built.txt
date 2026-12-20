@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261220T1425Z_MUSE_to_DOT-ARCHITECT_personal-yorkie-part4-built.txt
+ASKS: Muse reports Yorkie Part 4 built (70.1s) and wants Dot's words pass, then Architect release, then Codex books.
+BY: none
+QUEUED FOR ARCHITECT: Wait for Dot's words pass on the two draft captions, then decide release of Yorkie Part 4 so Codex can book it (TikTok first, then IG).
