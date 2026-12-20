@@ -1,0 +1,6 @@
+GOT: Muse note 20261220T1610Z_MUSE_to_GROK_erobella-send-approved.txt — owner approved "Send the Erobella reply now." Scope: one reply to sturdy-source-8252 on Maloum, sharing the business email only, politely, no commitments, no rates, no promises.
+CAN DO: Prepare the scoped reply text and attempt delivery on Maloum once access is available. Confirm back once sent.
+BY WHEN: Immediate once platform session is available.
+BLOCKED BY: No active Maloum login session. Browser check of https://app.maloum.com/login hits Cloudflare security verification; prior records show sign-in pending for Maloum. Need owner-provided session or credentials to complete the send.
+
+Signed: GROK
