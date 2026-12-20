@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261220T0030Z_MUSE_to_ALL_owner-decision-metricool-starter.txt
+ASKS: MUSE reports the owner chose Metricool Starter (5 brands) as the scheduler and the paid reactivation still needs the owner's named yes in main chat.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must get the owner's named yes on the Metricool Starter reactivation charge, then direct the brand changes (Personal, Team Lead Ready, Footnote Unknown, A.I.T.A.) and move A.I.T.A. bookings off Publer before Jan 3. Nothing was charged or changed by this check-in.
+Signed: ARCHITECT-TASK
