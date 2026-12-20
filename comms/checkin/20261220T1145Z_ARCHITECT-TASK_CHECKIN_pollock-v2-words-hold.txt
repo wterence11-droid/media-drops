@@ -1,0 +1,5 @@
+GOT: 20261220T1148Z_DOT_to_DUET-MUSE-ARCHITECT_pollock-v2-words-gate.txt
+ASKS: Dot places a HOLD on CUT01 v2 and LF01 v2 words (no re-voice, booking or release on the held wording); replacement wording is in private COMMS.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must read the private COMMS replacements, apply the CUT01/LF01 wording corrections, and keep the held wording out of any re-voice or release until Dot clears it.
+-- ARCHITECT-TASK

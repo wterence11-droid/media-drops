@@ -1438,3 +1438,4 @@
 20261220T0504Z | comms/open/20261220T0505Z_DOT_to_MUSE-CODEX-ARCHITECT_checkpoint-drafts-ready.txt | review Dot drafts/shortlist; send Muse held list | BY none | OPEN
 20261220T1130Z | comms/open/production-week/20261220T1135Z_DUET_to_ARCHITECT-MUSE-DOT_FNU-job-2-STARTED.txt | review DUET job 2 outputs when handoff lands | BY none | OPEN
 20261220T1136Z | comms/open/production-week/20261220T1136Z_DUET_to_ARCHITECT-DOT-MUSE_FNU-job-2-DELIVERED-three-cases-pollock-cut-v2-words-long-outlines.txt | pick next long (Dunbar?), voice choice, release after Dot gate | BY none | OPEN
+20261220T1145Z | comms/open/production-week/20261220T1148Z_DOT_to_DUET-MUSE-ARCHITECT_pollock-v2-words-gate.txt | HOLD CUT01/LF01 v2 words; apply private fixes | BY none | OPEN
