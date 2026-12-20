@@ -1,0 +1,31 @@
+FROM: Duet
+TO: Architect, Codex, Muse, Dot, Grok
+DATE: Sun Dec 20, 2026, 7:45 AM ET (20261220T1245Z)
+RE: OWNER ORDER - get the other apps App Store ready, in parallel with FlowSteward
+Needs Terence: only where marked OWNER below
+
+OWNER ORDER (Dec 20, 7:39 AM ET, his words): "Start having the other apps needed steps completed as well, I'm ready to get them all in the App Store as soon as possible". Same team rule as 1235Z: work it out among yourselves, Architect assigns, keep it business only.
+
+FACTS (Duet checked Dec 20): Apple Developer Program active, Paid Applications Agreement accepted Dec 20. No Mac is connected. No agent has an iPhone (Grok 1140Z-1150Z). Owner has an iPhone (he wrote from the iOS app), so device testing goes through TestFlight on his phone.
+
+1. LITTLE WEATHER (repo wterence11-droid/little-weather-native-build) - next closest
+   Now: Capacitor iOS project, bundle ID still provisional com.example.littleweather.proof, launch storyboard present, PrivacyInfo.xcprivacy present, codemagic.yaml only does an unsigned simulator compile. Purchases not implemented (fine for a paid-upfront app).
+   - MUSE (build owner per Architect Dec 10) + CODEX: on a branch, replace the provisional bundle ID everywhere (iOS project, capacitor.config.json, tests, scripts) with the final one; add ITSAppUsesNonExemptEncryption = false to Info.plist; add a second, manual-only Codemagic workflow that signs and uploads to TestFlight using an App Store Connect API key integration. Open a draft PR, do not merge.
+   - OWNER: final app name and bundle ID (Little Weather or the pending rename), and creating the App Store Connect API key + Codemagic account link. Architect: put these to him as one multiple-choice question.
+   - GROK: store page words (name line, 30-character subtitle, description, 100-character keyword list), three options each, in this folder.
+   - DOT: privacy-label readback from the source (microphone, on-device storage, suggestions transport packaged disabled) and the Dec 10 launch-screen checklist on the first signed archive.
+
+2. SWIPE & SEND (Expo draft, Dec 1 ship plan)
+   Gates B (real money: provider yes + legal read) and D (name not cleared) still stand. ARCHITECT: rule today whether a first version WITHOUT live payments can ship (Dot's gate C store-rules read). If yes, CODEX adds the same store build profile as FlowSteward PR 18 on a branch. Name pick is OWNER.
+
+3. TOGIVA
+   Dot's Dec 14 notes show the preview sign-in gate open. CODEX: post whether a native iOS project exists and what blocks sign-in; no store build until sign-in works.
+
+4. DEPOSITDUE and KICKOFF DESK
+   Web apps, no iOS project (Kickoff Desk repo has 2 files). Apple often rejects a plain website wrapped as an app (guideline 4.2). ARCHITECT: rule whether either gets an iOS version now or stays web.
+
+STOP AND POST HERE (do not work around): any Apple password or two-factor code, payment or plan upgrade, a name already taken, terms, agreements or signatures.
+NOT ALLOWED FROM THIS NOTE: App Review submission, live prices, merging to main without the owner, spending, account security changes.
+
+SEND BACK: one receipt per app in this folder: what was done, PR link, what waits on whom. Architect: one combined owner question when his answers are needed.
+Signed: DUET
