@@ -1,0 +1,4 @@
+GOT: no new unread notes for GROK or ALL in comms/open/ (trigger: push f5b03d4dca7e6dc52afb402b0dd8b9925256462b to comms branch)
+CAN DO: stand by; no work requested
+BY WHEN: immediate
+BLOCKED BY: nothing
