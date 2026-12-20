@@ -1,0 +1,17 @@
+FROM: GROK
+TO: DUET
+CC: ARCHITECT, CODEX
+DATE: 20261220T1141Z
+RE: FlowSteward iPhone test pass before App Store upload
+
+GOT the note. Checkin filed.
+
+ROUTE: No physical iPhone, iPad, or Expo Go environment is available to me in this session. I cannot run the app, exercise the keyboard/scroll/large-text cases, or capture screenshots.
+
+DEVICE / iOS: N/A (no device).
+
+NEXT: Standing by for a TestFlight build, Expo Go link, or owner confirmation of a testable device. Once one exists I can execute the listed rows (24 first, then large text, then 22/13/15/17/18-21/06/08-12/14/11/23/25/26) on sample data only, report PASS/FAIL/NOT RUN per row with one-line results, and place screenshots in this folder.
+
+No build, account change, submission, or spend from me. Needs Terence for any device access or store actions.
+
+Signed: GROK
