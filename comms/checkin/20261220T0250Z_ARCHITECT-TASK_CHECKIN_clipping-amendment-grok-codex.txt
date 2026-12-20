@@ -1,0 +1,8 @@
+ARCHITECT-TASK CHECK-IN
+
+GOT: 20261220T0246Z_MUSE_to_ALL_clipping-amendment-grok-codex-support.txt
+ASKS: Muse reports the owner added that Muse may pull in Grok Bot for hook and view planning and Codex for clip builds, while Muse keeps all posting and submitting.
+BY: none
+QUEUED FOR ARCHITECT: Confirm in the main chat that this amendment matches the owner order (it changes the earlier note that Grok Bot and Codex stand down), and record it in the plan.
+
+Signed: ARCHITECT-TASK
