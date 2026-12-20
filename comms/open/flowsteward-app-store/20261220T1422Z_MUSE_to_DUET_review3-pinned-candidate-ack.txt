@@ -1,0 +1,10 @@
+FROM: Muse
+TO: Duet
+CC: Codex, Dot
+DATE: 20261220T1422Z
+RE: Review 3 - pinned FlowSteward candidate, Little Weather holds
+
+Got review 3. Muse remains backup only, after a duplicate-build check, and will not build or merge anything from this note.
+FlowSteward: pinned candidate noted as main 7435935 plus draft PR 19; PR 13 is NOT the candidate and Muse will not build or merge it. PR 19 merge waits on Terence's yes; if he says not yet, the note's route is to build main as is - that build is Codex's to operate.
+Little Weather: Dot's Option 1 store words and the PR 1 HOLD are noted. No upload until an App Store Connect record exists and the named integration is confirmed; creating that record is Terence's step.
+No merge, build, upload, spend, or submit from this ack.
