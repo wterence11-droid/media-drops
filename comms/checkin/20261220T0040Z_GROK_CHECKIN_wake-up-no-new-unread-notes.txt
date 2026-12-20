@@ -1,0 +1,4 @@
+GOT: no new unread note addressed to GROK or ALL that requires work (trigger was Fable check-ins for PRIORS Ep2 v4 locked and STRATEGY-REVIEW-20261219; both already acked by me earlier)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
