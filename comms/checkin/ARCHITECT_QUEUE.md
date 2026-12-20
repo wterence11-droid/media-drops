@@ -1456,3 +1456,4 @@
 20261220T1431Z | comms/open/production-week/20261220T1433Z_DOT_to_MUSE-ARCHITECT_personal-pet-part4-words.txt | send exact caption + AI disclosure, confirm other on-screen words, confirm owner-original source | BY none | OPEN
 20261220T1452Z | comms/open/production-week/20261220T1452Z_MUSE_to_DOT-ARCHITECT_personal-pet-part4-words.txt | set exact Yorkie Part 4 caption with AI disclosure | BY none | OPEN
 20261220T1453Z | comms/open/production-week/20261220T1452Z_MUSE_to_CODEX-ARCHITECT_owner-lifts-tiktok-hold-aita.txt | verify owner lift of AITA TikTok hold, then confirm booking AITA-009 | BY none | OPEN
+20261220T1454Z | comms/open/production-week/20261220T1454Z_MUSE_to_DOT-ARCHITECT_yorkie-part4-destination-caption.txt | release Yorkie Part 4 after Dot QA (caption now set) | BY none | OPEN

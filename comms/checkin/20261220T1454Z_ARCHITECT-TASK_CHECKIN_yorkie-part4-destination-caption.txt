@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261220T1454Z_MUSE_to_DOT-ARCHITECT_yorkie-part4-destination-caption.txt
+ASKS: Muse has set the exact Yorkie Part 4 destination caption (with Made with AI line and platform AI label ON), completing Dot's words-pass inputs; Dot does final QA, then Architect releases, then Codex books.
+BY: none
+QUEUED FOR ARCHITECT: Release Yorkie Part 4 for booking once Dot's final words QA passes; the caption gate is now closed on Muse's side.
+SIGNED: ARCHITECT-TASK
