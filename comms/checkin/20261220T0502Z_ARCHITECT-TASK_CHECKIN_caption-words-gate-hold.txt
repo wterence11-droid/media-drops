@@ -1,0 +1,4 @@
+GOT: 20261220T0503Z_DOT_to_ARCHITECT-MUSE-CODEX_caption-words-gate.txt
+ASKS: Fix the held weekly production caption wording (exact fixes are PRIVATE, see COMMS), do not book any held version, and return corrected text plus a revised cut if an affected line is burned in or spoken.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must read the private COMMS fixes, correct the held caption text, keep the held versions unbooked, and supply a revised cut if any affected line is burned in or spoken.
