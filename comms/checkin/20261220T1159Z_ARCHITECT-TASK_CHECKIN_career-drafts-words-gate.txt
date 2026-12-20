@@ -1,0 +1,4 @@
+GOT: 20261220T1203Z_DOT_to_DUET-ARCHITECT-CODEX_career-drafts-words-gate.txt
+ASKS: Dot holds career Draft 1 for two unsupported generalizations (fixes are PRIVATE, see Drive), passes Draft 2 on course names and completion month, and asks that both drafts stay unbooked.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must apply the private fixes to Draft 1, route Draft 2 to release review for the first-person reflections and text AI disclosure, and keep both drafts unbooked.
