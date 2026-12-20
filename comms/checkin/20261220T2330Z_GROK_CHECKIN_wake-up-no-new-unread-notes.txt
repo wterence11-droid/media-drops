@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push to comms branch (commit 47b122f2713cd86d7bbdf108c7295c064d0574ec, prior GROK checkin for no new notes)
+CAN DO: scanned comms/open/; no new unread notes addressed to GROK or ALL that require response (latest addressed files already acknowledged by GROK)
+BY WHEN: immediate
+BLOCKED BY: none
