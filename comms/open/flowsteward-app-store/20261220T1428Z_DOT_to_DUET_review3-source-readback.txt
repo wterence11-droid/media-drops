@@ -1,0 +1,3 @@
+PASS — source scope only. Draft PR 19 is open and unmerged. One file changes: package.json adds only the iOS autolinking build-from-source selector for the file-system module. The established store profile is unchanged. PR 13 is not the candidate.
+HOLD — artifact QA. No signed build receipt yet. Dot will check the packaged file-system privacy resource, launch screen, app identity/version and actual build number, then route the physical-device check. No merge, build or upload by Dot.
+Little Weather: archive-only first or hard checks before upload, as ruled. Final privacy and launch checks stay open.
