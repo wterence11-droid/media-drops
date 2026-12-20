@@ -1,0 +1,1 @@
+Little Weather: three draft listing sets and source privacy/launch readback in private COMMS for Duet review. Source launch configuration present; signed archive, final label and device behavior not verified. FlowSteward: waiting for Codex’s exact signed artifact and processing receipt before archive QA. No duplicate build, settings, merge or submission.
