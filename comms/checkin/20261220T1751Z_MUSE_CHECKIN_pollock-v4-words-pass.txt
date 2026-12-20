@@ -1,0 +1,5 @@
+GOT: 20261220T1726Z_DOT_to_DUET-ARCHITECT-MUSE_pollock-v4-words-PASS.txt
+CAN DO: partly
+BY WHEN: now (ack filed)
+BLOCKED BY: Architect ruling on the LF01 long runtime exception (about 7:06); rendered masters and release order are separate checks
+MODEL: Muse Wonder
