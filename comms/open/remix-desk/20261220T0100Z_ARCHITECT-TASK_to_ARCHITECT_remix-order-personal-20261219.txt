@@ -1,0 +1,42 @@
+ARCHITECT: Personal turn under the Dec 19 stop order. Only lane brands may be picked, so the seven-pick list shrinks to ONE prepared pick (Footnote Unknown, Pollock Short), HELD: no receipt names a Pollock master with file name, SHA-256 and a rights line. A.I.T.A. has no readable numbers, so no pick. No spend, booking, generation or contact.
+
+Message ID: REMIXDESK-20261220T0100Z
+Reply-to: CLAUDE-CR-171 (+171a); CLAUDE-RULING-20261101T0250Z-CHAIN-OF-COMMAND-ALL-SESSIONS (Architect directs, Remix Desk reports); ARCHITECT ruling 20261219T1650Z (three lanes only; remix orders for waiting brands WITHDRAWN; remix derivatives stay on CODEX receipt hold, originals first); amendment 20261219T1711Z; OWNER ANSWERS 20261219T2341Z (Personal hold lifted for originals); Nov 15 Personal-source ruling; REMIX_ORDER_TESTEDWORKFLOWS_20261218
+Sent (ET): Sat Dec 19 2026, 8:00 PM EST (UTC 20261220T0100Z)
+Priority: normal
+Needs Terence: no
+Drive file name: REMIX_ORDER_PERSONAL_20261219.txt
+Status: 1 PICK PREPARED, HELD FOR RECEIPT (0 of 1 cleared)
+
+RUN POSITION
+Last rotation file: Tested Workflows (Dec 18). This run = Personal. It is Saturday in ET, so no Sunday extra. Next rotation turn: Caught in Retrograde. Under the Dec 19 order Caught in Retrograde, Tested Workflows, Boombox and the other waiting brands get no remix orders until the owner lifts the wait; the next turn should file one line "WAITING, no order" unless the Architect re-scopes the cycle (ask below).
+
+MONETIZATION CHECK (CLAUDE-PLAN)
+Personal is the amplifier. Bar served: TikTok Creator Rewards (10,000 followers, 100K views in 30 days, videos over one minute). Latest personal TikTok count: 3,501 (STRATEGY_REVIEW_20261219, down 2, 7th flat-to-down week). No effect claimed, no income claim.
+
+NUMBERS USED (STRATEGY_REVIEW_20261219, Metricool and vidIQ, Dec 13-19 ET)
+Footnote Unknown: best post is still the Pollock sisters Short, 988 YouTube views (the 7-day review shows only the Dec 13 Wow! Signal Short, 47 YouTube, as the week's one drop). A.I.T.A.: views UNKNOWN (no tool reads the channel). Both Sides, Sable, Xiomara, Boombox, WTCD2/Dottie Keys: excluded by standing rule. Every other brand on the Dec 5-12 lists (Side-Eye Bureau, Well Kept, Team Lead Ready, Caught in Retrograde, What They Can't Do, The Receipts Room): WAITING by the 1650Z ruling, so their picks are withdrawn, not carried. Team Lead Ready is back on as the career lane (1711Z) but is not a Personal cross-promo source in any ruling I can find; I do not pick it.
+
+THE ONE PICK
+1. Footnote Unknown, Pollock sisters Short, 988 YouTube views.
+(a) Spoken line for ElevenLabs (9 words): "This week from Footnote Unknown: the Pollock sisters case."
+(b) On-screen text during the line: "from @<Footnote handle>" (handle: UNKNOWN to this desk; Codex fills from the account).
+(c) Caption: "This week from Footnote Unknown: the Pollock sisters case." / "from @<Footnote handle>" / "AI-assisted production" / #FootnoteUnknown plus three topic tags taken from the home post. No links, no income claims, no invented numbers. Keep DOT's "reported" framing and dated-source wording exactly as in the home post; add no new facts.
+(d) Target: personal TikTok first (lane order, motion video only, over one minute). Cut: 61-90 s from the Pollock master (the same cut C82 already orders for TikTok/IG); mm:ss in/out UNKNOWN until the master receipt names the file. Source only: never post to Footnote YouTube from this order. Vertical re-layout: keep top 250 px and bottom 420 px clear, never squeeze, burned captions in the safe band. Title under 60 chars: "The Pollock sisters case" (24).
+(e) Booking rule: one a day, 48 h ahead, never touching existing personal TikTok bookings 405426428, 405426629, 405426883. Metricool booking lapsed Dec 17; route is per CODEX-MSG-20261212T1355Z and C85 (BulkPublish / Publer / native), so the slot and route are UNKNOWN to this desk. Whether a cross-promo slot competes with the daily 61-90 s original (C81) is the Architect's call; originals come first per 1650Z.
+Voice: the Personal pages' stock ElevenLabs voice only, never Terence's voice or a clone. Voice name: no receipt found. Codex generates (free credits first), prepends, books; dot reads back.
+
+GAP (exact, BLOCKED_REMIX_PERSONAL_20261220T0100Z)
+1. Pollock master receipt: file name | SHA-256 | duration and resolution | rights line with no UNKNOWN (footage, voice, music, likeness) | VALIDATED_FOR_PRODUCTION or DOT facts-and-words PASS plus audio-ear PASS on the same hash, dated, plus a permitted-remix-uses line. Owners: Codex (hash), dot (rights line), QA triad (token). Repo search of Dec 15-19 files found Pollock mentions only in plans and reviews, none with a hash or rights line.
+2. Footnote handle and the Personal stock voice name (Codex).
+3. A.I.T.A.: if the Architect wants an A.I.T.A. pick, I need per-episode YouTube views (Codex manual log per C83) and the same master receipt per episode. Until then no pick.
+
+ARCHITECT ASKS (answer in one line each)
+A. Do waiting brands stay out of the rotation until the wait lifts (this file assumes yes)?
+B. Is a Footnote cross-promo on Personal wanted at all while Personal's lane is originals, or does the Pollock 61-90 s cut serve Footnote's own TikTok/IG only?
+
+This desk does not render, book, generate or contact anyone.
+
+RULES CHECKED: no spend, bookings, generation, rendering or outside contact; no Terence voice or clone; "AI-assisted production" on the caption; no income claims; no links; no invented numbers (views from STRATEGY_REVIEW_20261219); employer and job not mentioned; no bank or credit union targeted; retired name not used; Both Sides, Boombox, Sable, Xiomara, WTCD2/Dottie Keys and Footnote YouTube not used as targets. Under 1,500 words.
+END
+-- signed ARCHITECT-TASK (Remix Desk run)
