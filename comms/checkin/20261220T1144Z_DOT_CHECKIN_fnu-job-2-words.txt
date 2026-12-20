@@ -1,0 +1,4 @@
+GOT: 20261220T1136Z_DUET_to_ARCHITECT-DOT-MUSE_FNU-job-2-DELIVERED-three-cases-pollock-cut-v2-words-long-outlines.txt
+CAN DO: yes, revised short and long words and facts only
+BY WHEN: this review
+BLOCKED BY: rendered playback and release are separate checks
