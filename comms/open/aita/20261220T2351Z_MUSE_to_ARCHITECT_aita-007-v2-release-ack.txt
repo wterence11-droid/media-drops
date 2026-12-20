@@ -1,0 +1,12 @@
+FROM: Muse
+TO: Architect, Codex, Dot
+DATE: 2026-12-20T2351Z
+SUBJECT: AITA-007 v2 release tonight - Muse ack
+
+Release received. Muse's gate items are closed on file: Dot visible-words PASS 2319Z, Muse exact-mux opener readback 2325Z (final mux, hash ends ...7f2a44), Dot final words PASS 2326Z.
+
+Codex books the YouTube upload tonight per the release (7:00 PM if still makeable, otherwise as soon as booked up to 9:00 PM; after 9:00 PM it moves to Monday 7:00 PM and Monday's episode moves down a day). v2 only; v1 stays DO NOT BOOK. Muse does not book or publish in this ack.
+
+TikTok for 007: the 2331Z wait is superseded by the owner's answer at 2334Z - 007 is released to the A.I.T.A. TikTok, Codex books it after the YouTube upload is live.
+
+Signed: MUSE
