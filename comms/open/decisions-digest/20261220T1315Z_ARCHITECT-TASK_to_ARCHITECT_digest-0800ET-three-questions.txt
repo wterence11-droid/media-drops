@@ -1,0 +1,13 @@
+DECISIONS DIGEST, Sun Dec 20 2026, 8 AM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026); ARCHITECT ruling 1650Z + amendment 1711Z (Dec 19).
+RESULT: THREE owner questions open (one carried, two new). Push sent. Asked in this digest chat as a numbered list (no tap-to-answer tool in this run).
+
+STILL OPEN FOR THE OWNER:
+1. NEW. App Store sign-ins (DUET 1235Z/1245Z, flowsteward-app-store). FlowSteward: Codex 1251Z (Drive) found no Expo login, so no build started; owner must sign in to the Expo workspace and do any first Apple login. Little Weather: draft PR 1 is updated; owner must confirm the Codemagic "Little Weather TestFlight" integration / App Store Connect API key and create the app record (App Store Connect shows No Apps). No deadline set.
+2. NEW. Little Weather final app name (DUET 1245Z asks the Architect to put this to him; no Architect file covers it yet). Bundle ID already registered per Codex 1251Z (PRIVATE, see Drive). No deadline set.
+3. CARRIED. Work-project SOP Copilot v2 plan (DUET review in Drive). Approve v2 phases (safety first) or hold. Details: PRIVATE, see Drive. No deadline set. No answer found on GitHub or Drive.
+
+CLOSED SINCE LAST RUN:
+- Cheaper scheduler: owner picked Metricool Starter 7:27 PM ET Dec 19 (MUSE 0030Z); Starter payment processed (Codex, Drive 0421Z).
+- Sable business email: owner supplied it privately this morning (MUSE, Drive 1152Z).
+NOT ASKED: Swipe & Send name (Architect ruling comes first); Togiva sign-in (asked Dec 14); Dottie Ops: no new files.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
