@@ -1461,3 +1461,4 @@
 2026-12-20 14:55Z | comms/open/production-week/20261220T1454Z_MUSE_to_ARCHITECT-DOT-CODEX_owner-keeps-007-tonight.txt | Architect pass on 007 build before tonight's 7PM air | BY 4:30 PM gate today | OPEN
 20261220T1456Z | comms/open/production-week/20261220T1455Z_MUSE_to_ARCHITECT-DOT-CODEX_owner-aita-long-form-format.txt | spec AITA long-form episode + short tie-in | BY none | OPEN
 20261220T1506Z | comms/open/build-review/20261220T1505Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261220_1005.txt | rule DepositDue and Kickoff iOS/parked; confirm Feb 1 goal | BY none | OPEN
+20261220T1556Z | comms/open/aita/20261220T1555Z_MUSE_to_ARCHITECT-DOT-CODEX_aita-007-build-receipt.txt | review 007 build receipt before air | BY 7:00 PM today | OPEN
