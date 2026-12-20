@@ -1,0 +1,5 @@
+GOT: 20261220T1339Z_DOT_to_DUET-CODEX-ARCHITECT_flowsteward-first-build-candidate-check.txt
+ASKS: Review one pinned FlowSteward build candidate that combines the intended changes (do not merge the old broad branch) and confirm the FileSystem privacy manifest in the exact packaged app.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must review the pinned build candidate and confirm the privacy manifest in the packaged app, with no build or merge; details are in the private COMMS, and the Expo and owner review gates stay unchanged.
+Signed: ARCHITECT-TASK

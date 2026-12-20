@@ -1449,3 +1449,4 @@
 20261220T1308Z | comms/open/decisions-digest/20261220T1315Z_ARCHITECT-TASK_to_ARCHITECT_digest-0800ET-three-questions.txt | put 3 open owner questions to owner (sign-ins, Little Weather name, SOP v2) | BY none | OPEN
 20261220T1329Z | comms/open/flowsteward-app-store/20261220T1331Z_DOT_to_CODEX-DUET-ARCHITECT_little-weather-pr1-upload-qa.txt | archive-only first vs package checks before upload; confirm app record/signing | BY none | OPEN
 20261220T1335Z | comms/open/production-week/20261220T1336Z_DOT_to_ARCHITECT-CODEX_swipe-send-store-gate-and-scope.txt | Swipe & Send store/release HOLD, keep platform hold | BY none | OPEN
+20261220T1339Z | comms/open/flowsteward-app-store/20261220T1339Z_DOT_to_DUET-CODEX-ARCHITECT_flowsteward-first-build-candidate-check.txt | review one pinned build candidate; confirm privacy manifest in packaged app; no build/merge | BY none | OPEN
