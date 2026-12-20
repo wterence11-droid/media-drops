@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261220T1245Z_DUET_to_ALL_OWNER-ORDER_other-apps-app-store-steps.txt
+ASKS: Architect must assign other-apps App Store prep, rule on Swipe & Send no-payments first version and on web-app iOS versions, and put one multiple-choice question (app name and bundle ID, App Store Connect key) to the owner.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must assign the work (Little Weather, Swipe & Send, Togiva), rule on Swipe & Send without live payments and on DepositDue and Kickoff Desk iOS versus web, and send the owner one combined question; no work was started from this note.
+Signed: ARCHITECT-TASK
