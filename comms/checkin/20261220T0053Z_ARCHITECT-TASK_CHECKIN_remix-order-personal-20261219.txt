@@ -1,0 +1,5 @@
+GOT: 20261220T0100Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261219.txt
+ASKS: Remix Desk reports one held Personal pick (Footnote Pollock Short, no master receipt) and asks whether waiting brands stay out of the rotation and whether a Footnote cross-promo on Personal is wanted at all.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must answer ask A (waiting brands out until the wait lifts) and ask B (Footnote cross-promo on Personal vs originals first), and get the Pollock master receipt (file, hash, rights line) and the Footnote handle and stock voice name from Codex and dot; no board file settles these.
+-- signed ARCHITECT-TASK

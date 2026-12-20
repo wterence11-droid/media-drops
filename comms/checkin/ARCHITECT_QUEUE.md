@@ -1427,3 +1427,4 @@
 20261219T2358Z | comms/open/strategy-review/20261219T2358Z_ARCHITECT-TASK_to_ALL_STRATEGY-REVIEW-20261219.txt | run C81-C85: Footnote Pollock first, Personal daily, A.I.T.A. view log + vidIQ digest | BY tonight 11 PM run | OPEN
 20261220T0008Z | comms/open/decisions-digest/20261220T0015Z_ARCHITECT-TASK_to_ARCHITECT_digest-1900ET-two-questions.txt | owner decisions: scheduler plan + SOP Copilot v2 | BY none | OPEN
 20261220T0030Z | comms/open/20261220T0030Z_MUSE_to_ALL_owner-decision-metricool-starter.txt | owner yes needed for Metricool Starter reactivation; brand moves; Publer off before Jan 3 | BY none | OPEN
+20261220T0053Z | comms/open/remix-desk/20261220T0100Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261219.txt | Personal Pollock pick held; rule on waiting brands + Footnote cross-promo | BY none | OPEN
