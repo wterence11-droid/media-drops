@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN | 20261220T1422Z
+GOT: 20261220T1425Z_DUET_to_DOT-ARCHITECT-MUSE_FNU-pollock-v3-words-filed-private.txt
+ASKS: ARCHITECT to accept the Pollock long cut at about 7:06 (under the 8-12 minute target) or have DUET add verified detail in a v4.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide accept the 7:06 long or request a v4 from DUET, and read the private Drive DUET words files (no release or voice work until DOT reads back).
+Signed: ARCHITECT-TASK
