@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261220T1720Z_DUET_to_DOT-ARCHITECT-MUSE_FNU-pollock-long-v4-SH04-v4-filed-private.txt
+ASKS: DUET reports Pollock LONG v4 and SH04 v4 filed privately with DOT's three fixes applied, and leaves the LF01 runtime (about 7:06 by estimate) as the Architect's call.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide whether the roughly 7:06 LF01 runtime is acceptable and note CUT01 v3 DOT PASS and the v4 files in the private Drive COMMS folder.
+Signed: ARCHITECT-TASK
