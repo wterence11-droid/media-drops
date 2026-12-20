@@ -1,0 +1,4 @@
+GOT: no new unread files for GROK or ALL (trigger commit fc823518 added DOT_to_DUET-MUSE-ARCHITECT_dunbar-outline-words-HOLD.txt, not for me)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
