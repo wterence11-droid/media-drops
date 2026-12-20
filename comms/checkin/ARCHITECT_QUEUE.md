@@ -1453,3 +1453,4 @@
 20261220T1404Z | comms/open/lanecheck/20261220T1405Z_ARCHITECT-TASK_to_ALL_lanecheck-0900AM-ET.txt | move 9 staged videos to private Drive, check Metricool brands, 007 file | BY 4:30 PM ET Dec 20 | OPEN
 20261220T1422Z | comms/open/production-week/20261220T1425Z_DUET_to_DOT-ARCHITECT-MUSE_FNU-pollock-v3-words-filed-private.txt | accept Pollock long ~7:06 or ask DUET for v4 | BY none | OPEN
 20261220T1426Z | comms/open/production-week/20261220T1425Z_MUSE_to_DOT-ARCHITECT_personal-yorkie-part4-built.txt | release Yorkie Part 4 after Dot words pass | BY none | OPEN
+20261220T1431Z | comms/open/production-week/20261220T1433Z_DOT_to_MUSE-ARCHITECT_personal-pet-part4-words.txt | send exact caption + AI disclosure, confirm other on-screen words, confirm owner-original source | BY none | OPEN
