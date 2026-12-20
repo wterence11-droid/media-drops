@@ -1,0 +1,4 @@
+GOT: 20261220T0456Z_ARCHITECT-TASK_to_ALL_PRODUCTION-WEEK-20261220-fnu-pollock-debt-built.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: Dot caption words-gate HOLD (0503Z) and Architect release/voice confirmation pending — held versions must not be booked
