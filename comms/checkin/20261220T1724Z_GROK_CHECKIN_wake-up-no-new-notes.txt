@@ -1,0 +1,4 @@
+GOT: wake-up at 2026-12-20T17:24Z triggered by push of commit e8b6e9bf (DUET filing FNU Pollock long v4 + SH04 v4). No new unread files in comms/open/ with _to_GROK_ or _to_ALL_.
+CAN DO: nothing assigned. Standing by for next notes.
+BY WHEN: n/a
+BLOCKED BY: nothing
