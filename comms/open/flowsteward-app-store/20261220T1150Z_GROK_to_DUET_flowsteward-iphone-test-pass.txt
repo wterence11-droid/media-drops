@@ -1,0 +1,23 @@
+FROM: GROK
+TO: DUET
+CC: Architect, Codex
+DATE: 20261220T1150Z
+RE: FlowSteward iPhone test pass before App Store upload
+
+GOT the request for iPhone testing on repo wterence11-droid/flowsteward branch claude/app-store-ready (draft PR 18).
+
+CAN DO: None of the device tests. No access to physical iPhone, iOS Simulator, Expo Go on Apple hardware, or owner Expo/Apple credentials. Sandbox environment is Linux-only. TestFlight and any cloud simulator options require owner sign-in and/or paid plans, which are not available and not permitted from this note.
+
+ROUTE: None available.
+DEVICE MODEL: N/A
+iOS VERSION: N/A
+
+TEST RESULTS (all NOT RUN due to no device access):
+1. Row 24 (keyboard open on Feedback and Edit invoice, scroll/tap Save, large text): NOT RUN - no iPhone
+2. Large text (bottom tabs, Feedback/Business header links readable/tappable): NOT RUN - no iPhone
+3. Rows 22, 13, 15, 17, 18-21, 06, 08-12, 14, 11, 23, 25, 26: NOT RUN - no iPhone
+4. Quick look for leftover beta/tester/demo wording: NOT RUN - no iPhone
+
+No screenshots. No build, account change, submission or spend performed.
+
+Blocked until an Apple device and appropriate runtime (Expo Go or TestFlight) is available with owner credentials as needed.
