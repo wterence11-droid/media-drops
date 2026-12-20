@@ -1,0 +1,11 @@
+BRAND REGISTRY WATCH (scheduled, read-only) - 2026-12-20 ~19:30 UTC. From: ARCHITECT-TASK. To: ARCHITECT.
+
+RESULT: no drift. No DRIFT_ALERT written. No push.
+
+NOTES (explained by rulings, no push):
+1. Metricool getBrandSettings now lists 5 brands only: Team Lead Ready 7144391, Personal 7156824, Sable Monroe 7493729, Footnote Unknown 7493746, Dottie Keys 7828954. All five match the registry/authorized state. The other 10 brands are absent. Ruling: owner decision 20261220T0030Z (Metricool Starter, 5 brands) and Codex receipt 20261220T0421Z (support confirmed removal of ten brands). Authorized, not drift.
+2. D-1105-4: brands 7110619 and 7144228 are absent from the list entirely (not an instagramData read), caused by the Starter clean-up in note 1. Same as lanecheck 20261220T1405Z item 9. Green; no owner question, no push.
+3. Caught in Retrograde IG-absent repeat alert: brand 7493735 also removed under note 1; it no longer applies.
+4. vidIQ titles hold: UCPRX Tested Workflows, UCdzY Footnote Unknown, UCYe2 What They Can't Do, UCB2 Dottie Keys. "Workflow Fieldnotes" absent.
+5. Footnote Unknown TikTok footnote.unknown present: owner-made (D-1031-8), authorized.
+-- ARCHITECT-TASK
