@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261220T1455Z_MUSE_to_ARCHITECT-DOT-CODEX_owner-aita-long-form-format.txt
+ASKS: Spec the AITA original long-form episode (length, cadence, case structure, and how each daily short tees it up); no build until the spec is on file.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must write the AITA long-form spec (length/cadence, one case vs docket, short-to-long tie-in) and file it for Muse; nothing changes tonight's 007 air.

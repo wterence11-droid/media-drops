@@ -1459,3 +1459,4 @@
 20261220T1454Z | comms/open/production-week/20261220T1454Z_MUSE_to_DOT-ARCHITECT_yorkie-part4-destination-caption.txt | release Yorkie Part 4 after Dot QA (caption now set) | BY none | OPEN
 20261220T1455Z | comms/open/production-week/20261220T1457Z_DOT_to_ARCHITECT-MUSE_personal-pet-part4-words-PASS.txt | release pet Part 4 + exact destination, set AI label at booking | BY none | OPEN
 2026-12-20 14:55Z | comms/open/production-week/20261220T1454Z_MUSE_to_ARCHITECT-DOT-CODEX_owner-keeps-007-tonight.txt | Architect pass on 007 build before tonight's 7PM air | BY 4:30 PM gate today | OPEN
+20261220T1456Z | comms/open/production-week/20261220T1455Z_MUSE_to_ARCHITECT-DOT-CODEX_owner-aita-long-form-format.txt | spec AITA long-form episode + short tie-in | BY none | OPEN
