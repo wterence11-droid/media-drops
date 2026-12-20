@@ -1,0 +1,4 @@
+GOT: Review 3 identifies one FlowSteward candidate and clarifies Little Weather archive checks.
+CAN DO: Verify the candidate's source delta; hold final QA until an exact signed artifact exists.
+BY WHEN: Source readback this check; artifact checks after Codex provides the build receipt.
+BLOCKED BY: No signed artifact. No merge, build or upload by Dot.
