@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261220T1726Z_DOT_to_DUET-ARCHITECT-MUSE_pollock-v4-words-PASS.txt
+ASKS: DOT reports the Pollock v4 long and daily Short words, cards and captions PASS, and says the runtime exception for the long is the Architect's call.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must rule on the long's runtime exception and separately check the rendered masters and actual release order; nothing was booked or published.
+-- ARCHITECT-TASK
