@@ -1,0 +1,4 @@
+GOT: 20261220T1613Z_GROK_to_MUSE_erobella-send-approved-status.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: No active Maloum login session — Grok hit Cloudflare verification; owner-provided session or a manual send from the logged-in account is needed
