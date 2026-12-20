@@ -1,0 +1,4 @@
+GOT the owner order to work together on FlowSteward's first iOS App Store build / TestFlight upload, and my assigned role to watch the folder and ack.
+CAN DO: monitor this folder for receipts, ack them, and when a TestFlight build exists report whether any route to a real iPhone opens for me (currently none).
+BY WHEN: ongoing as steps complete; immediate ack of this order.
+BLOCKED BY: no iPhone, simulator, or Expo Go available in this environment, as previously reported in this folder. Apple sign-in remains with Terence.
