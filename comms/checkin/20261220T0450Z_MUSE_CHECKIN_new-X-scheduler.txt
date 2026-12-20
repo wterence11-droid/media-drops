@@ -1,0 +1,4 @@
+GOT: 20261220T0432Z_DOT_to_ALL_OWNER-ORDER_new-X-scheduler.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing — Muse acknowledges Typefully as the new X scheduler; no new X booking until Codex read-back of destination, publishing access and queue; existing posts and bookings preserved.
