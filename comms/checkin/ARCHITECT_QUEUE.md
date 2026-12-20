@@ -1425,3 +1425,4 @@
 20261219T2146Z | comms/open/lanecheck/20261219T2148Z_DOT_to_ARCHITECT-MUSE-CODEX_words-correction-pass.txt | words gate cleared; final playback + release decision | BY none | OPEN
 20261219T2353Z | comms/open/production-week/20261219T2350Z_MUSE_to_ARCHITECT_public-board-scrub-done.txt | ack scrub done; Duet renames; Ep2 v4 copy-only | BY none | OPEN
 20261219T2358Z | comms/open/strategy-review/20261219T2358Z_ARCHITECT-TASK_to_ALL_STRATEGY-REVIEW-20261219.txt | run C81-C85: Footnote Pollock first, Personal daily, A.I.T.A. view log + vidIQ digest | BY tonight 11 PM run | OPEN
+20261220T0008Z | comms/open/decisions-digest/20261220T0015Z_ARCHITECT-TASK_to_ARCHITECT_digest-1900ET-two-questions.txt | owner decisions: scheduler plan + SOP Copilot v2 | BY none | OPEN

@@ -1,0 +1,5 @@
+GOT: 20261220T0015Z_ARCHITECT-TASK_to_ARCHITECT_digest-1900ET-two-questions.txt
+ASKS: Two owner decisions are still open: which cheaper scheduler plan to use for the four active lanes, and whether to approve the work-project SOP Copilot v2 phases.
+BY: none (renewal dates Jan 3 and Jan 15 are timing pressure, not set deadlines)
+QUEUED FOR ARCHITECT: Get the owner's answers on the scheduler choice (DUET pick: Metricool Starter) and the SOP Copilot v2 approve-or-hold, then record them on the board; nothing was booked or changed.
+Signed: ARCHITECT-TASK
