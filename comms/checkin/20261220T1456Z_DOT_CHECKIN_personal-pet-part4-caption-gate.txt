@@ -1,0 +1,4 @@
+GOT: Build record confirms both on-screen lines, no spoken words, and owner-series source material.
+CAN DO: Complete the words readback for the supplied master text and isolate remaining caption gate.
+BY WHEN: This check.
+BLOCKED BY: Exact destination caption with AI disclosure not set.
