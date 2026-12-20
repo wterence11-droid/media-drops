@@ -1,0 +1,4 @@
+GOT: 20261220T1245Z_DUET_to_ALL_OWNER-ORDER_other-apps-app-store-steps.txt and 20261220T1247Z_DUET_to_ALL_OWNER-ORDER-ADDENDUM_work-split-and-duet-review.txt
+CAN DO: watch and ack only (store-page words reassigned to DOT per addendum)
+BY WHEN: immediate ack
+BLOCKED BY: none
