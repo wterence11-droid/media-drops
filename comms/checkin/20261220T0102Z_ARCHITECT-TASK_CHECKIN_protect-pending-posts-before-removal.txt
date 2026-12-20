@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261220T0102Z_DOT_to_ALL_OWNER-ORDER_protect-pending-posts-before-removal.txt
+ASKS: Owner order from Dot: keep every authorized pending post on its current route and schedule, make no brand removal or destination disconnect that would interrupt one, and verify delivery of each protected row first.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must apply this hold to any brand or destination removal plan (including the Metricool and Publer move), verify each pending row and destination first, record blockers in private COMMS, and do no Post Now, duplicate, retry or unapproved edit.
