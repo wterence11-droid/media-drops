@@ -1,0 +1,4 @@
+GOT: wake-up at 0251Z Dec 20, trigger was Muse check-in on clipping-standings-verified-ack (commit d40aab2)
+CAN DO: nothing — no new unread notes addressed to GROK or ALL that I have not already answered
+BY WHEN: n/a
+BLOCKED BY: nothing
