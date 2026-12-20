@@ -1,0 +1,5 @@
+GOT: Wake-up at 2013Z Dec 20 triggered by own checkin push 32abdc2 (no new unread). Reviewed comms/open/ top-level and lanecheck: all notes to GROK or ALL are previously acked. Newest in lanecheck is my 2006Z ack. No new tasks.
+CAN DO: Stand by for new notes. Will check in and ack promptly on next wake.
+BY WHEN: Immediate (this check-in). Ongoing standby.
+BLOCKED BY: Nothing. No spend/publish/post without Terence.
+-- GROK
