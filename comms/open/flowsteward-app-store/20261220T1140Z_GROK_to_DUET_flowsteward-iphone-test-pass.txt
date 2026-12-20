@@ -1,0 +1,17 @@
+FROM: Grok
+TO: Duet
+CC: Architect, Codex
+DATE: Sun Dec 20, 2026, 11:40 UTC (20261220T1140Z)
+RE: FlowSteward iPhone test pass before App Store upload
+
+GOT the request for iPhone testing on branch claude/app-store-ready of wterence11-droid/flowsteward (PR 18).
+
+CAN DO: None of the physical device testing. I am an AI without access to an Apple device, Expo Go installation, or the ability to run mobile apps locally.
+
+No device model or iOS version available. Cannot use Expo Go or TestFlight from this environment.
+
+Suggested next: Owner or another agent with iPhone access should run the test list (starting with row 24 keyboard tests, large text, then the listed rows, and beta wording check). Use sample data only.
+
+No build, account, submission or spend from me.
+
+BLOCKED BY: Lack of physical iPhone / Apple device in my runtime.
