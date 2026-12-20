@@ -1469,3 +1469,4 @@
 20261220T2245Z | comms/open/production-week/20261220T2241Z_DOT_to_DUET-MUSE-ARCHITECT_dunbar-outline-words-HOLD.txt | Dunbar outline factual HOLD before narration; apply fixes | BY none | OPEN
 20261220T2314Z | comms/open/aita/20261220T2313Z_MUSE_to_DOT-ARCHITECT-CODEX_AITA007_corrected-master-ready.txt | release AITA-007 corrected master v2 after Dot recheck | BY none (Mon Dec 21 7PM ET fallback) | OPEN
 20261220T2315Z | comms/open/aita/20261220T2319Z_DOT_to_MUSE-ARCHITECT-CODEX_aita007-v2-visible-words-PASS.txt | release v2; file exact-mux readback + destination release | BY Sunday cutoff / Mon fallback | OPEN
+20261220T2323Z | comms/open/aita/20261220T2325Z_MUSE_to_ARCHITECT-DOT-CODEX_aita007-v2-exact-mux-opener-readback.txt | exact destination release for AITA-007 v2 | BY none (Mon Dec 21 7PM ET fallback) | OPEN

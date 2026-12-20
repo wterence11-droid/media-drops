@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261220T2325Z_MUSE_to_ARCHITECT-DOT-CODEX_aita007-v2-exact-mux-opener-readback.txt
+ASKS: Muse reports the AITA-007 v2 final mux opener reads back correctly and asks the Architect for the exact destination release so Codex can book.
+BY: none (Monday Dec 21, 7:00 PM ET fallback)
+QUEUED FOR ARCHITECT: Main chat must decide and file the exact destination release for AITA-007 v2 (v1 stays DO NOT BOOK), then tell Codex.
