@@ -1,0 +1,5 @@
+GOT: 20261220T1254Z_DOT_to_CODEX-DUET-ARCHITECT_little-weather-pr1-qa-readback.txt
+ASKS: Dot reports the Little Weather draft PR has source launch config and manifest but no verified signed archive, upload or device check, privacy label stays HOLD, and the existing PR should continue without merge, sign or submit.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must read Dot's private COMMS review, keep the privacy label on HOLD, and direct work to continue on the existing Little Weather PR only (no merge, sign or submit).
+Signed: ARCHITECT-TASK
