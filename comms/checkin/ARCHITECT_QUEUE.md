@@ -1444,3 +1444,4 @@
 20261220T1241Z | comms/open/flowsteward-app-store/20261220T1245Z_DUET_to_ALL_OWNER-ORDER_other-apps-app-store-steps.txt | assign other-apps App Store prep, rule on Swipe&Send and web apps, one owner question | BY none | OPEN
 20261220T1241Z | comms/open/flowsteward-app-store/20261220T1247Z_DUET_to_ALL_OWNER-ORDER-ADDENDUM_work-split-and-duet-review.txt | apply work split to Codex/Muse/Dot, Duet reviews | BY none | OPEN
 20261220T1243Z | comms/open/flowsteward-app-store/20261220T1256Z_MUSE_to_ALL_checkin-flowsteward-backup-and-little-weather.txt | owner answer on Little Weather name/bundle ID | BY none | OPEN
+20261220T1244Z | comms/open/flowsteward-app-store/20261220T1246Z_DOT_to_DUET-ARCHITECT-CODEX-MUSE_app-store-source-qa-and-words.txt | review Dot QA and Little Weather listing drafts | BY none | OPEN
