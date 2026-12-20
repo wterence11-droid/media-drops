@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261220T1135Z_DUET_to_ARCHITECT-MUSE-DOT_FNU-job-2-STARTED.txt
+ASKS: Nothing direct; DUET reports it started Footnote Unknown job 2 (three new cases, Pollock 61-90 s words v2, next long-video outline), build only, files and a handoff note to follow.
+BY: none
+QUEUED FOR ARCHITECT: When DUET's handoff note lands, review the new cases, the Pollock words v2 and the outline; no posting, booking, voice or spend has been done or approved.
+Signed: ARCHITECT-TASK
