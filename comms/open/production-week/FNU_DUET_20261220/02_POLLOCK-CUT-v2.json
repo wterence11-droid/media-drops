@@ -1,0 +1,72 @@
+{
+ "id": "FNU-CUT01-pollock-90_v2-words",
+ "kind": "short",
+ "size": [
+  1080,
+  1920
+ ],
+ "title": "The Pollock sisters case",
+ "caption": "May 1957: two sisters die on the way to church. October 1958: twins are born to the same parents, and the family reported birthmark similarities to one of the older sisters. Both sides, on the record. Sources on screen: SPR Psi Encyclopedia, Pollock twins case; Ian Stevenson; Ian Wilson, All in the Mind (1982). AI voice. AI-assisted illustrations. #FootnoteUnknown #PollockTwins #mystery #unexplained",
+ "sources": [
+  "SPR Psi Encyclopedia: Pollock Twins (reincarnation case)",
+  "Ian Stevenson, Reincarnation and Biology vol. 2 (1997)",
+  "Ian Wilson, All in the Mind (1982)"
+ ],
+ "hook_options": [
+  "In May 1957, two sisters died on their way to church. Their father said they'd come back, as twins.",
+  "Their doctor expected one baby. Their father expected his two daughters back.",
+  "One twin was born with marks where her dead sister's had been. That's what the family reported."
+ ],
+ "cards": [
+  {
+   "art": "newsprint_1957",
+   "head": "HE SAID THEY'D COME BACK",
+   "sub": "MAY 1957 · HEXHAM",
+   "narration": "In May 1957, two sisters died on their way to church. Their father said they'd come back, as twins."
+  },
+  {
+   "art": "church_path",
+   "head": "JOANNA, 11 · JACQUELINE, 6",
+   "sub": "IT MADE THE PAPERS",
+   "narration": "Hexham, England. A car strikes and kills Joanna and Jacqueline Pollock. The deaths make the papers. That's why there's a record."
+  },
+  {
+   "art": "birth_card",
+   "head": "OCTOBER 1958: TWINS",
+   "sub": "THE FAMILY REPORTS MARKS",
+   "narration": "October 1958: twin girls, Gillian and Jennifer. The doctor had expected one baby. The family reports marks on Jennifer where Jacqueline had a scar and a birthmark. Gillian has neither."
+  },
+  {
+   "art": "twin_split",
+   "head": "IDENTICAL TWINS. ONE SET OF MARKS.",
+   "sub": "BLOOD TESTS · 1978",
+   "narration": "Years later, blood tests showed the twins were identical. Only one carried the marks. Identical twins can differ in birthmarks for ordinary reasons, so on its own, that settles nothing."
+  },
+  {
+   "art": "toys_shelf",
+   "head": "THE DOLLS",
+   "sub": "AS THE PARENTS REPORTED IT",
+   "narration": "The parents said that at about three, the twins picked out their dead sisters' dolls. In 1963, after the story reached the papers, psychiatrist Ian Stevenson came to see the family."
+  },
+  {
+   "art": "stevenson_card",
+   "head": "A PROFESSOR TAKES THE FILE",
+   "sub": "UNIV. OF VIRGINIA · 1963 TO 1985",
+   "narration": "He came back in 1967 and 1978, wrote to the father for over twenty years, and called it some of the strongest evidence he knew of."
+  },
+  {
+   "art": "wilson_card",
+   "head": "THE CASE AGAINST",
+   "sub": "IAN WILSON · 1982",
+   "narration": "Now the other side. The only witnesses were the parents, and the father was sure his girls would return. Writer Ian Wilson argued in 1982 that ordinary family influence can't be ruled out."
+  },
+  {
+   "art": "verdict_card",
+   "head": "DOCUMENTED EITHER WAY",
+   "sub": "YOU'VE SEEN BOTH SIDES",
+   "narration": "Coincidence, influence, or something unexplained. The file exists either way. The full Pollock file is coming. Follow so you don't miss it."
+  }
+ ],
+ "word_count": 212,
+ "est_seconds_at_v1_pace": 81
+}

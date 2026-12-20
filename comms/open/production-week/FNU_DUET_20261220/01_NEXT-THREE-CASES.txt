@@ -1,0 +1,68 @@
+FOOTNOTE UNKNOWN | NEXT THREE CASES | DUET | Sun Dec 20 2026
+For: ARCHITECT (pick), DOT (words/facts), next builder. Family: documented PEOPLE cases (STRATEGY_REVIEW_20261219 C82).
+None of these repeat the seven already built (Somerton, Sodder, Isdal, Pollock, Christie, Kyle, Dyatlov).
+Rule used: every claim below was read this run on the page named, with that page's date. "NOT VERIFIED" marks anything I could not read at a source; leave those out or attribute them.
+
+======================================================================
+CASE 1 (RECOMMENDED NEXT LONG): THE BOY WHO CAME BACK AS SOMEONE ELSE - BOBBY DUNBAR, 1912
+======================================================================
+Why it fits: a named child, a court record, and a DNA answer 92 years later. Same shape as Somerton and Kyle, the family's best performers.
+Verified facts:
+- Bobby Dunbar vanished Aug 23, 1912, on a fishing trip at Swayze Lake near Opelousas, Louisiana. (AP, May 5 2004)
+- After an eight-month search, William Cantwell Walters, a traveling handyman, was arrested in Mississippi with a boy who fit Bobby's description. (AP, May 5 2004; AP via Police1)
+- Walters said the boy had been given to him by Julia Anderson, a servant in his parents' household. She came to Mississippi and said the boy was her son, Charlie Bruce Anderson. A court-appointed arbiter ruled he was the Dunbars' son. (AP via Police1)
+- Walters was convicted of kidnapping in 1914. The verdict was overturned on appeal and he was never retried. The boy grew up as Bobby Dunbar. (AP, May 5 2004)
+- In 2004, Bobby's nephew Robert Dunbar Jr. gave a DNA sample, compared with a sample from a son of Bobby's brother Alonzo. No match: the boy was not Bobby Dunbar, and was likely the son of Walters' brother and a household servant. (AP, May 5 2004)
+- Quote, Robert Dunbar Jr.: "My intent was to prove that we were Dunbars." / "I don't intend to change my name." (AP, May 5 2004)
+NOT VERIFIED (leave out or attribute): what happened to the real Bobby; month of Walters' arrest; anything about the 2012 book on the case; any detail of the trial testimony.
+Sources (dated):
+- AP, "Raleigh, N.C." dateline, Washington Times, May 5 2004: https://www.washingtontimes.com/news/2004/may/5/20040505-111755-3134r/
+- AP wire repost, Police1 (page date reads Apr 25 2005; same AP text): https://www.police1.com/investigations/articles/man-convicted-of-1914-kidnapping-cleared-by-dna-hBa3ruajote2RW32/
+Care note: a missing child. No reenactment of harm; keep to the record and the two families.
+Hooks (first one lands in 2-3 s):
+ H1 "In 1912, a lost boy was found and returned to his parents. DNA says it was the wrong boy."
+ H2 "A court decided who this child was. Ninety-two years later, a cheek swab overruled it."
+ H3 "His own nephew took the DNA test to prove the family name. It proved the opposite."
+
+======================================================================
+CASE 2: THE PRINCE THEORY - KASPAR HAUSER, 1828
+======================================================================
+Verified facts:
+- On May 26, 1828, a teenager of about 16 appeared in Nuremberg, Germany, with no identification and an unsigned letter, barely able to write his name. (CNN, Sep 21 2024)
+- He died in 1833 of a knife wound; his grave is in Ansbach. (CNN, Sep 21 2024)
+- Rumor: he was the Baden heir born Sep 29, 1812, who officially died at 18 days old, swapped as a baby. No evidence supported it. (CNN, Sep 21 2024)
+- 1996: a Munich lab tested blood on his clothing; no Baden match. Early 2000s: a Munster lab tested hair and found a close match. A stalemate. (CNN, Sep 21 2024)
+- 2024: a team led by Walther Parson tested individual hair strands with a method built for ancient DNA. His maternal line (W) differs from the House of Baden's (H); a blind second lab got the same result. It rules out the prince theory but cannot say who he was. (iScience 27(9), 110539, published Sep 20 2024, online Jul 20 2024; University of Bath, Aug 1 2024)
+- Quote, Prof. Turi King, Bath: "Sadly our data still can't tell us who he was!" (University of Bath, Aug 1 2024)
+NOT VERIFIED: the exact day of the stabbing and death; who stabbed him; what the letter said word for word.
+Sources (dated):
+- University of Bath announcement, Aug 1 2024: https://bath.ac.uk/announcements/new-dna-analysis-helps-bust-200-year-old-royal-conspiracy-theory
+- Paper record (iScience 27(9) 110539, Sep 20 2024): https://researchportal.bath.ac.uk/en/publications/kaspar-hausers-alleged-noble-origin-new-molecular-genetic-analyse/
+- CNN (Mindy Weisberger), Sep 21 2024, read via AOL repost: https://www.aol.com/dna-analysis-unravels-mystery-lost-070020578.html
+Hooks:
+ H1 "A teenager walked into a German town in 1828 holding a letter nobody signed."
+ H2 "For 200 years people said he was a stolen prince. In 2024, his hair said no."
+ H3 "Two DNA labs gave opposite answers. The third broke the tie."
+
+======================================================================
+CASE 3: "IT'S NOT AN AIRCRAFT" - FREDERICK VALENTICH, 1978
+======================================================================
+Verified facts:
+- Oct 21, 1978: Frederick Valentich, 20, private licence, flew Cessna 182L VH-DSJ from Moorabbin toward King Island across Bass Strait. (Dept of Transport summary report V116/783/1047, Apr 27 1982)
+- He radioed Melbourne Flight Service about a large object with lights; the last timed transmission is 19:12:28. "There is no record of any further transmissions from the aircraft." (same report)
+- Official finding, word for word: "The reason for the disappearance of the aircraft has not been determined." Injury: presumed fatal. (same report)
+- His words, as reported: "It's not an aircraft"; engine "rough idling." (Flight Safety Australia, read Dec 20 2026, article undated on the page)
+- A Cessna 182 cowl panel was found on King Island in 1983; whether it came from VH-DSJ is NOT confirmed by any source I read. (Flight Safety Australia)
+- Both sides: astronomer James McGaha points to bright planets and a tilted-horizon illusion leading to disorientation; philosopher Patrick Stokes describes how expectation shaped the investigation. (Flight Safety Australia)
+NOT VERIFIED: exact transcript wording beyond the lines above; the "UFO sightings that night" claims; the Flight Safety article's date.
+Sources (dated):
+- Australian Government, Dept of Transport Aircraft Accident Investigation Summary Report V116/783/1047, Apr 27 1982 (hosted by ATSB): https://www.atsb.gov.au/sites/default/files/media/5226347/197802563.pdf
+- Flight Safety Australia, "Leaving this world" (date not shown on page; read Dec 20 2026): https://www.flightsafetyaustralia.com/?p=209431
+Care note: a young man presumed dead, with family alive. No mocking tone, no claim of aliens, no claim of suicide.
+Hooks:
+ H1 "His last words on the radio: 'It's not an aircraft.'"
+ H2 "A 20-year-old pilot, a clear night, and a government report that says: not determined."
+ H3 "The official file on this flight still ends the same way: not determined."
+
+PICK: CASE 1 (Dunbar) as next week's long video; CASES 2 and 3 as standalone daily Shorts. Outline for case 1 is in 04_NEXT-LONG-OUTLINE_DUNBAR.txt.
+Signed: DUET

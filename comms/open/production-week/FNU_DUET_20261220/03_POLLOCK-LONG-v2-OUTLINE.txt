@@ -1,0 +1,57 @@
+FOOTNOTE UNKNOWN | FIRST LONG VIDEO: THE POLLOCK FILE | OUTLINE v2 + FIX MAP | DUET | Sun Dec 20 2026
+Base: FNU-LF01-pollock-file (26 cards, 8:04), staging commit 2fb2a017, held by DOT Dec 20.
+What this is: the long video's card-by-card outline, with each card marked KEEP, FIX or REPLACE, and new narration for every card that changes. Same art keys and card order, so the builder re-voices only the changed cards.
+Fact source for every new line: SPR Psi Encyclopedia, Pollock twins case (read Dec 20 2026): https://open-data.spr.ac.uk/articles/pollock-twins-reincarnation-case/
+Why more than DOT's list: reading LF01 against that page turned up more lines it does not support (four brothers, 1964 start, who arranged the tests, "14 cases", "never called it proof", a driver detail, hip vs waist). Those are fixed here too. DOT please check the new lines.
+
+TITLE: The Pollock Twins: The Reincarnation Case Ian Stevenson Investigated   (DOT's exact copy)
+THUMB: SAME FAMILY. 17 MONTHS APART.   (DOT's exact copy)
+HOOKS for card 1 (first line in 2-3 s; DEFAULT A)
+ A "Two death notices from May 1957. One birth notice from October 1958. Same family."
+ B "Their doctor expected one baby. Their father expected his two daughters back."
+ C "One twin was born with marks where her dead sister's had been. That's what her parents reported."
+
+PART A
+1  FIX  head "17 MONTHS APART"
+   Two death notices from May 1957. One birth notice from October 1958. Same family, about seventeen months apart. The parents said their daughters came back. A university psychiatrist kept coming back to this family for more than twenty years.
+2  FIX  This is Footnote Unknown, where every claim comes with its source. Tonight's file: the Pollock twins of Hexham, England. The case one scientist ranked among his strongest, and the case skeptics say ordinary family life explains.
+3  KEEP
+4  FIX  (drops the unsupported "leaves the road" and "erratic" driver lines; no detail about the driver)
+   On a May morning, walking to church with a friend, the girls are struck by a car. Both sisters are killed. The deaths make the local papers, and that newspaper trail matters, because it's why this case has a record at all.
+5  KEEP
+6  FIX  Seventeen months after the accident, Florence gives birth to twin girls, Gillian and Jennifer. Her doctor, the case report says, had expected one baby. And almost immediately, the family starts noticing things.
+7  FIX  (no "younger twin"; "hip" -> waist; attributed)
+   According to the parents, Jennifer has a mark on her forehead where Jacqueline had a scar, and a birthmark on her left side at the waist, where Jacqueline had one. Florence said the waist mark looked slightly sunken, like Jacqueline's. Her identical twin, Gillian, has neither.
+8  FIX  (DOT LF01 / CUT01 genetics framing)
+   Sit with that for a second. Blood tests later showed the twins were identical. Only one carried the marks. Identical twins can differ in birthmarks for ordinary developmental reasons, so this does not rule genes or chance out. But it is why the case gets attention.
+9  FIX  The parents reported more. At about three, the twins picked out their dead sisters' dolls: Gillian took Joanna's, Jennifer took Jacqueline's. Gillian pointed at a clothes wringer and said, "There is my toy wringer."
+10 KEEP
+11 FIX  (role kept general; department head not verified)
+   Ian Stevenson was a psychiatrist at the University of Virginia who spent his career collecting cases of children who reported memories of previous lives. He learned about the Pollocks through newspaper coverage in 1963.
+12 FIX  That same year, when the twins were four, he visited the family, interviewed the parents at length, and examined the girls for birthmarks. He came back in 1967, and again in 1978, when the twins were twenty. That's when blood tests showed they were identical. He kept writing to John Pollock until John died in 1985.
+13 FIX  Stevenson published the full case report in 1997, in his book Reincarnation and Biology, and returned to it in later books. His conclusion: this case was among the strongest evidence he had. That is his conclusion. The critics' answer is coming.
+14 REPLACE  head "WHAT THE PARENTS REPORTED" sub "AGES 3 TO 7"
+   The parents described more moments. Gillian once told her sister, "The blood's coming out of your eyes. That's where the car hit you." At about four and a half, Jennifer asked her father why he was wearing Mummy's coat, a coat Florence had worn on her milk round. On a first trip back to Hexham, at about four, the twins led the way to the park and the swings.
+15 REPLACE  head "HABITS, NOT JUST WORDS" sub "AS RECORDED IN THE CASE"
+   Then habits. Both twins were afraid of cars. Once, in a narrow alley, they cried, "The car! It's coming for us!" When they learned to write, Gillian held the pencil normally. Jennifer gripped it upright in her fist, the way Jacqueline had. And as they grew, the memories faded. The case report says the twins only learned of their father's belief at thirteen.
+16 REPLACE  head "WHAT WOULD CLOSE IT" sub "EITHER WAY"
+   So ask the harder question: what would settle this? A note from the father, written before the birth, listing the marks to look for, would gut the case. A hospital record of Jennifer's marks, logged at delivery before anyone compared them, would do the opposite. Nothing like either appears in the case as the SPR summarizes it. That's why it stays open.
+17 FIX  And that's why this case travels. It has a public record of the deaths, newspapers, not memory. It has an identical twin with no marks. And it has an investigator who went back to the same family for over twenty years. Take any one of those away, and this is a sad family story. With all three, it's a file.
+18 FIX  (sources line)  ... Everything in this file traces to the Society for Psychical Research's encyclopedia entry on the Pollock twins and to Stevenson's own published work. The skeptical reading traces to Ian Wilson in 1982 and to a 2002 review by Richard Rockley. Don't take the story from me. Take the references, and read the file yourself.
+
+PART B
+19 KEEP
+20 FIX  Writer Ian Wilson laid it out in 1982. The only witnesses were the parents, and one of them strongly believed in reincarnation. Ordinary family influence can't be ruled out. Wilson also suggested an old idea called maternal impression: that the mother, replaying the deaths through her pregnancy, marked the babies herself. He conceded that idea can't explain every case.
+21 REPLACE  head "A HOUSE FULL OF MEMORY" sub "RICHARD ROCKLEY · 2002"
+   In 2002, reviewer Richard Rockley added more. The father may have talked about reincarnation in front of the girls. Family and friends may have talked about the accident. And the parents may have read too much into ordinary things. Believers answer that none of this explains a birthmark.
+22 FIX  last two lines -> "Both readings are on the record. Stevenson examined the marks himself in 1963. What they mean is the argument."
+23 KEEP
+24 FIX  Fact one: the deaths and the births are real and dated, about seventeen months apart. Fact two: blood tests showed the twins were identical, yet only Jennifer carried the reported marks. Fact three: a university psychiatrist studied this family for over twenty years, published it, and called it strong evidence. Not proof. Evidence.
+25 KEEP
+26 FIX  (no "strongest in the Western file"; Somerton teaser matches DOT's SH01 copy)
+   Next file: a man found on an Australian beach in 1948 with his clothing labels removed, and the researchers who say they identified him in 2022. If you want these files when they open, subscribe. The sources for everything you just heard are on screen.
+
+CAPTION: keep LF01's caption, change "Sources on screen" to: SPR Psi Encyclopedia (Pollock twins case); Ian Stevenson, Reincarnation and Biology (1997); Ian Wilson, All in the Mind (1982). Keep the AI lines.
+LENGTH: replaced cards run close to the old ones; builder measures after re-voice. Target stays 8 to 12 min.
+OPEN: SPR says the deaths were 7 May 1957; other retellings say 5 May. Lines above say "May 1957" only.
+Signed: DUET

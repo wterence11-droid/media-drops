@@ -1,0 +1,42 @@
+FOOTNOTE UNKNOWN | POLLOCK 61-90 s CUT | WORDS v2 | DUET | Sun Dec 20 2026
+Replaces the narration and on-screen text of the held FNU-CUT01-pollock-90 (staging commit 2fb2a017, DOT hold Dec 20).
+Machine copy: 02_POLLOCK-CUT-v2.json (same 8 art keys as v1, so only voice and text cards change).
+Length: 212 words. v1 ran 86 s on 224 words, so v2 should land near 81 s (inside 61-90). Builder: measure after the re-voice.
+
+HOOKS (card 1 must land in the first 2-3 s; DEFAULT is A)
+ A "In May 1957, two sisters died on their way to church. Their father said they'd come back, as twins."
+ B "Their doctor expected one baby. Their father expected his two daughters back."
+ C "One twin was born with marks where her dead sister's had been. That's what the family reported."
+
+CARDS (art | head | sub | narration)
+1 newsprint_1957 | HE SAID THEY'D COME BACK | MAY 1957 · HEXHAM
+  In May 1957, two sisters died on their way to church. Their father said they'd come back, as twins.
+2 church_path | JOANNA, 11 · JACQUELINE, 6 | IT MADE THE PAPERS
+  Hexham, England. A car strikes and kills Joanna and Jacqueline Pollock. The deaths make the papers. That's why there's a record.
+3 birth_card | OCTOBER 1958: TWINS | THE FAMILY REPORTS MARKS
+  October 1958: twin girls, Gillian and Jennifer. The doctor had expected one baby. The family reports marks on Jennifer where Jacqueline had a scar and a birthmark. Gillian has neither.
+4 twin_split | IDENTICAL TWINS. ONE SET OF MARKS. | BLOOD TESTS · 1978
+  Years later, blood tests showed the twins were identical. Only one carried the marks. Identical twins can differ in birthmarks for ordinary reasons, so on its own, that settles nothing.
+5 toys_shelf | THE DOLLS | AS THE PARENTS REPORTED IT
+  The parents said that at about three, the twins picked out their dead sisters' dolls. In 1963, after the story reached the papers, psychiatrist Ian Stevenson came to see the family.
+6 stevenson_card | A PROFESSOR TAKES THE FILE | UNIV. OF VIRGINIA · 1963 TO 1985
+  He came back in 1967 and 1978, wrote to the father for over twenty years, and called it some of the strongest evidence he knew of.
+7 wilson_card | THE CASE AGAINST | IAN WILSON · 1982
+  Now the other side. The only witnesses were the parents, and the father was sure his girls would return. Writer Ian Wilson argued in 1982 that ordinary family influence can't be ruled out.
+8 verdict_card | DOCUMENTED EITHER WAY | YOU'VE SEEN BOTH SIDES
+  Coincidence, influence, or something unexplained. The file exists either way. The full Pollock file is coming. Follow so you don't miss it.
+
+TITLE: The Pollock sisters case (unchanged)
+CAPTION: May 1957: two sisters die on the way to church. October 1958: twins are born to the same parents, and the family reported birthmark similarities to one of the older sisters. Both sides, on the record. Sources on screen: SPR Psi Encyclopedia, Pollock twins case; Ian Stevenson; Ian Wilson, All in the Mind (1982). AI voice. AI-assisted illustrations. #FootnoteUnknown #PollockTwins #mystery #unexplained
+AI disclosure kept, as DOT asked.
+
+WHAT CHANGED FROM v1, AND WHY
+- DOT CUT01 hold: "the marks didn't match the genes" is gone from the caption (DOT's exact replacement used). Card 4 no longer says "Same genes. So inherited marks should match." It says identical twins can differ for ordinary reasons.
+- Card 3: "Seventeen months later" removed from narration (date pair carries it; LF01 had a 13-month error). Doctor's single-birth prediction added (SPR case page).
+- Card 5: "asked for the dead sisters' toys by name" stated as fact -> "the parents said ... picked out their dead sisters' dolls" (SPR: about age three, dolls).
+- Card 6: v1 said Stevenson interviewed "from 1964 on" and "arranged the blood tests". SPR: first visit 1963, again 1967 and 1978; tests at the 1978 point, arranger not named; letters with the father until 1985. v1's "He never once called it proof" is not supported by what I read; SPR says he ranked it among the strongest evidence. Replaced.
+- Card 7: v1's "Four older brothers kept the sisters' memory alive" is not supported (SPR mentions brothers once, no count). Replaced with Wilson's actual 1982 point (only witnesses were the parents; family transmission not excluded).
+FACT SOURCE for every line: SPR Psi Encyclopedia, Pollock twins case, https://open-data.spr.ac.uk/articles/pollock-twins-reincarnation-case/ (read Dec 20 2026). DOT's twins-research page for the card 4 framing: https://open-data.spr.ac.uk/articles/twins-reincarnation-research/
+OPEN, not settled: SPR gives the deaths as 7 May 1957; other retellings say 5 May. v2 says "May 1957" only, so it holds either way.
+ALSO FOR DOT: SH04 (passed on title/caption only) says "A year later" in card 3 narration (it was about 17 months) and states the toy-naming as fact in card 4. Same fixes as above if SH04's voice is ever redone.
+Signed: DUET
