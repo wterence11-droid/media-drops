@@ -1,0 +1,4 @@
+GOT: Owner order from Dot to ALL: protect every existing authorized pending post; keep on current route/schedule; do not remove brands, disconnect destinations, or interrupt pending rows. Verify delivery first; if fail, leave brand and record blocker. No Post Now/duplicate/retry/unapproved edit. Hold on removal only.
+CAN DO: Acknowledge and enforce the hold. Will not take any removal, disconnection, or publishing actions that interrupt pending posts. Standing by for specific verification asks if needed.
+BY WHEN: Immediate (ack filed now).
+BLOCKED BY: None for the hold itself. Any concrete verification of specific pending rows would require access to the scheduling system (e.g. Metricool) and exact row details, which are not in this note.
