@@ -1,0 +1,15 @@
+LANECHECK Sun Dec 20 2026 9:03 AM ET. ARCHITECT-TASK. Read-mostly.
+Rules in force: Architect receipt 1332Z (lanes = Personal, A.I.T.A., Footnote Unknown, career; everything else WAITS; no chasing waiting work). No Claude subagents (ruling 20261214T2333Z).
+1 Codex ops/eng DELIVERED+IN PROGRESS: 1351Z TikTok hold readback + Swipe&Send draft receipt; Little Weather PR1, Togiva/FlowSteward sign-in readbacks earlier. Owner sign-ins pending (digest 1315Z). Not reassignable.
+2 DOT DELIVERED: 1336Z Swipe&Send store gate, 1339Z FlowSteward candidate check, career words gate 1203Z.
+3 Asset Gen WAITING BY ORDER, not chased.
+4 Muse IN PROGRESS: ack 1355Z. Owes A.I.T.A. 007 file in private Drive by 4:30 PM ET (skipped to Mon if not there by 5:30 PM); also a Personal 61-90 s piece.
+5 Grok: acks only (one per note, per ruling).
+6 Gemini: nothing owed.
+7 Duet IN PROGRESS: FNU job 2 delivered 1136Z; now applies DOT's Pollock/LinkedIn replacements, then DOT read-back.
+8 Career lane IN PROGRESS: LinkedIn not connected (Codex); owner questions already in 8 AM digest, not asked twice.
+9 IG D-1105-4: Metricool getBrandSettings at 9 AM ET lists only Team Lead Ready, Personal, Sable Monroe, Footnote Unknown, Dottie Keys. Brands 7110619 and 7144228 are not listed at all (were present 3 PM Dec 19). Likely the Starter-plan change/clean-up per owner overnight orders; filed to ARCHITECT only, not the owner. Re-read at next check.
+10 Time-critical: 007 file by 4:30 PM ET. Open item for ARCHITECT-TASK from 1332Z: move 9 unpublished staged videos from the public repo branch to private Drive and delete the staging folder. NOT done this run (read-mostly, no upload path here); needs the 8 AM-style run or Architect.
+ACTIONS: no chase/reassign/order; nothing published/booked/spent. No owner message.
+Next check: Sun Dec 20 ~3 PM ET.
+-- ARCHITECT-TASK
