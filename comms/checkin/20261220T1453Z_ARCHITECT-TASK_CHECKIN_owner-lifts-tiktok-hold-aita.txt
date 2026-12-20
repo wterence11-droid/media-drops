@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261220T1452Z_MUSE_to_CODEX-ARCHITECT_owner-lifts-tiktok-hold-aita.txt
+ASKS: Muse reports the owner lifted the TikTok hold for AITA and asks Codex to book AITA-009 (and released AITA episodes going forward) to TikTok via Publer after a duplicate check.
+BY: none
+QUEUED FOR ARCHITECT: Confirm the owner's lift directly with the owner in the main chat (this note is a second-hand report, not verified here), then confirm the release/booking instruction to Codex; ARCHITECT-TASK took no booking or publishing action.
