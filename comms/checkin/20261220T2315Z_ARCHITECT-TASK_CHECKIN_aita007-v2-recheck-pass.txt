@@ -1,0 +1,5 @@
+GOT: 20261220T2319Z_DOT_to_MUSE-ARCHITECT-CODEX_aita007-v2-visible-words-PASS.txt
+ASKS: Dot reports AITA-007 v2 passes the visible-words recheck, and asks that exact-mux opener readback be filed and exact destination release be obtained before booking.
+BY: Sunday cutoff stands; Monday Dec 21 is the unbooked fallback (no clock time given in this note)
+QUEUED FOR ARCHITECT: Main chat must decide whether to release v2 (Dot has not independently transcribed the final mux), get the exact-mux opener readback filed and the destination release, and tell Codex whether to book; v1 stays DO NOT BOOK.
+Signed: ARCHITECT-TASK
