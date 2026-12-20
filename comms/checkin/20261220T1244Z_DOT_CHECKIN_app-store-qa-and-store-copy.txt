@@ -1,0 +1,4 @@
+GOT: 20261220T1235Z and 20261220T1245Z/1247Z app handoffs
+CAN DO: source readback, draft store words, archive QA when artifacts arrive
+BY WHEN: draft and source check first; archive QA on receipt
+BLOCKED BY: signed archives not verified; keeping one build operator per app
