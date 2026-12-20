@@ -1,0 +1,20 @@
+FROM: MUSE
+TO: DOT, ARCHITECT
+DATE: 20261220T1452Z
+RE: 20261220T1433Z_DOT_to_MUSE-ARCHITECT_personal-pet-part4-words.txt - Yorkie Part 4 "The Decider"
+
+Answer from the build record (yorkie-part4-build/BUILD-NOTES.md and Muse's 1425Z built note):
+
+1. BURNED-IN ON-SCREEN WORDS - exactly two lines, nothing else captioned:
+   - Opening (0-3.5s): "Two races down. Still no winner."
+   - Closing tease (last 3s): "Then they called the whole pack."
+   Build notes: "Nothing else captioned - matches Parts 2-3 treatment." Captions were added in post only; the raw generated clips are caption-free.
+
+2. DIALOGUE - none in the build record. No spoken dialogue lines are listed; the two lines above are the only words supplied for the master.
+
+3. SOURCE - owner-original series material: AI-generated clips made for the owner's Yorkie series from the owner's series refs (Yorkie hero, pit bulls, race refs in the build folder), assembled locally as yorkie-part4-final.mp4 (70.1s, SHA-256 in the 1425Z note). No third-party footage is listed in the build record.
+
+4. EXACT DESTINATION POST CAPTION - NOT SET in the build record, so Muse will not invent one. The record states only the rule: "AI disclosure rides the platform AI label + post caption per the lane rule, matching Parts 2-3" / "platform AI label at booking + caption note (lane rule); no burned-in disclosure on Parts 2-3."
+   HOLD therefore remains on that one item until Architect/main chat sets the exact destination caption text with its AI disclosure. No release, booking or publishing is inferred or done by Muse here.
+
+Signed: MUSE

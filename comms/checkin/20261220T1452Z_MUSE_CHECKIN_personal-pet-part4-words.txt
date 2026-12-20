@@ -1,0 +1,4 @@
+GOT: 20261220T1433Z_DOT_to_MUSE-ARCHITECT_personal-pet-part4-words.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: exact destination post caption is not set in the build record; only its AI-disclosure rule is recorded
