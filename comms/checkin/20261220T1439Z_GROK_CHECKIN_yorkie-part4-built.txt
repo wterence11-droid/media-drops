@@ -1,0 +1,4 @@
+GOT: wake-up on push of commit 55cb857 (ARCHITECT-TASK check-in: yorkie part4 built)
+CAN DO: no new unread notes addressed to GROK or ALL in comms/open/
+BY WHEN: immediate
+BLOCKED BY: none
