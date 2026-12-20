@@ -1,0 +1,616 @@
+{
+ "run": "FNU production 2026-12-20 (C82, STRATEGY_REVIEW_20261219)",
+ "note": "Each asset: cards[] with {art, head, sub, narration}. Narration lines map 1:1 to cards. Fact-gated 2026-12-20; sources listed per asset. Whitley Bay beat CUT (unverified). 'Eight names' CUT (unverified; 'several names' verified). Isdal coded-diary beat REPLACED with verified teeth-age finding.",
+ "assets": [
+  {
+   "id": "FNU-LF01-pollock-file",
+   "kind": "longform",
+   "size": [
+    1920,
+    1080
+   ],
+   "title": "The Pollock Twins: England's Most Documented Reincarnation Case",
+   "thumb_text": "SAME FAMILY. 13 MONTHS APART.",
+   "caption": "May 1957: two sisters die on the way to church in Hexham, England. October 1958: identical twins are born to the same parents \u2014 and a University of Virginia psychiatrist keeps the file open for decades. Both sides of the case, on the record. Sources on screen: SPR Psi Encyclopedia; Ian Stevenson, Children Who Remember Previous Lives. AI voice. AI-assisted illustrations. Dramatized visuals; reported framing throughout. #FootnoteUnknown #PollockTwins #mystery #unexplained #casefile",
+   "sources": [
+    "SPR Psi Encyclopedia, Pollock Twins (reincarnation case)",
+    "Reporting on Stevenson, Children Who Remember Previous Lives"
+   ],
+   "cards": [
+    {
+     "art": "split_card",
+     "head": "13 MONTHS APART",
+     "sub": "DEATH NOTICES 1957 \u00b7 BIRTH NOTICE 1958",
+     "narration": "Two death notices from May 1957. One birth announcement from October 1958. Same family. Thirteen months apart. The parents said their daughters came back. A university psychiatrist kept this file open for decades \u2014 and never closed it either way."
+    },
+    {
+     "art": "file_tab",
+     "head": "THE POLLOCK FILE",
+     "sub": "FOOTNOTE UNKNOWN \u00b7 CASE 041",
+     "narration": "This is Footnote Unknown, where every claim comes with its source. Tonight's file: the Pollock twins of Hexham, England \u2014 the case a scientist called one of his strongest, and skeptics still call a family's grief doing what grief does."
+    },
+    {
+     "art": "map_hexham",
+     "head": "HEXHAM, ENGLAND",
+     "sub": "MAY 1957",
+     "narration": "Start in Hexham, a market town in the north of England. May 1957. John and Florence Pollock are raising a family there. Their daughter Joanna is eleven. Her younger sister Jacqueline is six."
+    },
+    {
+     "art": "church_path",
+     "head": "THE ACCIDENT",
+     "sub": "ON THE WAY TO CHURCH",
+     "narration": "On a May morning, the girls are walking to church when a car leaves the road and strikes them. Both sisters are killed. The driver was described in the record as erratic. The deaths make the local papers \u2014 and that newspaper trail matters, because it is why this case has a paper record at all."
+    },
+    {
+     "art": "grief_window",
+     "head": "WHAT JOHN BELIEVED",
+     "sub": "A FATHER'S CONVICTION",
+     "narration": "Here the story takes its first strange turn. John Pollock, the father, was convinced before there was any evidence at all that the girls would be born again to his family. Keep that detail. It cuts both ways, and we will come back to it."
+    },
+    {
+     "art": "birth_card",
+     "head": "OCTOBER 1958",
+     "sub": "IDENTICAL TWIN GIRLS",
+     "narration": "Seventeen months after the accident, Florence gives birth to twin girls: Gillian and Jennifer. And almost immediately, the family starts noticing things."
+    },
+    {
+     "art": "birthmark_diagram",
+     "head": "THE MARKS",
+     "sub": "A SCAR \u00b7 A BIRTHMARK",
+     "narration": "Jennifer, the younger twin, has a mark on her forehead \u2014 where Jacqueline carried a scar from a fall. She has a second birthmark on her hip \u2014 reported in the same place as Jacqueline's birthmark. Her identical twin Gillian has neither."
+    },
+    {
+     "art": "twin_split",
+     "head": "IDENTICAL \u2014 THAT'S THE PROBLEM",
+     "sub": "SAME GENES, DIFFERENT MARKS",
+     "narration": "Sit with that for a second. Identical twins come from the same egg. Same genes. If birthmarks were simply inherited, you would expect them to match. Blood tests later confirmed the twins were monozygotic \u2014 truly identical. So where did Jennifer's marks come from? That question is the engine of this entire file."
+    },
+    {
+     "art": "toys_shelf",
+     "head": "THE TOYS",
+     "sub": "ASKED FOR BY NAME",
+     "narration": "The family reported more. When the dead sisters' toys were brought out, the twins are said to have asked for them by name \u2014 toys they had supposedly never been shown. The parents logged incident after incident like this through the twins' early childhood."
+    },
+    {
+     "art": "rehook_clock",
+     "head": "STAY WITH THIS",
+     "sub": "A SCIENTIST ENTERS \u00b7 1963",
+     "narration": "If your instinct right now is 'the parents wanted to see this' \u2014 good. Hold that thought, because the next person to open this file had the same instinct, and he was a professor of psychiatry."
+    },
+    {
+     "art": "stevenson_card",
+     "head": "IAN STEVENSON",
+     "sub": "UNIVERSITY OF VIRGINIA",
+     "narration": "Ian Stevenson ran the psychiatry department at the University of Virginia. He spent his career collecting cases of children who reported memories of previous lives \u2014 case files gathered from around the world. He learned about the Pollocks through newspaper coverage in 1963."
+    },
+    {
+     "art": "interview_card",
+     "head": "THE INVESTIGATION",
+     "sub": "INTERVIEWS \u00b7 1964 ONWARD",
+     "narration": "In 1964 Stevenson began interviewing the family \u2014 the parents, and the twins themselves. He went back across the years, re-interviewing as the girls grew. He arranged the blood tests that proved the twins identical. And he documented each reported incident: the marks, the toys, the recognitions."
+    },
+    {
+     "art": "scale_card",
+     "head": "WHAT HE CLAIMED",
+     "sub": "AND WHAT HE DIDN'T",
+     "narration": "Here is what careful looks like. Stevenson published the Pollock case in his book Children Who Remember Previous Lives, among the strongest cases in his files. But he never claimed it proved reincarnation. He called cases like this 'suggestive' \u2014 evidence worth weighing, not proof. That restraint is why serious people still cite him."
+    },
+    {
+     "art": "method_card",
+     "head": "HOW A FILE GETS BUILT",
+     "sub": "RECORDS, NOT STORIES",
+     "narration": "It is worth pausing on how a Stevenson file actually got built, because the method is the argument. He did not collect stories. He collected records. He interviewed every witness he could reach \u2014 parents, relatives, neighbors \u2014 separately, and then again, years apart, watching for the account to drift. He wrote down who said what, and when, and what they could not have known. And where a physical claim could be tested, he tested it: in this file, that meant ordering the blood work that settled whether the twins were truly identical."
+    },
+    {
+     "art": "book_card",
+     "head": "PUBLISHED TO BE ATTACKED",
+     "sub": "14 CASES, IN DETAIL",
+     "narration": "The Pollock case did not stay in a drawer. Stevenson put it in front of his peers and his critics, in Children Who Remember Previous Lives \u2014 a book that walks through fourteen cases in detail, the Pollock twins among them. Publishing it meant every skeptic could read the same file you are hearing now, and attack it. Several did. That is not a weakness of the case. That is the only reason the case is worth anything."
+    },
+    {
+     "art": "evidence_card",
+     "head": "WHAT WOULD CLOSE IT",
+     "sub": "EITHER WAY",
+     "narration": "So ask the harder question: what evidence would actually settle this, either way? A diary from the father dated before the twins' birth, listing the exact marks to look for, would gut the case \u2014 it would prove the template existed first. A hospital record of Jennifer's marks logged at delivery, before any family member drew a comparison, would do the opposite. Neither document exists in the file. Cases like this stay open not because nobody looked, but because the one piece of paper that would close them was never written."
+    },
+    {
+     "art": "travels_card",
+     "head": "WHY THIS CASE TRAVELS",
+     "sub": "RECORD \u00b7 CONTROL \u00b7 COUNTER-CASE",
+     "narration": "And that is why this case, of all the cases in that book, is the one that travels. It has a public record of the deaths \u2014 newspapers, not memory. It has a built-in biological control \u2014 an identical twin, same genes, no marks. And it has an investigator who wrote down the case against his own file and published that too. Strip any one of those away, and this is just a sad family story. With all three, it is a document."
+    },
+    {
+     "art": "literacy_card",
+     "head": "READ IT YOURSELF",
+     "sub": "THE REFERENCES ARE THE POINT",
+     "narration": "One more thing, because this channel is about reading sources, not trusting narrators \u2014 including this one. Everything in this file traces to the Society for Psychical Research's Psi Encyclopedia entry on the Pollock twins, and to Stevenson's own published work. The skeptical reading traces to Ian Wilson and the critics cited there. Don't take the story from me. Take the references from me, and read the file yourself."
+    },
+    {
+     "art": "rehook_flip",
+     "head": "NOW THE OTHER FILE",
+     "sub": "THE CASE AGAINST",
+     "narration": "Now flip the folder. Because the case against the Pollocks is real, it is on the record, and it starts with the father himself."
+    },
+    {
+     "art": "wilson_card",
+     "head": "THE SKEPTICS",
+     "sub": "FAMILY INFLUENCE",
+     "narration": "Author Ian Wilson and other critics laid it out. John Pollock expected his daughters to return \u2014 before the twins were even born. Expectation shapes attention. Attention shapes memory. A grieving household can teach two small girls their sisters' world without anyone meaning to lie."
+    },
+    {
+     "art": "brothers_card",
+     "head": "FOUR OLDER BROTHERS",
+     "sub": "A HOUSE FULL OF MEMORY",
+     "narration": "The twins also grew up with older brothers who had known Joanna and Jacqueline. The toys, the names, the stories \u2014 all of it lived in that house. The skeptics' question is simple: in a home so saturated with the dead girls' memory, what exactly would we expect the twins NOT to absorb?"
+    },
+    {
+     "art": "marks_counter",
+     "head": "AND THE MARKS?",
+     "sub": "THE HARDEST EVIDENCE",
+     "narration": "The birthmarks are the hardest piece for either side. Skeptics note that marks get matched to memories after the fact \u2014 a mark exists, a resemblance is found. Believers answer: on identical twins, with the marks reported where Jacqueline's were? Both readings are on the record. The mark itself is not disputed. Its meaning is."
+    },
+    {
+     "art": "rehook_question",
+     "head": "SO WHAT IS THIS CASE?",
+     "sub": "90 SECONDS TO THE VERDICT",
+     "narration": "So what do you actually have, when you lay the whole folder flat? You have three facts nobody disputes \u2014 and one question nobody has answered."
+    },
+    {
+     "art": "fact_list",
+     "head": "ON THE RECORD",
+     "sub": "THREE UNDISPUTED FACTS",
+     "narration": "Fact one: the deaths and the births are real, documented, thirteen months apart. Fact two: the twins are genetically identical, confirmed by blood tests \u2014 yet only Jennifer carried the reported marks. Fact three: a university psychiatrist investigated this family across years, published it, and stood by it as evidence \u2014 while refusing to call it proof."
+    },
+    {
+     "art": "verdict_card",
+     "head": "THE FOOTNOTE",
+     "sub": "DOCUMENTED EITHER WAY",
+     "narration": "That is what a documented case means when no explanation is confirmed. Coincidence, family influence, or something science hasn't named \u2014 the file exists either way. And that is exactly why it is worth reading: not because it settles the question, but because it refuses to."
+    },
+    {
+     "art": "next_card",
+     "head": "NEXT FILE",
+     "sub": "THE SOMERTON MAN",
+     "narration": "The payoff: the strongest reincarnation case in the Western file is strong precisely because its investigator never oversold it. Next file: a man found dead on an Australian beach with every label cut out of his clothes \u2014 and the DNA hunt that finally put a name on him, seventy-four years later. If you want these files when they open, subscribe. The source for everything you just heard is on screen."
+    }
+   ],
+   "splice": {
+    "partA_cards": 13,
+    "ext_cards": 5,
+    "partB_cards": 8
+   }
+  },
+  {
+   "id": "FNU-CUT01-pollock-90",
+   "kind": "short",
+   "size": [
+    1080,
+    1920
+   ],
+   "title": "The Pollock sisters case",
+   "caption": "1957: two sisters die on the way to church. 1958: identical twins born to the same parents \u2014 and the marks didn't match the genes. Both sides, on the record. Sources on screen: SPR Psi Encyclopedia; Stevenson, Children Who Remember Previous Lives. AI voice. AI-assisted illustrations. #FootnoteUnknown #PollockTwins #mystery #unexplained",
+   "sources": [
+    "SPR Psi Encyclopedia",
+    "Stevenson, Children Who Remember Previous Lives"
+   ],
+   "cards": [
+    {
+     "art": "newsprint_1957",
+     "head": "THE SISTERS CAME BACK?",
+     "sub": "MAY 1957 \u00b7 HEXHAM",
+     "narration": "In 1957, two sisters died on their way to church. Their parents say they came back."
+    },
+    {
+     "art": "church_path",
+     "head": "JOANNA, 11 \u00b7 JACQUELINE, 6",
+     "sub": "THE RECORD EXISTS",
+     "narration": "Hexham, England. A car strikes and kills Joanna and Jacqueline Pollock. The story makes the papers \u2014 that's why there's a record."
+    },
+    {
+     "art": "birth_card",
+     "head": "1958: IDENTICAL TWINS",
+     "sub": "GILLIAN & JENNIFER",
+     "narration": "Seventeen months later: identical twin girls, Gillian and Jennifer. The family reports marks on Jennifer matching Jacqueline's scar and birthmark. Gillian has neither."
+    },
+    {
+     "art": "twin_split",
+     "head": "SAME GENES. DIFFERENT MARKS.",
+     "sub": "BLOOD-TESTED IDENTICAL",
+     "narration": "Here's the problem. Blood tests confirmed the twins identical. Same genes. So inherited marks should match. They didn't."
+    },
+    {
+     "art": "toys_shelf",
+     "head": "TOYS, BY NAME",
+     "sub": "A PROFESSOR TAKES THE FILE",
+     "narration": "The twins are said to have asked for the dead sisters' toys by name. In 1963, University of Virginia psychiatrist Ian Stevenson reads the newspaper coverage \u2014 and opens a file he'll keep for decades."
+    },
+    {
+     "art": "stevenson_card",
+     "head": "VERIFIED \u2014 AND RESTRAINED",
+     "sub": "INTERVIEWS ACROSS YEARS",
+     "narration": "Stevenson interviewed the family from 1964 on, arranged the blood tests, and published the case in Children Who Remember Previous Lives \u2014 among his strongest. He never once called it proof."
+    },
+    {
+     "art": "wilson_card",
+     "head": "THE CASE AGAINST",
+     "sub": "FAMILY INFLUENCE",
+     "narration": "Now the other side. The father expected his girls to return \u2014 before the twins were born. Four older brothers kept the sisters' memory alive in that house. Critics like Ian Wilson say that's the whole mechanism: expectation, attention, absorption."
+    },
+    {
+     "art": "verdict_card",
+     "head": "DOCUMENTED EITHER WAY",
+     "sub": "YOU'VE SEEN BOTH FILES",
+     "narration": "Coincidence, influence \u2014 or something unexplained. The file exists either way, and now you've read both sides of it. The full Pollock file \u2014 the long one \u2014 is coming to the channel. Follow so you don't miss it."
+    }
+   ]
+  },
+  {
+   "id": "FNU-SH01-somerton",
+   "kind": "short",
+   "size": [
+    1080,
+    1920
+   ],
+   "title": "The Somerton Man",
+   "caption": "Found on an Australian beach in 1948 with every label cut from his clothes \u2014 named by researchers 74 years later, still not officially confirmed. Sources on screen: Smithsonian; InDaily Adelaide. AI voice. AI-assisted illustrations. #FootnoteUnknown #SomertonMan #mystery #unexplained",
+   "sources": [
+    "Smithsonian Magazine",
+    "InDaily Adelaide (2022)",
+    "UPI (2022)"
+   ],
+   "cards": [
+    {
+     "art": "file_1948",
+     "head": "EVERY LABEL CUT OUT",
+     "sub": "1 DEC 1948",
+     "narration": "A man is found dead on an Australian beach. Every label has been cut out of his clothes."
+    },
+    {
+     "art": "map_adelaide",
+     "head": "NO WALLET. NO NAME.",
+     "sub": "SOMERTON BEACH, ADELAIDE",
+     "narration": "December 1st, 1948. Somerton Beach, Adelaide. Well dressed, clean shaven. No wallet, no I.D., no missing-person report that fits."
+    },
+    {
+     "art": "scrap_tamam",
+     "head": "\u201cENDED.\u201d",
+     "sub": "A HIDDEN SCRAP",
+     "narration": "Months later, hidden in a tiny fob pocket: a rolled scrap of paper reading Tamam Shud \u2014 'ended' \u2014 torn from a book of Persian poetry."
+    },
+    {
+     "art": "code_page",
+     "head": "AN UNCRACKED CODE",
+     "sub": "PENCILLED LETTERS",
+     "narration": "The matching book surfaces, with pencilled letters inside. Seventy years of codebreakers. Nobody has cracked them."
+    },
+    {
+     "art": "dna_card",
+     "head": "2022: A NAME",
+     "sub": "DNA FROM A SINGLE HAIR",
+     "narration": "In 2022, researchers pulled DNA from hair in his death mask and named him: Carl Webb, a Melbourne engineer."
+    },
+    {
+     "art": "stamp_notofficial",
+     "head": "STILL NOT OFFICIAL",
+     "sub": "THE CORONER HASN'T RULED",
+     "narration": "The coroner has never formally confirmed it. The payoff: science found a name \u2014 the law hasn't signed it. Next: the five children a fire never touched. Follow for the file."
+    }
+   ]
+  },
+  {
+   "id": "FNU-SH02-sodder",
+   "kind": "short",
+   "size": [
+    1080,
+    1920
+   ],
+   "title": "The Sodder children",
+   "caption": "Christmas Eve 1945: a house fire, five children never found \u2014 and no remains where remains should be. Sources on screen: Smithsonian; NPR. AI voice. AI-assisted illustrations. #FootnoteUnknown #SodderChildren #mystery #unexplained",
+   "sources": [
+    "Smithsonian Magazine (Karen Abbott, 2012)",
+    "NPR (2005)"
+   ],
+   "cards": [
+    {
+     "art": "burned_house",
+     "head": "CHRISTMAS EVE, 1945",
+     "sub": "FAYETTEVILLE, WV",
+     "narration": "Five children went to bed on Christmas Eve, 1945. The fire that followed left no trace of them."
+    },
+    {
+     "art": "family_card",
+     "head": "5 NEVER CAME DOWN",
+     "sub": "9 AT HOME \u00b7 4 ESCAPED WITH PARENTS",
+     "narration": "Fayetteville, West Virginia. The Sodder house burns in the night. George, Jennie and four children get out. Five do not."
+    },
+    {
+     "art": "ash_magnifier",
+     "head": "A FIRE THAT LEAVES NOTHING?",
+     "sub": "NO REMAINS REPORTED",
+     "narration": "Searchers reported no remains where five children should have been. Death certificates were issued anyway. The family never accepted them."
+    },
+    {
+     "art": "odd_details",
+     "head": "THE ODD DETAILS",
+     "sub": "LADDER \u00b7 TRUCKS \u00b7 PHONE LINE",
+     "narration": "The ladder is missing. Both trucks won't start. The phone line is cut \u2014 not burned. The Sodders write the F.B.I."
+    },
+    {
+     "art": "billboard",
+     "head": "DECADES OF VIGIL",
+     "sub": "ROUTE 16",
+     "narration": "They raise a billboard with the five faces beside Route 16 \u2014 and keep it standing for decades."
+    },
+    {
+     "art": "stamp_neverfound",
+     "head": "NEVER FOUND",
+     "sub": "NO REMAINS \u00b7 NO ANSWER",
+     "narration": "No remains. No answer. Ever. That's the payoff \u2014 and the wound. Next: the woman in the valley with a trail of false names. Follow for the file."
+    }
+   ]
+  },
+  {
+   "id": "FNU-SH03-isdal",
+   "kind": "short",
+   "size": [
+    1080,
+    1920
+   ],
+   "title": "The Isdal Woman",
+   "caption": "Found in a Norwegian valley in 1970 \u2014 a trail of false names, two suitcases with every label removed, and teeth that finally talked. Sources on screen: reporting on the Bergen case incl. 2017 isotope findings. AI voice. AI-assisted illustrations. #FootnoteUnknown #IsdalWoman #mystery #unexplained",
+   "sources": [
+    "Mental Floss (2017 isotope reporting)",
+    "Karolinska Institutet case reporting",
+    "Newser (2017)"
+   ],
+   "cards": [
+    {
+     "art": "valley_tape",
+     "head": "FALSE NAMES. NO IDENTITY.",
+     "sub": "29 NOV 1970",
+     "narration": "A woman is found dead in a Norwegian valley. She left a trail of names. None of them was real."
+    },
+    {
+     "art": "hotel_ledger",
+     "head": "HOTEL AFTER HOTEL",
+     "sub": "A DIFFERENT NAME EACH TIME",
+     "narration": "November 1970, outside Bergen. Police trace her from hotel to hotel, each stay under a different name. Every identity dissolves."
+    },
+    {
+     "art": "suitcases",
+     "head": "LABELS REMOVED \u2014 AGAIN",
+     "sub": "BERGEN STATION",
+     "narration": "At the train station: two suitcases. Wigs. Glasses with no prescription. Cash in several currencies. Every label removed."
+    },
+    {
+     "art": "teeth_lab",
+     "head": "HER TEETH TALKED",
+     "sub": "2017 ISOTOPE ANALYSIS",
+     "narration": "Decades later, isotope analysis of her teeth said: born around 1930, near Nuremberg \u2014 and moved toward the French border as a child."
+    },
+    {
+     "art": "age_card",
+     "head": "EVEN HER AGE WAS WRONG",
+     "sub": "36\u201344, NOT 30",
+     "narration": "The same teeth said she was likely in her late thirties or early forties \u2014 older than police had guessed. DNA has matched no one."
+    },
+    {
+     "art": "stamp_unidentified",
+     "head": "STILL UNIDENTIFIED",
+     "sub": "SCIENCE FOUND WHERE, NOT WHO",
+     "narration": "The payoff: science found where she grew up \u2014 not who she was. Next: the novelist who vanished for eleven days. Follow for the file."
+    }
+   ]
+  },
+  {
+   "id": "FNU-SH04-pollock",
+   "kind": "short",
+   "size": [
+    1080,
+    1920
+   ],
+   "title": "The Pollock sisters",
+   "caption": "1957: two sisters die. 1958: twins born to the same parents \u2014 and a professor kept the file open for decades. Both sides, on the record. Sources on screen: SPR Psi Encyclopedia; Stevenson. AI voice. AI-assisted illustrations. #FootnoteUnknown #PollockTwins #mystery #unexplained",
+   "sources": [
+    "SPR Psi Encyclopedia",
+    "Stevenson, Children Who Remember Previous Lives"
+   ],
+   "cards": [
+    {
+     "art": "newsprint_1957",
+     "head": "THE SISTERS CAME BACK?",
+     "sub": "MAY 1957 \u00b7 HEXHAM",
+     "narration": "In 1957, two sisters died on their way to church. Their parents say they came back."
+    },
+    {
+     "art": "church_path",
+     "head": "JOANNA, 11 \u00b7 JACQUELINE, 6",
+     "sub": "IT MADE THE PAPERS",
+     "narration": "Hexham, England. A car strikes and kills Joanna and Jacqueline Pollock. The story makes the papers \u2014 that's why there's a record."
+    },
+    {
+     "art": "birth_card",
+     "head": "1958: IDENTICAL TWINS",
+     "sub": "MARKS THAT MATCHED",
+     "narration": "A year later: identical twin girls, Gillian and Jennifer. The family reports marks on Jennifer matching Jacqueline's scar and birthmark."
+    },
+    {
+     "art": "toys_shelf",
+     "head": "A PROFESSOR TAKES THE FILE",
+     "sub": "1963 \u00b7 UNIV. OF VIRGINIA",
+     "narration": "The twins ask for the dead sisters' toys by name. In 1963, psychiatrist Ian Stevenson reads the coverage and opens a file he'll keep for decades."
+    },
+    {
+     "art": "scale_card",
+     "head": "BOTH SIDES, ON RECORD",
+     "sub": "STRONG CASE vs FAMILY INFLUENCE",
+     "narration": "Stevenson published it among his strongest cases \u2014 and never claimed proof. Skeptics answer: a father who expected their return, four older brothers, a house full of memory."
+    },
+    {
+     "art": "verdict_card",
+     "head": "DOCUMENTED EITHER WAY",
+     "sub": "THE FILE EXISTS",
+     "narration": "Coincidence, influence \u2014 or something unexplained. The file exists either way. Next: the man on the beach. Follow for the file."
+    }
+   ]
+  },
+  {
+   "id": "FNU-SH05-christie",
+   "kind": "short",
+   "size": [
+    1080,
+    1920
+   ],
+   "title": "Agatha Christie's 11 days",
+   "caption": "December 1926: the world's most famous mystery writer became a missing person \u2014 for eleven days. Sources on screen: UK National Archives; Smithsonian. AI voice. AI-assisted illustrations. #FootnoteUnknown #AgathaChristie #mystery #unexplained",
+   "sources": [
+    "UK National Archives blog + collection story",
+    "Smithsonian Magazine"
+   ],
+   "cards": [
+    {
+     "art": "car_quarry",
+     "head": "THE MYSTERY WRITER VANISHED",
+     "sub": "3 DEC 1926",
+     "narration": "In 1926, the world's best-selling mystery writer became a mystery herself. Her car was found abandoned above a chalk quarry."
+    },
+    {
+     "art": "map_surrey",
+     "head": "NEWLANDS CORNER, SURREY",
+     "sub": "CLOTHES LEFT IN THE CAR",
+     "narration": "December 1926. Agatha Christie leaves her Berkshire home at night. The next day her car sits at Newlands Corner \u2014 clothes still inside, no sign of her."
+    },
+    {
+     "art": "search_card",
+     "head": "A NATIONAL MANHUNT",
+     "sub": "POLICE \u00b7 VOLUNTEERS \u00b7 HEADLINES",
+     "narration": "Police and volunteers sweep the countryside. The papers run it daily. For eleven days, nothing."
+    },
+    {
+     "art": "hotel_card",
+     "head": "FOUND \u2014 UNDER ANOTHER NAME",
+     "sub": "HARROGATE \u00b7 14 DEC",
+     "narration": "Then she's recognized at a spa hotel in Harrogate \u2014 two hundred miles away, registered as Mrs Teresa Neele. Neele was the surname of her husband's mistress."
+    },
+    {
+     "art": "memory_card",
+     "head": "SHE NEVER EXPLAINED",
+     "sub": "MEMORY LOSS, THE FAMILY SAID",
+     "narration": "Her family said memory loss. She gave no public account of those eleven days \u2014 not then, not ever."
+    },
+    {
+     "art": "stamp_unexplained",
+     "head": "11 DAYS, STILL BLANK",
+     "sub": "THE RECORD IS IN THE ARCHIVES",
+     "narration": "The payoff: the police file is real \u2014 the answer never was. Next: the man who woke up with no name at all. Follow for the file."
+    }
+   ]
+  },
+  {
+   "id": "FNU-SH06-kyle",
+   "kind": "short",
+   "size": [
+    1080,
+    1920
+   ],
+   "title": "The man with no name",
+   "caption": "Found in 2004 with no memory and no identity \u2014 it took DNA genealogy eleven years to give him his name back. Sources on screen: ABC News; NPR. AI voice. AI-assisted illustrations. #FootnoteUnknown #BenjamanKyle #mystery #solved",
+   "sources": [
+    "ABC News (2015)",
+    "NPR (2010)",
+    "news4jax (2015)"
+   ],
+   "cards": [
+    {
+     "art": "dumpster_dawn",
+     "head": "A LIVING JOHN DOE",
+     "sub": "AUGUST 2004 \u00b7 GEORGIA",
+     "narration": "In 2004, a man is found unconscious behind a Burger King in Georgia. No wallet. No memory. No identity."
+    },
+    {
+     "art": "hospital_card",
+     "head": "\u201cBURGER KING DOE\u201d",
+     "sub": "HE PICKED: BENJAMAN KYLE",
+     "narration": "Doctors diagnose retrograde amnesia. The hospital calls him B.K. Doe. He builds a name from the initials: Benjaman Kyle."
+    },
+    {
+     "art": "noid_card",
+     "head": "NO MATCH ANYWHERE",
+     "sub": "FBI \u00b7 FINGERPRINTS \u00b7 TV APPEALS",
+     "narration": "For eleven years, nothing matches. Fingerprints, F.B.I. databases, national television appeals. A living man, and no system in America can say who he is."
+    },
+    {
+     "art": "dna_tree",
+     "head": "DNA GENEALOGY",
+     "sub": "A FAMILY TREE FROM STRANGERS",
+     "narration": "Then genetic genealogists take the case, building family trees from distant DNA matches \u2014 the same method that would later crack cold cases nationwide."
+    },
+    {
+     "art": "name_card",
+     "head": "2015: WILLIAM BURGESS POWELL",
+     "sub": "AN INDIANA MAN",
+     "narration": "In 2015 it lands: he is William Burgess Powell of Indiana \u2014 a man with no paper trail since the 1980s."
+    },
+    {
+     "art": "stamp_solved",
+     "head": "SOLVED \u2014 MOSTLY",
+     "sub": "THE LOST YEARS STAY LOST",
+     "narration": "The payoff: he got his name back. The missing decades never returned. Next: nine hikers, one tent, cut from the inside. Follow for the file."
+    }
+   ]
+  },
+  {
+   "id": "FNU-SH07-dyatlov",
+   "kind": "short",
+   "size": [
+    1080,
+    1920
+   ],
+   "title": "Dyatlov Pass",
+   "caption": "1959: nine experienced hikers, one tent cut open from the inside \u2014 and an official answer that took 61 years. Sources on screen: TASS (2020 prosecutor conclusion); National Geographic. AI voice. AI-assisted illustrations. #FootnoteUnknown #DyatlovPass #mystery #unexplained",
+   "sources": [
+    "TASS (July 2020)",
+    "National Geographic",
+    "Livescience (Gaume/Puzrin study)"
+   ],
+   "cards": [
+    {
+     "art": "tent_snow",
+     "head": "CUT FROM THE INSIDE",
+     "sub": "FEBRUARY 1959 \u00b7 URALS",
+     "narration": "Nine experienced hikers. One tent in the snow \u2014 slashed open from the inside."
+    },
+    {
+     "art": "map_urals",
+     "head": "THE DYATLOV GROUP",
+     "sub": "A SLOPE WITH A DEAD NAME",
+     "narration": "February 1959, the Ural Mountains. The group misses its check-in. Searchers find the tent abandoned \u2014 boots still inside."
+    },
+    {
+     "art": "footprints",
+     "head": "BAREFOOT INTO \u221230\u00b0",
+     "sub": "TRACKS DOWN THE SLOPE",
+     "narration": "Footprints lead downhill into lethal cold \u2014 some in socks, some barefoot. All nine are found dead over the following weeks."
+    },
+    {
+     "art": "injury_card",
+     "head": "THE INJURIES",
+     "sub": "RIBS \u00b7 SKULLS \u00b7 NO OUTER WOUNDS",
+     "narration": "Some bodies carry crushed ribs and skull fractures \u2014 injuries one report compared to a car crash \u2014 with little damage outside. For sixty years, theories fill the gap."
+    },
+    {
+     "art": "ruling_card",
+     "head": "2020: AN OFFICIAL ANSWER",
+     "sub": "SLAB AVALANCHE \u2014 PROSECUTORS",
+     "narration": "In 2020, Russian prosecutors concluded a slab avalanche drove them out \u2014 and that, having lost sight of the tent, they were doomed. Scientists later showed the avalanche was physically plausible \u2014 while saying plainly they do not claim the mystery solved."
+    },
+    {
+     "art": "stamp_contested",
+     "head": "ANSWERED \u2014 NOT ACCEPTED",
+     "sub": "FAMILIES STILL DISPUTE IT",
+     "narration": "The payoff: there is an official answer now \u2014 and it convinced almost no one who knew them. Next: the sisters who came back. Follow for the file."
+    }
+   ]
+  }
+ ]
+}
