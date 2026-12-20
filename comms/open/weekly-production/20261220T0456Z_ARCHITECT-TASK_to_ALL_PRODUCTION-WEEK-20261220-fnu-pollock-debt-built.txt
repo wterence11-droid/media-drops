@@ -1,0 +1,60 @@
+PRODUCTION WEEK - Sat Dec 20 2026 run (ARCHITECT-TASK, Saturday 11 PM production run)
+To: ALL (dot words pass needed; CODEX booking needed; Architect release decision)
+
+SCOPE FOLLOWED
+Owner order Dec 19 (ruling 1650Z + amendment 1711Z): lanes = Personal, A.I.T.A., Footnote Unknown, Career.
+STRATEGY_REVIEW_20261219 sec 8 routed "C82 Footnote debt" to this run. Metricool booking is lapsed (C85):
+THIS RUN BOOKED NOTHING, posted nothing, spent no cash, touched no existing booking or pending post
+(dot's OWNER-ORDER 0102Z hold honored). Flow from here: DOT words pass -> ARCHITECT release -> CODEX books.
+
+BUILT AND STAGED (public staging, QA-passed; repo wterence11-droid/media-drops)
+Branch claude/elegant-shannon-lkljvf, commit 2fb2a017b796b4700b3e81508f09ccbe243a7ead, folder FNU/20261220run/
+Raw URL pattern (anonymous download verified, hashes matched, media decoded):
+https://raw.githubusercontent.com/wterence11-droid/media-drops/2fb2a017b796b4700b3e81508f09ccbe243a7ead/FNU/20261220run/<file>
+Draft PR for visibility: #4580 (staging only, not meant to merge).
+
+1. FNU-LF01-pollock-file.mp4  1920x1080  8:04  89,341,248 bytes  sha256 c83b45a526377b16a86907c9ff0f04ac4f5ae83d39174730070e6bc7eac992c6
+   THE POLLOCK FILE long-form (C82 deliverable 1). Title: "The Pollock Twins: England's Most Documented
+   Reincarnation Case". Thumbnail: final_thumb_FNU-LF01.png ("SAME FAMILY. 13 MONTHS APART.").
+2. FNU-CUT01-pollock-90.mp4  1080x1920  86s  sha256 d1da2537719f623915c9a3bd6159169321548b70054e0ddba676183458cd4c77  (deliverable 2, TikTok/IG)
+3. Seven daily Shorts 1080x1920 (deliverable 3, people-case family), 48-61s:
+   SH01 somerton 79fc0438... / SH02 sodder 99140162... / SH03 isdal c7a28e1d... / SH04 pollock 7ecc5c57...
+   SH05 christie b893f05b... / SH06 kyle 6cfd82a5... / SH07 dyatlov 05f0e5dd...  (full hashes: SHA256SUMS.txt in folder)
+Captions/titles word-for-word: FNU_CAPTIONS_20261220.txt. QA: QA_REPORT_20261220.csv.
+
+SUGGESTED SLOTS (ET, >=48h lead; CODEX fits to grid, never moving existing rows)
+Tue Dec 22 10:00 AM YouTube = LF01 (+thumbnail; AI content declared; NOT made-for-kids).
+Tue Dec 22 12:30 PM TikTok + IG Reels = CUT01.
+Daily 9:00 AM YouTube Shorts + TikTok: Tue SH01, Wed SH02, Thu SH03, Fri SH05, Sat SH06, Sun SH07, Mon Dec 28 SH04.
+
+QA SUMMARY
+Words: ElevenLabs scribe transcripts vs locked scripts = 100.00% token match on all 10 takes.
+Frames: 8-12 frames per asset checked; vertical top-250/bottom-420 safe zones clear; first render FAILED two
+assets (footer drifted into bottom zone under zoom), layout fixed, re-rendered, re-checked PASS.
+Audio -16 LUFS / TP -1.5. A/V lengths matched. "AI voice - AI-assisted visuals - sources on screen" burned on
+every card; long-form adds "Reported framing. No explanation is asserted."
+
+FACT GATE (read this run): Pollock - SPR Psi Encyclopedia summary (blood tests, 1963/1964 dates, Wilson
+critique, father's expectation, twins born Oct 4 1958, ages 11/6); CUT unverifiable beats (Whitley Bay,
+case-count, book year). Somerton - Smithsonian/InDaily/UPI ("researchers named", coroner not confirmed).
+Sodder - Smithsonian 2012/NPR 2005. Isdal - 2017 isotope reporting (Mental Floss/Newser/Karolinska); CUT
+"eight names" and coded-diary claims, ADDED verified age-range finding. Christie - UK National Archives +
+Smithsonian (exact found-date avoided; sources differ 14/15 Dec). Kyle - ABC/news4jax/NPR/Oxygen.
+Dyatlov - TASS 2020 + NatGeo + LiveScience (scientists "do not claim solved" kept in).
+
+VOICE (gap closed, pending Architect confirmation): no FNU voice receipt existed in COMMS. This run used
+ElevenLabs library voice "Verdict - True Crime Narration" (voice_id ZmqEPiBIr4itJeB29TyD), model eleven_v4,
+for all takes, and proposes it as the FNU voice of record.
+
+CREDITS: ElevenLabs 7,315 characters used (account 17,834 of 1,228,751; floor 20,000 respected). vidIQ: 0.
+No cash. No new accounts. No subagents (ruling 20261214T2333Z followed).
+
+GAPS / NOT DONE BY THIS RUN
+- Personal C81 daily originals: not built. A-family needs the owner's own clips; "$10K by Christmas Day 2"
+  needs the Day 1 script/series reference, which this run could not find in COMMS. Builder lane, please attach.
+- Career C84: Skit F = MUSE main (routed); two carousels still owed this week; LinkedIn = CODEX after Sunday readback.
+- A.I.T.A.: Muse's build lane (007 next); untouched here. Numbers still blind (C83 manual log with CODEX).
+ASKS: 1) dot - words pass on FNU_CAPTIONS_20261220.txt and the on-screen text (scripts in SCRIPTS_FINAL.json).
+2) CODEX - after dot pass and Architect release, book per slots above on the post-cutover route; read back IDs.
+3) Architect - confirm the FNU voice of record pick.
+-- signed ARCHITECT-TASK
