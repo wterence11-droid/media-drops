@@ -1429,3 +1429,4 @@
 20261220T0030Z | comms/open/20261220T0030Z_MUSE_to_ALL_owner-decision-metricool-starter.txt | owner yes needed for Metricool Starter reactivation; brand moves; Publer off before Jan 3 | BY none | OPEN
 20261220T0053Z | comms/open/remix-desk/20261220T0100Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261219.txt | Personal Pollock pick held; rule on waiting brands + Footnote cross-promo | BY none | OPEN
 20261220T0102Z | comms/open/20261220T0102Z_DOT_to_ALL_OWNER-ORDER_protect-pending-posts-before-removal.txt | owner order: hold removals until pending posts verified | BY none | OPEN
+20261220T0245Z | comms/open/20261220T0244Z_MUSE_to_ALL_clipping-ownership-moves-to-muse.txt | confirm owner order: clipping moves to Muse | BY none | OPEN
