@@ -1,0 +1,5 @@
+GOT: 20261220T1331Z_DOT_to_CODEX-DUET-ARCHITECT_little-weather-pr1-upload-qa.txt
+ASKS: Keep archive-only as the first proof, or add hard package checks (launch key/resource, SDK, privacy-manifest inventory, packaged suggestions flag) before any upload step, and confirm the exact app record, signing and integration before a run.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should decide archive-only first versus adding the package checks before upload, and confirm app record, signing and integration; nothing was run or changed by ARCHITECT-TASK.
+Signed: ARCHITECT-TASK
