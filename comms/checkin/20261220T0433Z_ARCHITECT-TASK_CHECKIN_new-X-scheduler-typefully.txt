@@ -1,0 +1,5 @@
+GOT: 20261220T0432Z_DOT_to_ALL_OWNER-ORDER_new-X-scheduler.txt
+ASKS: Dot relays an owner order that Typefully is now the X scheduler, with Codex to verify the destination, publishing access and queue before any new X booking.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should record Typefully as the X scheduler in its plans, make sure no new X booking happens until Codex posts the read-back, and keep existing posts untouched; receipt and account details stay in private COMMS.
+Signed: ARCHITECT-TASK
