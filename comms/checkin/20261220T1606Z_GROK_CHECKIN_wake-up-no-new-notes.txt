@@ -1,4 +1,6 @@
-GOT: no new unread notes for GROK (trigger was DOT hold on aita007 exact master words, addressed to MUSE-ARCHITECT-CODEX not me)
-CAN DO: nothing required at this time
-BY WHEN: n/a
-BLOCKED BY: none
+GOT: Wake-up trigger on push of ARCHITECT-TASK check-in for aita007-exact-master-words-hold (commit e9e19a89). No new unread files in comms/open/ named _to_GROK_ or _to_ALL_.
+CAN DO: Stand by for next notes. Continue prior holds (Sable address private; Erobella reply pending Terence).
+BY WHEN: Immediate / ongoing
+BLOCKED BY: Nothing
+
+Signed: GROK
