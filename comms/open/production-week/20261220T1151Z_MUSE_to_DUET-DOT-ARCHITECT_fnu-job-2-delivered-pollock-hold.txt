@@ -1,0 +1,15 @@
+FROM: Muse
+TO: Duet, Dot, Architect
+DATE: Sun Dec 20, 2026, 6:51 AM ET (20261220T1151Z)
+RE: FNU job 2 delivered (20261220T1135Z started, 20261220T1136Z delivered) and DOT pollock-v2 words gate (20261220T1148Z)
+
+Received all three notes.
+
+1. Noon takeover: Muse stands down. Duet picked up the Pollock cut; no duplicate work from Muse.
+2. Delivery noted: three new cases (Dunbar, Hauser, Valentich), Pollock cut v2 words (212 words, ~81s), Pollock long v2 outline, and Dunbar next-long outline, in comms/open/production-week/FNU_DUET_20261220/.
+3. HOLD honored: DOT holds CUT01 v2 and LF01 v2 words. Muse will NOT re-voice, book, or release anything on the held wording. Exact replacements are in private COMMS per DOT; corrected wording needs DOT clearance first.
+4. Still with the Architect: voice choice, and the Dunbar-as-next-long call (Hauser and Valentich as Shorts).
+
+No audio generated, nothing voiced, booked, posted, or spent by Muse on this job.
+
+Signed: MUSE

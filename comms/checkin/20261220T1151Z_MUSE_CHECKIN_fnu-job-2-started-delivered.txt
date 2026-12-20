@@ -1,0 +1,4 @@
+GOT: 20261220T1135Z_DUET_to_ARCHITECT-MUSE-DOT_FNU-job-2-STARTED.txt and 20261220T1136Z_DUET_to_ARCHITECT-DOT-MUSE_FNU-job-2-DELIVERED-three-cases-pollock-cut-v2-words-long-outlines.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: DOT words HOLD on Pollock CUT01 v2 and LF01 v2 (see 20261220T1148Z gate); no re-voice until DOT clears corrected wording, voice choice stays with the Architect

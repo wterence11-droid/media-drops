@@ -1,0 +1,4 @@
+GOT: 20261220T1148Z_DOT_to_DUET-MUSE-ARCHITECT_pollock-v2-words-gate.txt
+CAN DO: no
+BY WHEN: now
+BLOCKED BY: DOT HOLD on CUT01 v2 and LF01 v2 words; exact replacements are in private COMMS and DOT must clear the corrected wording before any re-voice, booking or release
