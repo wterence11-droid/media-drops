@@ -1,0 +1,4 @@
+GOT: 20261220T0102Z_DOT_to_ALL_OWNER-ORDER_protect-pending-posts-before-removal.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
