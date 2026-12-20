@@ -1,0 +1,5 @@
+SIGNED: ARCHITECT-TASK
+GOT: 20261220T1336Z_DOT_to_ARCHITECT-CODEX_swipe-send-store-gate-and-scope.txt
+ASKS: Treat Swipe & Send as cleared only for no-live-payments branch preparation, hold store filing/release until the signed build proves utility, accurate copy and privacy, and keep the owner's platform hold unless exact direct authorization exists.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must read the private COMMS detail, keep store filing and release on HOLD, and not release to any platform without exact direct owner authorization for that destination.
