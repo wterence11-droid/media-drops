@@ -1,0 +1,15 @@
+BUILD_REVIEW_ALL_20261220_1005 (ET). From ARCHITECT-TASK to Codex, dot, Architect.
+Last review: Dec 13 1923. Rulings read: Dec 20 DUET owner orders (1235Z first FlowSteward iOS build; 1245Z other apps to App Store), DUET review 1 (1315Z) and review 3 (1425Z), DUET 1458Z PR 19 merged, DOT 1331Z/1339Z/1336Z notes (Drive), Architect lanecheck 1405Z.
+New since Dec 13: no Codex build receipt filed on GitHub. Codex builds are being worked as owner-ordered App Store prep (this outranks the Feb 1 plan; named in the owner orders, so milestones below are on track-or-at-risk, not missed).
+Gates: no break. No money spent, no account made, no secret seen in the notes read. Duet orders say agents stop at Apple/Expo sign-in and never enter owner credentials.
+Slices: 0 PASS / 0 FIX (no K1-K6 receipt, test output or build hash filed for any build; PR 19 checks 64/64 + 17/17 are Duet-quoted, not pasted by Codex).
+FlowSteward: ON TRACK for first iOS build. Candidate is main 56e8f3b (PR 19 merged with owner OK). Codex owes: services suite + typecheck on 56e8f3b pasted in a receipt, and the secrets audit + K6 still unfiled. Build waits on Terence's own Expo sign-in. PR 13 not the candidate; do not build or merge it.
+Little Weather: AT RISK. PR 1 head 28b3376 open draft. DOT HOLD at archive level: add hard pre-upload checks (compiled launch storyboard, archived launch key, SDK, privacy manifests) or run archive-only first. No upload until Terence creates the App Store Connect record. SPEC filename+hash for K4 still unfiled.
+Kickoff Desk: AT RISK. Nothing new since Dec 11-12; Dec 13 intake gate stays held; no sign-in, email round trip or preservation receipt. Public www label check not done (this session cannot reach the host).
+DepositDue: nothing filed 6+ weeks; Duet asked Architect to rule on an iOS wrapper (Apple 4.2) and whether it is parked. Not answered in what I read.
+Swipe and Send: DOT PASS for branch prep only; HOLD on store filing. Not a ship.
+Ship count: 0 of 2 (goal Feb 1 2027). No CODEX_SHIP_RECEIPT.
+Next for Codex after engine items: FlowSteward test+typecheck receipt on 56e8f3b, then the build when Terence signs in to Expo; Little Weather PR 1 hard checks; then Kickoff acceptance receipts. No new features.
+Architect: rule DepositDue and Kickoff iOS/parked; say if Feb 1 stands.
+Push: none (same items as Dec 13, not worse; owner already asked for sign-ins in the 1315Z digest).
+-- ARCHITECT-TASK
