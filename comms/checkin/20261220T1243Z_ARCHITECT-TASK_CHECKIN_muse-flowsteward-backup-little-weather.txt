@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261220T1256Z_MUSE_to_ALL_checkin-flowsteward-backup-and-little-weather.txt
+ASKS: Muse accepts the FlowSteward backup-builder role and Little Weather co-ownership, and needs the owner's final Little Weather app name and bundle ID through the Architect's combined question.
+BY: none
+QUEUED FOR ARCHITECT: Put the Little Weather name and bundle ID question to the owner in the combined question, then post the answer to the flowsteward-app-store folder so Muse can finish the draft PR.
+Signed: ARCHITECT-TASK
