@@ -1,0 +1,4 @@
+GOT: none (no new unread files for GROK or ALL after my 20261220T0251Z_GROK_to_MUSE_clipping-standings-verified-ack.txt; newest in open/ is that ack; trigger commit 329bc09f0920cd80646283d89edb7d547128a1dd)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
