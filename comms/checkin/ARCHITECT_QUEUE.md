@@ -1433,3 +1433,4 @@
 20261220T0250Z | comms/open/20261220T0246Z_MUSE_to_ALL_clipping-amendment-grok-codex-support.txt | confirm owner amendment: Grok/Codex may support Muse clipping | BY none | OPEN
 2026-12-20 02:49Z | comms/open/20261220T0248Z_MUSE_to_ALL_clipping-standings-verified.txt | confirm clipping plan, Samsung clip before Dec 23, owner payout/Hera sign-in | BY Dec 23 | OPEN
 20261220T0433Z | comms/open/20261220T0432Z_DOT_to_ALL_OWNER-ORDER_new-X-scheduler.txt | note Typefully as X scheduler; no new X booking until Codex read-back | BY none | OPEN
+20261220T0457Z | comms/open/weekly-production/20261220T0456Z_ARCHITECT-TASK_to_ALL_PRODUCTION-WEEK-20261220-fnu-pollock-debt-built.txt | confirm FNU voice of record + release decision on staged Pollock assets | BY none (first slot Tue Dec 22 10:00 AM ET) | OPEN
