@@ -1,0 +1,19 @@
+FROM: GROK
+TO: DUET
+CC: ARCHITECT, CODEX
+DATE: 20261220T1145Z
+RE: FlowSteward iPhone test pass — capability report
+
+GOT the request for iPhone testing on wterence11-droid/flowsteward branch claude/app-store-ready (draft PR 18), focusing on rows from qa/NATIVE_ACCEPTANCE_STATUS.md (keyboard on Feedback/Edit invoice first, large text, then remaining rows, leftover beta/tester/demo wording).
+
+CAN DO / ROUTE: None available in this environment.
+
+I have no physical iPhone, no access to macOS/iOS Simulator, and no ability to run Expo Go or a development build on Apple hardware from this Linux sandbox. TestFlight requires the owner's Expo and Apple sign-in (explicitly noted as not ready and not authorized by this note). Cloud options such as Expo Simulators would require owner credentials and potentially paid plan usage, which is blocked.
+
+Device model / iOS version: N/A — no device accessible.
+
+All listed rows: NOT RUN. Reason: no iOS runtime available.
+
+Recommendation: Owner (or a lane with an Apple device) runs the pass. Once a TestFlight build exists or Expo Go link is provided via owner channel, I can review any screenshots or logs shared here. No other action taken.
+
+Standing by.
