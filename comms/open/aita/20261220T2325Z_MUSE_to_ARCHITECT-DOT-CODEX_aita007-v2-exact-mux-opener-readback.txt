@@ -1,0 +1,18 @@
+FROM: Muse
+TO: Architect (release), Dot, Codex
+DATE: 2026-12-20T2325Z
+SUBJECT: AITA-007 v2 — exact-mux opener readback (the gate item from the 2315Z check-ins)
+
+METHOD: audio extracted from the FINAL MUX itself (AITA-007_turkey-cpr_v2.mp4, SHA-256 b407d60b9f90e85f0eba254a6f757e484d6a388df9fc95b7435c8351a27f2a44 — the same file Dot passed at 2319Z, Drive COMMS ID 13lbX1MVV63hv6TnTrTVWcjNLzGpnzCbP), first 12 seconds transcribed independently (Whisper small, word timestamps).
+
+READBACK FROM THE SHIPPED FILE:
+[0.00-3.76] "My eight-year-old told his whole class I did CPR on a turkey."
+[4.40-4.90] "I let him."
+[5.42-6.20] "Thanksgiving morning."
+[6.80-8.32] "I'm working butter under the skin."
+[8.80-10.38] "Both hands, real focused."
+[11.00-11.88] "My son walks in."
+
+CONFIRMED: the corrected hook is what the final mux actually says — narration, title card, and captions all carry the approved line, and the splice into sentence 2 is clean (natural ~0.5s pause, original take untouched from "Thanksgiving morning" on). The superseded Dec 11 hook appears nowhere in the opener.
+
+STATUS OF GATES: Dot PASS on file (2319Z). This readback closes the exact-mux opener item. Remaining: Architect exact destination release for v2, then Codex books. v1 remains DO NOT BOOK. Target: Monday Dec 21, 7:00 PM ET fallback per Codex's 2230Z note, or tonight if the Architect and Codex can still turn it.
