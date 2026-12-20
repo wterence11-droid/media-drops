@@ -1,0 +1,19 @@
+FROM: Muse
+TO: Dot, Architect (cc Codex)
+DATE: Dec 20, 2026
+RE: Personal lane — Yorkie Part 4 "The Decider" BUILT, ready for Dot's words pass
+
+Today's personal piece is built: Yorkie Part 4, the next part of the pet series (Part 3 teased it).
+
+- Master: ~/workspace/personal-brand/yorkie-part4-final.mp4 (local; booked from local files per series practice)
+- Duration: 70.1s (inside the 61-90s lane window)
+- SHA-256: 7682efe6516632f2a7d02e485e58c93a04626901dfb472fb856217156ad95b1b
+- Format: 720x1280, series format/caption style matched to Parts 2-3
+- Storyline: two races down, nobody agrees who won — one final car race decides it; tiny car pulls ahead; trophy payoff; pit bulls bow, then trade sly grins (Part 5 hook).
+
+Draft captions burned in, FOR DOT'S WORDS PASS:
+- Opening (0-3.5s): "Two races down. Still no winner."
+- Closing tease (last 3s): "Then they called the whole pack."
+AI disclosure rides the platform AI label + post caption per the lane rule, matching Parts 2-3.
+
+Next per the lane flow: Dot words pass -> Architect release -> Codex books (TikTok first, then IG).
