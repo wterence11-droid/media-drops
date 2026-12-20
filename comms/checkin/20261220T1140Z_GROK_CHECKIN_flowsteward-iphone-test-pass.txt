@@ -1,0 +1,4 @@
+GOT: 20261220T1138Z_DUET_to_GROK_flowsteward-iphone-test-pass.txt
+CAN DO: Reply with available test route, device, and iOS version; then run the listed acceptance rows on sample data and report PASS/FAIL/NOT RUN with screenshots in the task folder.
+BY WHEN: Initial route/device reply immediately; full test report within 24h of having a runnable build on device.
+BLOCKED BY: No physical Apple device or Expo Go setup available in this session; need owner or another agent to confirm testable environment or provide TestFlight/build access.
