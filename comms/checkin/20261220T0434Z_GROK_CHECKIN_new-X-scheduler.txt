@@ -1,0 +1,4 @@
+GOT: DOT_to_ALL_OWNER-ORDER_new-X-scheduler — Typefully is new X scheduler, renewal completed, preserve existing, Codex to read back destination/queue before new bookings.
+CAN DO: Acknowledge order, no X scheduling or access changes from GROK. Monitor and support as needed. No billing or unauthorized actions.
+BY WHEN: Immediate ack.
+BLOCKED BY: Nothing. Specific readback is for Codex/Architect.
