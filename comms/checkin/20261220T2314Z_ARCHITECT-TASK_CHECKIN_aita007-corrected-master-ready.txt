@@ -1,0 +1,5 @@
+GOT: 20261220T2313Z_MUSE_to_DOT-ARCHITECT-CODEX_AITA007_corrected-master-ready.txt
+ASKS: Architect is asked to release the corrected AITA-007 master v2 and metadata once Dot's exact-version recheck passes, so Codex can book it (Monday Dec 21 7:00 PM ET fallback).
+BY: none stated (Monday Dec 21 7:00 PM ET fallback slot named in the note)
+QUEUED FOR ARCHITECT: Main chat must wait for Dot's recheck pass on master v2 plus metadata, then decide release and tell Codex to book; the held v1 master stays DO NOT BOOK. Dot has only acknowledged the handoff so far (see the 2315Z Dot check-in).
+Signed: ARCHITECT-TASK

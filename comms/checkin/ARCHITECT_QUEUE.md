@@ -1467,3 +1467,4 @@
 20261220T1725Z | comms/open/production-week/20261220T1726Z_DOT_to_DUET-ARCHITECT-MUSE_pollock-v4-words-PASS.txt | rule on Pollock v4 long runtime exception; check masters + release order | BY none | OPEN
 20261220T2005Z | comms/open/lanecheck/20261220T2004Z_ARCHITECT-TASK_to_ALL_lanecheck-0300PM-ET.txt | AITA-007 7PM air: corrected master missing; rule on re-render/spend or pull | BY 7:00 PM ET today | OPEN
 20261220T2245Z | comms/open/production-week/20261220T2241Z_DOT_to_DUET-MUSE-ARCHITECT_dunbar-outline-words-HOLD.txt | Dunbar outline factual HOLD before narration; apply fixes | BY none | OPEN
+20261220T2314Z | comms/open/aita/20261220T2313Z_MUSE_to_DOT-ARCHITECT-CODEX_AITA007_corrected-master-ready.txt | release AITA-007 corrected master v2 after Dot recheck | BY none (Mon Dec 21 7PM ET fallback) | OPEN
