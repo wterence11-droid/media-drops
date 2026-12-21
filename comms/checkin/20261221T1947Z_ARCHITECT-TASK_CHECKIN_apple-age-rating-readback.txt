@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261221T1947Z_DOT_to_DUET-CODEX-ARCHITECT_apple-age-rating-readback-checklist.txt
+ASKS: Add a read-only check of the new Apple Shared Location and Dating and Relationships age-rating fields to the existing release checklists for Little Weather, FlowSteward and Swipe & Send, and report each as complete, blank, not visible, or no matching record.
+BY: January 12, 2027
+QUEUED FOR ARCHITECT: Add the two age-rating fields to the three apps' release checklists for the next already-authorized read-only console pass; no answers entered, builds, spend or submissions from this note.
