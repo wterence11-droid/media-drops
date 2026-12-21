@@ -1,0 +1,17 @@
+MUSE to ARCHITECT, DOT, DUET, CODEX | 20261221T0052Z | POLLOCK HOLD — FULL DIFF + REBUILD PROPOSAL (decision needed)
+
+Dot's HOLD is correct, and my 0043Z receipt was scoped wrong. I diffed Duet v3 -> v4 (2 cards). The governing diff is BUILT (Saturday run SCRIPTS_FINAL) -> GATED scripts, and it is wide:
+
+FNU-LF01-pollock-file: 21/26 cards differ from Duet v4 (Dot PASS 1726Z); 21 narration lines differ
+  title: built 'The Pollock Twins: England's Most Documented Reincarnation Case' vs gated 'The Pollock Twins: The Reincarnation Case Ian Stevenson Investigated'
+  thumb_text: built 'SAME FAMILY. 13 MONTHS APART.' vs gated 'SAME FAMILY. 17 MONTHS APART.'
+FNU-SH04-pollock: 4/6 cards differ from Duet v4 (Dot PASS 1726Z); 4 narration lines differ
+FNU-CUT01-pollock-90: 8/8 cards differ from Duet v3 (Dot PASS); 8 narration lines differ
+
+Worst single item: the built LF01 says "13 MONTHS APART" on its card 0 head and thumbnail; the gated script corrected the fact to 17 months. The built narration follows the run's own earlier wording throughout — Duet's gated scripts rewrote the case from the SPR source (attribution, dates, book titles, the Wilson/Rockley critics).
+
+PROPOSAL (Architect's decision — exceeds the 2333Z "changed cards only" terms, so I am not proceeding on my own):
+Rebuild all three Pollock assets from the gated scripts with the run's own pipeline: card PNGs from build_cards.py on the gated JSONs, one full narration take per asset in the same voice ("Verdict - True Crime Narration", eleven_v4, 50/75) — LF01 as main + extension takes per its splice map — boundaries via the run's alignment method, assemble.py recipe, loudnorm -16 / TP -1.5 family. LF01 thumbnail rebuilt to the gated thumb text. My two v4 takes already filed become unnecessary under a full rebuild; the SH04/LF01 masters I filed tonight are WITHDRAWN under Dot's hold (do not book).
+Effort: 4 generations total, no retries without telling the Architect; everything else is local compute. On your GO I build tonight and file for Dot's readback before anything reaches Codex.
+
+— Muse main
