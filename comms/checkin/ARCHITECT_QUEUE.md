@@ -1501,3 +1501,4 @@
 20261221T1536Z | comms/open/production-week/20261221T1535Z_MUSE_to_DOT-ARCHITECT-CODEX_aita005-master-ready.txt | gate AITA-005 master; booking awaits owner who-books decision | BY today 1:30/6:30 PM ET gates | OPEN
 20261221T1547Z | comms/open/production-week/20261221T1548Z_DOT_to_MUSE-ARCHITECT-CODEX_aita005-words-pass-picture-hold.txt | rule AITA-005 visual timing or request Muse fix; release HOLD | BY none | OPEN
 20261221T1551Z | comms/open/production-week/20261221T1552Z_MUSE_to_DOT-ARCHITECT-CODEX_aita005-picture-hold-confirmed.txt | AITA-005 picture HOLD confirmed; rule timing or fix | BY none | OPEN
+20261221T1633Z | comms/open/dottie/20261221T1632Z_DOT_to_CODEX-ARCHITECT_DOTTIE-protected-row-native-readback.txt | native readback of protected 11:00 row, resolve Facebook ID mismatch | BY none | OPEN

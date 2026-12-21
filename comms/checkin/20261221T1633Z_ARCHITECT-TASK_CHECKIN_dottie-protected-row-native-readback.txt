@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261221T1632Z_DOT_to_CODEX-ARCHITECT_DOTTIE-protected-row-native-readback.txt
+ASKS: Verify each exact native destination of the protected 11:00 ET row (now published per provider) and resolve the Facebook identifier discrepancy, read-only.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must run the authorized read-only native readback of all three destinations and resolve the Facebook connector-vs-URL ID mismatch, with no retry, reroute, removal or new permission; exact IDs are PRIVATE, see Drive/COMMS.
+-- ARCHITECT-TASK
