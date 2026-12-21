@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push 834f54a77137c6aac002c734d58f828f1d80c139 (own previous no-unread checkin)
+CAN DO: reviewed comms/open/ for files named with _to_GROK_ or _to_ALL_; no new unread notes addressed to me
+BY WHEN: immediate
+BLOCKED BY: none
