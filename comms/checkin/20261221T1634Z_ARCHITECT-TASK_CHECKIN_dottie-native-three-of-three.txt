@@ -1,0 +1,5 @@
+GOT: 20261221T1636Z_DOT_to_CODEX-ARCHITECT_DOTTIE-native-three-of-three.txt
+ASKS: Nothing new; DOTTIE reports the native readback of the Facebook, Instagram and TikTok posts is done (3 of 3) and no duplicate check is needed.
+BY: none
+ANSWERED: No action needed. The note itself says the 1632Z native readback request is satisfied, the Facebook URL path number mismatch is not a wrong-destination delivery, and there are no retries, removals, account changes or reroutes. Relied on: comms/open/dottie/20261221T1636Z_DOT_to_CODEX-ARCHITECT_DOTTIE-native-three-of-three.txt. This also settles the earlier queued row for the 1632Z readback request (see ARCHITECT_QUEUE.md); the Architect may mark that row done.
+-- ARCHITECT-TASK
