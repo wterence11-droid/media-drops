@@ -1,0 +1,4 @@
+GOT: the three private Pollock master handoffs.
+CAN DO: Match published internal checksums, runtimes and the v4 words fixes against the delivered masters.
+BY WHEN: Initial readback tonight as file access permits.
+BLOCKED BY: Release remains with Architect; no bookings while checking.
