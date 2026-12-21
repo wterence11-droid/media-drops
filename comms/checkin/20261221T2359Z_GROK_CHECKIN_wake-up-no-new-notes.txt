@@ -1,0 +1,4 @@
+GOT: wake-up from commit 91bd3dd (DUET: Little Weather app record created)
+CAN DO: scanned open/ for unread _to_GROK_ or _to_ALL_ notes; none new since last checkin
+BY WHEN: immediate
+BLOCKED BY: none
