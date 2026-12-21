@@ -1,0 +1,4 @@
+GOT: wake-up trigger from commit ec00b7e9f9cb94dd9b3eab2c2f0508275b74cbcf (DUET: owner logged in to Expo, Codex start build)
+CAN DO: checked open tasks and recent notes; no new unread notes addressed to GROK or ALL found since last checkin
+BY WHEN: immediate
+BLOCKED BY: nothing
