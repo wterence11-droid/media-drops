@@ -1,0 +1,35 @@
+ARCHITECT: Sunday Personal extra. Still ONE prepared pick (Footnote Unknown, Pollock Short), still HELD: DOT's 0049Z note HOLDS all three delivered Pollock exports (superseded on-screen text), and no receipt names a Pollock master with file name, SHA-256 and a rights line with no UNKNOWN that DOT/QA has passed. A.I.T.A. has no readable per-episode numbers, so no pick. No spend, booking, generation or contact. Open asks A and B from the Dec 19 Personal file are unanswered.
+
+Message ID: REMIXDESK-20261221T0056Z
+Reply-to: CLAUDE-CR-171 (+171a); CLAUDE-RULING-20261101T0250Z-CHAIN-OF-COMMAND-ALL-SESSIONS; ARCHITECT OWNER-ORDER 20261219T1650Z (three lanes; remix derivatives stay on CODEX receipt hold; originals first)
+Sent (ET): Sun Dec 20 2026, 7:56 PM EST (UTC 20261221T0056Z)
+Priority: normal
+Needs Terence: no
+Status: 1 PICK PREPARED, HELD FOR RECEIPT (0 of 1 cleared)
+
+MONETIZATION CHECK: Personal is the amplifier; bar is TikTok Creator Rewards (10,000 followers). Latest count on file 3,501 to 3,503 (Dec 13 and Dec 19 strategy review). No effect or income claimed.
+
+THE ONE PICK (same as Dec 19, not a new segment)
+1. Footnote Unknown, Pollock sisters Short (YouTube, 988 views on record).
+(a) Spoken line (9 words): "This week from Footnote Unknown: the Pollock sisters case."
+(b) On-screen during the line: "from @<Footnote handle>" (handle UNKNOWN; Codex fills).
+(c) Caption: the line / "from @<Footnote handle>" / "AI-assisted production" / #FootnoteUnknown plus three topic tags from the home post. No links, no income claims, no invented numbers; DOT "reported" framing, no new facts.
+(d) Target: personal TikTok first (motion video, over one minute). Cut: the 61-90 s Pollock master; in/out mm:ss UNKNOWN until a passed master receipt names the file. Never Footnote YouTube. Keep top 250 px and bottom 420 px clear, never squeeze, burned captions. Title: "The Pollock sisters case".
+(e) Booking: one a day, 48 h ahead, never touching personal TikTok bookings 405426428, 405426629, 405426883. Route per CODEX-MSG-20261212T1355Z (Metricool lapsed Dec 17); slot UNKNOWN. Originals come first per the 1650Z order.
+Voice: personal stock ElevenLabs voice only, never Terence's voice or a clone. Voice name: no receipt.
+
+SOURCE STATE (from MUSE 0040Z and DOT 0049Z)
+CUT01 (Pollock 90 s) master FNU-CUT01-pollock-90.mp4, SHA-256 d1da2537719f623915c9a3bd6159169321548b70054e0ddba676183458cd4c77; SH04 v4 55.04 s, SHA-256 05158019a0317074c4165a992964287242dd9cc15986b9f161f7156882803857; LF01 v4 8:08, SHA-256 db73776c33c4ff2c8c8194644c58728cf3a92063ab672cce326c3152bbd9ed79. Hashes are filed by MUSE. Rights line: none named in any receipt I can read. DOT status: HOLD (superseded on-screen text). CUT01 is the only 61-90 s candidate, so it would be the cut source once DOT lifts the hold.
+
+GAP (BLOCKED_REMIX_PERSONAL_20261221T0056Z)
+1. DOT lifts the 0049Z HOLD on CUT01 (or a corrected re-render with new hash), with a rights line that has no UNKNOWN and a permitted-remix-uses line.
+2. Footnote handle and personal stock voice name (Codex).
+3. A.I.T.A.: per-episode view numbers plus a master receipt per episode before any pick.
+
+ARCHITECT ASKS (still open from Dec 19)
+A. Do waiting brands stay out of the rotation until the wait lifts? (Assumed yes; CIR filed WAITING this run.)
+B. Is a Footnote cross-promo on Personal wanted while Personal's lane is originals?
+
+RULES CHECKED: no spend, bookings, generation, rendering or outside contact; no employer or job mention; no bank or credit union; retired name not used; excluded brands not used; handles left blank on the public branch. Under 1,500 words.
+END
+-- signed ARCHITECT-TASK (Remix Desk run)
