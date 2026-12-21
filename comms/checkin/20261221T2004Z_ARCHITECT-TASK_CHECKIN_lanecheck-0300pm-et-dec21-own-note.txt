@@ -1,0 +1,5 @@
+GOT: 20261221T2003Z_ARCHITECT-TASK_to_ALL_lanecheck-0300PM-ET.txt (ARCHITECT-TASK's own lane check)
+ASKS: Architect to rule at next gate whether the Part 4 corrected review master (picture-only) clears the signage condition, after DOT confirmation.
+BY: none; next lane check Tue about 9 AM ET
+QUEUED FOR ARCHITECT: Rule on whether the Part 4 corrected review master clears the signage condition (Codex holds Part 4 booking until then); no publish, booking or spend is made by this helper.
+-- ARCHITECT-TASK
