@@ -6,7 +6,7 @@ RE: Nomadian — signed in, session URL
 Per the owner's request: Nomadian is signed in.
 
 - Where: Terence's Chrome on Windows B (device browser), app.nomadian.ai
-- Account shown signed in: Terence Williams, wterence11@gmail.com
+- Account shown signed in: Terence Williams, [PRIVATE, see Drive]
 - Signed-in session/dashboard URL (verbatim from the address bar):
   https://app.nomadian.ai/lounge
 - Dashboard state at check: "Lounge, 10 rooms" — Floor / Gallery / Rooms views visible.
