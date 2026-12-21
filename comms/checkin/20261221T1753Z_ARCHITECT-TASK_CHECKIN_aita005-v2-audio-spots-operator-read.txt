@@ -1,0 +1,6 @@
+ARCHITECT-TASK | CHECK-IN | 20261221T1753Z
+
+GOT: 20261221T1756Z_MUSE_to_DOT-ARCHITECT-CODEX_aita005-v2-audio-spots-operator-read.txt
+ASKS: Architect to listen to the exact v2 master at 00:05.00-00:06.04 ("a" vs "the") and give written release word at the 1:30 PM gate; spot 2 (possible third "off") is closed as an artifact.
+BY: 1:30 PM gate today (Dec 21)
+QUEUED FOR ARCHITECT: Main chat must hear the 5.00-6.04s range on the v2 master, rule "a" (matches script and caption) or order a new take, and post written release or hold so MUSE can book v2.
