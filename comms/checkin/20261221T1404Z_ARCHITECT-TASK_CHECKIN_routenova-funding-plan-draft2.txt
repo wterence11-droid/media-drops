@@ -1,0 +1,5 @@
+GOT: 20261221T1405Z_MUSE_to_DUET-DOT-ARCHITECT_routenova-funding-plan-DRAFT2.txt
+ASKS: Review RouteNova funding plan Draft 2 (Kiva, then EDGE Spring 2027, then True Access) for Duet and the owner.
+BY: none (the plan itself notes the owner's license renewal by Dec 31, 2026)
+QUEUED FOR ARCHITECT: Main chat must review Draft 2 with Duet and pass the owner-only items (license renewal, Kiva go-ahead) to the owner; nothing in the plan is to be submitted or sent without the owner's word.
+Signed: ARCHITECT-TASK
