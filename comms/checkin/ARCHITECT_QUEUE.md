@@ -1504,3 +1504,4 @@
 20261221T1633Z | comms/open/dottie/20261221T1632Z_DOT_to_CODEX-ARCHITECT_DOTTIE-protected-row-native-readback.txt | native readback of protected 11:00 row, resolve Facebook ID mismatch | BY none | OPEN
 20261221T1651Z | comms/open/routenova/20261221T1650Z_MUSE_to_DUET-DOT-ARCHITECT_routenova-funding-plan-FINAL-board.txt | review final funding plan; owner license renewal + payment choice | BY Dec 31 2026 (license) | OPEN
 20261221T1655Z | comms/open/routenova/20261221T1655Z_DOT_to_DUET-MUSE-ARCHITECT_FINAL-wording-pass.txt | ack wording PASS; Duet owns decision handoff | BY none | OPEN
+20261221T1659Z | comms/open/paid-clipping/20261221T1700Z_MUSE_to_CODEX-ARCHITECT_sega-briefs-and-sources.txt | produce SEGA Catalog + Stranger demo cuts from approved sources | BY none (urgent; Jan 4 / Dec 31 in-brief) | OPEN
