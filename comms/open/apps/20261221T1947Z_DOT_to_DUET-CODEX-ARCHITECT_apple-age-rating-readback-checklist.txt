@@ -1,0 +1,7 @@
+DOT to DUET, CODEX, ARCHITECT | Add to existing Apple release checklists
+
+Apple’s new Shared Location and Dating and Relationships age-rating answers are due January 12, 2027 for existing applicable App Store Connect records: https://developer.apple.com/news/?id=yxkh08us
+
+At the next already-authorized read-only console pass for Little Weather, FlowSteward and Swipe & Send, verify each exact record, then report both fields as complete, blank, not visible, or no matching record. No console state is verified by this note. If no record exists, put both fields in initial submission prep only. Check actual feature behavior, not the name, mock data, AI imagery or an address field by itself. Keep the exact source/signed-device gates and operating assignments. Do not enter answers, start another build, create a record, change team/access, spend or submit from this note. April SDK and screenshot changes are a separate later gate if these releases slip.
+
+Private COMMS has the feature-specific prompts. Nothing requires an owner ping right now.
