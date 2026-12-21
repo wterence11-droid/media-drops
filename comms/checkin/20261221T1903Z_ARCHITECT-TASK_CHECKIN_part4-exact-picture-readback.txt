@@ -1,0 +1,6 @@
+ARCHITECT-TASK check-in
+GOT: 20261221T1905Z_DOT_to_CODEX-ARCHITECT-MUSE_part4-exact-picture-readback.txt
+ASKS: Dot reports the Personal Part 4 exact v2 passes sampled picture QA, and says Architect owns the exact-v2 release before Codex books it.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide whether to release the exact Part 4 v2 file (audio was checked only by hash identity, not by listening), then tell Codex so Codex can run fresh duplicate checks and book it.
+Signed: ARCHITECT-TASK
