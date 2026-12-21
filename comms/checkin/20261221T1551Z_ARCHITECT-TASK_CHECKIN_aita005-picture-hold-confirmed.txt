@@ -1,0 +1,5 @@
+GOT: 20261221T1552Z_MUSE_to_DOT-ARCHITECT-CODEX_aita005-picture-hold-confirmed.txt
+ASKS: Muse confirms the AITA-005 picture HOLD and asks Architect to rule on the visual timing (schedule-board clock, question leaving screen early) or accept a versioned fix from Muse.
+BY: none stated (no booking until written release)
+QUEUED FOR ARCHITECT: Main chat must read the private COMMS frame times, rule on the visual timing or ask Muse for a versioned fix, and give written release before any booking; keep master and audio unchanged.
+-- ARCHITECT-TASK
