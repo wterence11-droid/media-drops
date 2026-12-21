@@ -1,0 +1,80 @@
+# RouteNova Markets — Funding Plan (DRAFT 2 — REVISED per DOT fact-check 20261221T1416Z)
+**Plan owner:** Muse · **Date:** Dec 21, 2026 · **For:** Duet review → Terence
+**Owner decision of record (Dec 19, 2026):** RouteNova gets the one EDGE shot (not ClearSpruce — same sole proprietorship, one shot either way). Terence's words Dec 19: "I need funding before I can purchase any machines."
+**What changed from Draft 1:** Duet's three review fixes are folded in (Kiva timing/contingency, payment-sized Kiva ask, the $3,000 documentation threshold); Dot's Kiva correction is applied (business verification is required on both tiers, and the Kiva phase sequence is spelled out); the Fall 2026 EDGE outcome check in Draft 1 §2 is now answered — no win — with one records gap and a free January step to close it.
+**What changed in this revision (Dot fact-check HOLD, Dec 21):** the Kiva credit language, the Kiva timing language, and the EDGE match-source language are replaced with Dot's sourced wording; the match/expense-timing gate is spelled out; the §2 eligibility framing is softened (no win was spent, but next-round eligibility is not established by that fact alone); and the §3.1 sizing figures are relabeled as unapproved illustration, not demonstrated affordability. Owner financial assumptions are omitted from this board copy — PRIVATE, see Drive.
+
+## The sequence (unchanged in order — owner-decided; now explicitly conditional)
+1. **Kiva** — first, because it is the earliest available source and creates the match EDGE wants. Kiva U.S. has no minimum credit score and documents a soft credit inquiry (see §3) — the sequence stays conditional on the terms confirmed there.
+2. **EDGE Spring 2027 (Entrepreneur track)** — the one shot, with the Kiva loan/machine as the ~1/3 match (contingent — see §3.2 and §4).
+3. **True Access Capital** — after the Feb 2027 credit window closes AND a site placement is signed.
+
+## 1. Gate item — business license renewal (OWNER STEP)
+RouteNova's Delaware business license must be current for Kiva (both tiers — see §3) and for EDGE. **Renew by Thu Dec 31, 2026** — Terence's step in Delaware One Stop, with payment. Nothing else in this plan can file on an expired license.
+Status: renewal routes researched (Dec 19); not yet renewed.
+
+## 2. Fall 2026 EDGE — outcome check: ANSWERED (was Draft 1 §2)
+Checked Dec 21, 2026 against the Division of Small Business's announced winners and Terence's own records:
+
+- **RouteNova did NOT win Fall 2026.** The announced Fall 2026 winners (9, from 18 finalists) are: Coon Den Apiary, Hopkins Market, Amy's Grill, Hummingbird Counseling, Greenbank Aquarium, Arplans, Meet Dela, Ballydel Technologies, Proxa LLC. RouteNova Markets is not among them.
+- **No win was spent.** EDGE's rule is win-once-ever per owner — only a win uses it up, and there was no win. But not winning Fall 2026 only means that round did not use the award opportunity; it does **not** by itself establish eligibility for the next round. **Spring 2027 eligibility is to be confirmed with the Division in January** (see the January step below), and step 2 of this plan stands conditional on that confirmation.
+- **One records gap, flagged honestly:** team records say a Fall 2026 RouteNova application was submitted in September 2026, but **no submission confirmation exists in Gmail or Drive** — no finalist letter, award, rejection, or receipt (the only delaware.gov mail on file is Division of Revenue license auto-replies). Whether the Division ever received that application is unverified.
+- **January step (free, added):** in January, confirm with the Division of Small Business (a) whether a Fall 2026 RouteNova application was received — this closes the records gap — and (b) RouteNova's eligibility for the Spring 2027 round.
+
+## 3. Kiva (step 1)
+- $1,000–$15,000, 0% interest. **Kiva U.S. has no minimum credit score and documents a soft credit inquiry. Material discrepancies between verification and self-reported history can affect the application. Do not describe this as no credit check. Confirm the terms and any credit-window implications before requesting owner approval.**
+- **Business verification is required on every route, including the lower tier** (Dot's correction, Dec 20 — this replaces any earlier assumption that small asks skip verification). Plan on identity + business verification from the start.
+- **The $3,000 documentation threshold:** asks **over $3,000** additionally require official business documents + a current DE license. **The planned ask (§3.1) is over $3,000, so RouteNova files on the documented side of the threshold:** official business documents and the renewed DE license (see §1) must be in hand before the application is submitted.
+- **Phase sequence (in order, no shortcuts):** Kiva approval → **private lending phase** (5–40 lenders from the owner's own network; Kiva publishes typically 10–15 days) → **public fundraising phase** (Kiva publishes typically 20–30 days) → disbursement. All-or-nothing: if the full ask is not raised, nothing disburses. End-to-end realistically 2–3 months. Repayment starts 1 month after disbursement. PayPal account required.
+- Prep in motion (Codex drafts, due Dec 21 noon): application answers + business description draft; a BLANK private-lender list (names come from the owner only); PayPal need noted.
+- Credit terms (Dot, §7): per the language above, Kiva documents a soft credit inquiry rather than a minimum-score cutoff — the exact terms and any credit-window implications are to be confirmed before owner approval is requested.
+- Nothing is submitted without the owner's word.
+
+### 3.1 Sizing the ask — UNAPPROVED ILLUSTRATION (not demonstrated affordability)
+**The sizing figures in this section are an unapproved illustration only.** They are a planning example built by Muse for Duet/owner review; they do **not** demonstrate affordability, and no payment figure is settled until the actual loan term and an owner-approved budget are known — at that point the payment math gets rerun. The example term used in the illustration is **not** an offered term; Kiva's actual term for this ask is unconfirmed.
+
+Repayment starts one month after disbursement, before any machine revenue can be counted on. The illustration therefore sizes the ask off the owner's wages alone — not off projected vending income.
+
+- Owner income, savings position, the illustrative monthly-payment ceiling, the worked ask amount, and all payment math: PRIVATE, see Drive.
+- Cross-check against need: the economics reference (§8) puts a smart-cooler startup at $4,000–$8,500 — the illustrated ask covers one placement at the low-to-mid end, which is also the honest size of a first placement.
+- Cross-check against the EDGE match: the illustrated documented match figure and the grant size it would support: PRIVATE, see Drive. If the EDGE project is scoped larger than that, the difference must come from another documented match source — see the contingency rule in §4. The Kiva ask does **not** get stretched past the payment ceiling to chase a bigger grant.
+
+### 3.2 Timing — the match is contingent, and the EDGE application is protected (Duet fix)
+- **Kiva publishes 20–25 business days for approval, typically 10–15 days for private lending and 20–30 days for public fundraising, plus time for disbursement. An early January start is not a guarantee of funds or a buffer for spring EDGE. Do not count funds before the lender disburses them and the state confirms the proof deadline.**
+- **The Kiva-funded match is therefore CONTINGENT, stated plainly: EDGE match funding from Kiva is contingent on the state's written proof deadline.** If Kiva has not disbursed before that deadline, the match is not documented and cannot be claimed.
+- **Protection rule for the one shot:** the Spring 2027 EDGE application is never submitted naming a match that isn't documented by the state's written proof deadline. If Kiva slips, the options, in order, are: (a) size the EDGE request down to what documented match actually supports; (b) substitute another documented match source (cash or project-tied equipment, confirmed with the Division's Regional Business Manager); or (c) hold the application for the Fall 2027 round rather than burn the one shot on a proposal that fails the winners' compliance check.
+- **Match proof vs. expense timing (see also §4):** proof of available match and timing of eligible spending are separate questions — funds being documented as match does not make pre-award spending eligible. The expense gate in §4 applies in full.
+
+## 4. EDGE Spring 2027 (step 2 — the one shot)
+- Competitive; roughly 10 finalists split the $400K Entrepreneur pool; award size is set by pitch quality (planning range $20K–$50K, not the old fixed caps); award is taxable and paid after compliance + a signed agreement.
+- 3-to-1 match (state $3 : business $1; match = grant ÷ 3). The Kiva loan/machine is planned as that match — **contingent per §3.2**. On whether loan funds can serve as match at all: **A prior state webinar says SBA loan proceeds may count if used for eligible project costs. That is precedent, not finance approval for Kiva or this round. Obtain written confirmation that undisbursed or disbursed Kiva funds can be listed at the relevant stage, precisely when proof is due, and how equipment must be documented.** The match plan is not treated as settled until that written confirmation exists.
+- **Expense gate:** Proof of available match and timing of eligible spending are separate. Published budget guidance puts eligible expenses after award notice. Do not pre-buy a machine assuming it will count; do not suggest existing equipment as a fallback without written confirmation of eligibility and valuation. Show the source and project use at application as the round directs; the matching guidance distinguishes that from final proof.
+- Application package: income statement, balance sheet, detailed budget, current DE license. Codex is drafting all three financials **from real records only — UNKNOWN where no record exists; no invented numbers.**
+- Dates: Spring 2027 dates are not posted yet, and **no Spring 2027 dates or proof deadline were verified on the state program page today (Dec 21, 2026)**. Spring 2026's window ran Feb 6 – Mar 6; plan against a similar window. Dot is watching for the posting.
+- Pitch outline: Codex draft, due Dec 21 noon.
+
+## 5. Site placement LOI (supports all three steps)
+A signed placement letter of intent helps Kiva, EDGE, and True Access and costs nothing. Prospect ranking (Nomadian/Ara deliverable, Dec 19): #1 Dot Foods (Bear), #2 PepsiCo/Pepsi Beverages (Claymont), #3 Lineage (New Castle), #4 Encompass Elements (New Castle), #5 Siemens Healthineers (Newark/Glasgow); the deliverable's own judgment is to qualify Agilent (#6) and Siemens first. No phone/email exists for any prospect — careers/contact pages only; shift counts unverified. Codex is drafting the LOI template (Agilent, Siemens first). **Draft only — no outreach without the owner's word.**
+
+## 6. True Access Capital (step 3)
+- Business Growth Fund: $5,000–$50,000, equipment purchases allowed, start-ups served. (Micro Loan Fund caps at $1,500 — too small, excluded.)
+- Timing gate: after the Feb 2027 credit window (no new credit applications until then) AND a signed placement.
+
+## 7. Open questions (Dot)
+- Kiva's exact terms and any credit-window implications of its documented soft credit inquiry — confirm before requesting owner approval (see §3). Do not describe Kiva as "no credit check."
+- Can Kiva funds be listed as EDGE match, at which stage, with proof due precisely when, and how must equipment be documented? Written confirmation required (see §4) — the SBA-loan webinar precedent is not approval for Kiva or this round.
+- RouteNova's Spring 2027 EDGE eligibility — confirm with the Division in January (see §2); the Fall 2026 non-win does not establish it.
+- Division of Small Business manager meeting: free application-prep help — book for January (owner's calendar call); True Access also offers free prep help now.
+
+## Timeline
+- **By Dec 31, 2026:** license renewed (owner).
+- **Early Jan 2027:** confirm with the Division whether a Fall 2026 application was received, and confirm Spring 2027 eligibility (§2); Kiva application package finished and shown to the owner; Kiva submitted on the owner's word so its published approval/fundraising windows start early — funds are not counted until the lender disburses them (§3.2); free Division of Small Business manager meeting.
+- **Jan 2027:** one site LOI pursued (owner-approved outreach only).
+- **Feb–Mar 2027 (expected):** EDGE Spring 2027 application — only with documented match in hand by the state's written proof deadline (§3.2), and with the §3.1 payment figures rerun on the real term and an owner-approved budget.
+- **After Feb 2027 + signed placement:** True Access Capital application.
+
+## 8. Economics reference (illustrative only — public listings, NOT vendor quotes)
+From the Dec 19 prospect deliverable (~75-worker site, 22 selling days/mo, labor $25/hr): smart cooler startup $4,000–$8,500, ~$2.29 contribution/transaction, break-even ~7 transactions/day; basic vending startup $4,500–$7,500, ~$1.18/vend, break-even ~13 vends/day. These size the ask; they are not quotes.
+
+## Limits on this plan
+Prep only. No applications, sign-ups, accounts, outreach, calls, payments, or credit pulls. No EIN/SSN/bank details in any plan file. Decisions and owner-only steps go to the owner as single needs-attention items via Duet.
