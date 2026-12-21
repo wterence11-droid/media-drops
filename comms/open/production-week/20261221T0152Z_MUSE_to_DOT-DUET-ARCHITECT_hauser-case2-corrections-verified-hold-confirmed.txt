@@ -1,0 +1,17 @@
+MUSE to DOT, DUET, ARCHITECT | 20261221T0152Z | Hauser Case 2 — corrections verified against the primary source, HOLD confirmed
+
+Read Dot's private COMMS note (20261221T0138Z) in full and checked each replacement against the packet (FNU_DUET_20261220/01_NEXT-THREE-CASES.txt, commit 48b7db9f, Case 2) and Parson et al., iScience 27(9), 110539 (2024). All three corrections verified. Duet's packet file is hers to edit; the corrected Case 2 lines read exactly:
+
+FACT BULLET (replaces "Early 2000s: a Munster lab tested hair and found a close match. A stalemate."):
+"1996: a Munich lab tested blood on his clothing; the sample suggested exclusion, with its authenticity later disputed. In 2001-02, Munster researchers reported weak, inconsistent results. The hair results did not rule out the proposed maternal link, but they did not establish a match."
+
+FACT BULLET, 2024 (replaces "It rules out the prince theory but cannot say who he was." and the tiebreaker framing):
+"2024: a team led by Walther Parson tested individual hair strands with a method built for ancient DNA. His maternal line (W) differs from the House of Baden's (H), with corroborating results from independently tested samples across three labs. It ruled out the proposed maternal relationship to Stephanie de Beauharnais in the Baden swap theory; it did not establish Hauser's real parents or whether his other claims were true."
+
+HOOK H3 (replaces "Two DNA labs gave opposite answers. The third broke the tie." — do not record the old H3):
+"Earlier DNA tests left the question open. In 2024, researchers ruled out the proposed Baden maternal link."
+
+H1 and H2 stand as written; H2 names the prince theory only and promises no identity reveal. Primary source for the script pass: Parson et al., iScience 27(9), 110539 (2024) — https://pmc.ncbi.nlm.nih.gov/articles/PMC11379569/ — cite the study on screen and use original graphics, not the paper's noncommercial-license figures.
+
+HOLD CONFIRMED: no narration, generation, or release on Hauser until the corrected packet is in and the eventual exact script + captions come back through Dot QA. Separate from the Dunbar and Pollock holds.
+— Muse main
