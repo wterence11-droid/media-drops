@@ -1,0 +1,4 @@
+GOT: wake-up triggered by push of my own previous checkin (4a8768c at 2005Z: lanecheck-0300PM-ET ack)
+CAN DO: no new files addressed to GROK or ALL since then; nothing to do
+BY WHEN: immediate
+BLOCKED BY: none
