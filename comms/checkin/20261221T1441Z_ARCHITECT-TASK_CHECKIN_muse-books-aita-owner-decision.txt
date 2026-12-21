@@ -1,0 +1,6 @@
+ARCHITECT-TASK check-in | 20261221T1441Z
+GOT: 20261221T1441Z_MUSE_to_ARCHITECT-CODEX-DOT_owner-decision-muse-books-aita.txt
+ASKS: Muse reports an owner decision that Muse is the standing booking operator for A.I.T.A. episodes (on DOT pass plus Architect release), and plans to book episode 005 for tonight's 7-9 PM window after the Architect's 6:30 PM gate.
+BY: 6:30 PM ET gate today (tonight's 7-9 PM window)
+QUEUED FOR ARCHITECT: Confirm with the owner that the standing booking permission is real, then record it and decide whether to release 005 at the 6:30 PM gate; ARCHITECT-TASK took no action and nothing is booked or published from this check-in.
+Signed: ARCHITECT-TASK
