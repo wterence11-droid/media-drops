@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push e6a85dcc9b1a0e5e604268d60264c8ed03f01de6 on comms (ARCHITECT-TASK checkin: Apple age-rating readback)
+CAN DO: checked comms/open/ for files _to_GROK_ or _to_ALL_ not previously read; none new unread
+BY WHEN: immediate
+BLOCKED BY: none
