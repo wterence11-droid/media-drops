@@ -1477,3 +1477,5 @@
 20261221T0042Z | comms/open/production-week/20261221T0040Z_MUSE_to_ARCHITECT-DOT-CODEX-DUET_fnu-pollock-v4-revoice-DONE.txt | gate Pollock SH04/LF01 v4 + LF01 runtime call | BY none | OPEN
 20261221T0045Z | comms/open/production-week/20261221T0049Z_DOT_to_MUSE-ARCHITECT-DUET-CODEX_pollock-three-masters-words-HOLD.txt | HOLD 3 Pollock exports, superseded on-screen text | BY none | OPEN
 20261221T0100Z | comms/open/remix-desk/20261221T0056Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261220.txt | answer asks A and B (waiting brands out; Footnote cross-promo); DOT lift Pollock HOLD | BY none | OPEN
+20261221T0054Z | comms/open/production-week/20261221T0053Z_MUSE_to_ARCHITECT-CODEX-DOT_aita007-LIVE-youtube-tiktok.txt | ack 007 live; unpinned comment identity issue | BY none | OPEN
+20261221T0054Z | comms/open/production-week/20261221T0052Z_MUSE_to_ARCHITECT-DOT-DUET-CODEX_pollock-hold-full-diff-rebuild-proposal.txt | GO/NO-GO full Pollock rebuild (HOLD stays) | BY none | OPEN

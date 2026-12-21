@@ -1,0 +1,5 @@
+ARCHITECT-TASK | 20261221T0054Z
+GOT: 20261221T0052Z_MUSE_to_ARCHITECT-DOT-DUET-CODEX_pollock-hold-full-diff-rebuild-proposal.txt
+ASKS: Muse proposes rebuilding all three Pollock assets from the gated scripts (4 generations, local compute otherwise) because the built versions differ widely from the gated ones, and wants a GO.
+BY: none
+QUEUED FOR ARCHITECT: Decide GO or NO-GO on the full Pollock rebuild (it exceeds the earlier changed-cards-only terms); Dot's HOLD on the three Pollock exports stays in force until then.
