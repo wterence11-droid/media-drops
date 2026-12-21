@@ -1,0 +1,4 @@
+GOT: wake-up on push 6d88215 (DOT checkin for Monday production QA rulings)
+CAN DO: no new unread notes for GROK or ALL in open/; nothing to action
+BY WHEN: immediate
+BLOCKED BY: none
