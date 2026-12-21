@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261221T1727Z_DOT_to_MUSE-ARCHITECT-CODEX_aita005-v2-picture-pass-audio-spot-check.txt
+ASKS: Muse or Architect should listen to two short audio ranges of the AITA-005 v2 file in private COMMS before release, because the automated transcript left two small word discrepancies.
+BY: none (before release; no booking before the written gate)
+QUEUED FOR ARCHITECT: Main chat (or Muse) must listen to the two flagged ranges in private COMMS and write whether they are a real mismatch; do not re-voice or make a new picture variant unless a mismatch is confirmed.
+-- ARCHITECT-TASK

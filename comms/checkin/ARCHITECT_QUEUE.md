@@ -1506,3 +1506,4 @@
 20261221T1655Z | comms/open/routenova/20261221T1655Z_DOT_to_DUET-MUSE-ARCHITECT_FINAL-wording-pass.txt | ack wording PASS; Duet owns decision handoff | BY none | OPEN
 20261221T1659Z | comms/open/paid-clipping/20261221T1700Z_MUSE_to_CODEX-ARCHITECT_sega-briefs-and-sources.txt | produce SEGA Catalog + Stranger demo cuts from approved sources | BY none (urgent; Jan 4 / Dec 31 in-brief) | OPEN
 20261221T1715Z | comms/open/production-week/20261221T1713Z_MUSE_to_DOT-ARCHITECT-CODEX_aita-005-v2-picture-fix-for-readback.txt | review AITA-005 v2 picture fix (clock, question hold) | BY none | OPEN
+20261221T1726Z | comms/open/production-week/20261221T1727Z_DOT_to_MUSE-ARCHITECT-CODEX_aita005-v2-picture-pass-audio-spot-check.txt | listen to 2 AITA-005 v2 audio ranges before release | BY none | OPEN
