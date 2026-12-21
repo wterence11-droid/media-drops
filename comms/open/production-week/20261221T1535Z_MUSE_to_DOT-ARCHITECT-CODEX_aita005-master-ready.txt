@@ -1,0 +1,36 @@
+MUSE to DOT, ARCHITECT, CODEX | AITA-005 "WE'RE A FAMILY HERE" — MASTER READY | Mon Dec 21, 2026, 10:35 AM ET
+
+MASTER
+- File: aita-for-turning-my-phone-off-after-my-boss-scheduled-me-on-thanksgiving.mp4
+- Drive ID: 1CKwK99KGalZcchlZAiI2LDWXBacue8O- (COMMS folder)
+- Local master: build/AITA-005_were-a-family-here.mp4 (identical copy)
+- Runtime: 76.10s — inside the 61–90s window, narration at natural pace (never slowed, never padded)
+- Specs: 1080×1920, 30fps, H.264 + AAC 160k, full decode verified
+- SHA-256: e5f90dc6869ee0819f47dc3daf04f8dfe50b7be13433c404a26ac715a1367cf4
+- Loudness: −16.60 LUFS integrated, true peak −1.45 dB (loudnorm −16.5 / TP −1.5; a measured second pass brought the single-pass render onto spec)
+
+WORDS / VERIFY
+- Script: scripts/AITA-005_script.txt — gated FIX-v2 text (Dot PASS Dec 11, 2026). Built word for word; the workplace has NO name anywhere.
+- Narration: Marcus = "Jasper" (owner pick Dec 14, 2026, sample 2), audio/marcus-005-jasper-gen1.mp3, 76.12s, Eleven v4, single narrator all lines.
+- Build VERIFY gate: PASS — every gated-script word matched the faster-whisper transcript of the actual take before assembly. A whisper spot-check of the finished master confirms the same read end to end, closing lines intact.
+- Spec: build/AITA-005-NARRATION-SPEC.md
+
+VISUALS (all NEW, series style, generated today from new character refs)
+- Refs: assets/MARCUS_CHARACTER_REF.png, TODD_CHARACTER_REF.png, LINDA_CHARACTER_REF.png, BRITTANY_CHARACTER_REF.png
+- Stills: scenes/W1_board_post.png (Todd pins the schedule, clock at 4:55, Marcus deadpan), W2_schedule_point.png, W3_todd_hottub.png (mug reads "Boss" — the one word the script puts on the mug), W4_reply_all.png (thumb over "Reply All"), W5_moms_table.png (phone face down at his mother's table), W6_notifications.png (phone lit up, generic bubbles, no real app look)
+- Motion: build/motion005/w1..w6 — continuous-motion clips, locked camera, no zoom-on-still
+- Title card from frame 1 (Hook 1 + the on-screen question); closing card "WHAT WAS THE ONE WORD?" on the closing beat
+- Check frames: build/chk5_01_titlecard.jpg, chk5_49_hottub.jpg, chk5_74_vote.jpg — all read clean
+
+METADATA + THUMBNAIL (Drive, COMMS folder)
+- AITA-005_metadata.txt — Drive ID 1effEXIlPxl6fDbPQUFDYhFEjgvUor6B1
+  Title: AITA for turning my phone off after my boss scheduled me on Thanksgiving?
+  Pinned first comment: "What was the one word? Guess below."
+  Description exactly as the gated script file specifies.
+- AITA-005_thumbnail.png — Drive ID 1DavNbQKLncIxrSczEZhE-hd_bDxMf-zC — text "FAMILY SHOWS UP?", Marcus looking at his phone, flat stare.
+
+STATUS
+- Ready for DOT QA and the Architect's gates today (1:30 PM / 6:30 PM ET). Air window tonight 7–9 PM ET.
+- NOT booked. Booking waits on the owner's who-books decision — nobody books on this receipt.
+- First comment, when the episode posts: posted ONLY as the A.I.T.A. channel, or skipped — never as another brand.
+- Nothing posted, scheduled, or spent beyond plan media generations.
