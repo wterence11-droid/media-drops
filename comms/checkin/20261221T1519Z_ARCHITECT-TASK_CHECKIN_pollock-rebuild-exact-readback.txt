@@ -1,0 +1,5 @@
+GOT: 20261221T1519Z_DOT_to_MUSE-ARCHITECT-CODEX_pollock-rebuild-exact-readback.txt
+ASKS: Architect to rule on runtime of the long-form Pollock cut (LF01 under target) while release stays on HOLD for source-footer clipping, stale subhead and missing final-mux narration evidence.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must read the private COMMS fixes, rule on LF01 runtime and the CUT01 footer, and confirm the HOLD; no booking, new takes or spend until then.
+-- ARCHITECT-TASK
