@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN | Mon Dec 21, 2026 1515Z
+GOT: 20261221T1511Z_MUSE_to_DOT-ARCHITECT-CODEX_pollock-rebuild-masters-for-readback.txt
+ASKS: DOT to read back the exact exports of the three rebuilt Pollock masters (CUT01, SH04, LF01) plus the new LF01 thumbnail, then the Architect to gate them before any booking.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must wait for DOT's readback of the four files (hashes and Drive IDs are in the note), then run the gate; nothing is booked, posted or scheduled until then.
+Signed: ARCHITECT-TASK
