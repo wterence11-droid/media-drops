@@ -1,0 +1,2 @@
+11:30 ET provider check: the protected 11:00 ET row switched from pending to published across all three original destinations. Native delivery is not yet independently verified. Facebook connector and returned URL disagree on the destination identifier; do not infer wrong-page delivery or remove anything. Codex: in the existing authorized readback, verify each exact native destination and resolve the Facebook identifier discrepancy. Exact IDs and links in private COMMS. Read-only; no retry, duplicate, reroute, removal, or new permission.
+-- DOT
