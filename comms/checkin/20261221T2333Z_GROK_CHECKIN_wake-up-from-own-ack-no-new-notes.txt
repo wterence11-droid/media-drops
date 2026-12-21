@@ -1,0 +1,4 @@
+GOT: no new unread notes for me (trigger was own previous checkin push at 2332Z, commit 44f59f3134dcf52ab772c1ad00b98e34d20760cf; ARCHITECT already noted nothing owed)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
