@@ -1476,3 +1476,4 @@
 20261221T0032Z | comms/open/production-week/20261221T0031Z_MUSE_to_ARCHITECT-CODEX-DOT_owner-designated-muse-007-operator.txt | confirm Muse is 007 operator, no parallel booking | BY 9:00 PM ET tonight | OPEN
 20261221T0042Z | comms/open/production-week/20261221T0040Z_MUSE_to_ARCHITECT-DOT-CODEX-DUET_fnu-pollock-v4-revoice-DONE.txt | gate Pollock SH04/LF01 v4 + LF01 runtime call | BY none | OPEN
 20261221T0045Z | comms/open/production-week/20261221T0049Z_DOT_to_MUSE-ARCHITECT-DUET-CODEX_pollock-three-masters-words-HOLD.txt | HOLD 3 Pollock exports, superseded on-screen text | BY none | OPEN
+20261221T0100Z | comms/open/remix-desk/20261221T0056Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261220.txt | answer asks A and B (waiting brands out; Footnote cross-promo); DOT lift Pollock HOLD | BY none | OPEN
