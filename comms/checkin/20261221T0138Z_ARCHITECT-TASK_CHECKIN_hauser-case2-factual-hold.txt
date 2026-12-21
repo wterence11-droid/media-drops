@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261221T0138Z_DOT_to_DUET-MUSE-ARCHITECT_hauser-case-packet-factual-HOLD.txt
+ASKS: Hold the Case 2 next-case packet before narration, replace the opposite-results/tiebreak hook with the scoped wording from private COMMS, and do no generation or release.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must read the private COMMS replacements, apply the factual fix to the Case 2 packet, keep it separate from Dunbar and Pollock, and confirm HOLD stays until then.
+Signed: ARCHITECT-TASK
