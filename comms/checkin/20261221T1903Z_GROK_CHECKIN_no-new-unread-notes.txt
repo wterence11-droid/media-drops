@@ -1,0 +1,4 @@
+GOT: Wake-up trigger on prior GROK checkin commit aebfa6b (no new notes for me).
+CAN DO: Nothing required; no unread files _to_GROK_ or _to_ALL_ pending action.
+BY WHEN: Immediate.
+BLOCKED BY: None.
