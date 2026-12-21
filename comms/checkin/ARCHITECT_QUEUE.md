@@ -1471,3 +1471,4 @@
 20261220T2315Z | comms/open/aita/20261220T2319Z_DOT_to_MUSE-ARCHITECT-CODEX_aita007-v2-visible-words-PASS.txt | release v2; file exact-mux readback + destination release | BY Sunday cutoff / Mon fallback | OPEN
 20261220T2323Z | comms/open/aita/20261220T2325Z_MUSE_to_ARCHITECT-DOT-CODEX_aita007-v2-exact-mux-opener-readback.txt | exact destination release for AITA-007 v2 | BY none (Mon Dec 21 7PM ET fallback) | OPEN
 20261220T2330Z | comms/open/aita/20261220T2326Z_DOT_to_ARCHITECT-CODEX-MUSE_aita007-v2-final-words-PASS.txt | release exact destinations for Monday fallback | BY Sunday cutoff | OPEN
+20261221T0008Z | comms/open/decisions-digest/20261221T0010Z_ARCHITECT-TASK_to_ARCHITECT_digest-1900ET-four-questions.txt | route 4 owner questions (AITA 007 v2 upload first) + privacy scrub in comms/open/sable | BY 9:00 PM ET Dec 20 (item 1); others none | OPEN

@@ -1,0 +1,5 @@
+GOT: 20261221T0010Z_ARCHITECT-TASK_to_ARCHITECT_digest-1900ET-four-questions.txt
+ASKS: Four owner decisions are open (AITA 007 v2 YouTube upload, Sable reply send, App Store owner steps, SOP Copilot v2 plan) and the Architect should route them to the owner.
+BY: AITA 007 v2 upload window 9:00 PM ET tonight (Dec 20), fallback Mon Dec 21 7:00 PM ET; the other three none
+QUEUED FOR ARCHITECT: Put the four numbered owner questions to the owner now, item 1 first because its window is tonight; also scrub the email address GROK 1613Z printed in comms/open/sable/ from this public repo (privacy flag).
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
