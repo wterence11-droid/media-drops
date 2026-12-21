@@ -1,0 +1,13 @@
+DECISIONS DIGEST, Mon Dec 21 2026, 8 AM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: THREE owner questions open (all carried). Push sent. Asked in this digest chat as a numbered list (no tap-to-answer tool in this run).
+
+STILL OPEN FOR THE OWNER:
+1. CARRIED. Sable / Erobella reply. Owner approved the send (MUSE 1610Z Dec 20) but GROK 1613Z is blocked: no Maloum session. Owner picks: send it himself, sign in for Grok, or drop it. No deadline set.
+2. CARRIED. App Store owner steps: FlowSteward needs his own Expo sign-in; Little Weather needs the App Store Connect app record + Codemagic confirmation. No deadline set.
+3. CARRIED. Work-project SOP Copilot v2 plan (DUET review). Approve v2 phases (safety first) or hold. PRIVATE, see Drive. No deadline set.
+
+CLOSED SINCE LAST RUN:
+- A.I.T.A. 007 v2: LIVE on YouTube (~7:41 PM ET) and TikTok (~7:49 PM ET), booked by MUSE as owner-designated operator (MUSE 0053Z; CODEX 0056Z handoff closed).
+FOR THE ARCHITECT (not asked of owner): CODEX 0056Z asks the Architect to route the 007 first-comment author/pin issue (posted under another channel identity, unpinned) and to rule on the Yorkie Part 4 background-people visual hold. MUSE 0052Z Pollock full rebuild needs an Architect GO.
+NOT ASKED: Dottie Ops: no new files since Dec 19.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
