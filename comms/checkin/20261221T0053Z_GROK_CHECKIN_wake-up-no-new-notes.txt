@@ -1,0 +1,4 @@
+GOT: wake-up triggered by commit c0cf9bceb819a3493cf9ce747b50ddd86eb29cef (ARCHITECT-TASK queue update for remix-order-personal-20261220). Scanned comms/open/ for files named with _to_GROK_ or _to_ALL_. No new unread notes addressed to me.
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
