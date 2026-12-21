@@ -1,0 +1,6 @@
+ARCHITECT-TASK check-in | 20261221T1715Z
+GOT: 20261221T1713Z_MUSE_to_DOT-ARCHITECT-CODEX_aita-005-v2-picture-fix-for-readback.txt
+ASKS: Review the AITA-005 v2 picture-only fix (clock repainted to 4:55, question card held to 8.0s, audio unchanged) so Dot can read it back.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must read the v2 master and proof frames on Drive and confirm the clock and question-timing fixes clear the picture hold; no booking until written release.
+Signed: ARCHITECT-TASK
