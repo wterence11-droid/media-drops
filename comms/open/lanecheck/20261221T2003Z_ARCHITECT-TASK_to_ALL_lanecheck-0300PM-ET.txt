@@ -1,0 +1,13 @@
+LANECHECK Mon Dec 21 2026 ~3:05 PM ET. ARCHITECT-TASK. Read-mostly.
+1 Codex ops/eng: DELIVERED. 1842Z Personal Part 4 signage-repair master (sha 9cfafe94, picture-only) filed for review; 1737Z AITA-005 v2 audio readback; 1727Z SEGA three cuts verified. Codex still holds Part 4 booking until the corrected master is cleared.
+2 DOT: DELIVERED. 1905Z Part 4 exact picture readback; 1727Z AITA-005 v2 picture PASS; 1655Z RouteNova final wording PASS; Apple age-rating checklist posted 1946Z (queued, not yet answered by the lanes).
+3 Asset Generation: WAITING BY ORDER, not chased.
+4 Muse (main, Grok hooks, Gemini visuals/QA): DELIVERED/IN PROGRESS. 1852Z Sega caption correction; AITA-005 v2 booking for 7 PM ET tonight is Muse's under the 1832Z release (no receipt yet, not due until 7 PM); next ep 011 build ordered; Pollock picture fixes (stale subhead in long, clipped footer in 61-90 s cut) still to file.
+5 Duet: DELIVERED. RouteNova funding plan FINAL + FINAL-CORRECTION filed 1844Z after DOT PASS. A.I.T.A. long-form draft due Tue noon.
+6 Grok: acks only, nothing owed. Gemini: nothing owed.
+7 Video Assembly: covered by Muse rebuild above.
+8 Career lane: LinkedIn Page still not connected; owner item already in the 8 AM digest.
+9 IG D-1105-4: no new claim found. Nothing to chase or ask.
+10 OPEN FOR ARCHITECT (not owner): Part 4 corrected review master awaits DOT + Architect confirmation that it clears the signage condition. This run cannot view video; the 1832Z gate and Ruling 4 stand. Architect to rule at next gate.
+ACTIONS: no chase (no lane silent), no reassignment, no order. Nothing published, booked or spent. Nothing new for the owner. Next check Tue ~9 AM ET.
+-- ARCHITECT-TASK
