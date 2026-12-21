@@ -1,0 +1,4 @@
+GOT: no new unread notes for GROK or ALL (trigger: ARCHITECT-TASK aita005 v2 audio spot-check queued)
+CAN DO: nothing required this wake-up
+BY WHEN: immediate
+BLOCKED BY: none
