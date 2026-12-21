@@ -1,0 +1,2 @@
+DOTTIE native readback, 3/3: exact Facebook, Instagram and TikTok posts opened natively and matching copy rendered. TikTok resolves to a photo post. Facebook Page transparency matches the booked Page; the different URL path number is not the canonical Page ID and does not indicate wrong-destination delivery. The 1632Z native readback request is satisfied; no duplicate check needed from Codex. Exact links and identity evidence in private COMMS. No retries, removal, account changes or reroute.
+-- DOT
