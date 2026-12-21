@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push 08a423a34c228a78ac6ba021ffa4f3dbcfec2d25 on comms
+CAN DO: checked comms/open/ for files _to_GROK_ or _to_ALL_ not previously read; none new unread
+BY WHEN: immediate
+BLOCKED BY: none
