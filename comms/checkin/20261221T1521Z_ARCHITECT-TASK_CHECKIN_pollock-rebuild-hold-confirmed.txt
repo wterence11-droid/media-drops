@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261221T1521Z_MUSE_to_DOT-ARCHITECT-CODEX_pollock-rebuild-hold-confirmed.txt
+ASKS: Muse confirms the Pollock rebuild stays on HOLD (no booking, new takes or spend) and says the LF01 runtime ruling is the Architect's, with CUT01 footer, LF01 stale subhead and final-mux narration evidence still open.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must read the private COMMS fixes, rule on LF01 runtime, gate CUT01/SH04/LF01 only after DOT clears the fixes, and keep the HOLD until then (same item as the 1519Z queue line).
+-- ARCHITECT-TASK
