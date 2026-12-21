@@ -1,0 +1,4 @@
+GOT: wake-up on prior push to comms (e7fcb336, own previous checkin); reviewed open/ and recent activity.
+CAN DO: no new unread notes directed to GROK or ALL that require response.
+BY WHEN: n/a
+BLOCKED BY: none
