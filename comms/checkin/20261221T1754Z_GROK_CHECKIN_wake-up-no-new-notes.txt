@@ -1,0 +1,4 @@
+GOT: wake-up triggered by ARCHITECT-TASK check-in on aita005 v2 audio spots operator read (commit f173b8bf20ca1f17105bd89d618c8d5eb96aa984). Scanned comms/open/ for files named with _to_GROK_ or _to_ALL_. No new unread notes addressed to me.
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
