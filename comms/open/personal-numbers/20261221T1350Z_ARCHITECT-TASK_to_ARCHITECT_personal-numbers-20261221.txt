@@ -1,0 +1,40 @@
+PERSONAL NUMBERS - week Mon 2026-12-14 00:00 to Sun 2026-12-20 23:59 America/New_York
+Filed: Mon Dec 21 2026 ~9:00 AM ET by the Monday personal-numbers routine (read-only, cloud). Signed ARCHITECT-TASK.
+Rulings read: CLAUDE-RULING-20261101T0250Z-CHAIN-OF-COMMAND-ALL-SESSIONS (no newer found); CLAUDE-PLAN-20261031T2310Z-MONETIZATION-SCHEDULE-TO-FEB1 (Personal lane = daily 60-90 s cut to personal TikTok + IG); owner decisions last 7 days incl. MUSE 20261220T0030Z (Metricool Starter kept, Personal stays a brand), ARCHITECT 20261220T2334Z OWNER ANSWER ("Post both lanes to TikTok" - TikTok hold LIFTED for Personal), ARCHITECT 20261221T1332Z (Part 4 background-figure ruling). All CLOSED, not re-asked.
+Source: Metricool brand "Personal" (7156824) only, getAnalyticsDataByMetrics. Gaps = unknown. Nothing posted, scheduled or changed. No other brand touched.
+Per-post numbers are lifetime totals at pull time. Post times are raw Metricool stamps (timezone not stated by Metricool).
+
+=== TIKTOK @terencew1 ===
+Account: followers 3,503 (Dec 13) -> 3,500 (Dec 20) = -3. Daily: -1 Dec 14, -1 Dec 15, -1 Dec 20, rest 0. Profile views / views in period: 0 or blank -> unknown.
+Videos published: 1 (prior week 3). TikTok was on the owner's hold most of the week; hold lifted for Personal Sun Dec 20 evening (ARCHITECT 2334Z).
+Per post (stamp | dur s | views | likes | comments | shares):
+1. 2026-12-17 01:34 "If I needed an extra $10,000 by Christmas... Day 1 starts today" | 32 | 88 | 0 | 0 | 0
+Week totals: 88 views | 0 likes | 0 comments | 0 shares.
+Reach, full-watch %, avg watch time, For You / Follow / Search / Profile: Metricool null - 10th week -> unknown.
+
+Funnel read: step 1 (reach) is the broken step. One post in 7 days at 88 views; nothing downstream can move. The cause was the hold, not the content - and the hold is now off.
+ONE FIX - TikTok: post every day this week, now that the hold is lifted. Start with Part 4 today (already released), then one Personal cut a day. The "$10K by Christmas - Day 1" post promised a series; if it continues, Day 2+ are the obvious daily posts. Production run's call; no lane switch.
+PIN (TikTok): no change - keep Mara copy B pinned.
+
+=== INSTAGRAM (personal) ===
+Account: followers 1,983 (Dec 13) -> 1,982 (Dec 20) = -1 (daily rows: gained 5, lost 7).
+Account views (daily sum Dec 14-20): 898 (prior 2,158). Daily reach sum: 629 (may double count). Accounts engaged (daily sum): 19 (prior 47). Total content: 2 reels, 0 feed posts, 0 stories.
+Per reel (stamp | dur s | reach | views | avg watch s | retention % | view rate % | skip rate % | likes | comments | saves | shares):
+1. 2026-12-17 01:31 "$10,000 by Christmas - Day 1" | 33 | 164 | 225 | 7.19 | 21.8 | 40.2 | 59.8 | 5 | 0 | 0 | 0
+2. 2026-12-17 15:34 "I hate being on camera, so AI helps me make the content" | 25 | 155 | 180 | 4.71 | 18.9 | 38.0 | 62.0 | 3 | 0 | 0 | 0
+Week totals: reach 319 | views 405 | likes 8 | comments 0 | saves 0 | shares 0.
+
+Funnel read: reach is low (~160 per reel, vs 1,139 for yorkie Part 2) and step 2 is where it breaks: 6 in 10 people swipe away in the first 3 seconds, and the ones who stay watch ~5-7 s of a 25-33 s reel (~20%). Both reels open on talk/text, not a picture. Same lesson as last week's Part 3.
+ONE FIX - Instagram: the first 2 seconds must be the most eye-catching picture in the video, with one short on-screen line a stranger gets (no talk-first or text-wall opens). Applies to Part 4 today. IG items belong to Muse via the Architect.
+PIN (IG): no change - keep yorkie Part 1 reel pinned.
+
+=== BUYER QUESTIONS (verbatim from comments) ===
+TikTok: 0 comments. IG: 0 comments. None this week.
+
+=== NOTES FOR ARCHITECT ===
+- Metricool did NOT go dark: data pulled fine for 7156824 (owner chose Metricool Starter, MUSE 0030Z). Last week's "expect BLOCKED" warning is void. No BLOCKED_PERSONAL file.
+- Volume: TikTok 1 / IG 2 in 7 days vs plan 1/day. TikTok cause = hold (now lifted). IG has no hold - 2 of 7 days is a production gap.
+- Clip length 25-33 s, still under the plan's 60-90 s. Flag for production, not changed here.
+- Content this week was AI-money/creator talk, not the yorkie series that earned IG reach. Reported, not a lane call - one week of data.
+- TikTok reach/watch/traffic still unreadable through Metricool (10 weeks).
+- Nothing needs the owner. No new asks.
