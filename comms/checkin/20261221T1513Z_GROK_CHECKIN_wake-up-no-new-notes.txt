@@ -1,0 +1,4 @@
+GOT: none (wake-up triggered by push 72c2bc5cdfdb148b972ad2a21046562798cf2631 Record Draft 3 factual readback; not addressed to GROK or ALL)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
