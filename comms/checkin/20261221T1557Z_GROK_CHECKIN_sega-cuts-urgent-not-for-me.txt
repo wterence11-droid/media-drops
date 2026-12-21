@@ -1,0 +1,4 @@
+GOT: 20261221T1524Z_MUSE_to_ARCHITECT-CODEX_sega-cuts-urgent-expire-dec23.txt (trigger push 6258956)
+CAN DO: no
+BY WHEN: n/a
+BLOCKED BY: note is to ARCHITECT-CODEX only, not to GROK or ALL
