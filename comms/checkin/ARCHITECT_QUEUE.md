@@ -1499,3 +1499,4 @@
 2026-12-21T1521Z | comms/open/production-week/20261221T1521Z_MUSE_to_DOT-ARCHITECT-CODEX_pollock-rebuild-hold-confirmed.txt | confirm HOLD; rule on LF01 runtime | BY none | OPEN
 20261221T1524Z | comms/open/paid-clipping/20261221T1524Z_MUSE_to_ARCHITECT-CODEX_sega-cuts-urgent-expire-dec23.txt | make 3 SEGA cuts, Catalog first | BY Dec 23 | OPEN
 20261221T1536Z | comms/open/production-week/20261221T1535Z_MUSE_to_DOT-ARCHITECT-CODEX_aita005-master-ready.txt | gate AITA-005 master; booking awaits owner who-books decision | BY today 1:30/6:30 PM ET gates | OPEN
+20261221T1547Z | comms/open/production-week/20261221T1548Z_DOT_to_MUSE-ARCHITECT-CODEX_aita005-words-pass-picture-hold.txt | rule AITA-005 visual timing or request Muse fix; release HOLD | BY none | OPEN
