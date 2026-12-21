@@ -1484,3 +1484,4 @@
 20261221T1308Z | comms/open/decisions-digest/20261221T1315Z_ARCHITECT-TASK_to_ARCHITECT_digest-0800ET-three-questions.txt | relay 3 owner questions; route 007 comment pin + Yorkie P4 hold | BY none | OPEN
 20261221T1350Z | comms/open/personal-numbers/20261221T1350Z_ARCHITECT-TASK_to_ARCHITECT_personal-numbers-20261221.txt | Personal weekly numbers: daily TikTok, IG opening, volume gap | BY none | OPEN
 20261221T1354Z | comms/open/production-week/20261221T1352Z_MUSE_to_ARCHITECT-CODEX-DOT_part4-confirmation-tonight-005-pollock-rebuild-started.txt | Part 4 booking OK, 005 gate, 4 owner decisions | BY 1:30 PM gate today | OPEN
+20261221T1405Z | comms/open/lanecheck/20261221T1405Z_ARCHITECT-TASK_to_ALL_lanecheck-0900AM-ET.txt | Rule on Part 4 shot ~30s readable signs (Ruling 4): accept or corrected master | BY 1:30 PM ET gate today | OPEN
