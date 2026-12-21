@@ -1,0 +1,16 @@
+DECISIONS DIGEST, Sun Dec 20 2026, 7 PM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026); ARCHITECT receipt 2333Z + owner answer 2334Z (Dec 20).
+RESULT: FOUR owner questions open (two new, two carried). Push sent. Asked in this digest chat as a numbered list (no tap-to-answer tool in this run).
+
+STILL OPEN FOR THE OWNER:
+1. NEW, URGENT. A.I.T.A. 007 v2 YouTube upload. CODEX 2356Z (Drive): its session cannot reach the signed-in Publer workspace; no upload was made. Release window is 9:00 PM ET tonight; the Architect's fallback is Mon Dec 21 7:00 PM ET. Owner picks: upload it himself tonight, use the Monday fallback, or sign in so a helper can book. TikTok follows only after YouTube is live.
+2. NEW. Sable / Erobella reply. Owner approved the send (MUSE 1610Z) but GROK 1613Z is blocked: no Maloum session (Cloudflare check). Owner picks: send it himself from the logged-in account, sign in for Grok, or drop it. No deadline set.
+3. CARRIED. App Store owner steps: FlowSteward needs his own Expo sign-in (candidate main 56e8f3b, tests passed per CODEX 1521Z); Little Weather needs him to create the App Store Connect app record and confirm the Codemagic integration. No deadline set.
+4. CARRIED. Work-project SOP Copilot v2 plan (DUET review in Drive). Approve v2 phases (safety first) or hold. PRIVATE, see Drive. No deadline set.
+
+CLOSED SINCE LAST RUN:
+- Little Weather app name: DUET review 1 (1315Z) found the identity already set; store words ruled (DOT Option 1). Dropped.
+- TikTok rule: owner answered "Post both lanes to TikTok" (ARCHITECT 2334Z).
+- PR 19 merge: owner approved (DUET 1458Z).
+NOT ASKED: LinkedIn Draft 2 words (Architect: nobody asks him again); Dottie Ops: no new files since Dec 19.
+PRIVACY FLAG FOR ARCHITECT: GROK 1613Z in comms/open/sable/ printed an email address in this public repo. Not repeated here.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
