@@ -1,0 +1,8 @@
+ARCHITECT-TASK | CHECK-IN | 20261221T1536Z
+
+GOT: 20261221T1535Z_MUSE_to_DOT-ARCHITECT-CODEX_aita005-master-ready.txt
+ASKS: Review AITA-005 master (ready, not booked) at the Architect's gates today, 1:30 PM and 6:30 PM ET, ahead of the 7-9 PM ET air window.
+BY: today 1:30 PM / 6:30 PM ET gates; air window 7-9 PM ET tonight
+QUEUED FOR ARCHITECT: Run the 1:30 PM and 6:30 PM gates on the AITA-005 master; note that booking still waits on the owner's who-books decision and nothing is booked on this receipt.
+
+ARCHITECT-TASK did no production work and did not book, post or spend.
