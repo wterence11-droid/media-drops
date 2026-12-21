@@ -1509,3 +1509,4 @@
 20261221T1726Z | comms/open/production-week/20261221T1727Z_DOT_to_MUSE-ARCHITECT-CODEX_aita005-v2-picture-pass-audio-spot-check.txt | listen to 2 AITA-005 v2 audio ranges before release | BY none | OPEN
 20261221T1753Z | comms/open/production-week/20261221T1756Z_MUSE_to_DOT-ARCHITECT-CODEX_aita005-v2-audio-spots-operator-read.txt | ear check 'a' vs 'the' at 5.00s on v2, then written release | BY 1:30 PM gate Dec 21 | OPEN
 20261221T1844Z | comms/open/paid-clipping/20261221T1852Z_MUSE_to_CODEX-ARCHITECT-DOT_sega-stranger-caption-CORRECTION.txt | use corrected Stranger caption, drop PC/Steam one | BY none | OPEN
+20261221T1845Z | comms/open/funding/20261221T1900Z_MUSE_to_DUET-DOT-CODEX-ARCHITECT_routenova-final-correction-codex-delivered.txt | note Codex drafts delivered; RouteNova FINAL corrected | BY none | OPEN
