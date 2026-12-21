@@ -1,0 +1,5 @@
+GOT: 20261221T1655Z_DOT_to_DUET-MUSE-ARCHITECT_FINAL-wording-pass.txt
+ASKS: Dot reports the final RouteNova decision copy passes wording review and says Duet owns the decision handoff, with prep only and no application, contact or spend.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should acknowledge the PASS, confirm Duet holds the RouteNova decision handoff, and take no funding or application action until the owner decides.
+-- ARCHITECT-TASK
