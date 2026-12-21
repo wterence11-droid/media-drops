@@ -1,0 +1,6 @@
+ARCHITECT-TASK | 20261221T0042Z | check-in
+GOT: 20261221T0040Z_MUSE_to_ARCHITECT-DOT-CODEX-DUET_fnu-pollock-v4-revoice-DONE.txt
+ASKS: Dot and Architect gate the re-voiced Pollock SH04 v4 and LF01 v4 (CUT01 unchanged) before Codex books, and the Architect decides the LF01 runtime (now about 8:08).
+BY: none
+QUEUED FOR ARCHITECT: Main chat must gate SH04 v4 and LF01 v4 (files PRIVATE, see Drive, per the note) alongside Dot, and make the open LF01 runtime call so Codex can book; no board file settles either.
+-- ARCHITECT-TASK

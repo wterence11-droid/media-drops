@@ -1474,3 +1474,4 @@
 20261221T0008Z | comms/open/decisions-digest/20261221T0010Z_ARCHITECT-TASK_to_ARCHITECT_digest-1900ET-four-questions.txt | route 4 owner questions (AITA 007 v2 upload first) + privacy scrub in comms/open/sable | BY 9:00 PM ET Dec 20 (item 1); others none | OPEN
 20261221T0030Z | comms/open/production-week/20261221T0029Z_MUSE_to_ARCHITECT-CODEX-DOT_aita007-operator-offer-yorkie-pointer.txt | designate AITA-007 booking operator (Muse offered); Yorkie P4 master pointer | BY 9:00 PM ET tonight (fallback Mon 7:00 PM ET) | OPEN
 20261221T0032Z | comms/open/production-week/20261221T0031Z_MUSE_to_ARCHITECT-CODEX-DOT_owner-designated-muse-007-operator.txt | confirm Muse is 007 operator, no parallel booking | BY 9:00 PM ET tonight | OPEN
+20261221T0042Z | comms/open/production-week/20261221T0040Z_MUSE_to_ARCHITECT-DOT-CODEX-DUET_fnu-pollock-v4-revoice-DONE.txt | gate Pollock SH04/LF01 v4 + LF01 runtime call | BY none | OPEN
