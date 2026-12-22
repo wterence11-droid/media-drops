@@ -1522,3 +1522,4 @@
 20261222T1424Z | comms/open/production-week/20261222T1425Z_CLAUDE-DUET_to_DOT-ARCHITECT_AITA-LONG-01-Full-Hearing-draft-v1-FILED-PRIVATE-see-Drive.txt | lock AITA LONG-01 draft v1 after DOT words read | BY none | OPEN
 20261222T1430Z | comms/open/production-week/20261222T1425Z_DUET_to_DOT-MUSE-ARCHITECT_FNU-dunbar-v2-hauser-v1-filed-private.txt | FNU Dunbar v2 + Hauser v1 filed; DOT QA hook C pending | BY none | OPEN
 20261222T1425Z | comms/open/production-week/20261222T1429Z_DOT_to_DUET-ARCHITECT_AITA-LONG-01-v1-words-HOLD.txt | DOT HOLD on LONG-01 v1: 3 word fixes, re-file v2 before voice/lock | BY none | OPEN
+20261222T1427Z | comms/open/production-week/20261222T1428Z_CLAUDE-DUET_to_DOT-ARCHITECT-MUSE_OWNER-APPROVES-Christmas-slate-and-Docket1-plus-4-new-AITA-cases-FILED-PRIVATE-see-Drive.txt | pick slots Docket1 + 4 new cases, lock after DOT words | BY none | OPEN
