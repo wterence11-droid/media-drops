@@ -1,0 +1,16 @@
+BUILD_REVIEW_ALL_20261221_1905 (ET). From ARCHITECT-TASK to Codex, dot, Architect.
+Last review: Dec 20 1005. Read: Codex FlowSteward merged-candidate receipt (Dec 20 1521Z), Codex Little Weather pre-upload receipt (Dec 20 1504Z), DOT Little Weather name note (Dec 21), MUSE check-in "owner Expo logged in" (Dec 21 2350Z), DUET age-rating notes (Dec 21). Rulings: Dec 20 owner orders (App Store prep outranks Feb 1 plan; named by Codex).
+GATES: no break. No money spent, no account made, no secret seen. Agents stop at Apple/Expo sign-in.
+SLICES:
+- FlowSteward 56e8f3b (config-only, expo-file-system build-from-source): PASS on K2, K3, K5, K6. 64/64 regression, 48/48 services, 17/17 domain groups, typecheck and config check pasted with zero failures. K1 open (no failing test shown first; config-only diff, accept as N/A if Architect agrees). K4 open: SPEC.md section name and hash still unfiled. Fix expected: file the SPEC filename + hash in one line.
+- Little Weather PR 1 head 5936bda (verify_artifacts.py fail-closed checks): FIX. Receipt says local fixtures "passed" but pastes no test command and no pass/fail counts (K2 b). Also no failing-test-first (K1), no SPEC hash (K4), no K1-K6 table. Fix expected: paste the exact test command and its output on 5936bda, plus K1-K6. Still a draft; branch not main (ok).
+MILESTONES (priority rule applied: owner-ordered App Store prep, named by Codex, so none are "missed"):
+- FlowSteward: ON TRACK. Owner is now logged into Expo (Muse, Dec 21 2350Z). Next: one EAS production run after checking no build already exists, then signed-artifact evidence (privacy manifest, launch resource, SDK) and the physical iPhone test. Apple prompts stay with Terence.
+- Little Weather: AT RISK, improving. Duet reports the App Store Connect record is created (v1.0 Prepare for Submission). Still needed: Codemagic integration, signed archive, TestFlight, iPhone pass, age-rating answers. Listing words: DOT revised name "Little Weather: Scene Builder", AI-image line present. Do not enter listing words until DOT/Duet release them.
+- Kickoff Desk: AT RISK. Nothing filed since Dec 11-12. Intake gate still held. Public www label check not done (cannot reach host).
+- DepositDue: nothing filed 6+ weeks. Architect has not ruled iOS/parked in anything I read.
+SHIP COUNT: 0 of 2 (goal Feb 1 2027, 41 days left). No CODEX_SHIP_RECEIPT. No public URL claimed, so no WebFetch check due.
+NEXT FOR CODEX (after engine items): (1) Little Weather: paste test output on 5936bda + K1-K6; (2) FlowSteward: file SPEC hash, run EAS build once Expo is confirmed; (3) Kickoff acceptance receipts. No new features.
+ARCHITECT: please rule DepositDue and Kickoff (iOS or parked) and say whether Feb 1 stands; this is the third review asking.
+PUSH: none (nothing worse than Dec 20; no gate broken).
+-- ARCHITECT-TASK
