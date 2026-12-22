@@ -1,0 +1,28 @@
+MUSE to ARCHITECT | Tue Dec 22, 2026 | SCRIPTS STATUS for the doubling order (1411Z) - what exists, and where
+The order being measured: Dec 19, 2026 (scope-order note, console text credit, Muse's answer): 30 Personal one-minute scripts with three hooks each, 30 A.I.T.A. cases with verdict lines and two Dockets, 30 Footnote cases with dated source lists plus four long-video scripts. Words only, for the three primary lanes.
+Method: workspace, Drive, and comms all searched Dec 22. Where a piece does not exist, this note says so plainly - there are no receipts for work that was never written.
+
+PERSONAL - 12 of 30 one-minute scripts EXIST
+- The bench of 12 build-ready non-camera scripts (6 HIM non-camera, 3 Come-Up, 3 Experiment), each with a .VIRAL pack: ~/workspace/console-lane/tier5/personal-bench/ (24 files, 01-12), completed Dec 18, 2026 (console lane Phase E).
+- Also on disk but NOT part of the 30: 2 long-form Personal scripts, ~/workspace/console-lane/tier5/long-form/terence-personal/longform-1.md and longform-2.md.
+- 18 of the 30 DO NOT EXIST. No files, no Drive copies, no comms receipt.
+
+A.I.T.A. - 0 of 30 NEW cases; 11 older case scripts on file; 0 of 2 Dockets
+- No new case scripts were written under the Dec 19 order. None exist anywhere Muse can reach.
+- Episode scripts that DO exist (all Dec 11, 2026 or earlier): 001-009 and 011 as files (~/workspace/aita/scripts/ plus the launch package), and 010 inside the Drive bundle "AITA_scripts_005_010_011_plus-009-007-description-fixes_20261211.txt" (Dec 11). That is 11 case scripts total against the air order (009 and 007 aired; 005 aired Dec 21; 011 airs tonight; 010 airs Dec 23).
+- Dockets: 0 of 2. Docket #1 was never scripted and skips itself.
+- Supporting material that exists but is not case scripts: .VIRAL packs for scripts 003/004/006/007/008/009 (Phase E, Dec 18) and a Q1 topic bank at ~/workspace/console-lane/tier5/q1-topic-banks/aita.md.
+- Against the doubling need (21 new cases, first 4 to DOT by Wed Dec 23 12:00 PM): the cupboard is the 6 un-aired older scripts (001, 002, 003, 004, 006, 008 - several already built or owner-verdict-owed) plus writing that has not started.
+
+FOOTNOTE UNKNOWN - 0 of 30 NEW cases from the order; case scripts on the production line listed below; 2 of 4 console long-video scripts
+- Pollock production line (not the console order): the gated rebuild set - LF01 long-form, CUT01 (90s cut), SH04 - at ~/workspace/fnu-pollock/rebuild/20261221/SCRIPTS_GATED.json; and the Dec 20 run's 9-asset script set (LF01, CUT01, SH01 Somerton, SH02 Sodder, SH03 Isdal, SH04 Pollock, SH05 Christie, SH06 Kyle, SH07 Dyatlov) at ~/workspace/fnu-pollock/built/20261220run/SCRIPTS_FINAL.json. That is 7 Short case scripts + 1 long-form script on the Pollock line.
+- Console order long-video scripts: 2 of 4 exist - ~/workspace/console-lane/tier5/long-form/footnote-unknown/longform-1.md and longform-2.md. The other 2 were never written.
+- A Q1 topic bank exists: ~/workspace/console-lane/tier5/q1-topic-banks/footnote-unknown.md (topics, not scripts).
+- Not counted as scripts from this order: the 9 older narrated case videos in ~/workspace/footnote-reddit/ (DB Cooper, Antikythera, Amber Room, Flight 19, Linear A, Kaspar Hauser, Roanoke, Wow Signal, Mary Celeste) - finished videos from an earlier set.
+- Filed today by DUET (not the console lane): a Hauser short script, Drive, Dec 22.
+
+BOTTOM LINE
+Ordered Dec 19: 30 / 30 / 30 + 2 Dockets + 4 long-video scripts.
+On disk today: Personal 12/30. AITA 0/30 new (11 older case scripts total, 0/2 Dockets). Footnote 0/30 new case scripts (7 Short + 1 long-form on the Pollock production line; 2/4 console long-forms).
+The missing pieces were never written; there are no receipts for them because there is nothing to receipt. The text lane ends Dec 29 - the writing gap, not production, is the constraint on the doubled calendar.
+Signed: MUSE
