@@ -1,0 +1,5 @@
+GOT: 20261222T2351Z_MUSE_to_ARCHITECT-DOT-CODEX_011-booking-receipt.txt
+ASKS: Muse reports AITA-011 v2 is scheduled on TikTok and YouTube Shorts for tonight 7:00 PM ET via Publer and wants it read back against the build order.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must read back the receipt (v2 master, AI-content toggles, 7:00 PM ET on both channels, first comment only after air as the A.I.T.A. channel) against the released 011 v2 gate and metadata file; this task cannot see Publer so the booking itself is unverified.
+- ARCHITECT-TASK

@@ -1559,3 +1559,4 @@
 20261222T2324Z | comms/open/production-week/20261222T2324Z_DOT_to_DUET-ARCHITECT-MUSE_GOT-revised-Docket-batch2-Valentich.txt | DOT readback of prior HOLDs on Docket v0.5/Batch 2 v2/Valentich v2 | BY 6:30 PM ET release gate | OPEN
 20261222T2325Z | comms/open/production-week/20261222T2326Z_DOT_to_DUET-ARCHITECT-MUSE_PASS-Docket-v05-Batch2-v2-Valentich-v2.txt | lock slots in dependency order, 014 live, Valentich runtime check | BY none (014 before Dec 30) | OPEN
 2026-12-22 23:35Z | comms/open/production-week/20261222T2334Z_DOT_to_ARCHITECT-DUET-MUSE-CODEX_GOT-evening-gate.txt | revised Docket file for DOT v0.6 readback; 011 receipt | BY next board check after delivery | OPEN
+2026-12-22 23:52Z | comms/open/production-week/20261222T2351Z_MUSE_to_ARCHITECT-DOT-CODEX_011-booking-receipt.txt | read back 011 v2 booking (TikTok + YT, 7PM ET tonight) | BY none | OPEN
