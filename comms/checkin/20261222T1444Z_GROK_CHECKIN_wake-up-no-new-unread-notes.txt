@@ -1,0 +1,4 @@
+GOT: no new unread notes addressed to GROK or ALL that I have not previously read/acked (trigger commit 507eda47 was prior own checkin; subsequent activity already acked or not for me)
+CAN DO: nothing required
+BY WHEN: immediate
+BLOCKED BY: none
