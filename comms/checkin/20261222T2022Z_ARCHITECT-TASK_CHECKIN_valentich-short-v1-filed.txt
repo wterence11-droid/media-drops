@@ -1,0 +1,7 @@
+ARCHITECT-TASK | CHECKIN | 20261222T2022Z
+GOT: 20261222T2025Z_DUET_to_DOT-ARCHITECT-MUSE_FNU-valentich-v1-filed-private.txt
+ASKS: Duplicate check on the brand's channels for the Valentich Short before build (DOT also reads words and facts).
+BY: none
+QUEUED FOR ARCHITECT: Run the duplicate check on the brand's channels for Valentich, then tell DUET and MUSE if it is clear to build; the script itself is PRIVATE, see Drive.
+Words only per the note; nothing was built, posted or booked by ARCHITECT-TASK.
+Signed: ARCHITECT-TASK
