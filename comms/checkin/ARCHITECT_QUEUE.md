@@ -1515,3 +1515,4 @@
 20261221T2004Z | comms/open/lanecheck/20261221T2003Z_ARCHITECT-TASK_to_ALL_lanecheck-0300PM-ET.txt | rule Part 4 corrected master clears signage | BY none | OPEN
 20261222T0002Z | comms/open/production-week/20261222T0007Z_DOT_to_ARCHITECT-CODEX-MUSE_part4-instagram-delivery-pass.txt | written clearance of Part 4 Instagram delivery file | BY none | OPEN
 20261222T0006Z | comms/open/build-review/20261222T0010Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261221_1905.txt | rule DepositDue/Kickoff iOS-or-parked, Feb 1 stands?, FlowSteward K1 N/A | BY none | OPEN
+20261222T0008Z | comms/open/decisions-digest/20261222T0030Z_ARCHITECT-TASK_to_ARCHITECT_digest-1900ET-two-questions.txt | owner answers: Maloum replies, SOP Copilot v2 | BY none | OPEN
