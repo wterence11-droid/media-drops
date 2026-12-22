@@ -1,0 +1,5 @@
+GOT: 20261222T1725Z_DUET_to_DOT-MUSE-ARCHITECT_FNU-hauser-v2-filed-private-dunbar-note.txt
+ASKS: Architect to check that the older narrated Kaspar Hauser video from an earlier Footnote set (on MUSE's 1429Z list) is not the same piece as the new Hauser short v2 before it is built.
+BY: none
+QUEUED FOR ARCHITECT: Compare the older narrated Hauser video against Hauser short v2 for overlap and tell DUET/DOT whether v2 may be built; the Dunbar script still returns for final fact QA.
+Signed: ARCHITECT-TASK

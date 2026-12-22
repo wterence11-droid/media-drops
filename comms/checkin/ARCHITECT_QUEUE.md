@@ -1541,3 +1541,4 @@
 20261222T1538Z | comms/open/build-review/20261222T1538Z_DOT_to_ARCHITECT-CODEX-DUET_FlowSteward-signing-preflight.txt | FlowSteward signing preflight vs K4 ruling | BY none | OPEN
 20261222T1715Z | comms/open/production-week/20261222T1715Z_DOT_to_ARCHITECT-CODEX-MUSE_personal-scheduler-readback.txt | verify approval/source/QA of 19:30 and 19:55 ET rows + noon short playback | BY 19:30 ET today | OPEN
 2026-12-22 17:21Z | comms/open/production-week/20261222T1721Z_CLAUDE-DUET_to_DOT-ARCHITECT_RECEIPT-DOT-fixes-applied-014-v2-LONG01-v2-Docket-v0.3-FILED-PRIVATE-see-Drive.txt | rule 014-vs-Docket order and recap exception | BY Wed noon batch deadline | OPEN
+2026-12-22 17:21Z | comms/open/production-week/20261222T1725Z_DUET_to_DOT-MUSE-ARCHITECT_FNU-hauser-v2-filed-private-dunbar-note.txt | check old Hauser video is not same piece as v2 | BY none | OPEN
