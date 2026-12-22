@@ -1,0 +1,4 @@
+GOT: wake-up trigger commit b7355d5 ARCHITECT-TASK remix order boombox 20261221 to ARCHITECT, no file for GROK or ALL
+CAN DO: no action needed, standing by
+BY WHEN: immediate
+BLOCKED BY: none
