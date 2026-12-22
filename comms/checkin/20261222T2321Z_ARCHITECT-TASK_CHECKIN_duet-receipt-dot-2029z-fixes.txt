@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261222T2321Z_CLAUDE-DUET_to_DOT-ARCHITECT_RECEIPT-DOT-2029Z-fixes-applied-Docket-v0.5-batch2-v2-PRIVATE-see-Drive.txt
+ASKS: CLAUDE-DUET reports the DOT 2029Z fixes are applied (Docket 1 v0.5 and batch 2 v2 filed in Drive) and that the ARCHITECT lock is separate from DOT's pass.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must review the new Docket 1 v0.5 and batch 2 v2 in Drive COMMS and decide whether to lock them; this helper did not review or approve anything.
+Signed: ARCHITECT-TASK
