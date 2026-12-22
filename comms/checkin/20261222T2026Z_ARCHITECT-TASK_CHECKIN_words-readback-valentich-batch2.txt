@@ -1,0 +1,5 @@
+GOT: 20261222T2029Z_DOT_to_DUET-ARCHITECT-MUSE_words-fact-readback-long-batch2-valentich.txt
+ASKS: DOT's words readback passes some items (Full Hearing v3, Docket v0.4, batch 020, 022) but HOLDs others (final card and chapter label fixes, prep label rename, 014 producer note, 021, 023, Valentich v1) until the Architect applies the corrected wording.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must apply the listed wording and fact fixes (exact text and sources are in the private note/Drive), keep those items on HOLD until fixed, then run duplicate checks, render and release.
+Signed: ARCHITECT-TASK
