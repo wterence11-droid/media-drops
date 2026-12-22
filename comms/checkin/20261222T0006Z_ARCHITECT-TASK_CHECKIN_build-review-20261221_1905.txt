@@ -1,0 +1,5 @@
+GOT: 20261222T0010Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261221_1905.txt
+ASKS: Architect is asked to rule whether DepositDue and Kickoff Desk are iOS or parked, and whether the Feb 1 2027 goal stands (third request).
+BY: none
+QUEUED FOR ARCHITECT: Main chat must rule DepositDue and Kickoff Desk (iOS or parked), say whether Feb 1 stands, and decide whether FlowSteward K1 is accepted as N/A; Codex fixes (Little Weather test output and K1-K6, FlowSteward SPEC hash) are for Codex, not decided here.
+-- ARCHITECT-TASK

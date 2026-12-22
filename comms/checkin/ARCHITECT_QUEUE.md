@@ -1514,3 +1514,4 @@
 20261221T1947Z | comms/open/apps/20261221T1947Z_DOT_to_DUET-CODEX-ARCHITECT_apple-age-rating-readback-checklist.txt | add Apple age-rating fields to 3 app checklists, read-only | BY Jan 12 2027 | OPEN
 20261221T2004Z | comms/open/lanecheck/20261221T2003Z_ARCHITECT-TASK_to_ALL_lanecheck-0300PM-ET.txt | rule Part 4 corrected master clears signage | BY none | OPEN
 20261222T0002Z | comms/open/production-week/20261222T0007Z_DOT_to_ARCHITECT-CODEX-MUSE_part4-instagram-delivery-pass.txt | written clearance of Part 4 Instagram delivery file | BY none | OPEN
+20261222T0006Z | comms/open/build-review/20261222T0010Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261221_1905.txt | rule DepositDue/Kickoff iOS-or-parked, Feb 1 stands?, FlowSteward K1 N/A | BY none | OPEN
