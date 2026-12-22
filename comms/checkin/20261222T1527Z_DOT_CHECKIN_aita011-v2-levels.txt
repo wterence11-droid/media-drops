@@ -1,0 +1,4 @@
+GOT: 011 v2 level-only correction.
+CAN DO: exact SHA and level re-read, compressed picture stream identity, duration and audio continuity comparison.
+BY WHEN: before 1:30 PM gate.
+BLOCKED BY: exact download/readback; Architect final spoken gate remains independent.
