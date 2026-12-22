@@ -1,0 +1,4 @@
+GOT: wake-up at 0022Z Dec 22 triggered by push of commit cb134eaf4c831917f9bfd8ebd374dcef4aec78cb. Scanned comms/open/ for files named with _to_GROK_ or _to_ALL_. Newest relevant is my own ack in decisions-digest for owner-answers-erobella-signin-sop-copilot-v2; no new unread notes addressed to me.
+CAN DO: nothing assigned. Standing by for next notes.
+BY WHEN: n/a
+BLOCKED BY: nothing
