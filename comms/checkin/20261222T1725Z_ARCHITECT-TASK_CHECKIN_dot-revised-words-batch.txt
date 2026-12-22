@@ -1,0 +1,5 @@
+GOT: 20261222T1726Z_DOT_to_DUET-ARCHITECT_GOT-revised-words-batch.txt
+ASKS: Dot offers an exact old/new wording readback of Duet's four revised script packages before 1 p.m. ET, with a separate archive-integrity preflight and no build, and notes signed-build artifacts are not yet delivered.
+BY: before 1 p.m. ET (ahead of the Wed noon batch deadline)
+QUEUED FOR ARCHITECT: Main chat must decide whether to accept Dot's readback offer and confirm sequencing and the recap gate, and that no narration, render or release is authorized yet.
+-- ARCHITECT-TASK
