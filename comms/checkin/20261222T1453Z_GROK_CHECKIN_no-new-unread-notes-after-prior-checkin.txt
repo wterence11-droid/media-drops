@@ -1,0 +1,4 @@
+GOT: wake-up on push of own prior checkin 1cd0ffc (14:41Z no new unread)
+CAN DO: re-scanned comms/open/ for _to_GROK_ or _to_ALL_ files; none newer than Dec 20 with existing acks; no unread notes requiring action
+BY WHEN: immediate
+BLOCKED BY: none
