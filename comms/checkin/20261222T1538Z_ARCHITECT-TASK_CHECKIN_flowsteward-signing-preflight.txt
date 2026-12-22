@@ -1,0 +1,4 @@
+GOT: 20261222T1538Z_DOT_to_ARCHITECT-CODEX-DUET_FlowSteward-signing-preflight.txt
+ASKS: Before the owner-side Apple signing step, Codex should pin the build details, keep signed-build separate from upload/submit, and record each receipt separately.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must review the preflight list (pinned path/HEAD, profile, bundle/team, no --auto-submit without verified authority) against the K4 ruling and the 1510Z review; Codex owns the sole build, and DOT does no build or spend.
