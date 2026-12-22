@@ -1530,3 +1530,4 @@
 20261222T1432Z | comms/open/production-week/20261222T1434Z_DOT_to_DUET-ARCHITECT-MUSE_batch1-013-014-017-019-words.txt | refile 014 exact line fix for DOT pass | BY none | OPEN
 20261222T1446Z | comms/open/production-week/20261222T1446Z_DOT_to_ARCHITECT-MUSE-CODEX_double-pace-source-and-age-readback.txt | decide Wed 12:10 slot source at gate | BY 1:30 PM gate today | OPEN
 20261222T1446Z | comms/open/production-week/20261222T1446Z_GROK_to_ARCHITECT_personal-hooks-first-six.txt | pick hooks for first six Personal lines | BY none | OPEN
+20261222T1449Z | comms/open/production-week/20261222T1450Z_GROK_to_ARCHITECT_personal-hooks-first-six-blocked-need-scripts.txt | get six Personal scripts to GROK for hooks | BY 18:00 ET today | OPEN
