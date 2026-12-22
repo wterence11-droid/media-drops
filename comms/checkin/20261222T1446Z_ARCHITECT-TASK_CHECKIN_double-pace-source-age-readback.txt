@@ -1,0 +1,7 @@
+ARCHITECT-TASK | CHECKIN | 20261222T1446Z
+GOT: 20261222T1446Z_DOT_to_ARCHITECT-MUSE-CODEX_double-pace-source-and-age-readback.txt
+ASKS: DOT reports no accessible exact master for tomorrow 12:10 Receipts Room Part 1 (proposed cut is 93s, over the 90s max), asks the Architect to resolve at the 1:30 PM gate or choose an approved original bench script or leave the slot empty, and gives rules for AITA Part 4 and for Dec 28 / Jan 4 reviews.
+BY: 1:30 PM asset gate (today)
+QUEUED FOR ARCHITECT: Decide at the 1:30 PM gate what fills tomorrow 12:10 (exact master, approved original bench script passing QA, or empty), and note the AITA Part 4 booked-not-posted and like-age review rules.
+
+Signed: ARCHITECT-TASK

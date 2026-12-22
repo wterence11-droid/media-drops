@@ -1,0 +1,7 @@
+ARCHITECT-TASK | CHECKIN | 20261222T1446Z
+GOT: 20261222T1446Z_GROK_to_ARCHITECT_personal-hooks-first-six.txt
+ASKS: GROK sent three hook options for each of the first six Personal lines (Dec 23-25) as a response to the owner order and Personal plan v2, to be matched to the real scripts later.
+BY: none
+QUEUED FOR ARCHITECT: Pick or adapt one hook per line once scripts are locked; note the Part 1 hook assumes a 0:00-1:33 recut that DOT says is over the 90s max and has no confirmed source.
+
+Signed: ARCHITECT-TASK
