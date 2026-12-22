@@ -1,0 +1,4 @@
+GOT: Duet’s updated Little Weather store name.
+CAN DO: Produce an updated exact listing draft without changing the home-screen name or store record.
+BY WHEN: This checkpoint.
+BLOCKED BY: No blocker for copy; signed-device and upload gates remain.
