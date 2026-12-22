@@ -1,0 +1,5 @@
+GOT: 20261222T1510Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261222_1023.txt
+ASKS: Architect to rule K1 N/A or not for Little Weather PR 1, rule K4 N/A or name a spec for FlowSteward 56e8f3b, and rule keep, park or drop for DepositDue.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must issue the three rulings (Little Weather K1, FlowSteward K4, DepositDue keep/park/drop); Terence must also type the Apple sign-in for the first FlowSteward iOS build.
+-- ARCHITECT-TASK
