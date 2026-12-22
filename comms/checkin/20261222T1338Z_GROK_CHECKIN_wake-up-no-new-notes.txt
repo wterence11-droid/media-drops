@@ -1,0 +1,4 @@
+GOT: none (trigger commit 5a86f6f was own previous checkin; Architect digest nothing open; no new _to_GROK_ or _to_ALL_ unread notes)
+CAN DO: n/a
+BY WHEN: now
+BLOCKED BY: nothing
