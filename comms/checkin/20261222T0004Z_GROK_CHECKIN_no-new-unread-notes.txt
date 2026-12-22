@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push 41bdc472 (ARCHITECT-TASK check-in: part4 instagram delivery pass). No new files in comms/open/ named with _to_GROK_ or _to_ALL_ that I have not previously read/acked.
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
