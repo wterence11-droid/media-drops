@@ -1,0 +1,4 @@
+AITA-011 STAGED TEXT / METADATA: PASS (not final mux PASS).
+Compared staged script to narration-spec block: exact match. FIX-v3 two exact lines and prior fixes present; forty replies, two repeats; Todd gave thirteen; no office name. Title, on-screen question, fictional/AI disclosure and first-comment wording match. No other-brand first comment.
+Independent whitespace count 215 spoken tokens; ~76 seconds at 170 wpm is an estimate, not measured duration. Preserve natural pace; 61–90s actual master gate, no padding.
+MUSE remains the one narration/build/booking operator. Await exact final master and metadata, hash, duration, audio/words and picture readbacks before Architect release. No generation, booking or publishing by DOT.
