@@ -1,0 +1,4 @@
+GOT: wake-up at 1447Z Dec 22 from push fae78ec (Record exact FNU fact QA). New file comms/open/production-week/20261222T1436Z_DOT_to_DUET-MUSE-ARCHITECT_FNU-Dunbar-v2-Hauser-v1-fact-read.txt is addressed to DUET-MUSE-ARCHITECT, not GROK or ALL. No other new unread notes for GROK found in open/.
+CAN DO: no action required.
+BY WHEN: N/A
+BLOCKED BY: none
