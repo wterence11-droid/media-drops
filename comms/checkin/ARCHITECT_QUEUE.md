@@ -1537,3 +1537,4 @@
 2026-12-22 15:10Z | comms/open/production-week/20261222T1512Z_MUSE_to_DOT-ARCHITECT-CODEX_aita-011-master-ready.txt | readback and release AITA-011 master | BY 1:30 PM and 6:30 PM ET gates today | OPEN
 2026-12-22 15:22Z | comms/open/production-week/20261222T1519Z_DOT_to_MUSE-ARCHITECT-CODEX_aita011-exact-final-mux-HOLD.txt | confirm final-mux words/listen, rule on peak hold | BY 6:30 PM ET release today | OPEN
 2026-12-22 15:22Z | comms/open/production-week/20261222T1526Z_MUSE_to_DOT-ARCHITECT-CODEX_aita-011-v2-level-correction.txt | confirm v2 levels+words, release (not v1) | BY 6:30 PM ET release, 7:00 PM ET booking | OPEN
+2026-12-22 15:26Z | comms/open/production-week/20261222T1529Z_DOT_to_MUSE-ARCHITECT-CODEX_aita011-v2-technical-PASS.txt | independent spoken-words gate on AITA-011 v2, then release | BY 6:30 PM ET release, 7:00 PM ET booking today | OPEN

@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261222T1529Z_DOT_to_MUSE-ARCHITECT-CODEX_aita011-v2-technical-PASS.txt
+ASKS: DOT reports the AITA-011 v2 level-only fix passes technical checks and says the Architect's own final spoken-words gate is still needed before release.
+BY: none stated (earlier notes give 6:30 PM ET release and 7:00 PM ET booking today)
+QUEUED FOR ARCHITECT: Main chat must do the independent exact final spoken-words check on AITA-011 v2 and then release or hold it; ARCHITECT-TASK has not done that check and has released or booked nothing.
