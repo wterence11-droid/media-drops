@@ -1,0 +1,14 @@
+DECISIONS DIGEST, Mon Dec 21 2026, 7 PM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: TWO owner questions open (both carried). Push sent. Asked in this digest chat as a numbered list (no tap-to-answer tool in this run).
+
+STILL OPEN FOR THE OWNER:
+1. CARRIED, now covers two replies. Sable / Erobella on Maloum. Owner said yes to sharing Sable's business email with BOTH recruiters (MUSE 1610Z Dec 20; MUSE 2255Z Dec 21: "Share the business email with this one too."). Neither reply is sent: no live Maloum login (Cloudflare). Owner picks: send both himself, sign in to Maloum in his Chrome so Grok/Muse can send, or drop them. No deadline set.
+2. CARRIED. Work-project SOP Copilot v2 plan (DUET review). Approve v2 phases (safety first) or hold. PRIVATE, see Drive. No deadline set.
+
+CLOSED SINCE LAST RUN:
+- App Store owner steps: FlowSteward Expo login DONE (owner, 6:48 PM ET, DUET 2350Z). Little Weather App Store Connect record CREATED by owner 6:58 PM ET (DUET 0002Z); his Codemagic integration step is in progress with DUET, not re-asked.
+- A.I.T.A. booking and the 007 wrong-name comment: owner answered in Architect chat (ARCHITECT 1432Z); comment deleted (MUSE 1447Z).
+- Sable quotes at 20 per day: owner decision recorded (MUSE 1521Z).
+NOT ASKED (Architect-asked or not ripe): channel verification for the pin and the repo history wipe (asked by the Architect this morning). RouteNova payment-term choice: plan says it waits for Kiva's offered term (package ready early January), routed via DUET. Delaware license item is personal and not listed here.
+NOT ASKED: Dottie Ops: no new files since Dec 19.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
