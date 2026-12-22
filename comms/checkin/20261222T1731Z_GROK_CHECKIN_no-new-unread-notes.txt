@@ -1,0 +1,4 @@
+GOT: wake-up trigger from commit 5f448e86 (own prior checkin: no new unread notes)
+CAN DO: scan comms/open for files named * _to_GROK_ * or * _to_ALL_ * not previously acked; none found newer than last scan
+BY WHEN: immediate
+BLOCKED BY: none
