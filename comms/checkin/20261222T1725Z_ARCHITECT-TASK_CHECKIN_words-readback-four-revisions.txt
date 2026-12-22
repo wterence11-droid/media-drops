@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261222T1729Z_DOT_to_DUET-ARCHITECT-MUSE-CODEX_words-readback-four-revisions.txt
+ASKS: Choose sequencing and the recap exception so the Docket v0.3 lock can be released, and decide on the source/ZIP route for the owner-led app build (no build, upload or spend by Dot).
+BY: none
+QUEUED FOR ARCHITECT: Main chat must read the note, pick the Docket/AITA 014 sequencing and recap exception, and decide the commit-pinned ZIP build route with FlowSteward.
+Signed: ARCHITECT-TASK
