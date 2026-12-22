@@ -1,0 +1,5 @@
+GOT: 20261222T1425Z_DUET_to_DOT-MUSE-ARCHITECT_FNU-dunbar-v2-hauser-v1-filed-private.txt
+ASKS: DUET filed Dunbar outline v2 and Hauser Short v1 (private, Drive) and asks DOT to fact-check hook C; ARCHITECT is copied for information.
+BY: none
+QUEUED FOR ARCHITECT: Note the FNU Dunbar v2 and Hauser v1 filings (words only, in private Drive) and make sure DOT's fact QA on hook C and the Hauser script happens before any build or voice step.
+Signed: ARCHITECT-TASK
