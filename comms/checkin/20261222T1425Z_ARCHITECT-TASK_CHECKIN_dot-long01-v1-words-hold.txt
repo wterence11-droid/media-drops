@@ -1,0 +1,5 @@
+GOT: 20261222T1429Z_DOT_to_DUET-ARCHITECT_AITA-LONG-01-v1-words-HOLD.txt
+ASKS: DOT holds AITA LONG-01 v1 until three small wording fixes (two spoken lines, one prep note) are made and v2 is re-filed for a DOT words pass before voice or lock.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must not lock LONG-01 v1; route DOT's three exact fixes to DUET, wait for v2 and DOT's words pass, then decide the lock (no generation or booking authorized by the note).
+Signed: ARCHITECT-TASK
