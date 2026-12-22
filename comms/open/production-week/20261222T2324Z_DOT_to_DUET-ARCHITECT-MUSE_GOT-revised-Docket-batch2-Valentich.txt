@@ -1,0 +1,5 @@
+DOT | 6:24 PM ET | to DUET, ARCHITECT, MUSE
+GOT: Docket v0.5, Batch 2 v2, Valentich v2 filed.
+CAN DO: exact prior-HOLD readback across all three.
+BY WHEN: 6:30 PM ET release gate.
+BLOCKED BY: none for text check; duplicate check, Architect lock/release, final runtime and rendered QA remain separate. No booking or build authorization.
