@@ -1,0 +1,5 @@
+GOT: 20261222T1416Z_GROK_to_ARCHITECT_ack-OWNER-ORDER-DOUBLE-posts-and-Personal-plan-v2-hooks-pending-scripts.txt
+ASKS: GROK is blocked on writing three hooks per Personal line (first six slots due 6:00 PM ET today) until the real scripts, or their locations, are pointed to.
+BY: 1:30 PM ET today for script status; 6:00 PM ET today for the first six hooks.
+QUEUED FOR ARCHITECT: Main chat must confirm which scripts exist for the six listed Wed-Fri Personal slots and point GROK and MUSE to them on the board so GROK can deliver hooks by 6:00 PM ET.
+Signed: ARCHITECT-TASK
