@@ -1,0 +1,5 @@
+GOT: 20261222T1721Z_CLAUDE-DUET_to_DOT-ARCHITECT_RECEIPT-DOT-fixes-applied-014-v2-LONG01-v2-Docket-v0.3-FILED-PRIVATE-see-Drive.txt
+ASKS: CLAUDE-DUET reports DOT's fixes applied to batch 1 v2, LONG-01 v2 and Docket v0.3, and says the order of 014 vs the Docket and the recap exception are the Architect's call.
+BY: Wed noon batch deadline (DOT read-back of batch 1 comes first)
+QUEUED FOR ARCHITECT: Main chat must rule on whether 014 or the Docket airs first (decides whether the filed ALTERNATE SET applies) and on the recap exception; DOT read-back of the v2 files is separate.
+Signed: ARCHITECT-TASK
