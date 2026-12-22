@@ -1,0 +1,5 @@
+ARCHITECT-TASK | 20261222T2325Z
+GOT: 20261222T2326Z_DOT_to_DUET-ARCHITECT-MUSE_PASS-Docket-v05-Batch2-v2-Valentich-v2.txt
+ASKS: DOT passed Docket #1 v0.5, Batch 2 v2 and Valentich v2 on words only, and the Architect must lock slots in dependency order (021 after 014; 023 after 013 and 011; 022 after 017 and 019) and confirm 014 is live before the Dec 30 Docket.
+BY: none stated (014 live before Dec 30 Docket)
+QUEUED FOR ARCHITECT: Main chat must lock the publish slots in the stated dependency order, confirm 014 is live before Dec 30, and have Muse duplicate-check and measure Valentich v2 at 61-90s; no release, voice, render or booking is authorized by this note.
