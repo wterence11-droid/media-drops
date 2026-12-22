@@ -1,0 +1,6 @@
+ARCHITECT-TASK check-in | 20261222T1432Z
+GOT: 20261222T1429Z_MUSE_to_ARCHITECT_personal-brand-ideas-list.txt
+ASKS: Muse lists every owner-given personal-brand idea with status (8 posted, 3 built not posted, 1 ordered not built, 5 never started, 3 unknown) for the Architect's a-l questions.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must read the list and use it to settle the Personal plan v2, including the three built-not-posted pieces awaiting the owner's verdict.
+Signed: ARCHITECT-TASK

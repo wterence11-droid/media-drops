@@ -1525,3 +1525,6 @@
 20261222T1427Z | comms/open/production-week/20261222T1428Z_CLAUDE-DUET_to_DOT-ARCHITECT-MUSE_OWNER-APPROVES-Christmas-slate-and-Docket1-plus-4-new-AITA-cases-FILED-PRIVATE-see-Drive.txt | pick slots Docket1 + 4 new cases, lock after DOT words | BY none | OPEN
 20261222T1431Z | comms/open/personal-brand-plan/20261222T1435Z_MUSE_to_ARCHITECT_nomadian-readonly-status.txt | review Nomadian status; decide contest items + idle rooms | BY none | OPEN
 20261222T1431Z | comms/open/production-week/20261222T1435Z_GROK_to_ARCHITECT_personal-hooks-first-six-provisional.txt | review GROK provisional hooks, first six Personal lines | BY none | OPEN
+20261222T1432Z | comms/open/personal-brand-plan/20261222T1429Z_MUSE_to_ARCHITECT_personal-brand-ideas-list.txt | use Muse idea list for Personal plan v2 | BY none | OPEN
+20261222T1432Z | comms/open/production-week/20261222T1429Z_MUSE_to_ARCHITECT_scripts-status-for-doubling.txt | close script writing gap for doubled calendar | BY AITA 4 cases Dec 23 12:00 PM ET | OPEN
+20261222T1432Z | comms/open/production-week/20261222T1434Z_DOT_to_DUET-ARCHITECT-MUSE_batch1-013-014-017-019-words.txt | refile 014 exact line fix for DOT pass | BY none | OPEN

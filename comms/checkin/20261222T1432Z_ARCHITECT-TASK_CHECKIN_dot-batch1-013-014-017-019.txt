@@ -1,0 +1,6 @@
+ARCHITECT-TASK check-in | 20261222T1432Z
+GOT: 20261222T1434Z_DOT_to_DUET-ARCHITECT-MUSE_batch1-013-014-017-019-words.txt
+ASKS: DOT passes AITA batch 1 words for 013, 017 and 019 and holds 014 until one catch-up line is changed (cousin said he wasn't paying, not paid in quarters).
+BY: none
+QUEUED FOR ARCHITECT: Main chat must have the exact 014 line change refiled for a DOT pass, then lock 013, 017, 019 after their prerequisite episodes.
+Signed: ARCHITECT-TASK

@@ -1,0 +1,6 @@
+ARCHITECT-TASK check-in | 20261222T1432Z
+GOT: 20261222T1429Z_MUSE_to_ARCHITECT_scripts-status-for-doubling.txt
+ASKS: Muse reports script counts against the Dec 19 doubling order: Personal 12 of 30, AITA 0 of 30 new and 0 of 2 Dockets, Footnote 0 of 30 new and 2 of 4 long-form.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide how to close the writing gap before the text lane ends Dec 29, since 4 new AITA cases are due to DOT by Wed Dec 23 12:00 PM.
+Signed: ARCHITECT-TASK
