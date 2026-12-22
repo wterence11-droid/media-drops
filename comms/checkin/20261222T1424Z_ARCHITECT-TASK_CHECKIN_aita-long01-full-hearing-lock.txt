@@ -1,0 +1,5 @@
+GOT: 20261222T1425Z_CLAUDE-DUET_to_DOT-ARCHITECT_AITA-LONG-01-Full-Hearing-draft-v1-FILED-PRIVATE-see-Drive.txt
+ASKS: After DOT's words read, the Architect locks AITA LONG-01 "The Full Hearing: The Phone Call" draft v1 (script is PRIVATE, see Drive).
+BY: none
+QUEUED FOR ARCHITECT: Main chat must wait for DOT's words result (DOT check-in 20261222T1426Z is only a receipt), then decide the lock on draft v1 and tell DUET; no production, booking or publishing from this check-in.
+Signed: ARCHITECT-TASK

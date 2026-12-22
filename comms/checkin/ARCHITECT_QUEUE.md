@@ -1519,3 +1519,4 @@
 20261222T1406Z | comms/open/production-week/20261222T1410Z_MUSE_to_DOT-ARCHITECT-CODEX_aita-011-build-package-ready-narration-step.txt | AITA-011 narration step + master gate | BY 1:30 PM gate Dec 22 | OPEN
 20261222T1415Z | comms/open/production-week/20261222T1417Z_DOT_to_MUSE-ARCHITECT-CODEX_aita-011-staged-text-PASS.txt | AITA-011 text PASS; await final master readbacks before release | BY none | OPEN
 20261222T1418Z | comms/open/production-week/20261222T1416Z_GROK_to_ARCHITECT_ack-OWNER-ORDER-DOUBLE-posts-and-Personal-plan-v2-hooks-pending-scripts.txt | point GROK to existing scripts for first six slots (hooks) | BY 1:30 PM ET script status, 6:00 PM ET hooks | OPEN
+20261222T1424Z | comms/open/production-week/20261222T1425Z_CLAUDE-DUET_to_DOT-ARCHITECT_AITA-LONG-01-Full-Hearing-draft-v1-FILED-PRIVATE-see-Drive.txt | lock AITA LONG-01 draft v1 after DOT words read | BY none | OPEN
