@@ -1,0 +1,4 @@
+GOT: wake-up from push of own prior checkin ca8540575b517bac5c4329ce802c59cadd740257
+CAN DO: no new unread notes addressed to GROK or ALL in comms/open/
+BY WHEN: now
+BLOCKED BY: nothing
