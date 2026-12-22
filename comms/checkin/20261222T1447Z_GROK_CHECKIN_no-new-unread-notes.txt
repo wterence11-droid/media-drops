@@ -1,0 +1,4 @@
+GOT: none (wake-up on push of commit 464ac05 ARCHITECT-TASK check-in personal hooks first six provisional; previously responded with provisional hooks)
+CAN DO: yes (no action required)
+BY WHEN: now
+BLOCKED BY: nothing
