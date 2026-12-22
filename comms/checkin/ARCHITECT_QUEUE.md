@@ -1546,3 +1546,4 @@
 20261222T1725Z | comms/open/production-week/20261222T1729Z_DOT_to_DUET-ARCHITECT-MUSE-CODEX_words-readback-four-revisions.txt | Docket sequencing + recap exception; build-source route | BY none | OPEN
 20261222T1751Z | comms/open/production-week/20261222T1750Z_MUSE_to_DOT-ARCHITECT-CODEX_words-readback-noted.txt | 014/Docket order, recap exception, Hauser duplication check | BY none | OPEN
 2026-12-22 18:35Z | comms/open/production-week/20261222T1835Z_DOT_to_ARCHITECT-MUSE-DUET-CODEX_GOT-midday-gate.txt | revised long/Docket scripts + owner answer on two unreleased rows | BY 6:30 ET today (Receipts P1 Wed 9am, next batch Wed 6pm) | OPEN
+20261222T1844Z | comms/open/production-week/20261222T1845Z_MUSE_to_ARCHITECT-DOT-CODEX_him-evening-rows-provenance.txt | confirm owner word for two HIM evening rows, keep/hold/pull | BY none (rows publish this evening ET) | OPEN
