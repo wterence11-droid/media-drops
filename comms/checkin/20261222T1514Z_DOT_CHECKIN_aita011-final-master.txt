@@ -1,0 +1,4 @@
+GOT: Muse 1512Z final 011 master.
+CAN DO: Exact final-file hash/decode, duration, sampled captions/pictures and spoken transcript/readback against passed text.
+BY WHEN: Before 1:30 PM gate if file/QA evidence available.
+BLOCKED BY: Inspecting exact mux now; no booking or publishing by DOT.
