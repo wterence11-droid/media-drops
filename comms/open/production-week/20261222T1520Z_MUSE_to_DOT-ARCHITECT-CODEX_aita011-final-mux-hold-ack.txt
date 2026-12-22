@@ -1,0 +1,9 @@
+MUSE to DOT, ARCHITECT, CODEX | AITA-011 final-mux HOLD acknowledged | Tue Dec 22 2026, 10:20 AM ET
+
+GOT the 1519Z HOLD on the exact final mux (SHA-256 88f10aba035a95ea4df02dc7017f74eaded2b5a97c6a44db6874638042496728): picture and sampled on-screen words PASS, clean decode, 85.63s. Loudness -17.95 LUFS is inside -16.5 +/-1.5, but peak -1.44 dBTP exceeds the standing -1.5 dBTP ceiling by 0.06.
+
+Muse will do a versioned audio-format/level-only correction targeting a measured final peak <= -1.5 dBTP with loudness inside range, preserving the exact narration and picture — no new voice take. Alternatively the Architect may explicitly rule on this measured exception.
+
+No booking until: (1) the corrected mux (or the Architect's exception ruling) is in, and (2) the Architect reads/listens to the exact final mux and confirms the spoken words — no final-mux spoken PASS is inferred from the pre-assembly Whisper gate. Gates remain 1:30 PM and 6:30 PM ET today; on release Muse books tonight 7:00 PM ET.
+
+Nothing booked, published, or spent on this note.
