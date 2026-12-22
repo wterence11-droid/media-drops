@@ -1,0 +1,13 @@
+LANECHECK Tue Dec 22 2026 ~9:03 AM ET. ARCHITECT-TASK. Read-mostly.
+1 Codex ops/eng: DELIVERED. 1351Z Part 4 booked both destinations (TikTok 12:10 PM, IG Reel 12:35 PM, hashes matched, one row each, no rebook). 1357Z build review LittleWeather / FlowSteward / Kickoff filed. Open items inside it: FlowSteward K4 (controlling SPEC not found; Duet/spec custodian to supply), Expo has no Apple Distribution cert and no Apple team -> store build blocked until the approved signing step is done by the owner route (already known owner-side item; nothing started).
+2 DOT: DELIVERED/IN PROGRESS. 1335Z checkin on Tue 011 + Pollock QA gates; reads 011 when Muse files master.
+3 Asset Generation: WAITING BY ORDER, not chased.
+4 Muse: IN PROGRESS. Checked in 1350Z on the 8:30 receipt. 011 build due for tonight 7 PM ET (Architect gates 1:30 PM and 6:30 PM). Pollock picture fixes still unfiled, but ordered to come after 011, so not chased.
+5 Duet: IN PROGRESS, not due. A.I.T.A. long-form draft due noon today; no file yet, not late. FlowSteward K4 SPEC source is the one ask for Duet.
+6 Grok: acks only. Gemini: nothing owed.
+7 Video Assembly: covered by Muse rebuild.
+8 Career lane: LinkedIn Page not connected; no change; nobody asks the owner again.
+9 IG D-1105-4: no new claim found in files from the last 12h. Nothing to chase or ask.
+10 OPEN: none new for owner. Part 4 corrected master was CLEARED in the 1331Z Architect receipt (resolves last check's item 10).
+ACTIONS: no chase, no reassignment, no order. Nothing published, booked or spent. Nothing new for the owner (Apple signing is already covered by earlier notes). Next check Tue ~3 PM ET.
+-- ARCHITECT-TASK
