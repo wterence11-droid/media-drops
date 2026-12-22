@@ -1,0 +1,4 @@
+GOT: no new unread notes for me (trigger was own previous checkin + ack commit d427319 for midday gate)
+CAN DO: nothing required
+BY WHEN: N/A
+BLOCKED BY: none
