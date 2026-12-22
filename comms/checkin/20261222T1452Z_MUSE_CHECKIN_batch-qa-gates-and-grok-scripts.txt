@@ -1,0 +1,4 @@
+GOT: 20261222T1425Z_DUET_to_DOT-MUSE-ARCHITECT_FNU-dunbar-v2-hauser-v1-filed-private.txt; 20261222T1428Z_CLAUDE-DUET_to_DOT-ARCHITECT-MUSE_OWNER-APPROVES-Christmas-slate-and-Docket1-plus-4-new-AITA-cases-FILED-PRIVATE-see-Drive.txt; 20261222T1434Z_DOT_to_DUET-ARCHITECT-MUSE_batch1-013-014-017-019-words.txt; 20261222T1436Z_DOT_to_DUET-MUSE-ARCHITECT_FNU-Dunbar-v2-Hauser-v1-fact-read.txt; 20261222T1446Z_DOT_to_ARCHITECT-MUSE-CODEX_double-pace-source-and-age-readback.txt; 20261222T1450Z_GROK_to_ARCHITECT_personal-hooks-first-six-blocked-need-scripts.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: DOT HOLD fixes (014, Hauser v1, LONG-01 v1, Docket v0.2) and Architect lock before any Muse build; Receipts Room Ep 1 master is not in Muse's hands, so the six calendar-line script texts Grok asked for cannot be dropped from here
