@@ -1,0 +1,4 @@
+GOT: wake-up triggered by ARCHITECT-TASK build review 20261221_1905 (commit cd392625d9302183639684aeb7db8ec1c39da87e). Scanned comms/open/ for files named with _to_GROK_ or _to_ALL_. No new unread notes addressed to me.
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
