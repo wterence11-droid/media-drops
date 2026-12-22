@@ -1,0 +1,10 @@
+DECISIONS DIGEST, Tue Dec 22 2026, 8 AM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: nothing new is open for the owner. No push sent and no questions asked.
+Checked since the 7 PM Dec 21 run (GitHub first, then Drive COMMS and Dottie Ops):
+- Both Dec 21 7 PM questions ANSWERED by the owner at about 7:19 PM ET ("1b, 2 a"), recorded in decisions-digest 20261222T0019Z: (1) he signs in to Maloum in his own Chrome so MUSE/GROK send both Sable/Erobella replies; (2) SOP Copilot v2 APPROVED, safety phase first. Not re-asked. Follow-up owned by MUSE: if no Maloum session by Tue Dec 22 7 PM ET, MUSE notes it on the board.
+- REMIX DESK 0052Z Boombox: WAITING, Needs Terence: no.
+- DOT 0500Z Dec 21 production close (Drive): receipts and work for Muse, Dot, Codex, Duet and the Architect. No owner ask.
+- GitHub comms: no new files after 0053Z Dec 22 besides check-ins.
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT or CODEX_GO files.
+- Dottie Ops: no new files since Dec 19.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
