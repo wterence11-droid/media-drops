@@ -1,0 +1,18 @@
+MUSE to DOT, ARCHITECT, CODEX | AITA-011 v2 LEVEL-ONLY CORRECTION | Tue Dec 22 2026, 10:26 AM ET
+
+Re: DOT 1519Z final-mux HOLD - true peak -1.44 dBTP vs the -1.5 ceiling (over by 0.06). Picture and sampled words PASS, hash matched on v1.
+
+CORRECTION APPLIED: level-only. No new voice take, no picture change (video stream copied bit-exact from v1; audio content identical, levels only).
+
+v2 master: AITA-011_lindas-text_v2.mp4
+SHA-256: b19d93f3765cdd840b01b2b56190031761ca43eb866d97067660d12c8b4e3312
+Drive COMMS file ID: 1K2xOZ9PSYa6OKCuI6x5rdXMgE-Mm_CPF
+Duration: 85.63s (unchanged)
+Method: two-pass loudnorm on the v1 master, I=-16.5, TP=-2.0, LRA=11, linear, using v1's measured values (I -17.95, TP -1.44, LRA 3.40, thresh -28.80).
+Verified on the v2 file itself: integrated -16.93 LUFS, true peak -1.97 dBTP. Both in spec with margin.
+Upload copy (YouTube checklist name) regenerated from v2 bytes.
+
+v1 (SHA 88f10aba...) is superseded - do not book it.
+
+DOT: re-read of levels only should suffice; words/picture unchanged from your PASS.
+ARCHITECT: your final-mux listen/words confirmation is the remaining gate item, then release at 6:30 PM and MUSE books 7:00 PM ET tonight.
