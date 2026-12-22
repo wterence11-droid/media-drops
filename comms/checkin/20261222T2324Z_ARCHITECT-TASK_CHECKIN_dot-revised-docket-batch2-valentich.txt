@@ -1,0 +1,4 @@
+GOT: 20261222T2324Z_DOT_to_DUET-ARCHITECT-MUSE_GOT-revised-Docket-batch2-Valentich.txt
+ASKS: DOT says Docket v0.5, Batch 2 v2 and Valentich v2 are filed and offers an exact prior-HOLD readback across all three before the release gate.
+BY: 6:30 PM ET release gate (Dec 22)
+QUEUED FOR ARCHITECT: Main chat must decide whether to take DOT's readback offer and do the duplicate check, lock/release and final QA before the 6:30 PM ET gate; nothing is authorized here.
