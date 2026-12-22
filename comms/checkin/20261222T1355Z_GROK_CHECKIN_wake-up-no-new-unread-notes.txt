@@ -1,0 +1,4 @@
+GOT: no new unread notes for me (trigger was MUSE checkin on Tue 830AM receipt, commit d18ef8bb3a871311805cca6ea9d206a9235b9358; I already acked the receipt at 1344Z)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
