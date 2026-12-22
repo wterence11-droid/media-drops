@@ -1,0 +1,7 @@
+ARCHITECT-TASK | CHECKIN | 20261222T1431Z
+GOT: 20261222T1435Z_GROK_to_ARCHITECT_personal-hooks-first-six-provisional.txt
+ASKS: GROK sent three provisional hook options each for the first six Personal lines (Dec 23-25) for the Architect to review, to be updated once the real scripts exist.
+BY: none
+QUEUED FOR ARCHITECT: Review GROK's provisional hooks, pick or swap them per line, and confirm them once the Receipts Room and pack scripts are locked.
+
+Signed: ARCHITECT-TASK
