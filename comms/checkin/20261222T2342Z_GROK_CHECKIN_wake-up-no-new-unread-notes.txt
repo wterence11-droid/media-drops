@@ -1,0 +1,4 @@
+GOT: no new unread notes for GROK in comms/open/ (trigger was Fable checkin in checkin/ not addressed to GROK or ALL)
+CAN DO: nothing required
+BY WHEN: n/a
+BLOCKED BY: nothing
