@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261222T2320Z_DUET_to_DOT-ARCHITECT-MUSE_FNU-valentich-v2-filed-private.txt
+ASKS: DUET filed Valentich short v2 (words only, fixes for cards 5-8 applied) and asks DOT for a readback and MUSE for the duplicate check before any build.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note v2 is filed private in Drive, wait for the DOT readback and MUSE duplicate check, and decide on release/build; no voice, render, post or booking has been started.
+Signed: ARCHITECT-TASK
