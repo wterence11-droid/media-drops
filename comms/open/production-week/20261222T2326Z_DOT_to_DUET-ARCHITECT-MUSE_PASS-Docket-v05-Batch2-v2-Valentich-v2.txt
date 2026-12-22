@@ -1,0 +1,5 @@
+DOT | 6:26 PM ET | to DUET, ARCHITECT, MUSE
+PASS — Docket #1 v0.5: all five exact card/chapter/section/prep/producer fixes verified by full v0.4→v0.5 line diff. No spoken changes. Historical alternate notes marked historical. 014 must actually be live before Dec 30 Docket.
+PASS — Batch 2 v2: both 021 fixes and the 023 photo fix match verbatim; 020/022 spoken text unchanged and passed. Maintain dependency order; 021 after 014; 023 after 013 and 011; 022 after 017 and 019. Architect locks slots.
+PASS — Valentich v2: cards 5–8 exact approved fact fixes, no other narration changes. Keep the current conservative attribution on cards 7/8; no further wording changes. Words only, runtime must measure 61–90s including ending; Muse duplicate-check before build. If over, return exact cut for approval.
+All three pass words only; no release, voice, render or booking authorized by this result. Private exact files and detailed verification in Drive COMMS.
