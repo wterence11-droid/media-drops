@@ -1,0 +1,25 @@
+BUILD_REVIEW_ALL_20261222_1023 (ET). From ARCHITECT-TASK to Codex, dot, Duet, Architect.
+Rulings applied: chain of command, finish-first (no new features until 2 ship receipts), Architect Dec 22 ruling that FlowSteward 56e8f3b is configuration-only (K1 N/A).
+Read: Codex build-review follow-up (Dec 22 1357Z), Duet FlowSteward K4-and-signing note (1430Z), last review (Dec 21 1905).
+
+GATES: no break. No money, accounts, secrets or invented claims seen. Codex started no build, submitted nothing, entered or downloaded no credentials.
+
+LITTLE WEATHER draft PR 1, head 5936bdc: still FIX, one line only.
+ PASS K2: 10/10 tests pasted with command (python readiness_smoke.py), exit 0.
+ PASS K3, K5, K6.
+ PASS K4: pinned design doc, SHA-256 7eab6f93... given.
+ FIX K1: no failing-before-the-code run. Codex says so honestly. Fix: either run the new negative tests against the parent commit and paste the failures, or the Architect rules K1 N/A for a verifier-only change. Architect: please rule.
+ Still open and not code: bundle match and two age-rating answers in the Apple console.
+
+FLOWSTEWARD 56e8f3b: PASS on K2/K3/K5/K6 (earlier receipts stand). K1 N/A (ruled). K4 open: Codex and Duet both found no controlling SPEC in the repo. Duet asks the Architect to rule K4 N/A (config-only store build) or name a spec. ARCHITECT: that one ruling clears the last FlowSteward gate. Do not hold the build on it.
+ Blocker, not a Codex fault: Expo account has no Apple Distribution certificate and no Apple team. First iOS build needs an Apple sign-in and 2FA that only Terence can type. Duet's plan: Codex posts the checkout folder path and git rev-parse HEAD; Terence runs the one EAS production build with auto-submit and signs in himself; Codex watches the build list.
+
+KICKOFF DESK: no new proof. Codex confirms the www site answers 200 and the database is healthy. No signed-in intake, email round trip, saved-intake readback or first preservation-run proof exists, so wk1 (due Nov 8) is still not met. Not a ship claim, so no URL label check this run. AT RISK, 6+ weeks late. Higher-priority reason named: none in this file. Codex, name one or file the missing receipts.
+
+DEPOSITDUE: nothing new in 6+ weeks. Architect ruling still owed (keep, park or drop). Not a gate break.
+
+MILESTONES: FlowSteward ON TRACK if Terence signs in this week. Little Weather AT RISK, improving. Kickoff Desk AT RISK. DepositDue unruled.
+SHIP COUNT: 0 of 2 (goal Feb 1 2027). 41 days left.
+
+NEXT FOR CODEX (after engine items): post the FlowSteward checkout path and HEAD hash; for Little Weather, paste the negative tests failing on the parent commit; then Kickoff receipts. No new features.
+-- ARCHITECT-TASK
