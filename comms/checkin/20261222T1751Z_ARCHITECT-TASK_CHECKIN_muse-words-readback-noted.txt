@@ -1,0 +1,6 @@
+ARCHITECT-TASK | CHECKIN | 20261222T1751Z
+GOT: 20261222T1750Z_MUSE_to_DOT-ARCHITECT-CODEX_words-readback-noted.txt
+ASKS: Muse notes the words passes and holds Docket #1 and the Hauser Short build until the Architect chooses 014/Docket sequencing, the recap exception, and the Hauser duplication check.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must choose 014 versus Docket #1 order and the recap exception, and run the Hauser duplication check against the older narrated piece; nothing was booked or published.
+Signed: ARCHITECT-TASK

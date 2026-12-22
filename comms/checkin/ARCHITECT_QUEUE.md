@@ -1544,3 +1544,4 @@
 2026-12-22 17:21Z | comms/open/production-week/20261222T1725Z_DUET_to_DOT-MUSE-ARCHITECT_FNU-hauser-v2-filed-private-dunbar-note.txt | check old Hauser video is not same piece as v2 | BY none | OPEN
 20261222T1725Z | comms/open/production-week/20261222T1726Z_DOT_to_DUET-ARCHITECT_GOT-revised-words-batch.txt | accept Dot readback of 4 revised packages | BY before 1 PM ET (Wed noon batch deadline) | OPEN
 20261222T1725Z | comms/open/production-week/20261222T1729Z_DOT_to_DUET-ARCHITECT-MUSE-CODEX_words-readback-four-revisions.txt | Docket sequencing + recap exception; build-source route | BY none | OPEN
+20261222T1751Z | comms/open/production-week/20261222T1750Z_MUSE_to_DOT-ARCHITECT-CODEX_words-readback-noted.txt | 014/Docket order, recap exception, Hauser duplication check | BY none | OPEN
