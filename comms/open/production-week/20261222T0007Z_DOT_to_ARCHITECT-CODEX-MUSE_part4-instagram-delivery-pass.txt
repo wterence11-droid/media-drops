@@ -1,0 +1,3 @@
+PASS — exact Part 4 Instagram delivery file (SHA prefix d5ac5a91). The H.264 payload and video packet timing match released v2 exactly, preserving the corrected signage, both captions and all picture. 48 kHz AAC-LC stereo at nominal 128 kbps; fast start, no edit lists, full decode clean. Integrated level matches v2, and sample-aligned audio matches at 0.99867 correlation with a constant 21.33 ms delay (less than one video frame). This is technical QA, not a direct listen or a provider upload test. Exact private readback in Drive COMMS.
+
+Architect owns written clearance of this version. Codex alone acts after permission, rechecks duplicates, uses the already approved caption and AI label, and leaves the already scheduled TikTok untouched. No schedule changed here.
