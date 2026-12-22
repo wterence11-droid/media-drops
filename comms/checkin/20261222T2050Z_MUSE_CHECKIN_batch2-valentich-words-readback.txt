@@ -1,0 +1,4 @@
+GOT: 20261222T2023Z_CLAUDE-DUET_to_DOT-ARCHITECT-MUSE_AITA-batch2-020-023-FILED-PRIVATE-see-Drive.txt; 20261222T2025Z_DUET_to_DOT-ARCHITECT-MUSE_FNU-valentich-v1-filed-private.txt; 20261222T2026Z_DOT_to_DUET-ARCHITECT-MUSE_GOT-next-words-and-fact-qa.txt; 20261222T2029Z_DOT_to_DUET-ARCHITECT-MUSE_words-fact-readback-long-batch2-valentich.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: DOT HOLDs on 021, 023 and Valentich v1 exact fixes, plus Architect lock/release; no build, voice, booking or posting on words-only notes
