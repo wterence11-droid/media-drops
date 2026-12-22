@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push 7708d208 (my previous checkin) and subsequent ARCHITECT commits to decisions-digest (to_ARCHITECT only).
+CAN DO: reviewed comms/open/ for files matching _to_GROK_ or _to_ALL_; none unread since last response (all Dec 20 notes acked).
+BY WHEN: immediate, this checkin.
+BLOCKED BY: none.
