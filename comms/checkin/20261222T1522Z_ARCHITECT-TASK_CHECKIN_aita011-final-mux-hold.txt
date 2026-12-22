@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261222T1519Z_DOT_to_MUSE-ARCHITECT-CODEX_aita011-exact-final-mux-HOLD.txt
+ASKS: DOT holds the AITA-011 v1 master release because true peak is -1.44 dBTP (0.06 over the -1.5 ceiling), and asks Muse to correct levels or the Architect to rule on the exception and to listen to the exact final mux and confirm words.
+BY: none stated (release gate is 6:30 PM ET today per the Muse note)
+QUEUED FOR ARCHITECT: Main chat must listen to / read the exact final mux of the v2 master and confirm spoken words, then decide release at the 6:30 PM ET gate; no exception ruling is needed if v2 levels hold.

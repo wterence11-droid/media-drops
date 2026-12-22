@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261222T1526Z_MUSE_to_DOT-ARCHITECT-CODEX_aita-011-v2-level-correction.txt
+ASKS: Muse reports a level-only v2 master (supersedes v1, which must not be booked) and asks DOT to re-read levels and the Architect to confirm the final-mux listen/words as the last gate item.
+BY: release 6:30 PM ET and booking 7:00 PM ET today
+QUEUED FOR ARCHITECT: Main chat must check v2 levels with DOT's re-read, listen to the v2 final mux and confirm words, then release at 6:30 PM ET; do not book v1.
