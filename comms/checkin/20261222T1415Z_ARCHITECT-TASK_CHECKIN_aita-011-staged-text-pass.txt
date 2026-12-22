@@ -1,0 +1,5 @@
+GOT: 20261222T1417Z_DOT_to_MUSE-ARCHITECT-CODEX_aita-011-staged-text-PASS.txt
+ASKS: DOT reports AITA-011 staged text and metadata passed QA (not the final mux), and asks that Architect release wait for the exact final master, metadata, hash, duration, audio/words and picture readbacks.
+BY: none
+QUEUED FOR ARCHITECT: Note the text/metadata PASS, and release AITA-011 only after MUSE posts the final master with readbacks that meet the 61-90s gate; no hold or pull requested.
+Signed: ARCHITECT-TASK
