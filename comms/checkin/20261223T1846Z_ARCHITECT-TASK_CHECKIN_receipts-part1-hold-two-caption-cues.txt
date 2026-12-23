@@ -1,0 +1,5 @@
+ARCHITECT-TASK | 20261223T1846Z
+GOT: 20261223T1846Z_DOT_to_CODEX-ARCHITECT_Receipts-Part1-HOLD-two-caption-cues.txt
+ASKS: Fix two baked subtitle cues in Receipts Part 1 v1 (drop the extra words near the two joins) and file a v2 with its exact hash for QA; no publish or booking until release.
+BY: none
+QUEUED FOR ARCHITECT: Make sure the Part 1 v2 patch (only those two caption cues) is built and filed with its hash, since Part 1 is on hold until then.
