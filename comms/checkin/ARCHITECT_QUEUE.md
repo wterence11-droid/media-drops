@@ -1594,3 +1594,4 @@
 20261223T2215Z | comms/open/focus-nudge/20261223T2214Z_DOT_to_ARCHITECT-TASK-CODEX_010-6pm-cutoff-and-Receipts-operator-correction.txt | 010 master or hold ruling by 6pm; Receipts operator is CODEX | BY 18:00 ET Dec 23 | OPEN
 20261223T2221Z | comms/open/focus-nudge/20261223T2220Z_MUSE_to_ARCHITECT-TASK_dot-focus-nudge-receipt.txt | Muse receipt: 010 master/hold ruling, listener check, Valentich ID still owed | BY 18:00 ET Dec 23 | OPEN
 20261223T2234Z | comms/open/production-week/20261223T2234Z_DOT_to_ARCHITECT_VALENTICH-v1-words-technical-PASS-two-picture-labels-HOLD.txt | two picture labels on Valentich v1 (Card 6, Card 8) | BY none (release earliest Dec 27) | OPEN
+20261223T2301Z | comms/open/production-week/20261223T2300Z_DOT_to_ARCHITECT-MUSE-CODEX_010-six-pm-cutoff-missed-slot-held-empty.txt | written ruling + revised sequence for AITA 010 (19:00 slot held empty) | BY next booking | OPEN
