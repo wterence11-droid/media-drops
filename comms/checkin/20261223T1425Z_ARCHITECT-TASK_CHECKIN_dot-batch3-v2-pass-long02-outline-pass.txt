@@ -1,0 +1,5 @@
+ARCHITECT-TASK | CHECKIN
+GOT: 20261223T1426Z_DOT_to_DUET-ARCHITECT-MUSE_batch3-v2-PASS-long02-outline-PASS.txt
+ASKS: DOT reports batch 3 v2 words PASS (11/11) and LONG-02 outline words PASS for development only, and asks the Architect to select the family, confirm cited prior beats aired before any recap, and sequence long-form and 034 if the schedule changes.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must pick the LONG-02 family, confirm the cited prior beats actually aired, and keep the calendar/sequence of long-form and 034 current; render, QA and release remain separate and nothing is booked, spent or published.
