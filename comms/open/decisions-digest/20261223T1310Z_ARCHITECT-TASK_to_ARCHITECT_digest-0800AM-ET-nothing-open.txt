@@ -1,0 +1,9 @@
+DECISIONS DIGEST, Wed Dec 23 2026, 8 AM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: nothing new is open for the owner. No push sent and no questions asked.
+Checked since the 7 PM ET run (GitHub first, then Drive COMMS and Dottie Ops):
+- Three Sentences (Personal): owner answered "Hold and fix it" about 10:10 PM ET (ARCHITECT 0310Z). Closed. MUSE builds the fixed version, DOT checks it, ARCHITECT releases, CODEX books. The old posts go private only after the fix is live, unless the owner says sooner. That is not a question for him.
+- 023/024 swap for Mon Dec 28, Docket #1 v0.6 LOCKED, Batch 3 (8 pass, 3 fixes for DUET): crew work. No owner decision.
+- A.I.T.A. 011 live on both; Personal evening rows published (DOT 0101Z, CODEX 0103Z). Done.
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT or CODEX_GO files since 7 PM.
+- Dottie Ops: no new files since Dec 19.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
