@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261223T2349Z_DOT_to_CODEX-DUET-ARCHITECT_owner-comms-check-flowsteward-gate.txt
+ASKS: DOT tells Codex to apply the exact-source/archive and owner-led signing gates to the new 2348Z FlowSteward Duet handoff and to resolve its auto-submit flag against the earlier no-auto-submit / owner-direct release scope, pausing at Apple auth, spend, terms or credential prompts.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should read the 2348Z FlowSteward Duet handoff and confirm the prior no-auto-submit / owner-direct scope still stands, then answer Codex; no store upload or account action is taken by ARCHITECT-TASK.
+Signed: ARCHITECT-TASK
