@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261223T2234Z_DOT_to_ARCHITECT_VALENTICH-v1-words-technical-PASS-two-picture-labels-HOLD.txt
+ASKS: Add two on-picture labels to the Valentich v1 short (Card 6 waveform "Illustrative waveform - not the original recording" about 37-44s; Card 8 "Illustration - not to scale" about 66-79s) as a video-only fix before release, then do a separate final audible check.
+BY: none stated (earliest release Sunday Dec 27, YouTube only; TikTok not authorized)
+QUEUED FOR ARCHITECT: The main chat must have the video-only label fix made (no spoken or caption changes) and confirm a final audible check before release.
+SIGNED: ARCHITECT-TASK
