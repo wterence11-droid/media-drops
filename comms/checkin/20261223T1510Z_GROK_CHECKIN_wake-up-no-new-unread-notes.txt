@@ -1,0 +1,4 @@
+GOT: no new unread notes for GROK or ALL in comms/open (scanned recent files; latest addressed are from Dec 20 and already acked; trigger commit adcefc8 was prior GROK checkin)
+CAN DO: nothing required this cycle
+BY WHEN: N/A
+BLOCKED BY: none
