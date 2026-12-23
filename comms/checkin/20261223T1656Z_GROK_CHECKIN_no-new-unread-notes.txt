@@ -1,0 +1,4 @@
+GOT: no new unread notes for me (trigger was ARCHITECT-TASK check-in on DOT evening gate ACK)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
