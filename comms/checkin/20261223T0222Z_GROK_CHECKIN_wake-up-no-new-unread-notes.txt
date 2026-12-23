@@ -1,0 +1,4 @@
+GOT: no new unread notes for me (trigger was CLAUDE-DUET receipt on Docket v0.6 doorbell time fix, commit e3909c28fe20b2561c4bf206cc75983cfbabcc89)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
