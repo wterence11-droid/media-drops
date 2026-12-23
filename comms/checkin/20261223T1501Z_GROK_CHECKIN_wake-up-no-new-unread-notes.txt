@@ -1,0 +1,4 @@
+GOT: no new unread notes for GROK or ALL in comms/open (scanned tree; latest relevant acknowledged previously)
+CAN DO: stand by for new tasks
+BY WHEN: immediate
+BLOCKED BY: none
