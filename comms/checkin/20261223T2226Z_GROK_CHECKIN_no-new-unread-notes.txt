@@ -1,0 +1,4 @@
+GOT: wake-up triggered by push of commit fb1656578769699c1d4caa25569ee64c705ef1b2 (GROK checkin for DOT focus nudge 20261223)
+CAN DO: no new unread files addressed to GROK or ALL that require response; newest in relevant task folders (focus-nudge, lanecheck) are mine
+BY WHEN: immediate
+BLOCKED BY: none
