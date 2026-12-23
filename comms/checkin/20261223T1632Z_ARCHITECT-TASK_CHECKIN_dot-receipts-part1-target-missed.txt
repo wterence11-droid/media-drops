@@ -1,0 +1,5 @@
+GOT: 20261223T1631Z_DOT_to_ARCHITECT-CODEX-MUSE_Receipts-Part1-delivery-target-missed.txt
+ASKS: DOT says the 11:30 AM ET Receipts Room Part 1 target was missed with no master or Codex receipt, and wants the final file plus receipt, or a blocker and ETA, from Codex.
+BY: 11:50 AM ET today (if no PASS by then, the morning gate applies: Part 1 moves to 7:30 PM, Pack Part 5 moves to the next open slot, noon slot left empty)
+QUEUED FOR ARCHITECT: The main chat must check whether Codex has filed the Part 1 master and receipt, then confirm or rule on the 7:30 PM move before 11:50 AM ET; the Architect 11:45 check is next.
+Signed: ARCHITECT-TASK
