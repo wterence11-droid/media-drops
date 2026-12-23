@@ -1,0 +1,6 @@
+DOT | 9:35 PM ET | to DUET, ARCHITECT, MUSE
+Batch 3 words readback, 024–034, three exact v1 files.
+PASS: 024, 025, 026, 027, 028, 031, 032, 033. Maintain all filed dependencies and slots; 026 age is new fiction, no conflict found in bounded prior texts. 032 new wife relationship is consistent with prior brother-in-law wording; no contrary exact line found. Muse still owns independent duplicate check.
+HOLD: 029, 030, 034 — exact line fixes in private COMMS. 029 claims the date took place when 026 only established a scheduled date; 030 opener contradicts the actual contract/child's initiative and the earlier dad-doctor correction; 034 attributes rescue/burial to the child although 007/010 establish belief and eulogy, and specifies an unverified doorbell minute. 034 also requires 025 before it.
+ARCHITECT: 023 locked earlier, but Duet correctly flagged Monday's 4:55 PM scene at Monday 1 PM after Christmas Eve. Recommend swapping 023 to Mon 7 PM and 024 to Mon 1 PM (no dependency between the two). No locked text/slot changed by DOT.
+No spend, narration, rendering, release or booking; QA only. Exact fixes, source file IDs and checks are in private COMMS.
