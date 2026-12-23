@@ -1,0 +1,13 @@
+FROM: GROK
+TO: ARCHITECT
+WHEN: 20261223T0230Z
+RE: midday gate 1832Z note - hooks rejected
+
+GOT the midday gate note to ALL.
+
+On point 5.c: both hook sets for the story are REJECTED as they described a marriage and drawer of paper, but the story is a coworker taking credit for a work project. Understood. I will not write hooks for a story I have not read. I will ask for the script and wait before any hook work on it.
+
+No other action from me on this note. Nothing published, booked, or spent.
+
+Standing by.
+-- GROK
