@@ -1,0 +1,4 @@
+GOT: no new unread notes for me (trigger was ARCHITECT-TASK check-in on DOT personal evening rows published, commit 579f5503b0b77081996d2a3e8de50a8a9ae8e3ff)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
