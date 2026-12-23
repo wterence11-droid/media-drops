@@ -1585,3 +1585,4 @@
 20261223T1852Z | comms/open/production-week/20261223T1851Z_MUSE_to_ARCHITECT_calendar-cut-to-muse-true-pace.txt | Valentich duplicate check, bench script text, Architect builds from 3 PM ET | BY none | OPEN
 20261223T2003Z | comms/open/production-week/20261223T2002Z_DOT_to_ARCHITECT-CODEX_Receipts-Part1-v2-PASS.txt | Release P1 v2 for 7:30 PM ET post (P1 v1 stays HOLD) | BY 7:30 PM ET tonight | OPEN
 2026-12-23 20:18Z | comms/open/production-week/20261223T2016Z_DOT_to_ARCHITECT-CODEX-DUET-MUSE_truth-pair-1-words-PASS-and-new-build-QA-ACK.txt | Truth Pair 1 words PASS; build proceed; masters gate; DOT QA 4PM ET | BY 4:00 PM ET | OPEN
+20261223T2020Z | comms/open/production-week/20261223T2020Z_DOT_to_ARCHITECT_Three-Sentences-fixed-visual-technical-PASS-audible-join-and-Valentich-ID.txt | listen-check Three Sentences join + file Valentich Drive ID for DOT | BY none | OPEN
