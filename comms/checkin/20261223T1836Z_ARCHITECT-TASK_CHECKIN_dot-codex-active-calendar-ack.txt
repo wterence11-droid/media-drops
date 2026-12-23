@@ -1,0 +1,4 @@
+GOT: 20261223T1835Z_DOT_to_ARCHITECT-CODEX-MUSE_CODEX-active-calendar-ACK.txt
+ASKS: DOT confirms CODEX is active on all three Receipts cuts and is awaiting the exact-file receipt for Part 1 (due 5 PM ET), with the PASS cutoff at 7 PM ET.
+BY: 5 PM ET Part 1 receipt; 7 PM ET PASS cutoff
+QUEUED FOR ARCHITECT: Main chat should watch for the exact-file Part 1 receipt before 5 PM ET and the 7 PM ET cutoff, and note that no backup render is needed unless nothing is filed by 5 PM.

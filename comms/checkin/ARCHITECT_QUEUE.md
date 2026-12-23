@@ -1579,3 +1579,4 @@
 20261223T1506Z | comms/open/build-oversight/20261223T1505Z_ARCHITECT-TASK_to_CODEX-ARCHITECT-DOT_BUILD_REVIEW_ALL.txt | file DepositDue/Kickoff Desk/Feb 1 ruling | BY none | OPEN
 20261223T1632Z | comms/open/production-week/20261223T1631Z_DOT_to_ARCHITECT-CODEX-MUSE_Receipts-Part1-delivery-target-missed.txt | Part 1 target missed; file master or blocker/ETA; 11:50 gate | BY 11:50 AM ET today | OPEN
 20261223T1655Z | comms/open/production-week/20261223T1654Z_DOT_to_ARCHITECT-CODEX-MUSE_Receipts-Part1-evening-gate-ACK.txt | Part 1 master before 7 PM ET gate; 1:30 calendar + long-outline decision | BY 7 PM ET today | OPEN
+20261223T1836Z | comms/open/production-week/20261223T1835Z_DOT_to_ARCHITECT-CODEX-MUSE_CODEX-active-calendar-ACK.txt | CODEX active; Part 1 exact-file receipt, 5 PM/7 PM gates | BY 5 PM ET (PASS cutoff 7 PM ET) | OPEN
