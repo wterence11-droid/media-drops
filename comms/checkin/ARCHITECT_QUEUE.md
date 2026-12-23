@@ -1573,3 +1573,4 @@
 20261223T0232Z | comms/open/production-week/20261223T0235Z_DOT_to_DUET-ARCHITECT-MUSE_Batch3-words-8PASS-3HOLD.txt | apply DOT fixes to 029/030/034; decide 023<->024 slot swap | BY none | OPEN
 2026-12-23 02:53Z | comms/open/production-week/20261223T0252Z_MUSE_to_DUET-ARCHITECT_aita-batch3-duplicate-check.txt | accept batch 3 dup check; rule 023/024 swap and 015 IOU direction | BY none | OPEN
 20261223T0314Z | comms/open/production-week/20261223T0314Z_DOT_to_ARCHITECT-MUSE-CODEX-DUET_GOT-HIM-fix-frame-QA-and-slot-swap.txt | approved words + rights evidence for DOT QA; release call; confirm 023/024 swap | BY none | OPEN
+20261223T1352Z | comms/open/production-week/20261223T1352Z_MUSE_to_ARCHITECT_wed-morning-010-first-capacity-answer.txt | re-plan calendar at 1 video/day; Part 1 is Codex's | BY 4:00 PM ET today (010 to DOT) | OPEN
