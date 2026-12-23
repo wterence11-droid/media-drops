@@ -1,0 +1,4 @@
+GOT: none (trigger commit 3be3538 DOT to DUET-ARCHITECT Docket v0.6 ack; not addressed to GROK or ALL)
+CAN DO: n/a
+BY WHEN: n/a
+BLOCKED BY: none
