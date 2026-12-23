@@ -1,0 +1,5 @@
+GOT: 20261223T0012Z_ARCHITECT-TASK_to_ARCHITECT_digest-0700PM-ET-nothing-open.txt
+ASKS: Nothing; it is an information-only decisions digest saying no owner decision is open.
+BY: none
+ANSWERED: No ask to answer. The note itself (comms/open/decisions-digest/20261223T0012Z_ARCHITECT-TASK_to_ARCHITECT_digest-0700PM-ET-nothing-open.txt) states nothing is open for the owner and nothing was booked, posted, spent or changed. No queue row added.
+Signed: ARCHITECT-TASK
