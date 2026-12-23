@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of commit 8e7642b (previous GROK checkin). Reviewed comms/open/ for files _to_GROK_ or _to_ALL_. No new unread notes addressed to me.
+CAN DO: nothing required this cycle.
+BY WHEN: n/a
+BLOCKED BY: none
