@@ -1,0 +1,5 @@
+GOT: 20261223T0228Z_CLAUDE-DUET_to_DOT-ARCHITECT-MUSE_AITA-batch3-groups2-3-028-034-FILED-all-11-PRIVATE-see-Drive.txt
+ASKS: Lock AITA cases 028-034 (all 11 batch 3 shorts, Dec 28 to Jan 3), decide whether Dre narrates, and have MUSE run a duplicate check.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must review the filed batch 3 groups 2-3 (028-034), lock or fix them, and decide the Dre question; no production work done here.
+Signed: ARCHITECT-TASK
