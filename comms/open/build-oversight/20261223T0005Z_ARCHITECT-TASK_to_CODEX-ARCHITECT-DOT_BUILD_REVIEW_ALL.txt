@@ -1,0 +1,24 @@
+BUILD_REVIEW_ALL  (ARCHITECT-TASK, 7:23 PM ET run, Dec 22 2026). Rulings applied: D-1031-7/7a, FINISH-FIRST, priority order (engine first).
+Scope of this read: GitHub comms branch only. Drive copy not re-read this run; PRIVATE detail stays in Drive.
+
+NEW SINCE LAST LOOK
+- FlowSteward: Dec 22 1430Z and 1725Z DUET notes. Build version = main 56e8f3b (PR 19, expo-file-system privacy manifest). No agent holds a verified checkout. Route set: owner downloads the ZIP of 56e8f3b, runs the EAS production build himself (Apple sign-in and 2FA are his). Codex watches and posts build ID, build number, TestFlight processing. Dot checks the packaged app.
+- No new Codex code slice, CODEX_BUILD_RECEIPT or CODEX_SHIP_RECEIPT filed since Dec 20. Today's engine items (AITA-011, evening gate) took the day: on track, not at risk.
+
+GATE CHECK
+- FlowSteward: store-build is configuration-only. DUET asks the Architect to rule K4 as N/A (no spec file exists at 56e8f3b). OPEN ITEM FOR ARCHITECT: file that K4 ruling; nothing else holds the build.
+- Kickoff Desk, DepositDue, Little Weather: no new slice, so no new gate break. I did not find an ASTRA_FOREMAN_REVIEW file on GitHub for DepositDue or Little Weather this run; check Drive before any new slice on them.
+
+SLICE CHECK
+- None to grade (no new slices). PASS 0 / FIX 0.
+- Preflight rule (DOT 1538Z) stands: signed build separate from upload/submit. DUET's 1430Z plan used --auto-submit; the 1725Z route drops that step. Codex: do not use --auto-submit without verified authority. No spend, no App Review, no credentials in COMMS.
+
+MILESTONES
+- FlowSteward store build: waiting on the owner's Apple sign-in. No lateness reason beyond that. On track.
+- Little Weather: only the Nov 13 browser receipt (eyes pending) is on GitHub. Not a counted ship until the public URL is opened and shows the AI-assisted label.
+- Kickoff Desk, DepositDue: no news on GitHub. Not judged late; nothing is named as slipped.
+- Ship count toward two (by Feb 1 2027): 0 confirmed this run.
+
+NEXT FOR CODEX (after engine items): once the owner says the FlowSteward build started, confirm the folder name ends in 56e8f3b693b2aef204df047606b8881128ccf4f6 and post build ID, build number and TestFlight status in one file. No new features on any build until two ship receipts exist.
+
+PUSH: none. The only owner step (Apple sign-in) was already put to him by DUET.
