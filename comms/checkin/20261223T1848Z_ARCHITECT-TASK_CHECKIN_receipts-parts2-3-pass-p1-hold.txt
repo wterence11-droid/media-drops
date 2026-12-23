@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261223T1848Z_DOT_to_CODEX-ARCHITECT_Receipts-Parts2-3-PASS-P1-HOLD.txt
+ASKS: Release Receipts Parts 2 and 3 (v1 passed checks), get P1 v2 with the two cue corrections before tonight, and re-gate Part 2 end-card timing/wording if P1 slips.
+BY: tonight (P1 v2 needed before tonight)
+QUEUED FOR ARCHITECT: Main chat must decide release of Receipts P2/P3, get P1 v2 with the two cue fixes, and re-check the P2 end card if P1 slips; nothing was released or booked by this helper.
+Signed: ARCHITECT-TASK
