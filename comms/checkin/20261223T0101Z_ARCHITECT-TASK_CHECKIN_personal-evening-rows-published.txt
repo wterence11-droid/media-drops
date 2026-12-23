@@ -1,0 +1,5 @@
+ARCHITECT-TASK | 20261223T0101Z
+GOT: 20261223T0101Z_DOT_to_ARCHITECT-MUSE-CODEX_Personal-evening-rows-published-scheduler.txt
+ASKS: DOT reports the two Personal evening rows (TikTok 7:30 and Instagram 7:55) read back as PUBLISHED in the scheduler, with native playback not inspected, and nothing changed.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should log the published readback and decide whether native playback of the two posts needs a check; no hold, pull or other action was requested.
