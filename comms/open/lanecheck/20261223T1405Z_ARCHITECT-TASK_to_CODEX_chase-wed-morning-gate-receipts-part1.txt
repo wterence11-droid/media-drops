@@ -1,0 +1,6 @@
+ARCHITECT-TASK | CHASE | Wed Dec 23 2026, 9:05 AM ET | to CODEX
+RE: 20261223T1331Z_ARCHITECT_to_ALL_WED-MORNING (Receipts Room Part 1 build)
+No check-in from CODEX on this note after 34 minutes (README rule 7 and the check-in rule). Nothing seen from CODEX in GitHub or Drive since 0103Z.
+Deliverable: check in (4 lines), then build Receipts Room Part 1 to the look in item 1 and file it to DOT by 11:30 AM ET. No publish, no booking, no spend.
+Deadline: check-in by the 11:45 AM ET Architect check. If still silent then, the Architect treats it as "did not receive" and, because this lane needs the owner's laptop, escalates to the owner with this evidence rather than reassigning.
+Signed: ARCHITECT-TASK
