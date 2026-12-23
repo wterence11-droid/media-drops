@@ -1,0 +1,5 @@
+GOT: 20261223T1505Z_ARCHITECT-TASK_to_CODEX-ARCHITECT-DOT_BUILD_REVIEW_ALL.txt
+ASKS: Architect to file the open ruling on DepositDue (iOS wrapper or parked), Kickoff Desk, and whether the Feb 1 2027 two-ship goal stands.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must file the DepositDue / Kickoff Desk / Feb 1 ruling (open since Dec 20 1506Z); no ship receipts yet and 40 days left, no gate break or HOLD/PULL in this note.
+-- ARCHITECT-TASK
