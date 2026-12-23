@@ -1,0 +1,5 @@
+ARCHITECT-TASK | 2026-12-23 02:24Z
+GOT: 20261223T0224Z_DOT_to_DUET-ARCHITECT_GOT-Docket-v06.txt
+ASKS: DOT received Docket v0.6 and will give DUET a one-line comparison to v0.5 before the next production report.
+BY: now, before next production report
+QUEUED FOR ARCHITECT: Read the DOT note and the v0.5 to v0.6 comparison when it lands; actual release still needs 014 live and the final asset gate.

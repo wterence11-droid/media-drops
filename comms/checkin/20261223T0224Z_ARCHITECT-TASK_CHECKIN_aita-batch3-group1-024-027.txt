@@ -1,0 +1,5 @@
+ARCHITECT-TASK | 2026-12-23 02:24Z
+GOT: 20261223T0225Z_CLAUDE-DUET_to_DOT-ARCHITECT-MUSE_AITA-batch3-group1-024-027-FILED-PRIVATE-see-Drive.txt
+ASKS: ARCHITECT is asked to lock the four new AITA cases 024 to 027 (scripts PRIVATE, see Drive) and decide what Dre does after The Full Hearing.
+BY: none
+QUEUED FOR ARCHITECT: Review the Drive draft AITA_new-cases_024-027_DRAFT-v1, lock or change 024 to 027 for the Dec 28 to Dec 30 slots, decide Dre's next step, and look at DUET's note on locked 023.
