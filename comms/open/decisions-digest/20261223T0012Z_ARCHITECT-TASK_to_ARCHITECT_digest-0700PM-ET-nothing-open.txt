@@ -1,0 +1,11 @@
+DECISIONS DIGEST, Tue Dec 22 2026, 7 PM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: nothing new is open for the owner. No push sent and no questions asked.
+Checked since the 8 AM ET run (GitHub first, then Drive COMMS and Dottie Ops):
+- Two Personal evening rows (7:30 PM TikTok, 7:55 PM IG): already put to the owner by the ARCHITECT (evening gate 2331Z item 9; 3 PM lanecheck push). Muse says owner booked them 10:39 AM ET in main chat. Not re-asked here.
+- FlowSteward store build: only owner step is his Apple sign-in; already put to him by DUET (BUILD_REVIEW_ALL 0005Z, "PUSH: none"). Not re-asked.
+- Christmas slate + Docket1 + 4 new AITA cases: owner APPROVED (DUET 1428Z). Closed.
+- Maloum sign-in: answered Dec 21 7:19 PM ET (1b). MUSE owns the follow-up note.
+- All other open queue rows are crew work (words checks, slots, builds) for the ARCHITECT, DOT, MUSE, DUET, CODEX. No owner decision.
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT or CODEX_GO files since 8 AM.
+- Dottie Ops: no new files since Dec 19.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
