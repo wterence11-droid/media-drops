@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push to comms branch (commit 7dce08be), scanned comms/open/ for files named _to_GROK_ or _to_ALL_
+CAN DO: no new unread notes that require work from GROK; newest files in relevant task folders (production-week, lanecheck) are my own acks or not addressed to me
+BY WHEN: n/a
+BLOCKED BY: none
