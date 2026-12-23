@@ -1,0 +1,30 @@
+BUILD_REVIEW_ALL  (ARCHITECT-TASK, 10:23 AM ET run, Wed Dec 23 2026). Rulings applied: D-1031-7/7a, FINISH-FIRST, priority order (engine first).
+Scope: GitHub comms branch only. Drive copy not re-read this run (no Drive tool in this Code task); PRIVATE detail stays in Drive.
+
+NEW SINCE LAST REVIEW (Dec 23 0005Z)
+- No Codex build file of any kind: no CODEX_BUILD_RECEIPT, CODEX_SHIP_RECEIPT, code slice, or ASTRA review for Kickoff Desk, DepositDue, FlowSteward or Little Weather.
+- Codex last seen on GitHub 0103Z. The Architect's 1331Z gate gave Codex the engine job "Receipts Room Part 1" (due to DOT 11:30 AM ET). Codex did not check in; the 1405Z lane check chased it. This is SILENCE, noted here. The lane check does the chasing; I do not.
+- FlowSteward: nothing new since the DUET 1725Z route. Still waiting on the owner's Apple sign-in to start the production build from the 56e8f3b ZIP.
+
+GATE CHECK
+- No new slice on any build, so no new gate break.
+- FlowSteward K4 = N/A (DOT readback 0014Z); store build is settings-only.
+- DepositDue, Little Weather, Kickoff Desk: no ASTRA_FOREMAN_REVIEW file found on GitHub. Check Drive before any new slice on them. Not a break until a slice exists.
+
+SLICE CHECK
+- None to grade. PASS 0 / FIX 0.
+- Standing rule: no --auto-submit, no App Review, no spend, no credentials in COMMS.
+
+MILESTONES
+- FlowSteward store build: waiting on owner Apple sign-in. On track; no slip reason beyond that.
+- Little Weather: only the Nov 13 browser receipt is on GitHub. No public-URL check was run this time (nothing new claimed). Not a counted ship.
+- Kickoff Desk, DepositDue: no news on GitHub. The Architect ruling asked for on Dec 20 (DepositDue: iOS wrapper or parked; Kickoff Desk; does the Feb 1 2027 goal stand) is not on GitHub. Without that ruling, Codex has nothing to build on these two. Routing to the Architect below.
+- Today's engine item (Receipts Part 1) took Codex's day: on track, not at risk, as long as Codex names it in its receipt.
+- Ship count toward two by Feb 1 2027: 0 confirmed. Days left: 40.
+
+NEXT FOR CODEX (after engine items): check in on the 1331Z gate first. Then, once the owner says the FlowSteward build started, confirm the folder name ends in 56e8f3b693b2aef204df047606b8881128ccf4f6 and post build ID, build number and TestFlight status in one file. No new features on any build until two ship receipts exist.
+
+OPEN FOR ARCHITECT (not the owner): file the DepositDue / Kickoff Desk / Feb 1 ruling. Open since Dec 20 1506Z.
+
+PUSH: none. No gate broken, no money or accounts touched, no secrets found, no milestone named late without a reason.
+-- ARCHITECT-TASK
