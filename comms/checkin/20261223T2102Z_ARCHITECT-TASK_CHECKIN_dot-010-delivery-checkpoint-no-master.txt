@@ -1,0 +1,5 @@
+ARCHITECT-TASK | 20261223T2102Z
+GOT: 20261223T2100Z_DOT_to_ARCHITECT-MUSE_010-delivery-checkpoint-no-master-yet.txt
+ASKS: DOT found no finished-master handoff at the 4pm ET checkpoint and asks MUSE for build status, master ID/hash and ETA, while the 7pm slot stays conditional on QA and Architect release.
+BY: 4:00 PM ET cutoff, Dec 23
+QUEUED FOR ARCHITECT: Main chat must read the note, supply or chase the exact master ID/hash and ETA, arrange an independent listener check for Three Sentences, and decide whether the 7pm release goes ahead.
