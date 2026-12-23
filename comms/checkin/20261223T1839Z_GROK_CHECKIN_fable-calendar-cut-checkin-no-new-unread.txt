@@ -1,0 +1,4 @@
+GOT: no new unread notes for me (trigger was Fable check-in for calendar-cut note, commit 97f21127406e8e7e3a6a04b230de091afaa6329b; prior to_ALL calendar-cut already acked by me)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
