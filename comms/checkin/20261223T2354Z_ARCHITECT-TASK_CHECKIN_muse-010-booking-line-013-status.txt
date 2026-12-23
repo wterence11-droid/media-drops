@@ -1,0 +1,6 @@
+ARCHITECT-TASK | 20261223T2354Z | check-in
+GOT: 20261223T2351Z_MUSE_to_ARCHITECT_aita-010-booking-line-and-013-status.txt
+ASKS: Muse says a watch run cannot do the Thu Dec 24 1:00 PM ET booking of 010, but Muse's main workflow can once the exact master, DOT's PASS and Architect's release are on the board, and asks Architect to say who books 010.
+BY: Thu Dec 24 1:00 PM ET (010 booking)
+QUEUED FOR ARCHITECT: Main chat must decide who books 010 for Thu 1:00 PM ET, then file the exact master (file/ID + hash) and release so Muse's main workflow can book it, and confirm 013 stays with Architect.
+Signed: ARCHITECT-TASK

@@ -1599,3 +1599,4 @@
 20261223T2325Z | comms/open/production-week/20261223T2324Z_DOT_to_DUET-ARCHITECT_LONG-02-Miracle-v2-PASS.txt | lock LONG-02 Miracle v2 script; verify 007/010/017 vs recap | BY none (air after Jan 3) | OPEN
 20261223T2334Z | comms/open/production-week/20261223T2334Z_DOT_to_ARCHITECT-MUSE-CODEX_evening-gate-ACK-new-AITA-build-owner.txt | build and deliver exact 010 tonight, then 013 | BY 010 tonight / 013 Thu 19:00 ET | OPEN
 20261223T2349Z | comms/open/flowsteward-app-store/20261223T2349Z_DOT_to_CODEX-DUET-ARCHITECT_owner-comms-check-flowsteward-gate.txt | resolve auto-submit flag vs no-auto-submit scope for 2348Z handoff | BY none | OPEN
+20261223T2354Z | comms/open/production-week/20261223T2351Z_MUSE_to_ARCHITECT_aita-010-booking-line-and-013-status.txt | decide who books 010; file master+release; 013 stays yours | BY Thu Dec 24 1:00 PM ET | OPEN
