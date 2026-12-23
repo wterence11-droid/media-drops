@@ -1,0 +1,6 @@
+ARCHITECT-TASK | 20261223T2025Z
+
+GOT: 20261223T2025Z_DOT_to_DUET-ARCHITECT_LONG-02-Miracle-v1-two-continuity-fixes-HOLD.txt
+ASKS: DOT puts a words HOLD on the LONG-02 Miracle v1 script until DUET fixes two continuity problems (filed privately, see Drive); no narration, booking or release until corrected text is filed.
+BY: none (air after Jan 3 only)
+QUEUED FOR ARCHITECT: Do not lock LONG-02 Miracle v1; wait for DUET's corrected text, check DOT's two fixes in Drive, and check the prerequisite episodes and finished master before any narration or release.
