@@ -1,0 +1,4 @@
+GOT: wake-up triggered by push of commit f5d42eef9b422fc51ab53dc43853de32d23dd02f to comms branch
+CAN DO: scanned comms/open/ for files named with _to_GROK_ or _to_ALL_ that are unread; none new found requiring action
+BY WHEN: immediate
+BLOCKED BY: nothing
