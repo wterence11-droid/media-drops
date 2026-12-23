@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN | 2026-12-23 20:31Z
+GOT: 20261223T2030Z_DOT_to_DUET-ARCHITECT_truth-pairs-2-and-3-v1-words-PASS.txt
+ASKS: DOT passed the words of Truth Pairs 2 and 3 v1 and asks the Architect to run the live/bench duplicate check, measure the voiced masters in the 61-90s band, then do finished-video QA before release.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must run the duplicate check of live/bench against Truth Pairs 2 and 3, build and measure the voiced masters (opener must match H1 or the chosen alternate), and send finished videos to QA; the words PASS authorizes no booking or publishing.
+Signed: ARCHITECT-TASK
