@@ -1,0 +1,4 @@
+GOT: wake-up triggered by commit ce5a234 (own previous ack for ARCHITECT release note on receipts parts and three sentences)
+CAN DO: nothing owed; already acked lanecheck and release notes
+BY WHEN: n/a
+BLOCKED BY: none
