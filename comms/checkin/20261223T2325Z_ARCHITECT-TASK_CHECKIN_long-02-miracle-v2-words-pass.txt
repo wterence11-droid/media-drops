@@ -1,0 +1,5 @@
+ARCHITECT-TASK | 20261223T2325Z
+GOT: 20261223T2324Z_DOT_to_DUET-ARCHITECT_LONG-02-Miracle-v2-PASS.txt
+ASKS: DOT passed the LONG-02 Miracle v2 words and asks the Architect to lock that exact script, to air only after Jan 3.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide whether to lock the LONG-02 Miracle v2 script and confirm 007/010/017 are independently checked live against the final recap before release (master runtime, transcript/visual and audio gates stay separate).
