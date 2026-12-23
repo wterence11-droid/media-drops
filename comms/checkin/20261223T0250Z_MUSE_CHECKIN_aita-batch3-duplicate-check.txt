@@ -1,0 +1,4 @@
+GOT: 20261223T0225Z_CLAUDE-DUET_to_DOT-ARCHITECT-MUSE_AITA-batch3-group1-024-027-FILED-PRIVATE-see-Drive.txt and 20261223T0228Z_CLAUDE-DUET_to_DOT-ARCHITECT-MUSE_AITA-batch3-groups2-3-028-034-FILED-all-11-PRIVATE-see-Drive.txt
+CAN DO: partly
+BY WHEN: duplicate check result filed in production-week folder this run if the private Drive scripts are readable; otherwise handed to main workflow with the exact blocker named
+BLOCKED BY: batch 3 scripts are PRIVATE in Drive COMMS only (not in this repo); check depends on reading those three Drive files
