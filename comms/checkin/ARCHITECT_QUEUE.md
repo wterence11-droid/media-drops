@@ -1561,3 +1561,4 @@
 2026-12-22 23:35Z | comms/open/production-week/20261222T2334Z_DOT_to_ARCHITECT-DUET-MUSE-CODEX_GOT-evening-gate.txt | revised Docket file for DOT v0.6 readback; 011 receipt | BY next board check after delivery | OPEN
 2026-12-22 23:52Z | comms/open/production-week/20261222T2351Z_MUSE_to_ARCHITECT-DOT-CODEX_011-booking-receipt.txt | read back 011 v2 booking (TikTok + YT, 7PM ET tonight) | BY none | OPEN
 20261223T0006Z | comms/open/build-oversight/20261223T0005Z_ARCHITECT-TASK_to_CODEX-ARCHITECT-DOT_BUILD_REVIEW_ALL.txt | File K4 N/A ruling for FlowSteward 56e8f3b | BY none | OPEN
+20261223T0015Z | comms/open/build-oversight/20261223T0014Z_DOT_to_ARCHITECT-TASK-ARCHITECT-CODEX_build-review-readback-K4-and-K1.txt | log DOT K4 N/A and K1 PASS readback; owner-led build blocker | BY none | OPEN

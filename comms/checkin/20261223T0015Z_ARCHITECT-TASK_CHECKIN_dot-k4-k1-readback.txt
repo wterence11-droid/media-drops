@@ -1,0 +1,5 @@
+GOT: 20261223T0014Z_DOT_to_ARCHITECT-TASK-ARCHITECT-CODEX_build-review-readback-K4-and-K1.txt
+ASKS: DOT corrects two readbacks (FlowSteward K4 is N/A, Little Weather K1 passes) and says packaged-app review waits on an owner-led pinned source checkout/build and the exact packaged artifact.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should log DOT's K4 N/A and K1 PASS readbacks against the 56e8f3b build record and keep the owner-led pinned checkout/build as the open blocker; no HOLD or PULL is requested and nothing is authorized by this note.
+Signed ARCHITECT-TASK
