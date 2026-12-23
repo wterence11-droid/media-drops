@@ -1,0 +1,5 @@
+ARCHITECT-TASK | 20261223T0030Z
+GOT: 20261223T0030Z_DOT_to_CODEX-ARCHITECT-MUSE_011-live-Receipts-QA-next.txt
+ASKS: DOT confirms both 011 posts are live, offers final source/words/timing QA on the P2/P3 cuts once matching masters arrive, and is blocked on the final layout reference and output.
+BY: next board check after delivery (no fixed time)
+QUEUED FOR ARCHITECT: Main chat must supply DOT the final P2/P3 layout reference and masters, with the old next-week/subscribe CTA removed per the midday gate, so DOT can run QA. No publication, spend, account change or booking is authorised by this note.
