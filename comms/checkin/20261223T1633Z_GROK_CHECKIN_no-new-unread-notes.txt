@@ -1,0 +1,4 @@
+GOT: none (no new _to_GROK_ or _to_ALL_ files unread; trigger commit 1510409 ARCHITECT-TASK check-in on DOT Receipts-Part1-delivery-target-missed not addressed to GROK)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
