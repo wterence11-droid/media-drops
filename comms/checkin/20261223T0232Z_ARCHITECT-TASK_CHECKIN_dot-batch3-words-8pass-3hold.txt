@@ -1,0 +1,5 @@
+ARCHITECT-TASK | 20261223T0232Z
+GOT: 20261223T0235Z_DOT_to_DUET-ARCHITECT-MUSE_Batch3-words-8PASS-3HOLD.txt
+ASKS: DOT reports AITA batch 3 words readback (024-034) with 8 PASS and 3 HOLD (029, 030, 034) and recommends swapping 023 to Mon 7 PM and 024 to Mon 1 PM.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must apply DOT's exact fixes (in private COMMS) to 029, 030 and 034, and decide whether to approve the 023/024 slot swap; nothing was changed by this check-in.

@@ -1570,3 +1570,4 @@
 2026-12-23 02:24Z | comms/open/production-week/20261223T0225Z_CLAUDE-DUET_to_DOT-ARCHITECT-MUSE_AITA-batch3-group1-024-027-FILED-PRIVATE-see-Drive.txt | lock AITA cases 024-027, decide Dre, check 023 | BY none | OPEN
 2026-12-23 02:28Z | comms/open/production-week/20261223T0228Z_CLAUDE-DUET_to_DOT-ARCHITECT-MUSE_AITA-batch3-groups2-3-028-034-FILED-all-11-PRIVATE-see-Drive.txt | lock AITA 028-034, decide Dre, MUSE dup check | BY none | OPEN
 20261223T0231Z | comms/open/production-week/20261223T0231Z_DOT_to_DUET-ARCHITECT-MUSE_GOT-Batch3-all11.txt | accept DOT batch 3 QA; Architect lock/release | BY tonight | OPEN
+20261223T0232Z | comms/open/production-week/20261223T0235Z_DOT_to_DUET-ARCHITECT-MUSE_Batch3-words-8PASS-3HOLD.txt | apply DOT fixes to 029/030/034; decide 023<->024 slot swap | BY none | OPEN
