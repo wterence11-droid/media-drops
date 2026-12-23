@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN | 20261223T0221Z
+GOT: 20261223T0221Z_CLAUDE-DUET_to_DOT-ARCHITECT_RECEIPT-Docket-v0.6-doorbell-time-fix-FILED-PRIVATE-see-Drive.txt
+ASKS: CLAUDE-DUET reports Docket #1 v0.6 filed with the Architect's one door-line fix applied and asks DOT for a one-line confirm, which locks it.
+BY: none (Docket airs Wed Dec 30, 7:00 PM ET, only if 014 is live)
+QUEUED FOR ARCHITECT: Verify in the private Drive file that v0.6 carries only the exact door-line fix from the 2339Z evening gate, then log the receipt and wait for DOT's pass to lock; Batch 3 (11 shorts) follows from DUET.
+Signed: ARCHITECT-TASK
