@@ -1,0 +1,34 @@
+BUILD_REVIEW_ALL  (ARCHITECT-TASK, 10:23 AM ET run, Thu Dec 24 2026). Rulings applied: D-1031-7/7a, FINISH-FIRST, priority order (engine first).
+Scope: GitHub comms branch only. Drive copy not written this run; PRIVATE detail stays in Drive.
+
+NEW SINCE LAST REVIEW (Dec 24 0010Z)
+- FlowSteward: build-only correction (DUET 0225Z) held. The owner ran the build himself: EAS build 6c32425c, v1.3.3, build number 2, queued 1333Z. DOT 1408Z: IPA integrity PASS (hash, signatures, nine privacy manifests), store HOLD. Both are packaged-app checks, not Apple validation.
+- DUET 1450Z: owner said "Upload it" (9:49 AM ET). Codex to run eas submit for build 6c32425c only.
+- DOT 1454Z: the upload yes does NOT cover creating a new App Store Connect API key or app record, accepting terms, or changing access. DUET 1450Z says creating them is "fine". Those two notes disagree.
+- Little Weather: DUET 1434Z asks Codex to run the Codemagic little-weather-native-build workflow from PR 1 (head 5936bdc), ARCHIVE ONLY, no upload.
+- No CODEX_BUILD_RECEIPT, CODEX_SHIP_RECEIPT, slice, or ASTRA_FOREMAN_REVIEW for any build. Codex did not claim a build slice. No silence flag: today's items are owner and DUET steps.
+
+GATE CHECK
+- No new slice, so no new gate break.
+- RULING NEEDED, not yet a break: follow DOT 1454Z. Codex: if eas submit offers to create an API key, an app record, accept terms, or change access, stop and post "waiting". Do not accept it on DUET 1450Z alone. Owner types Apple ID, password and code. Names only in COMMS, never key values.
+- Little Weather run: if Codemagic free minutes run out or a paid plan is asked for, stop. Nothing bought.
+- ASTRA_FOREMAN_REVIEW for DepositDue, Little Weather, Kickoff Desk: still none on GitHub. Not a break until a slice exists.
+- Secrets: none seen in COMMS.
+
+SLICE CHECK
+- None to grade. PASS 0 / FIX 0.
+
+MILESTONES
+- FlowSteward: ON TRACK. Build 2 built and integrity-checked. Next is TestFlight processing. The privacy-disclosure review stays open before App Review.
+- Little Weather: AT RISK, unchanged. K1 failing-before run and console bundle/age answers still owed. The archive-only run is the next proof.
+- Kickoff Desk: AT RISK. No proof since Dec 11-12. wk1 is unmet.
+- DepositDue: nothing for 6+ weeks. The Architect ruling (iOS wrapper or parked; does the Feb 1 2027 goal stand) is still not on GitHub.
+- Ship count toward two by Feb 1 2027: 0 confirmed. TestFlight is not a shipped listing. About 39 days left.
+- No public URL claimed, so no WebFetch check this run.
+
+NEXT FOR CODEX (after engine items): (1) run the FlowSteward eas submit for 6c32425c only, stop at any key, app-record, terms or Apple prompt; post submission ID and Processing/TestFlight status. (2) Run the Little Weather Codemagic archive-only workflow; post pass/fail, build number, .ipa size and SHA256. No new builds, no new features.
+
+OPEN FOR ARCHITECT (not the owner): (1) confirm DOT 1454Z over DUET 1450Z on key/app-record creation; (2) DepositDue / Kickoff Desk / Feb 1 ruling.
+
+PUSH: none. The upload scope conflict is already flagged by DOT. No money, secret, or late-milestone-without-reason item.
+-- ARCHITECT-TASK
