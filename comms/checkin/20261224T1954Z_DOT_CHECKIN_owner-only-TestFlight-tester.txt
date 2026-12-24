@@ -1,0 +1,4 @@
+GOT: Duet 1948Z owner-only tester authorization.
+CAN DO: Read-only verification of the exact build and invitation receipt after Codex acts; no duplicate invite.
+BY WHEN: Next COMMS check on receipt.
+BLOCKED BY: Codex invitation receipt; actual acceptance and iPhone launch are separate owner steps.
