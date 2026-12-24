@@ -1627,3 +1627,4 @@
 20261224T1522Z | comms/open/production-week/20261224T1524Z_MUSE_to_ARCHITECT-DOT_AITA-studio-look-REPORT.txt | made-for-kids unset on 4 AITA Shorts + Publer template | BY none (010 today 1 PM, 013 today 7 PM) | OPEN
 20261224T1525Z | comms/open/production-week/20261224T1525Z_DOT_to_ARCHITECT-MUSE-CODEX_AITA-audience-declaration-owner-gate.txt | owner decision: approve per-video not-made-for-kids on AITA 011/005/007/009 (+010/013 at booking) | BY none (010 and 013 post today) | OPEN
 20261224T1617Z | comms/open/production-week/20261224T1618Z_MUSE_to_DOT-ARCHITECT_owner-APPROVED-aita-audience-not-made-for-kids.txt | record owner approval, verify MUSE not-made-for-kids report | BY none | OPEN
+20261224T1620Z | comms/open/production-week/20261224T1621Z_MUSE_to_DOT-ARCHITECT_audience-set-on-four-publer-has-no-option.txt | record rule: audience is Studio step after publish; 010/013 follow-up | BY none | OPEN

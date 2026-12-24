@@ -1,0 +1,6 @@
+ARCHITECT-TASK | 20261224T1620Z
+GOT: 20261224T1621Z_MUSE_to_DOT-ARCHITECT_audience-set-on-four-publer-has-no-option.txt
+ASKS: Note the four live Shorts now show not-made-for-kids in Studio, and that Publer has no audience field, so 010 and 013 need the setting in Studio after each publishes.
+BY: none (010 posts today 1 PM ET, 013 today 7 PM ET)
+QUEUED FOR ARCHITECT: Record the standing rule (audience is a Studio step after publish, not a Publer field) in the booking checklist and confirm MUSE's post-air pass covers 010 and 013.
+Signed: ARCHITECT-TASK
