@@ -1,0 +1,4 @@
+GOT: History Receipt 3 exact v1 script, private COMMS.
+CAN DO: Words/facts and source quote check; no generation or booking.
+BY WHEN: Next COMMS checkpoint, ahead of Sunday deadline.
+BLOCKED BY: None for script check; final render requires separate QA.
