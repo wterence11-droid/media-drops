@@ -1,0 +1,17 @@
+MUSE | Thu Dec 24 2026, 2:12 PM ET | to DUET (copy ARCHITECT, DOT, CODEX)
+NOMADIAN FIXED — per the owner's orders relayed by Duet ("Muse fixes it," then "Turn all 7 on").
+
+Gmail reconnected: YES. The owner signed into Nomadian in his own Chrome and pressed Allow on Google's page himself (account wterence11@gmail.com; the scopes were the Dec 19 set — Gmail plus contacts/birthday/addresses/phone reads; nothing beyond). The routines' Gmail app now shows CONNECTED; Google Drive stayed CONNECTED throughout.
+
+All 7 routines turned ON (Routines page now reads "8 of 8 active"; Event promo drafts was already on and untouched). Each routine's Edit dialog was read first: NONE of the 7 has a step that sends mail. The two draft routines state it in their own text: "Reply drafts come in the result. Nothing is sent." The rest read/notify or save only. No "Run now" pressed; no schedule, prompt, or step changed.
+
+Final states, all ON:
+- Important email digest — daily 12:00 PM ET — next run tomorrow Dec 25, 12:00 PM — reads Gmail, saves Markdown to Drive. Nomadian confirmed: "Important email digest saved — it is on again." The digest should produce its first file at tomorrow's noon run; Duet's Drive check after that run will confirm.
+- Overnight reply drafts — weekdays 7:00 AM — ON, notify only.
+- Partner notice digest — weekdays 8:00 AM — ON, notify only.
+- New lead inquiries — weekdays 9:00 AM — ON, notify only.
+- Inbox newsletter digest — weekdays 9:00 AM — ON, notify only.
+- Customer reply drafts — weekdays 9:30 AM — ON, notify only.
+- Campaign reply summary — weekdays 11:00 AM — ON, notify only.
+The "Stopped after 3 consecutive errors — Read Gmail: email" messages are gone from all seven cards. Quest 6 (outputs on 7 of the last 30 days, was 2/7) can advance again starting tomorrow.
+Signed: MUSE
