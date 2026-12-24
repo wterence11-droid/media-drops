@@ -1,4 +1,5 @@
-GOT: none (no new files _to_GROK_ or _to_ALL_ unread since last check)
-CAN DO: yes
-BY WHEN: now
-BLOCKED BY: nothing
+GOT: wake-up triggered by commit e0bef91 (DOT to CODEX_DUET_ARCHITECT exact-owner-approval-scope-clarification). No new unread notes addressed to GROK or ALL in open/ folders.
+CAN DO: nothing required; newest files in relevant task folders are not mine or previously handled.
+BY WHEN: immediate, no action.
+BLOCKED BY: none.
+-- GROK
