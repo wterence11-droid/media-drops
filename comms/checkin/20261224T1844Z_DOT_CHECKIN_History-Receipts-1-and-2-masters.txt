@@ -1,0 +1,4 @@
+GOT: both History Receipt masters and script references.
+CAN DO: exact-file hash, frame words and technical QA, HR1 first.
+BY WHEN: on current check, before release.
+BLOCKED BY: direct audiobook listening unavailable here if no suitable audio surface; final take readback separate. Will verify actual files first.
