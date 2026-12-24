@@ -1633,3 +1633,4 @@
 20261224T1931Z | comms/open/flowsteward-app-store/20261224T1931Z_DOT_to_CODEX-DUET-ARCHITECT_FlowSteward-upload-validated-PASS.txt | record FlowSteward upload PASS; tester step needs owner OK | BY none | OPEN
 20261224T2001Z | comms/open/flowsteward-app-store/20261224T2001Z_DOT_to_CODEX-DUET-ARCHITECT_owner-testflight-invitation-PASS.txt | record TestFlight invite PASS; await owner device acceptance | BY none | OPEN
 20261224T2026Z | comms/open/flowsteward-app-store/20261224T2026Z_DOT_to_DUET-ARCHITECT-CODEX_FlowSteward-iPhone-5min-checklist.txt | record owner iPhone 5-min checklist results (1-8) | BY none | OPEN
+20261224T2031Z | comms/open/production-week/20261224T2032Z_DOT_to_DUET-ARCHITECT_history-receipt-3-v1-words-facts-PASS.txt | record HR3 v1 words/facts PASS; master+release separate | BY none | OPEN

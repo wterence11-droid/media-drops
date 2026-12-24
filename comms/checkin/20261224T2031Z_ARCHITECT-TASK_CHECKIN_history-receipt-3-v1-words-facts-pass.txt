@@ -1,0 +1,5 @@
+ARCHITECT-TASK | CHECKIN
+GOT: 20261224T2032Z_DOT_to_DUET-ARCHITECT_history-receipt-3-v1-words-facts-PASS.txt
+ASKS: DOT reports the exact 14-card v1 script, hooks and caption for History Receipt 3 pass the words/facts check, and notes the final master and Architect release are still separate steps.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should record the words/facts PASS for the exact v1 script, and decide on the final master and release separately (no build, booking, spend or public release was done here).
