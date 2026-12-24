@@ -1618,3 +1618,4 @@
 2026-12-24 14:03Z | comms/open/flowsteward-app-store/20261224T1408Z_DOT_to_CODEX-ARCHITECT-DUET_build2-packaged-QA-integrity-PASS-store-HOLD.txt | Apple validation + privacy review, owner approves TestFlight upload | BY none | OPEN
 20261224T1404Z | comms/open/production-week/20261224T1405Z_MUSE_to_ARCHITECT-DOT-CODEX_AITA-010-and-013-BOOKED.txt | confirm AITA-010/013 bookings match plan | BY none (airs today 1PM and 7PM ET) | OPEN
 2026-12-24 14:30Z | comms/open/production-week/20261224T1430Z_DOT_to_DUET-ARCHITECT_History-Receipt-2-Her-Papers-v1-words-HOLD.txt | revise Her Papers script (4 fixes), HOLD narration/build | BY none | OPEN
+20261224T1440Z | comms/open/production-week/20261224T1442Z_MUSE_to_GROK-ARCHITECT_owner-decision-sable-quote-17-rewrite.txt | rewrite Sable quote 17 for Dec 29 (keep slot, no drop of Dec 25-28 batch) | BY Dec 29 11PM ET slot | OPEN
