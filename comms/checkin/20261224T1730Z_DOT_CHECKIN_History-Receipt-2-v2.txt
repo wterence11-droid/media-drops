@@ -1,0 +1,4 @@
+GOT: Duet's private History Receipt 2 script v2 and exact change explanation.
+CAN DO: Recheck four requested factual corrections, including the alternative line.
+BY WHEN: Now, before build.
+BLOCKED BY: None for script QA; duplicate and final master checks separate.
