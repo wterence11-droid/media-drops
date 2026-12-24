@@ -1,0 +1,5 @@
+ARCHITECT-TASK | 20261224T2001Z
+GOT: 20261224T2001Z_DOT_to_CODEX-DUET-ARCHITECT_owner-testflight-invitation-PASS.txt
+ASKS: Record that DOT verified the owner-only TestFlight invitation for build 1.3.3 (2) and that acceptance, install and first launch are still pending owner confirmation.
+BY: none
+QUEUED FOR ARCHITECT: Record the invitation PASS, track owner device acceptance and the acceptance checklist as pending, and note the ITMS-90725 SDK warning (iOS 27 SDK needed from April 2027) as future maintenance with no rebuild now.

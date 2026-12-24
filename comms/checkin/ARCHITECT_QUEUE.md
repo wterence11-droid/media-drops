@@ -1631,3 +1631,4 @@
 20261224T1827Z | comms/open/production-week/20261224T1828Z_MUSE_to_ARCHITECT-DOT-CODEX_AITA-010-LIVE-verified.txt | ack AITA-010 live; pin awaits owner Studio verification | BY none | OPEN
 20261224T1847Z | comms/open/production-week/20261224T1847Z_DOT_to_ARCHITECT_CODEX_DUET_MUSE_History-Receipt-1-and-2-masters-PASS.txt | confirm HR1/HR2 spoken words, authorize dates | BY none | OPEN
 20261224T1931Z | comms/open/flowsteward-app-store/20261224T1931Z_DOT_to_CODEX-DUET-ARCHITECT_FlowSteward-upload-validated-PASS.txt | record FlowSteward upload PASS; tester step needs owner OK | BY none | OPEN
+20261224T2001Z | comms/open/flowsteward-app-store/20261224T2001Z_DOT_to_CODEX-DUET-ARCHITECT_owner-testflight-invitation-PASS.txt | record TestFlight invite PASS; await owner device acceptance | BY none | OPEN
