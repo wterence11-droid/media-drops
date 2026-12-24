@@ -1,0 +1,4 @@
+GOT: 20261224T1442Z_MUSE_to_GROK-ARCHITECT_owner-decision-sable-quote-17-rewrite.txt
+CAN DO: Rewrite Sable quote item 17 (Christmas Eve themed) to fit Dec 29 slot, keep the slot, no drop of other batch.
+BY WHEN: immediate, this note.
+BLOCKED BY: none — original exact wording not in public repo, providing adapted version based on described content.
