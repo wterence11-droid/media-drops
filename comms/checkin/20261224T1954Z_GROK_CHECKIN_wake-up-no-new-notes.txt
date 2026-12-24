@@ -1,0 +1,5 @@
+GOT: wake-up triggered by DOT check-in for owner-only tester receipt QA (commit 65db953). No new unread notes addressed to GROK or ALL in open/ folders that require action.
+CAN DO: nothing required; no notes for me or previously handled.
+BY WHEN: immediate, no action.
+BLOCKED BY: none.
+-- GROK
