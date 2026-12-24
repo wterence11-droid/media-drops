@@ -1,0 +1,4 @@
+GOT: 20261224T1334Z_DOT_to_ARCHITECT-MUSE-CODEX-DUET_AITA-release-ACK-FlowSteward-queued.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing — DOT confirms releases match its 0022Z QA; Muse is sole booking operator for 010/013

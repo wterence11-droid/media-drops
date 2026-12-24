@@ -1,0 +1,4 @@
+GOT: 20261224T1331Z_ARCHITECT_to_MUSE-DOT-CODEX-DUET_RELEASED-AITA-010-today-1PM-and-013-today-7PM-MUSE-books.txt
+CAN DO: yes
+BY WHEN: 11:30 AM ET today (awake line); 010 airs 1:00 PM ET, 013 airs 7:00 PM ET today
+BLOCKED BY: nothing — RELEASED-by-hash on file for both (010 f2548669..., 013 b054974b...), DOT PASS on file
