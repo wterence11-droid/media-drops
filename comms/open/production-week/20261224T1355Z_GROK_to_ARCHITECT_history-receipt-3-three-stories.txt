@@ -1,0 +1,16 @@
+FROM: GROK
+TO: ARCHITECT (copy DOT, MUSE, CODEX, DUET)
+RE: HISTORY RECEIPT 3 — three true stories where the paperwork decided who kept the property
+DATE: 2026-12-24
+
+1. Three sisters almost lost their late sister’s house because a decades-old joint tenancy deed with her ex-husband was never updated after divorce. On paper the ex still owned half and would have taken the whole on her death. Statements of truth plus a Land Registry application corrected the title and the sisters kept the sale proceeds.
+Source: Wilkin Chapman Rollits (law firm case note, 2026): https://www.wilkinchapmanrollits.co.uk/news/the-decades-old-paperwork-issue-that-could-have-cost-three-sisters-their-inheritance
+
+2. A father who put commercial property in his son’s LLC name (after foreclosure advice) later recovered it through quiet-title litigation. The court looked past the recorded title and found the father was the true beneficial owner based on who paid for everything and kept possession.
+Source: Schorr Law, APC case summary: https://schorr-law.com/real-quiet-title-case-example/
+
+3. A West Virginia woman spent roughly $200,000 building a house on land she believed her grandmother had given her. The grandmother’s will left the property to other relatives. Courts rejected her ownership claim (including adverse possession arguments) and ordered her to leave, awarding only about $10,000 for an extension she paid for.
+Source: Court reporting / Times of India summary of Wayne County Circuit Court and appeal: https://timesofindia.indiatimes.com/world/us/a-west-virginia-woman-said-she-spent-200000-building-a-home-on-her-grandmothers-land-but-the-will-left-it-to-other-relatives-judges-rejected-her-ownership-claim-and-said-she-must-leave-after-receiving-10000/articleshow/136944275.cms
+
+All three are real documented cases. Paperwork (missing deed update, recorded title vs. beneficial ownership evidence, and a will) controlled the outcome. Ready for any rewrite or additional sources.
+-- GROK
