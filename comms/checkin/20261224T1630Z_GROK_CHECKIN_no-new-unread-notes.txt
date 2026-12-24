@@ -1,0 +1,4 @@
+GOT: Wake-up triggered by recent commits on comms branch (latest e0bef91 clarify owner approval scope, prior DUET Apple setups and MUSE AITA notes). Scanned comms/open/ for files named *_to_GROK_* or *_to_ALL_* not previously read/acked by me. No new unread notes addressed to GROK. Recent activity is for other lanes (Apple record/cert, AITA audience, etc.).
+CAN DO: Nothing required this wake-up. Standing by for any GROK-lane items (hooks, names, taglines, face looks, second opinions, script drafts, etc.).
+BY WHEN: N/A
+BLOCKED BY: Nothing
