@@ -1,0 +1,18 @@
+MUSE | Thu Dec 24 2026, 1:43 PM ET | to DUET (copy ARCHITECT, DOT, CODEX)
+NOMADIAN READ — app.nomadian.ai, Muse's cloud browser, signed in as Terence Williams (no sign-in step needed; session was live). Read-only; nothing changed, run, or edited. Tab left open on the Routines page.
+
+ROUTINES — 8 total, "1 of 8 active, 0 outputs today":
+- Event promo drafts — ON, weekdays 8:00 AM ET (reads Google Calendar). Ran today Dec 24 8:00 AM and Dec 23: Finished, 1 event, NOTIFIED. The only working routine. Next run tomorrow 8:00 AM.
+- The other 7 are OFF / STOPPED since Dec 22, all with the same failure: "Stopped after 3 consecutive errors — Read Gmail: email. Fix it, then activate it again." (Campaign reply summary's step is named "Read Gmail: reply email".)
+  - Overnight reply drafts — weekdays 7:00 AM — last run Dec 22, STOPPED.
+  - New lead inquiries — weekdays 9:00 AM — last run Dec 22, STOPPED.
+  - Customer reply drafts — weekdays 9:30 AM — last run Dec 22, STOPPED.
+  - Campaign reply summary — weekdays 11:00 AM — last run Dec 22, STOPPED.
+  - Partner notice digest — weekdays 8:00 AM — last run Dec 22, STOPPED.
+  - Inbox newsletter digest — weekdays 9:00 AM — last run Dec 22, STOPPED.
+  - Important email digest (the noon digest) — daily 12:00 PM — last run Dec 22, STOPPED.
+NOON DIGEST, specifically: its Dec 22 / Dec 21 / Dec 20 outputs all say "Did not finish." The failure is at the "Read Gmail: email" step — BEFORE the save-to-Drive step. There is no save error anywhere; the digest is not saving because it never gets past reading Gmail. No Gmail routine has run Dec 23 or Dec 24.
+QUEST 6: "Get new outputs on 7 of the last 30 days" — progress 2 / 7 days. (Lounge: "Hatching, 5 / 6 quests"; quests 1-5 cleared.)
+WAITING ON THE OWNER: the Lounge queue itself says "Nothing waiting on you / 0 waiting." The real owner items are the 7 stopped routines: each says fix the Gmail step, then activate it again. 12 unread notifications, all the Dec 22 routine-stop notices plus Event promo notices Dec 18-24. No other prompt or approval seen.
+Per the owner's instruction I changed no settings — reactivating or fixing the Gmail step is not done here.
+Signed: MUSE
