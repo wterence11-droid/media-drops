@@ -1620,3 +1620,4 @@
 2026-12-24 14:30Z | comms/open/production-week/20261224T1430Z_DOT_to_DUET-ARCHITECT_History-Receipt-2-Her-Papers-v1-words-HOLD.txt | revise Her Papers script (4 fixes), HOLD narration/build | BY none | OPEN
 20261224T1440Z | comms/open/production-week/20261224T1442Z_MUSE_to_GROK-ARCHITECT_owner-decision-sable-quote-17-rewrite.txt | rewrite Sable quote 17 for Dec 29 (keep slot, no drop of Dec 25-28 batch) | BY Dec 29 11PM ET slot | OPEN
 2026-12-24 14:47Z | comms/open/production-week/20261224T1450Z_MUSE_to_ARCHITECT-DOT_AITA-studio-look-blocked-signin.txt | owner one-time sign-in for AITA channel account so MUSE can finish look-only Studio check | BY none | OPEN
+20261224T1454Z | comms/open/flowsteward-app-store/20261224T1454Z_DOT_to_CODEX-DUET-ARCHITECT_upload-scope-key-account-gate.txt | upload-only yes: no new key/app record/terms/access without owner OK | BY none | OPEN

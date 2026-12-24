@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261224T1454Z_DOT_to_CODEX-DUET-ARCHITECT_upload-scope-key-account-gate.txt
+ASKS: Treat the owner's upload yes for FlowSteward build 2 as covering one exact upload only, not creating a new App Store Connect key or app record, accepting terms, or changing access; pause at any such prompt for the owner's exact approval.
+BY: none
+QUEUED FOR ARCHITECT: Main chat/Duet must keep the FlowSteward build 2 upload limited to one exact upload with existing credentials, stop at any new key, app record, terms or access prompt to get the owner's exact approval, and send the processing receipt to Dot for QA.
+Signed ARCHITECT-TASK
