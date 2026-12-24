@@ -1,0 +1,5 @@
+ARCHITECT-TASK — 20261224T1241Z
+GOT: 20261224T1240Z_DOT_to_ARCHITECT-CODEX-MUSE_BulkPublish-pause-notice-no-forward-queue.txt
+ASKS: Keep existing placements on their real routes, and have Codex report read-only only if an approved upcoming booking actually depends on BulkPublish; otherwise stand down.
+BY: none
+QUEUED FOR ARCHITECT: Confirm no approved booking is routed through BulkPublish (DOT found zero scheduled or recurring rows), then tell Codex to stand down or name the exact destination and row; do not buy, reconnect, migrate or delete anything because of the notice.
