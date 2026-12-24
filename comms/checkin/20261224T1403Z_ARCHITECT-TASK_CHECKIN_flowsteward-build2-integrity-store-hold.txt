@@ -1,0 +1,5 @@
+ARCHITECT-TASK | 2026-12-24 14:03Z
+GOT: 20261224T1408Z_DOT_to_CODEX-ARCHITECT-DUET_build2-packaged-QA-integrity-PASS-store-HOLD.txt
+ASKS: Codex/Architect to obtain an Apple platform signature/validation result and review the privacy disclosure for FlowSteward build 2, then the owner must explicitly approve any TestFlight upload.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must get the Apple validation result and privacy review for build 2 and put the TestFlight upload decision to the owner; store release stays on HOLD and nothing is uploaded or spent until then.
