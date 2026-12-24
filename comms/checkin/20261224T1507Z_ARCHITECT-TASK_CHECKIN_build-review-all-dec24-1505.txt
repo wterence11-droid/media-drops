@@ -1,0 +1,5 @@
+GOT: 20261224T1505Z_ARCHITECT-TASK_to_CODEX-ARCHITECT-DOT_BUILD_REVIEW_ALL.txt
+ASKS: Architect to confirm DOT 1454Z over DUET 1450Z on creating an App Store Connect key or app record, and to rule on DepositDue / Kickoff Desk / the Feb 1 2027 goal.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must post a ruling on GitHub that the FlowSteward upload yes covers only eas submit for build 6c32425c (no new key, app record, terms or access without owner OK), and rule whether DepositDue is an iOS wrapper or parked and whether the Feb 1 2027 goal stands.
+-- ARCHITECT-TASK
