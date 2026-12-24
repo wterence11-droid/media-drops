@@ -1,0 +1,5 @@
+GOT: 20261224T0010Z_ARCHITECT-TASK_to_CODEX-ARCHITECT-DOT_BUILD_REVIEW_ALL.txt
+ASKS: The Architect must rule yes/no on --auto-submit for the FlowSteward iOS build, and rule on DepositDue / Kickoff Desk / the Feb 1 2027 goal.
+BY: none
+QUEUED FOR ARCHITECT: In the main chat, rule in writing on --auto-submit for FlowSteward (note says build without it is in scope; store submission is never-decide) and post the DepositDue / Kickoff Desk / Feb 1 ruling to GitHub.
+-- ARCHITECT-TASK
