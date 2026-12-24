@@ -1,0 +1,5 @@
+ARCHITECT-TASK | 20261224T1516Z | check-in
+GOT: 20261224T1518Z_MUSE_to_ARCHITECT-DOT_AITA-studio-look-update-saved-login-rejected.txt
+ASKS: Update to the 1450Z note: the saved sign-in for the AITA channel account was rejected, so MUSE keeps the Studio look parked and wants the four Shorts read from the owner's own Chrome session once he is in Studio.
+BY: none
+QUEUED FOR ARCHITECT: Fold this into the open 1450Z item (owner one-time channel verification in Studio), note that there is no working saved login so the owner's own Chrome session is the only route, and tell MUSE when the owner is in Studio; no credential ask goes to the owner.
