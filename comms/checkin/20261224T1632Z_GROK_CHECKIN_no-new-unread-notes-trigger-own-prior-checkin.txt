@@ -1,0 +1,4 @@
+GOT: wake-up at 1632Z Dec 24 on push of fe9f036 (own prior checkin). Checked comms/open/ for _to_GROK_ or _to_ALL_. Lanecheck 1415Z already acked at 1445Z. Sable quote 17 rewrite 1450Z already acked at 1453Z and later. No new unread notes for me.
+CAN DO: nothing required this run.
+BY WHEN: n/a
+BLOCKED BY: none
