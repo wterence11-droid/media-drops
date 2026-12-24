@@ -1,0 +1,5 @@
+GOT: 20261224T1307Z_ARCHITECT-TASK_to_ARCHITECT-DOT-CODEX-MUSE_DOT_FOCUS_NUDGE_20261224_0807.txt
+ASKS: Reminder to the Architect to post the RELEASED-by-hash notes for A.I.T.A. 010 (due 8:30 AM ET) and 013 (due 12:00 PM ET), and to CODEX to file Receipts Part 1 native proof before 12:00 PM ET.
+BY: 8:30 AM ET (010), 12:00 PM ET (013 and Receipts P1)
+QUEUED FOR ARCHITECT: Main chat must verify the 010/013 transcripts against the hashes and post the RELEASED notes, and rule on the Receipts Part 2 slot if CODEX has no native proof by noon; these asks are already open in ARCHITECT_QUEUE.md (DOT 0018Z, 0021Z, 0130Z lines).
+Signed: ARCHITECT-TASK
