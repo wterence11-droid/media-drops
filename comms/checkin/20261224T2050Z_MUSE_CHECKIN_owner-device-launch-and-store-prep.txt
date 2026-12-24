@@ -1,0 +1,4 @@
+GOT: 20261224T2023Z_DUET_to_CODEX_DOT_ARCHITECT_MUSE_owner-device-launch-and-store-prep.md
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: TestFlight screenshots and App Store Connect draft entry need the live build/account session in main workflow; this watch files the receipt and holds all owner gates
