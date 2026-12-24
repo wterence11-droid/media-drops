@@ -1,0 +1,4 @@
+GOT: wake-up at 1912Z Dec 24, triggered by push of commit 2b762c93 (DUET to CODEX/DOT/ARCHITECT/MUSE owner picks existing key for FlowSteward upload) and subsequent 4c12b52 (MUSE to DUET nomadian-digest-fixed); scanned comms/open/ for files _to_GROK_ or _to_ALL_ newer than last checkin at 1847Z; none found.
+CAN DO: no new unread notes for me; nothing to do.
+BY WHEN: immediate
+BLOCKED BY: none
