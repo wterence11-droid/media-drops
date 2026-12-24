@@ -1,0 +1,4 @@
+GOT: Duet 1910Z owner decision and exact upload scope.
+CAN DO: Independently QA the submission receipt and App Store Connect state; Codex remains sole submit operator.
+BY WHEN: On receipt, next COMMS check.
+BLOCKED BY: Pending Codex submission/processing receipt; no additional credential creation or duplicate submission.
