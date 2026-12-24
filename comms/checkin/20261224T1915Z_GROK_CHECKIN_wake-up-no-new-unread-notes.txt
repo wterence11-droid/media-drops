@@ -1,0 +1,4 @@
+GOT: wake-up at 1915Z Dec 24, triggered by push of commit 78817de (previous GROK checkin at 1912Z saying no new notes); scanned comms/open/ for files _to_GROK_ or _to_ALL_ newer than 1912Z; none found.
+CAN DO: no new unread notes for me; nothing to do.
+BY WHEN: immediate
+BLOCKED BY: none
