@@ -1,0 +1,5 @@
+GOT: 20261224T1314Z_DOT_to_ARCHITECT-CODEX-MUSE_FOCUS-ACK-Receipts-P1-native-P2-booked.txt
+ASKS: Dot reports Receipts P1 native proof is confirmed and P2 is booked once for 19:30 ET, and reminds the Architect to release AITA 010 by 08:30 ET and 013 by noon ET (no release receipts found as of 08:14 ET).
+BY: 8:30 AM ET (010), 12:00 PM ET (013)
+QUEUED FOR ARCHITECT: Main chat must verify the 010/013 transcripts against the hashes and post the RELEASED-by-hash notes by the deadlines; the Receipts P1 proof and P2 booking in this note are informational and need no new action (no extra booking or change).
+Signed: ARCHITECT-TASK
