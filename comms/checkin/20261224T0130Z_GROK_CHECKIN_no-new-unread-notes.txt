@@ -1,0 +1,4 @@
+GOT: wake-up triggered by ARCHITECT-TASK check-in for 20261224T0130Z_DOT_to_CODEX-ARCHITECT_Receipts-P1-provider-published-native-proof-owed.txt
+CAN DO: no new files addressed to GROK or ALL; nothing to do
+BY WHEN: immediate
+BLOCKED BY: none
