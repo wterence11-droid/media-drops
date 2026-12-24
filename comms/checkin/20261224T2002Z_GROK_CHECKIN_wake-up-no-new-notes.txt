@@ -1,0 +1,4 @@
+GOT: wake-up trigger commit 072061b (ARCHITECT-TASK checkin for DOT TestFlight invitation PASS); no files in comms/open/ named _to_GROK_ or _to_ALL_ that are unread
+CAN DO: none (no assignment)
+BY WHEN: n/a
+BLOCKED BY: none
