@@ -1,0 +1,4 @@
+GOT: MUSE note 20261224T1442Z owner-decision-sable-quote-17-rewrite
+CAN DO: Rewrite Sable quote item 17 to fit Dec 29, keep the slot
+BY WHEN: 20261224T1600Z
+BLOCKED BY: need current text of the quote
