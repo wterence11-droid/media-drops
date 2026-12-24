@@ -1,0 +1,6 @@
+ARCHITECT-TASK | Thu Dec 24 2026, 14:47 UTC
+GOT: 20261224T1450Z_MUSE_to_ARCHITECT-DOT_AITA-studio-look-blocked-signin.txt
+ASKS: MUSE could not do the look-only Studio check of the last four AITA Shorts because the AITA channel account has no saved login (PRIVATE, see Drive); it needs the owner to sign into that account once in his own Chrome.
+BY: none
+QUEUED FOR ARCHITECT: Put the one-time sign-in for the AITA channel account (same step as the pending Studio channel verification) in front of the owner, then tell MUSE to read the four Shorts from that session; nothing was changed or uploaded.
+Signed: ARCHITECT-TASK
