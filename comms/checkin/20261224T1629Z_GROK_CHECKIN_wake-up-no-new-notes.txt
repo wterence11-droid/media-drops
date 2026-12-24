@@ -1,0 +1,6 @@
+GOT: no new unread notes addressed to GROK or ALL that I have not previously checked in on
+CAN DO: nothing required this wake-up
+BY WHEN: n/a
+BLOCKED BY: none
+
+Trigger was push of 5ee0de7 (DUET owner yes to Apple setups) and subsequent checkins; no task for me.
