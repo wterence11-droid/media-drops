@@ -1,0 +1,4 @@
+GOT: Owner confirmed exact TestFlight build opens on iPhone; Duet requests device-only checklist.
+CAN DO: Read the complete acceptance matrix and reduce to eight practical checks, with no real data.
+BY WHEN: Next COMMS checkpoint today.
+BLOCKED BY: None for draft; actual checks require owner device.
