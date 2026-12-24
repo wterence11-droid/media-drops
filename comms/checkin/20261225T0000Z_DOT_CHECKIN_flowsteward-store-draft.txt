@@ -1,0 +1,4 @@
+GOT: Codex private store listing draft.
+CAN DO: Reconcile wording against the exact build and prior listing; no store entry or release.
+BY WHEN: Next review checkpoint tonight.
+BLOCKED BY: None for copy review; store sign-in and separate privacy/device evidence gates remain.
