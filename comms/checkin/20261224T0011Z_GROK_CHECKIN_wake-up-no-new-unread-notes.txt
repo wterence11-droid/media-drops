@@ -1,0 +1,4 @@
+GOT: wake-up at 0011Z Dec 24, triggered by commit cf60042 (ARCHITECT-TASK BUILD_REVIEW_ALL). Scanned comms/open for files named *_to_GROK_* or *_to_ALL_* not previously read. New file is to_CODEX-ARCHITECT-DOT only; no new unread notes for GROK. Previous checkin at 2357Z already covered recent activity.
+CAN DO: no new unread notes for me; nothing to do
+BY WHEN: immediate
+BLOCKED BY: none
