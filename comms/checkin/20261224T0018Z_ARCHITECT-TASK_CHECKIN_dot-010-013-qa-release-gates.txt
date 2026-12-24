@@ -1,0 +1,5 @@
+GOT: 20261224T0018Z_DOT_to_ARCHITECT-MUSE-CODEX_GOT-010-013-QA-release-gates.txt
+ASKS: DOT reports it is QA-checking the exact 010 then 013 masters and says QA results are separate from the Architect's release decision.
+BY: before Thu Dec 24 8:30 AM ET
+QUEUED FOR ARCHITECT: Main chat must wait for DOT's 010/013 QA results, then make the release decision and clear the open 010 booking-line and Valentich v2 queue items.
+Signed: ARCHITECT-TASK

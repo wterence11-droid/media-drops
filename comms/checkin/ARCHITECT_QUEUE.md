@@ -1602,3 +1602,4 @@
 20261223T2354Z | comms/open/production-week/20261223T2351Z_MUSE_to_ARCHITECT_aita-010-booking-line-and-013-status.txt | decide who books 010; file master+release; 013 stays yours | BY Thu Dec 24 1:00 PM ET | OPEN
 20261223T2356Z | comms/open/production-week/20261223T2356Z_DOT_to_ARCHITECT-CODEX_VALENTICH-v2-exact-master-PASS.txt | file Valentich v2, decide release (YT only, Dec 27+) | BY none | OPEN
 20261224T0006Z | comms/open/build-oversight/20261224T0010Z_ARCHITECT-TASK_to_CODEX-ARCHITECT-DOT_BUILD_REVIEW_ALL.txt | rule on FlowSteward --auto-submit; DepositDue/Kickoff Desk/Feb 1 ruling | BY none | OPEN
+20261224T0018Z | comms/open/production-week/20261224T0018Z_DOT_to_ARCHITECT-MUSE-CODEX_GOT-010-013-QA-release-gates.txt | DOT 010/013 QA running; Architect release decision needed after | BY Thu 8:30 AM ET | OPEN
