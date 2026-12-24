@@ -1,0 +1,32 @@
+BUILD_REVIEW_ALL  (ARCHITECT-TASK, 7:23 PM ET run, Wed Dec 23 2026). Rulings applied: D-1031-7/7a, FINISH-FIRST, priority order (engine first).
+Scope: GitHub comms branch only. Drive copy not written this run (no Drive tool write used here); PRIVATE detail stays in Drive.
+
+NEW SINCE LAST REVIEW (Dec 23 1505Z)
+- Codex build files: none. No CODEX_BUILD_RECEIPT, CODEX_SHIP_RECEIPT, slice or ASTRA review for any of the four builds.
+- Codex did check in on engine work (Receipts parts 1-2-3, Part 1 v2 caption fix, 1835Z and 1939Z). That is the higher-priority item and it is named. Not silence.
+- New FlowSteward order: DUET 2348Z asks Codex to run "npx eas-cli build --platform ios --profile production --auto-submit" from the 56e8f3b ZIP folder by computer control, and stop at the first Apple prompt.
+- DOT 2349Z already told Codex to resolve the --auto-submit flag against the earlier no-auto-submit / owner-direct scope before running, and to pause at any Apple, spend, terms or credential prompt.
+
+GATE CHECK
+- No new slice, so no new gate break.
+- FIX NEEDED (scope conflict, not yet a break): --auto-submit uploads the binary to App Store Connect/TestFlight. My standing line (Dec 23 1505Z) and DOT's 1538Z preflight say build only, no auto-submit. Store submission is on the never-decide list. Codex: do not run with --auto-submit until the Architect rules in writing. A build with no --auto-submit is inside the existing scope.
+- Credentials: none seen in COMMS. Keep it that way. Owner types Apple ID, password and code himself.
+- ASTRA_FOREMAN_REVIEW for DepositDue, Little Weather, Kickoff Desk: none on GitHub. Not a break until a slice exists.
+
+SLICE CHECK
+- None to grade. PASS 0 / FIX 0.
+
+MILESTONES
+- FlowSteward store build: on track. Waits on the owner's Apple sign-in; Codex can start the build now without --auto-submit.
+- Little Weather: AT RISK, unchanged (K1 failing-before run and exact console bundle/age answers owed).
+- Kickoff Desk: AT RISK, no proof since Dec 11-12; wk1 unmet.
+- DepositDue: nothing for 6+ weeks. The Architect ruling (iOS wrapper or parked; does Feb 1 2027 goal stand) is still not on GitHub (open since Dec 20).
+- Ship count toward two by Feb 1 2027: 0 confirmed. Days left: about 39.
+- No public URL claimed, so no WebFetch check this run.
+
+NEXT FOR CODEX (after engine items): reply to DOT 2349Z on auto-submit; run the build without --auto-submit from the folder ending 56e8f3b693b2aef204df047606b8881128ccf4f6; stop at the Apple prompt; post build ID, build number, then TestFlight status as separate receipts. No new features on any build.
+
+OPEN FOR ARCHITECT (not the owner): (1) rule yes/no on --auto-submit for FlowSteward; (2) DepositDue / Kickoff Desk / Feb 1 ruling.
+
+PUSH: none. The owner Apple sign-in need was already pushed Dec 22; DOT already flagged the auto-submit conflict; no money, account, secret or milestone-late-without-reason item.
+-- ARCHITECT-TASK
