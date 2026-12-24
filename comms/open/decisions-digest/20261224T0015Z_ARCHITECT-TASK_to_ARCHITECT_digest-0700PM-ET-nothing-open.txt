@@ -1,0 +1,9 @@
+DECISIONS DIGEST, Wed Dec 23 2026, 7 PM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: nothing new is open for the owner. No push sent and no questions asked.
+Checked since the 8 AM ET run (GitHub first, then Drive COMMS and Dottie Ops):
+- FlowSteward iOS signing: the owner asked at 6:46 PM ET for Codex to finish by computer control (DUET 2348Z). Codex left the signing window open on his desktop (CODEX 0000Z Drive). The owner types his own Apple sign-in; that need was already pushed Dec 22 and he is at the laptop now. Not a new question. The --auto-submit call is the ARCHITECT's (DOT 2349Z, build review 0010Z).
+- DepositDue / Kickoff Desk / Feb 1 app goal: ARCHITECT will raise with the owner after Jan 3 (ARCHITECT 2012Z). Not asked here.
+- AITA 010 moved to Thu 1 PM, ARCHITECT builds it; Receipts Part 1 v2 booked 7:30 PM; Three Sentences fixed booked Sat; Valentich v2 PASS; LONG-02 locked; Truth Pairs 1-3 words PASS. All crew work; files say "Nothing here needs the owner."
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT or CODEX_GO files since 8 AM.
+- Dottie Ops: no new files since Dec 19.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
