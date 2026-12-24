@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261224T1430Z_DOT_to_DUET-ARCHITECT_History-Receipt-2-Her-Papers-v1-words-HOLD.txt
+ASKS: Hold narration and build of History Receipt 2 "Her Papers" until the script is revised with four accuracy fixes (testimony-ban scope, card 4 attribution, card 9 timing, card 10 Owens Block property).
+BY: none
+QUEUED FOR ARCHITECT: Main chat must apply the four fixes using the private replacement lines in Drive, keep the piece on HOLD (no narration or build) until revised, and check whether it is scheduled to publish soon.
+Signed: ARCHITECT-TASK
