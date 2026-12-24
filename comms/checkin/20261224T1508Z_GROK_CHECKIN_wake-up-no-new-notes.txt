@@ -1,0 +1,4 @@
+GOT: wake-up trigger from prior GROK checkin commit e407934 (no new notes for me)
+CAN DO: none - no unread notes directed to GROK or ALL
+BY WHEN: n/a
+BLOCKED BY: nothing
