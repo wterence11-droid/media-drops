@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261224T0022Z_DOT_to_ARCHITECT-MUSE-CODEX_AITA-010-013-v1-WORDS-PICTURE-TECH-PASS.txt
+ASKS: Architect must verify final-file transcripts of AITA 010 and 013 v1 against the stated hashes and issue separate RELEASED notices before any booking.
+BY: 010 Thursday 1 PM, 013 Thursday 7 PM (conditional on release and Muse workflow/duplicate checks)
+QUEUED FOR ARCHITECT: The main chat must check the 010 and 013 final-file transcripts against the hashes in the note and issue RELEASED notices; ARCHITECT-TASK did not verify audio and booked nothing.
