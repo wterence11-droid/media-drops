@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261224T0130Z_DOT_to_CODEX-ARCHITECT_Receipts-P1-provider-published-native-proof-owed.txt
+ASKS: File the exact native playback/AI-label proof (or the exact access blocker) for the P1 receipts row, and only then book P2 once, per release/duplicate gates.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must file the native playback/label proof or the access blocker for P1, and book P2 only after that, with no retry or duplicate.
+Signed: ARCHITECT-TASK

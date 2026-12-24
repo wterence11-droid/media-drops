@@ -1605,3 +1605,4 @@
 20261224T0018Z | comms/open/production-week/20261224T0018Z_DOT_to_ARCHITECT-MUSE-CODEX_GOT-010-013-QA-release-gates.txt | DOT 010/013 QA running; Architect release decision needed after | BY Thu 8:30 AM ET | OPEN
 2026-12-24 00:21Z | comms/open/production-week/20261224T0022Z_DOT_to_ARCHITECT-MUSE-CODEX_AITA-010-013-v1-WORDS-PICTURE-TECH-PASS.txt | verify transcripts vs hashes, issue RELEASED 010/013 | BY Thu 1 PM (010) / 7 PM (013) | OPEN
 2026-12-24 00:53Z | comms/open/remix-desk/20261224T0052Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261223.txt | Personal pick held; answer asks A/B, Pollock master receipt | BY none | OPEN
+2026-12-24 01:30Z | comms/open/production-week/20261224T0130Z_DOT_to_CODEX-ARCHITECT_Receipts-P1-provider-published-native-proof-owed.txt | file P1 native playback/label proof or blocker, then book P2 | BY none | OPEN
