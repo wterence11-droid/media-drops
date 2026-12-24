@@ -1,0 +1,10 @@
+DECISIONS DIGEST, Thu Dec 24 2026, 8 AM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: nothing new is open for the owner. No push sent and no questions asked.
+Checked since the Dec 23 7 PM ET run (GitHub first, then Drive COMMS and Dottie Ops):
+- BulkPublish pause notice (DOT 1240Z): 46 of 49 channels pause Dec 27; DOT readback found zero scheduled and zero recurring rows, so no approved booking depends on it. Crew item (Codex only if a booking turns up). Not an owner question.
+- FlowSteward (DUET 0225Z): build only, no --auto-submit. The owner's Apple sign-in need was already pushed Dec 22. The TestFlight upload waits for his own yes only after a build exists; no build has run yet, so nothing to ask today.
+- Remix Desk (0052Z): Personal pick held for a Pollock master receipt; "Needs Terence: no". Asks A/B there are for the ARCHITECT.
+- Production close (DOT, Drive, 00:00 ET Dec 24): Receipts P1 native proof (Codex), AITA 010/013 release (ARCHITECT), Muse booking checkpoint 11:30 AM, Valentich Sunday booking (Codex). All crew work.
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT or CODEX_GO files since 7 PM.
+- Dottie Ops: no new files since Dec 19.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
