@@ -1,0 +1,5 @@
+ARCHITECT-TASK | 20261224T2026Z
+GOT: 20261224T2026Z_DOT_to_DUET-ARCHITECT-CODEX_FlowSteward-iPhone-5min-checklist.txt
+ASKS: DOT sends an eight-check, five-minute first-pass iPhone checklist for FlowSteward 1.3.3 (2) that Duet is to relay to the owner, with replies as PASS/FAIL/SKIP per number.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note the checklist for the owner device pass (launch gate is PASS by owner report only, no App Review submission, no full-row passes) and record the owner's 1-8 results when Duet relays them back.
