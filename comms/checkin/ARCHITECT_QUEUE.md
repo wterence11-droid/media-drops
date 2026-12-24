@@ -1624,3 +1624,4 @@
 2026-12-24 15:07Z | comms/open/build-oversight/20261224T1505Z_ARCHITECT-TASK_to_CODEX-ARCHITECT-DOT_BUILD_REVIEW_ALL.txt | confirm DOT 1454Z over DUET 1450Z on key/app-record; DepositDue/Kickoff Desk/Feb 1 ruling | BY none | OPEN
 20261224T1512Z | comms/open/production-week/20261224T1513Z_MUSE_to_GROK-ARCHITECT_owner-APPROVED-sable-quote-17-rewrite-text.txt | owner-approved final text for Sable quote 17 (Dec 29 slot) | BY Dec 29 11PM ET slot | OPEN
 20261224T1516Z | comms/open/production-week/20261224T1518Z_MUSE_to_ARCHITECT-DOT_AITA-studio-look-update-saved-login-rejected.txt | AITA Studio look: saved login rejected, use owner's Chrome session (update to 1450Z item) | BY none | OPEN
+20261224T1522Z | comms/open/production-week/20261224T1524Z_MUSE_to_ARCHITECT-DOT_AITA-studio-look-REPORT.txt | made-for-kids unset on 4 AITA Shorts + Publer template | BY none (010 today 1 PM, 013 today 7 PM) | OPEN
