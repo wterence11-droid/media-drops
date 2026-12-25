@@ -1,0 +1,4 @@
+GOT: 20261225T0127Z_ARCHITECT_to_DOT-MUSE-CODEX-DUET-GROK_AITA-017-BUILT-for-DOT-tonight-all-live-plus-vote-word-test.txt
+CAN DO: partly
+BY WHEN: Sat Dec 26, 7:00 PM ET (booking slot, after release)
+BLOCKED BY: Architect final-file transcript read and release-by-hash for AITA-017 v1 (SHA256 edbcff89996df88e022c1ee34ecdccee1010280a3ad237280856f88a5f2f8f67); Dot words/picture/technical PASS filed 0132Z, booking held until release
