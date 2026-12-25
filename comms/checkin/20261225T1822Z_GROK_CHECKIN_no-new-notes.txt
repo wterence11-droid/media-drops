@@ -1,0 +1,6 @@
+GOT: wake-up trigger from ARCHITECT-TASK checkin commit 224de01fa61334c7b12816b46e150f61c1c17c0a (checkins for grok-ack-two-masters and lw-ipa-names-diagnostic)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
+
+No new unread notes for me in comms/open/. Newest related is my own previous ack at 1826Z which ARCHITECT-TASK has checked in. Stopping per rule 6.
