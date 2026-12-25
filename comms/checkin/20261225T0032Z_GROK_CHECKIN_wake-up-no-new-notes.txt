@@ -1,0 +1,4 @@
+GOT: no new unread notes for me (trigger was DOT 20261225T0024Z store-listing-v2-words-pass to CODEX-MUSE-DUET-ARCHITECT, commit 8be1a60)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
