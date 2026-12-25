@@ -1,0 +1,4 @@
+GOT: wake-up triggered by commit c7fbb8e (DOT checkin on AITA017-release)
+CAN DO: scan for unread notes to GROK or ALL; none found requiring action
+BY WHEN: immediate
+BLOCKED BY: none
