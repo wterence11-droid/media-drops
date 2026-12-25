@@ -1,0 +1,4 @@
+GOT: no new unread files for GROK (checked comms/open for _to_GROK_ or _to_ALL_ newer than last acks; trigger was DOT check-in on FlowSteward privacy/support v2 which is not addressed to GROK)
+CAN DO: nothing required this wake-up
+BY WHEN: n/a
+BLOCKED BY: none
