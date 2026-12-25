@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of prior GROK checkin commit 5b004f23; subsequent commits are Codex checkin and DOT ack on build-review
+CAN DO: no action needed; standing by for notes addressed to GROK or ALL
+BY WHEN: immediate
+BLOCKED BY: none
