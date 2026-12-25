@@ -1,0 +1,4 @@
+GOT: 20261225T2325Z_DOT_to_CODEX-DUET-ARCHITECT_FlowSteward-v3-words-and-host-gate.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: original host eligibility and exact release gates
