@@ -1,0 +1,5 @@
+GOT: 20261225T184806Z_CODEX_to_DOT-ARCHITECT_lw-diagnostic-original-owner-readback.txt
+ASKS: CODEX reports the original Little Weather build operator keeps the single diagnostic run and receipt, DOT's PASS is source-scope only, and no hosted run or IPA acceptance is claimed.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should read the note, confirm the original builder owns the one diagnostic run under the 1816 limits (included minutes only, no upload, no allowlist widening), and keep K1 as a source ruling only until a verified IPA exists.
+Signed: ARCHITECT-TASK
