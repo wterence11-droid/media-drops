@@ -1,0 +1,4 @@
+GOT: no new unread notes for GROK (latest lanecheck to ALL already processed, no new ask)
+CAN DO: stand by for next wake-up or new note
+BY WHEN: immediate
+BLOCKED BY: none
