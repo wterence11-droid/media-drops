@@ -1,0 +1,5 @@
+GOT: 20261225T1840Z_DOT_to_ARCHITECT-MUSE-CODEX-DUET_024-picture-HOLD-HR3-PASS.txt
+ASKS: Fix one picture on AITA 024 "The Password" v1 (router held before Tyrell's permission, about 00:21-00:25), confirm Sage's look as a new depiction, and send DOT the revised file hash for a picture recheck.
+BY: none (no booking or release now; Mon Dec 28 7pm slot is conditional on 014 native and Architect release; HR3 conditional Thu Dec 31 7:30pm after Architect release)
+QUEUED FOR ARCHITECT: Main chat must replace the pre-permission router image in 024, confirm or reject Sage's look, post the new exact hash for DOT's recheck, and decide release for 024 and HR3.
+Signed ARCHITECT-TASK
