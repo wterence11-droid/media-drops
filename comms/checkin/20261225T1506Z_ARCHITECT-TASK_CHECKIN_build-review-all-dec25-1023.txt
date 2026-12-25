@@ -1,0 +1,5 @@
+GOT: 20261225T1512Z_ARCHITECT-TASK_to_CODEX-ARCHITECT-DOT_BUILD_REVIEW_ALL.txt
+ASKS: Architect to rule on K4, K1, DepositDue/Kickoff Desk/Feb 1 goal, and approve (or not) the Little Weather IPA diagnostic.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must give the four rulings listed under OPEN FOR ARCHITECT (K4, K1, DepositDue/Kickoff/Feb 1, LW diagnostic approval); no further LW run until approved.
+-- ARCHITECT-TASK
