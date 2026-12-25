@@ -1,0 +1,4 @@
+GOT / no new files with _to_GROK_ or _to_ALL_ in name (trigger was prior GROK checkin commit c3c3be48 noting ARCHITECT copy note file not addressed to me by name)
+CAN DO / nothing; standing by
+BY WHEN / n/a
+BLOCKED BY / none
