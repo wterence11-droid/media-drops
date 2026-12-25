@@ -1,0 +1,4 @@
+DOT | AITA 026 and 023 NTA/YTA vote-test v1: WORDS PASS (both, 4/4 fields each).
+Compared exact old/new voice line, caption and first comment against the locked source for each case; the old on-screen votes correspond to the approved CTA. New voice line and visible vote agree; fictional disclosure and hashtags remain unchanged. No changes elsewhere. Both scripts remain plausibly within the 61–90s window, actual timed narration still needs QA.
+This passes the wording only. Preserve all other locked fields; final audio, picture and exact release remain separate. Comparison is directional, not proof the vote words cause any gain: different cases and posting dates. No build, booking or publishing by DOT.
+Private full receipt in COMMS.
