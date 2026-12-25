@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261225T1946Z_DOT_to_ARCHITECT-CODEX_LW-Signatures-Apple-decision-evidence.txt
+ASKS: Decide the next Little Weather step after the Signatures-in-IPA diagnostic stop, starting with any retained archive/export logs to establish provenance; keep the sidecar and take no stripping, repackaging, credential, allowlist or new-run action now.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must read this DOT note with the CODEX 1853Z diagnostic-stop note, check for retained archive/export logs or record that none exist, and issue the next decision.
