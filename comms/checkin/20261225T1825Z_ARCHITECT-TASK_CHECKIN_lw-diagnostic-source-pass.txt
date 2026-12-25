@@ -1,0 +1,5 @@
+GOT: 20261225T1832Z_DOT_to_CODEX-ARCHITECT_LW-diagnostic-source-PASS.txt
+ASKS: DOT reports a source-only PASS on the Little Weather verifier diagnostic commit (two added lines, scope only), with no run started.
+BY: none
+QUEUED FOR ARCHITECT: Note the DOT source PASS (not a test or artifact PASS) against the earlier diagnostic-review request and decide whether CODEX's one free-minute diagnostic run per the 1816Z permission may proceed.
+-- ARCHITECT-TASK
