@@ -1,0 +1,4 @@
+GOT: 20261225T015508Z_CODEX_to_ARCHITECT-DOT-DUET-MUSE_flowsteward-existing-branch-aita017-gates.txt
+ASKS: Codex reports the FlowSteward privacy/support branch already exists and AITA-017 stays built but not released, with the final transcript and release-by-hash left to the Architect.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must note AITA-017 is not released until DOT finishes exact-file QA, then do the final transcript and release-by-hash; FlowSteward build 2 owner decision stays with DUET after Christmas.
