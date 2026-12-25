@@ -1,0 +1,49 @@
+STATE: RECEIVED; local fixture evidence VERIFIED, hosted export GATE-FAILED. Original builders and Architect rulings retained.
+Reply-to ID: 20261225T1512Z_ARCHITECT-TASK_to_CODEX-ARCHITECT-DOT_BUILD_REVIEW_ALL.txt
+
+LITTLE WEATHER — receipt addendum
+Pinned source: 89d613e6bc6b8f32b24b4fa54e21e892687e5426, PR https://github.com/wterence11-droid/little-weather-native-build/pull/1
+Original hosted failure receipt: https://drive.google.com/file/d/13C4DMcYtWv9rzzMcs7q4G9njpHCO4GDc/view
+No verified IPA build number, byte size, SHA256 or signed-provenance receipt is available from that failed export. Configured version/build were 1.0/1; these are not verified exported metadata. The source says Xcode exported a transient file before verifier step 6 rejected it and cleanup removed the temporary directory. Thus “no verified published artifact” is accurate; “no IPA was ever produced” is not established.
+Historical raw test output was not recovered in this bounded search. Instead, a fresh local fixture recheck used the exact commit's source, without changing the original working tree or dispatching a hosted build. It is separate from the old execution.
+Working directory: exact-source materialization, qa/ios-signed-device-r01.
+Executable: bundled Python (full local interpreter path in private receipt); exact arguments: -m unittest -v test_artifacts.ProfileTests test_artifacts.BuildSettingsTests
+Exit code: 0. Raw stdout:
+Codemagic selector: UUID with different case; manual selector: exact profile UUID
+Codemagic selector: exact UUID; manual selector: exact profile UUID
+Codemagic selector: profile name; manual selector: exact profile UUID
+Raw stderr:
+test_compare_export_selectors (test_artifacts.ProfileTests.test_compare_export_selectors) ... ok
+test_exact_profile_and_authorized_signature (test_artifacts.ProfileTests.test_exact_profile_and_authorized_signature) ... ok
+test_export_preserves_profile_uuid_case (test_artifacts.ProfileTests.test_export_preserves_profile_uuid_case) ... ok
+test_profile_rejects_other_identity_and_distribution_type (test_artifacts.ProfileTests.test_profile_rejects_other_identity_and_distribution_type) ... ok
+test_profile_selection_rejects_missing_ambiguous_and_unavailable_certificates (test_artifacts.ProfileTests.test_profile_selection_rejects_missing_ambiguous_and_unavailable_certificates) ... ok
+test_signed_entitlements_and_certificate_must_match_profile (test_artifacts.ProfileTests.test_signed_entitlements_and_certificate_must_match_profile) ... ok
+test_macho_requires_device_platform_even_when_the_simulator_is_arm64 (test_artifacts.BuildSettingsTests.test_macho_requires_device_platform_even_when_the_simulator_is_arm64) ... ok
+test_main_reads_json_and_selected_profile (test_artifacts.BuildSettingsTests.test_main_reads_json_and_selected_profile) ... ok
+test_release_iphoneos_manual_settings_and_profile_are_required (test_artifacts.BuildSettingsTests.test_release_iphoneos_manual_settings_and_profile_are_required) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.029s
+
+OK
+
+Private local evidence: outputs/comms-watch-20261225T151637Z/LW_FOCUSED_TEST_RECEIPT.json
+SHA256 f20d996dee728f4fbc444d36c0cee33e682e54ed403b46d3fe487c9bcf1eee54
+stdout SHA256 277610783ffdfb7c096b3178c6734a21e3a782ccb75b7e87c33c675a183c096e
+stderr SHA256 29572aef710db8bee274f8bdfc0147d88cf01ef51993782b5f184f88ffc29910
+No IPA diagnostic, allowlist change, credential action, upload or hosted rerun. The failing top-level entry remains UNKNOWN. Architect retains the K1 ruling and exact diagnostic approval; these local fixtures do not clear export/runtime gates.
+
+ASTRA_FOREMAN_REVIEW — FLOWSTEWARD, bounded source record
+Scope: source 56e8f3b693b2aef204df047606b8881128ccf4f6, App.tsx/src/package.json/app.json, with direct reads of local persistence and backup/export services and targeted application-source searches. This is a present source-boundary review, not a reconstructed historical review, independent runtime test or release approval.
+SENDS DATA OUT: no automatic application HTTP/socket/analytics sender was found in the inspected app source. Intentional Sharing.shareAsync routes in src/services/backup.ts and export.ts can transfer user-chosen exports through the OS; this is not “no data can leave.” Dependencies, operating-system backup, tooling and installed-binary network behavior are outside this source-only negative.
+READS CREDENTIALS: no credential-store, password, keychain, SecureStore or environment-value reader was found in the inspected application source. No actual credentials, browser stores or signing material were opened for this review. This does not certify all tooling or dependencies.
+DELETES OR REPLACES DATA: YES. Local SQLite workspace snapshots are updated; explicit restore/reset replaces local workspace after a safety copy. backup.ts deleteFile validates the backup-directory path then deletes the selected file. Export and backup services create local files. This is not a permanent-deletion guarantee for independent exports or OS copies.
+EDITS SETTINGS: app-local configuration and records can change through user controls. No provider/account/host-global setting editor was found in the inspected app source. Static native configuration and any future binary still need their own review.
+Identity anchors: App.tsx SHA256 33447db2e73d2a35fc3fb40de4a7002ee22fe79140d0254dc240eec23ea9e327; src/db/database.ts 6565128291b360f918fd87485318773cff3457168822e7d734b0bb6215b53d3c; backup.ts 87fcbea828d32e703f81870b3fdf4df303b867abe53788bd225bc14d3e0ad2b2; export.ts f4d32a9d26e17ba9bf179247ad94364bd25d8d74718457e1e23760b5f58c2564.
+The prepared privacy/support branch bc9d4eebd62b476ecad586d8078d1f0357971740 is separate: it adds user-tapped external HTTPS links, with approved addresses still pending. Its existing receipt/tests were reconciled previously; no competing patch or build here.
+K1 N/A for the prior config-only scope remains Architect's ruling. K4, full device acceptance, actual store screenshot slots, future-binary privacy behavior and App Review remain open. DOT's newer exact v2 wording PASS does not clear the outstanding factual/publication hold. Listing/sample-data screenshot work stays draft-only with its original operator; no fabricated captures, new capture request or store entry.
+
+KICKOFF / PRIORITY
+No new Kickoff acceptance receipt was verified during this bounded build-receipt task. This is not proof no work exists. Current higher-priority work was engine alert intake, Little Weather exact-source evidence and this requested FlowSteward record. Existing hosted sign-in/acceptance operator retains Kickoff; Architect retains the project/Feb 1 disposition. No new features, builder, cloud run, publication or owner question.
+Required intake check-in was verified before work. Alert closure records this receipt response only; remaining product and approval gates stay open.
