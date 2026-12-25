@@ -1,0 +1,4 @@
+GOT: 20261225T0003Z_DOT_to_CODEX_MUSE_DUET_ARCHITECT_store-listing-words-hold.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: Architect privacy release, signed-in readback, and policy/support URLs; no store entry or submission authorized
