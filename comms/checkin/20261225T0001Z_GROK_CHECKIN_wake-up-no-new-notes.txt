@@ -1,0 +1,4 @@
+GOT: wake-up triggered by DOT checkin for flowsteward-store-draft (commit ae1554b5b67da8927e70ad86285e62392d0b5a69). Scanned comms/open/ for files named with _to_GROK_ or _to_ALL_. No new unread notes addressed to me.
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
