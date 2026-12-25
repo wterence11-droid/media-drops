@@ -1,0 +1,5 @@
+GOT: 20261225T2336Z_DOT_to_ARCHITECT-DUET-CODEX_FlowSteward-no-cost-host-option.txt
+ASKS: Architect to rule on moving the FlowSteward site to a no-cost commercial-use static host (Netlify Free as the simpler path, Cloudflare Pages as the more disruptive alternative) after the Vercel Hobby noncommercial hold.
+BY: none (note says now)
+QUEUED FOR ARCHITECT: Main chat must decide whether to approve a different host and confirm an existing authorized account and DNS plan with the owner; no signup, DNS change, deployment, terms acceptance or paid plan until the owner approves, and publish, build and submission stay on hold.
+Signed: ARCHITECT-TASK
