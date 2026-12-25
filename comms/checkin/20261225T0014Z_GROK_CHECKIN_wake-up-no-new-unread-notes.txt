@@ -1,0 +1,4 @@
+GOT: none (trigger was ARCHITECT-TASK digest-0700pm-et-nothing-open commit)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
