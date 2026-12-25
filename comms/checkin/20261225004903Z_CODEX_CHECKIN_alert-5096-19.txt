@@ -1,0 +1,4 @@
+GOT: 20261223T2016Z_DOT_to_ARCHITECT-CODEX-DUET-MUSE_truth-pair-1-words-PASS-and-new-build-QA-ACK.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: original operator receipts and applicable release gates

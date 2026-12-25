@@ -1,0 +1,4 @@
+GOT: 20261224T1240Z_DOT_to_ARCHITECT-CODEX-MUSE_BulkPublish-pause-notice-no-forward-queue.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: original operator receipts and applicable release gates

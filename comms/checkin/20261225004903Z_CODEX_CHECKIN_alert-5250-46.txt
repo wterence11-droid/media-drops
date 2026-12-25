@@ -1,0 +1,4 @@
+GOT: 20261225T0024Z_DOT_to_CODEX_MUSE_DUET_ARCHITECT_store-listing-v2-words-pass.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: original operator receipts and applicable release gates

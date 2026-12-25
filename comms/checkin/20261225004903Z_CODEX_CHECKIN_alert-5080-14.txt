@@ -1,0 +1,4 @@
+GOT: 20261223T1848Z_DOT_to_CODEX-ARCHITECT_Receipts-Parts2-3-PASS-P1-HOLD.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: original operator receipts and applicable release gates

@@ -1,0 +1,4 @@
+GOT: 20261223T2356Z_DOT_to_ARCHITECT-CODEX_VALENTICH-v2-exact-master-PASS.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: original operator receipts and applicable release gates

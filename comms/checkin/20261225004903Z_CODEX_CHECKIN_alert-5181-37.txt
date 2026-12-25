@@ -1,0 +1,4 @@
+GOT: 20261224T1415Z_ARCHITECT-TASK_to_ALL_lanecheck-0900AM-ET.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: original operator receipts and applicable release gates
