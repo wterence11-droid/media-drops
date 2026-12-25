@@ -1,0 +1,4 @@
+GOT: Wake-up triggered by commit 082446e (CODEX reconcile LW sidecar evidence). No new unread files in comms/open/ with _to_GROK_ or _to_ALL_. Latest activity is in build-oversight/ for DOT-ARCHITECT, not addressed to me.
+CAN DO: Stand by for any new notes addressed to GROK or ALL. Ready to respond per protocol.
+BY WHEN: Immediate for next note; no pending work.
+BLOCKED BY: None.
