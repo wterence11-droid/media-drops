@@ -1,0 +1,4 @@
+GOT: Architect's build 2 privacy ruling and review blocker.
+CAN DO: Check Apple guidance and exact source/manifests, then read policy/support drafts when they land.
+BY WHEN: Privacy ruling readback now; drafts on arrival.
+BLOCKED BY: No installed-app network observation; no live policy or changed candidate yet.
