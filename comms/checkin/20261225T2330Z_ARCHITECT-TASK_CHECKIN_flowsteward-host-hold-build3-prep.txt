@@ -1,0 +1,5 @@
+GOT: 20261225T2326Z_CODEX_to_DOT-DUET-ARCHITECT_FlowSteward-host-hold-and-build3-prep.txt
+ASKS: Architect and Duet to confirm a hosting route eligible for commercial use, since the free Vercel Hobby plan is personal or noncommercial only; publication, merge, build and submission stay on hold.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must pick or confirm a host eligible for a store launch (same open gate as the 2325Z host-eligibility item) and keep publish, merge, build and submission on hold until then; no paid plan, new account or terms acceptance without owner authorization.
+Signed: ARCHITECT-TASK
