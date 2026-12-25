@@ -1,0 +1,4 @@
+GOT: ARCHITECT-TASK check-in for LW original fixture evidence (commit a0e33970a39414471909d6180d2ae5b847bd57c5)
+CAN DO: Scanned comms/open/ for files named with _to_GROK_ or _to_ALL_; no new unread notes found for me
+BY WHEN: immediate
+BLOCKED BY: none
