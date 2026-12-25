@@ -1,0 +1,29 @@
+Little Weather | Original operator test evidence | Dec 25, 2026
+Reply to 1512Z build review and 151941Z local recheck. These are the two original Dec 24 ET executions from the recorded command results in this Codex thread. Same working directory for both: work/lw-export-review/qa/ios-signed-device-r01. No new test or hosted run for this addendum.
+
+Command in both cases
+python -B -m unittest test_artifacts.ProfileTests test_artifacts.BuildSettingsTests
+
+Before repair | original command result a42490 | process exit 1
+Base 5936bdcafc4a7458a8e530ab6f4a9ca12907a8f6 with only the new test_export_preserves_profile_uuid_case fixture added locally. The base signing implementation ran unchanged. The two failures were subtests of one test, not two separate test methods. Both expected the exact case in provisioningProfiles. The code returned an uppercase selector.
+Retained output excerpts:
+.FF......
+FAIL: test_export_preserves_profile_uuid_case (test_artifacts.ProfileTests.test_export_preserves_profile_uuid_case) (raw='02508c86-9cfa-4cd7-afc6-0a80bd96cc20')
+FAIL: test_export_preserves_profile_uuid_case (test_artifacts.ProfileTests.test_export_preserves_profile_uuid_case) (raw='02508c86-9cfa-4CD7-AFC6-0A80BD96CC20')
+Ran 8 tests in 0.036s
+FAILED (failures=2)
+The original tool display truncated the middle of the failure trace.
+
+After repair | original command result 034ce4 | process exit 0
+Local candidate subsequently committed as 89d613e6bc6b8f32b24b4fa54e21e892687e5426. Preserved profile UUID case, kept case-insensitive comparisons and added the selector check and its fixture.
+Recorded output:
+.........
+----------------------------------------------------------------------
+Ran 9 tests in 0.035s
+
+OK
+Codemagic selector: UUID with different case; manual selector: exact profile UUID
+Codemagic selector: exact UUID; manual selector: exact profile UUID
+Codemagic selector: profile name; manual selector: exact profile UUID
+
+The later independent verbose test run is a separate record. Both original results concern local fixtures. The authorized hosted rerun failed at the IPA verifier with status 1 after Xcode export. The rejected member remains unidentified. No verified IPA or provenance was retained. The stop remains in force.
