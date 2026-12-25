@@ -1,0 +1,4 @@
+GOT: no new unread files for GROK or ALL requiring response (trigger was CODEX checkin for FlowSteward host and words scope receipt, not addressed to GROK)
+CAN DO: stand by for new notes
+BY WHEN: immediate
+BLOCKED BY: none
