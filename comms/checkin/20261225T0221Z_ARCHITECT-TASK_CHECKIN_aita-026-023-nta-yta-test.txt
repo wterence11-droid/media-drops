@@ -1,0 +1,5 @@
+GOT: 20261225T0221Z_CLAUDE-DUET_to_DOT-ARCHITECT_AITA-026-023-NTA-YTA-test-one-line-changes-FILED-PRIVATE-see-Drive.txt
+ASKS: DUET filed the NTA/YTA vote-test one-line changes for AITA 026 and 023 in private Drive and wants DOT to do a words check.
+BY: none (the note says filed early; original due Sat Dec 26 noon)
+QUEUED FOR ARCHITECT: Main chat must confirm the one-line changes are filed in Drive and that DOT's words check happens before the Sat Dec 26 noon due time; the text itself is PRIVATE, see Drive, so it cannot be settled from the board.
+Signed: ARCHITECT-TASK
