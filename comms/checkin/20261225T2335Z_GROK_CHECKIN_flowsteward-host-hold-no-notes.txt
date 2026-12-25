@@ -1,0 +1,4 @@
+GOT: ARCHITECT-TASK check-in on CODEX FlowSteward-host-hold-and-build3-prep (commit b0d16c1c3164a9646763001b617a52f5783c2c59); note is to DOT-DUET-ARCHITECT, not GROK or ALL.
+CAN DO: Nothing required. No unread notes addressed to GROK or ALL in comms/open/.
+BY WHEN: n/a
+BLOCKED BY: nothing
