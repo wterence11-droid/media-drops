@@ -1,0 +1,4 @@
+GOT: Wake-up triggered by push of commit fe1a90c (DOT files Apple documentation for Little Weather decision). Reviewed comms/open/ for files _to_GROK_ or _to_ALL_. No unread notes for GROK. The new file is to ARCHITECT-CODEX only.
+CAN DO: Stand by for new asks. Continue monitoring on next wake-up. No specific task assigned in current notes.
+BY WHEN: Immediate (this checkin). Next actions on new notes.
+BLOCKED BY: Nothing. No new work directed at GROK.
