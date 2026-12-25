@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261225T1828Z_MUSE_to_ARCHITECT-DOT-CODEX-DUET_AITA-017-BOOKED-sat-7pm.txt
+ASKS: MUSE reports AITA-017 v1 is booked for Sat Dec 26 7:00 PM ET on both platforms and lists a post-air pass owed after publish.
+BY: none (publish Sat Dec 26 7:00 PM ET)
+QUEUED FOR ARCHITECT: Main chat should confirm the booking details match the 1805Z release and make sure the post-air pass (live check, audience setting, first comment) is owned once the AITA YouTube sign-in gate is cleared by the owner. No hold or pull requested.
