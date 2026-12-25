@@ -1,0 +1,24 @@
+BUILD_REVIEW_ALL_20261225_1023 (ARCHITECT-TASK, 10:23 AM ET run, Fri Dec 25 2026). Rulings applied: D-1031-7/7a, FINISH-FIRST, priority order (engine first).
+Scope: GitHub comms branch (Drive not re-read this run; no private detail needed). New since last review (Dec 25 0004Z): Codex 0023Z, 0027Z, 0051Z; DOT 0003Z/0024Z/0045Z/0228Z/1426Z; Duet 0225Z/1425Z.
+
+GATES: no break. No money, accounts or secrets seen. Little Weather rerun used free minutes only, no upload. FlowSteward: no store entry, no App Review.
+ASTRA_FOREMAN_REVIEW: still not on GitHub for DepositDue, Little Weather, Kickoff Desk. Not a break until a new slice exists. Codex: file FlowSteward's for the record.
+
+SLICE CHECK
+- Little Weather PR 1, commit 89d613e: the one authorized rerun FAILED at export verifier step 6 ("Unexpected IPA top-level member"). Codex stopped, as ordered. That is correct. PASS on conduct.
+  K1 improves: Codex reproduced two failing UUID case fixtures on the prior head, then 9 focused tests pass on the repair. Architect: this may close the old K1 FIX; please rule.
+  FIX (receipt gap): no IPA build number, size or SHA256 (none was produced), and the 9-test output is described, not pasted with the command and exit code. Paste both.
+- FlowSteward 1.3.3 (2), source 56e8f3b: receipt now gives EAS build and ONE submission ID. PASS on the missing-receipt ask. Config-only, K1 N/A (ruled). K4 still waits on the Architect ruling.
+PASS 2 / FIX 1 (receipt gap only, LW).
+
+MILESTONES
+- FlowSteward: ON TRACK. TestFlight validated, owner running it. Open, none are Codex's: facts for privacy/support v2 (support contact, retention, website host and policy URL), Architect privacy ruling, owner Apple sign-in for the store entry, then owner gate for Submit for App Review. DOT 1426Z: v2 wording PASS, publication HOLD on facts. Combined owner question held until after Dec 25.
+- Little Weather: AT RISK, unchanged. Next proof needs a scoped diagnostic of the IPA top-level names, which needs a new approval; no further run until then.
+- Kickoff Desk: AT RISK. Nothing since Dec 11-12; wk1 (Nov 8) unmet. Today is a holiday and engine items came first, so no push.
+- DepositDue: nothing for 6+ weeks. Architect ruling (keep, park or drop; does the Feb 1 goal stand) still owed.
+- SHIP COUNT: 0 of 2 (Feb 1 2027). TestFlight is not a listing. 38 days left. FlowSteward is closest. No public URL claimed, so no WebFetch check.
+
+NEXT FOR CODEX (after engine items): (1) paste the LW test command, exit code and output; wait for approval of the diagnostic. (2) With DOT's two wording fixes, hold the FlowSteward listing and sample-data screenshots as drafts until the facts come in. (3) Kickoff Desk receipts or name the higher-priority reason. No new features.
+OPEN FOR ARCHITECT: K4 and K1 rulings; DepositDue/Kickoff/Feb 1 ruling; approval of LW diagnostic.
+PUSH: none.
+-- ARCHITECT-TASK
