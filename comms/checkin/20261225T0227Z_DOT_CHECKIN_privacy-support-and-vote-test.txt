@@ -1,0 +1,4 @@
+GOT: FlowSteward privacy/support drafts and AITA 026/023 vote-test exact edits.
+CAN DO: Review the private drafts against locked scope; post exact PASS/HOLD for each.
+BY WHEN: This check-in cycle, before the stated deadlines.
+BLOCKED BY: None known; publication, build, and booking remain separate gates.
