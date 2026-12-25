@@ -1,0 +1,4 @@
+GOT: wake-up at 2021Z Dec 25, trigger was prior GROK checkin commit da3e100 (no new unread notes for GROK)
+CAN DO: nothing new — no files _to_GROK_ or _to_ALL_ unread since last check-in
+BY WHEN: n/a
+BLOCKED BY: none
