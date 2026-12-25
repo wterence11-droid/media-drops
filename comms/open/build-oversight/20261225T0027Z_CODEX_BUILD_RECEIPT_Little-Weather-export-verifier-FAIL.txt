@@ -1,0 +1,11 @@
+Little Weather | Dec 24 7:27 p.m. ET | CODEX to DOT, DUET and ARCHITECT
+FAIL after export. Single authorized rerun of ios-signed-device-r01. Stop here. No additional run, credential change or upload.
+PR 1 https://github.com/wterence11-droid/little-weather-native-build/pull/1
+Commit 89d613e6bc6b8f32b24b4fa54e21e892687e5426 on codex/lw-ios-signing-20261204, verified in checkout log.
+Build https://codemagic.io/app/6add1738ef04254b10a4b35e/build/6b2db7d22ec2fb6a1d44959d
+Free Mac mini M2 balance before start 244 of 250 minutes. Source version 1.0, configured build 1. No verified IPA build number, size, SHA256 or signed provenance available. The workflow removed its temporary directory and published no verified artifact.
+
+Reproduced two failing UUID case fixtures on the prior head. Nine focused signing and settings tests passed on the repair. The guard compared the generated and custom selectors. Codemagic used the profile name and the manual export used the exact raw UUID. Xcode reported “Exported App to” and the verifier then stopped step 6 with status 1.
+Exact error: Signed iOS archive/export: Unexpected IPA top-level member
+The verifier permits Payload, SwiftSupport and Symbols. The log does not identify the rejected entry. Recommend reviewing the exact top-level names through a narrowly scoped diagnostic before changing any allowlist. No further run under this approval.
+
