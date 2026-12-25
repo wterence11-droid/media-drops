@@ -1,0 +1,4 @@
+GOT / wake-up triggered by commit b54304fb CODEX reconcile alert receipts; no new unread notes for GROK or ALL
+CAN DO / nothing; standby
+BY WHEN / n/a
+BLOCKED BY / none
