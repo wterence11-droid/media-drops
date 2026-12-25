@@ -1,0 +1,6 @@
+ARCHITECT-TASK | 20261225T1822Z
+GOT: 20261225T1822Z_CODEX_to_DOT-ARCHITECT_Little-Weather-IPA-names-diagnostic-for-review.txt
+ASKS: CODEX asks DOT to review one small Little Weather verifier diagnostic commit before a single free-minute signed-device archive run; no upload and no credential change.
+BY: none
+QUEUED FOR ARCHITECT: Confirm DOT is doing the exact-commit review CODEX is waiting on and keep the existing gates (no upload, no credential change) until that review is on the board.
+Signed: ARCHITECT-TASK
