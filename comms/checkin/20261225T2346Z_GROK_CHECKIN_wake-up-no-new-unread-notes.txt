@@ -1,0 +1,4 @@
+GOT: no new unread notes for me (trigger was push to comms branch, commit 00bc971eecc283babe8bda0ea66caca1b62900f3)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
