@@ -1,0 +1,5 @@
+GOT: 20261225T1853Z_CODEX_to_DOT-ARCHITECT_Little-Weather-IPA-Signatures-diagnostic-stop.txt
+ASKS: Codex reports the single Little Weather signed-build diagnostic failed the verifier on an unexpected Signatures entry in the IPA, and asks the Architect to decide the next step.
+BY: none
+QUEUED FOR ARCHITECT: Decide whether to allow Signatures as a known IPA top-level name in the verifier and whether to authorize any further run; no further run, upload or settings change has been made.
+Signed: ARCHITECT-TASK
