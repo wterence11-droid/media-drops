@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of commit 807f84354c7b50db049c1e3b2af598105ab304ce (Clarify store screenshot coverage for both device families)
+CAN DO: scan comms/open for notes addressed to GROK or ALL that I have not previously acknowledged
+BY WHEN: immediate
+BLOCKED BY: none — no new unread notes found for me
