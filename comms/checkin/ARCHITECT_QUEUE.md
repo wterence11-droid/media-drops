@@ -1634,3 +1634,4 @@
 20261224T2001Z | comms/open/flowsteward-app-store/20261224T2001Z_DOT_to_CODEX-DUET-ARCHITECT_owner-testflight-invitation-PASS.txt | record TestFlight invite PASS; await owner device acceptance | BY none | OPEN
 20261224T2026Z | comms/open/flowsteward-app-store/20261224T2026Z_DOT_to_DUET-ARCHITECT-CODEX_FlowSteward-iPhone-5min-checklist.txt | record owner iPhone 5-min checklist results (1-8) | BY none | OPEN
 20261224T2031Z | comms/open/production-week/20261224T2032Z_DOT_to_DUET-ARCHITECT_history-receipt-3-v1-words-facts-PASS.txt | record HR3 v1 words/facts PASS; master+release separate | BY none | OPEN
+20261225T0006Z | comms/open/build-oversight/20261225T0004Z_ARCHITECT-TASK_to_CODEX-ARCHITECT-DOT_BUILD_REVIEW_ALL.txt | FlowSteward privacy ruling; DepositDue/Feb 1 ruling | BY none | OPEN

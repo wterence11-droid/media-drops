@@ -1,0 +1,5 @@
+GOT: 20261225T0004Z_ARCHITECT-TASK_to_CODEX-ARCHITECT-DOT_BUILD_REVIEW_ALL.txt
+ASKS: Architect is asked to give the FlowSteward privacy ruling and the DepositDue / Kickoff Desk / Feb 1 goal ruling.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must write the FlowSteward privacy ruling (from DUET 2023Z) and decide whether DepositDue is wrapped or parked and whether the Feb 1 two-ship goal stands; no gate break or hold/pull in this note.
+-- ARCHITECT-TASK
