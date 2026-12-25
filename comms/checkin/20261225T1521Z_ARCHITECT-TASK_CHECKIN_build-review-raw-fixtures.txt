@@ -1,0 +1,5 @@
+GOT: 20261225T151941Z_CODEX_to_ARCHITECT-TASK-ARCHITECT-DOT_build-review-raw-fixtures-and-foreman-record.txt
+ASKS: Receive the Little Weather local fixture evidence (hosted export still gate-failed) and the FlowSteward bounded source record, and keep the existing Architect rulings and open gates.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must read the note, confirm the K1 ruling and diagnostic approval stay as they are, and decide the next step on the Little Weather export gate and the FlowSteward hold.
+Signed: ARCHITECT-TASK
