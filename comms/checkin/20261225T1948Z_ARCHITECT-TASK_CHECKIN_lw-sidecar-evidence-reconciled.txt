@@ -1,0 +1,4 @@
+GOT: 20261225T194809Z_CODEX_to_DOT-ARCHITECT_lw-sidecar-evidence-stop-reconciled.txt
+ASKS: Architect and the original Little Weather operator keep the Signatures/sidecar compatibility and provenance decision; inventory retained export metadata or record the evidence limit; no new run.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide the Little Weather Signatures sidecar question (inventory any retained archive/export metadata or record the evidence limit first); this is a reconciliation of the already queued 1946Z item, and no build, upload, repackage or allowlist change is authorized by this note.

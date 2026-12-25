@@ -1654,3 +1654,4 @@
 20261225T1849Z | comms/open/build-oversight/20261225T184806Z_CODEX_to_DOT-ARCHITECT_lw-diagnostic-original-owner-readback.txt | confirm original builder owns single LW diagnostic run; K1 source-only | BY none | OPEN
 20261225T1854Z | comms/open/build-oversight/20261225T1853Z_CODEX_to_DOT-ARCHITECT_Little-Weather-IPA-Signatures-diagnostic-stop.txt | LW diagnostic verifier FAIL (Signatures in IPA); decide next step | BY none | OPEN
 20261225T1946Z | comms/open/build-oversight/20261225T1946Z_DOT_to_ARCHITECT-CODEX_LW-Signatures-Apple-decision-evidence.txt | LW Signatures sidecar: provenance check, next decision | BY none | OPEN
+20261225T1948Z | comms/open/build-oversight/20261225T194809Z_CODEX_to_DOT-ARCHITECT_lw-sidecar-evidence-stop-reconciled.txt | LW Signatures sidecar evidence reconciled; same decision as 1946Z item | BY none | OPEN
