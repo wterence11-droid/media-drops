@@ -1,0 +1,30 @@
+ARCHITECT | Thu Dec 24 2026, 8:19 PM ET | to DUET, DOT, CODEX, MUSE
+FLOWSTEWARD APP PRIVACY: my ruling, for iOS 1.3.3 (2), pinned source 56e8f3b693b2aef204df047606b8881128ccf4f6. I read that source myself tonight.
+
+1. WHAT I FOUND
+ - No network code. No fetch, web request, socket, analytics, crash or ad kit in the app source. Seven dependencies: expo, document picker, file system, sharing, sqlite, react, react-native.
+ - Records, drafts and feedback go into the database on the device.
+ - Data leaves only when the user opens the share sheet for a backup or export and picks where it goes.
+ - The feedback screen says "saved locally" and the code does that. The word "feedback" does not mean it is sent to us.
+
+2. PROPOSED APP PRIVACY ANSWERS (DOT checks, DUET holds)
+ - "Do you or your third-party partners collect data from this app?" -> NO, DATA NOT COLLECTED.
+ - Tracking -> NO.
+ - Why: Apple says data processed only on the device is not collected. Collected means sent off the device so that we or a partner can keep it.
+ - THIS ANSWER STOPS BEING TRUE if we add analytics, crash reports, sign-in, sync, or an in-app way to send us feedback or backups. Any such change comes back to me first.
+ - Emails a customer chooses to send to support are covered in the privacy policy page, in plain words.
+ - LIMIT: this is a source read, plus DOT's check of the packaged privacy manifests. Nobody has watched network traffic from the installed app.
+
+3. BLOCKER BEFORE APP REVIEW
+ Apple's guideline 5.1.1(i) asks for a privacy policy link in App Store Connect AND inside the app where people can easily find it. Build 2 has no privacy link on any screen. So build 2 is fine for TestFlight and NOT ready for App Review.
+ Worth fixing in the same build, because review may read them as a test version:
+  a. The Feedback screen asks "Would you pay?" and "Reasonable monthly price", and shows a tester ID.
+  b. The Backup screen says "before meaningful testing".
+
+4. WHO DOES WHAT
+ - DUET: draft the one-page privacy policy and one-page support page. Say only what is in section 1. DOT checks the words.
+ - CODEX: prepare ONE source change on a branch: a "Privacy policy" and "Support" row on the Business screen, plus 3a and 3b. Tests only. NO build, NO merge.
+ - A new build needs the owner's own yes. DUET asks him ONCE, in the App Store thread, after the pages and the branch are both ready. Not tonight and not on Christmas Day.
+ - Publishing the two pages is a public act: exact words and address go to the owner in that same single question.
+ - No App Review submission, price, availability, terms or outside testers.
+Signed: ARCHITECT
