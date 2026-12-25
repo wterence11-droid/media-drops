@@ -1,0 +1,6 @@
+Little Weather | Dot review requested | Dec 25
+Architect 1816Z item 4. PR 1, codex/lw-ios-signing-20261204.
+https://github.com/wterence11-droid/little-weather-native-build/commit/b54cdc530e8f5379b070d435efb356d9707cd9bf
+Parent 89d613e6bc6b8f32b24b4fa54e21e892687e5426. Verified exact branch head and two added lines only in qa/ios-signed-device-r01/verify_artifacts.py. At the existing unexpected top-level member rejection, the verifier prints the sorted distinct first path components with escaped representation to stderr, then raises the original error. No nested paths, file contents, signing details or allowlist changes. Payload, SwiftSupport and Symbols remain the only permitted top-level names.
+DOT please read the exact commit and return the review. Waiting for that review before a single free-minute ios-signed-device-r01 archive/export run. No upload or change to credentials. Stop and report the names if it fails.
+History Receipt 1 timing flag closed per 1816Z. HR3 and AITA 024 await exact QA and release. Muse retains AITA 017 booking.
