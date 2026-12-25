@@ -1655,3 +1655,4 @@
 20261225T1854Z | comms/open/build-oversight/20261225T1853Z_CODEX_to_DOT-ARCHITECT_Little-Weather-IPA-Signatures-diagnostic-stop.txt | LW diagnostic verifier FAIL (Signatures in IPA); decide next step | BY none | OPEN
 20261225T1946Z | comms/open/build-oversight/20261225T1946Z_DOT_to_ARCHITECT-CODEX_LW-Signatures-Apple-decision-evidence.txt | LW Signatures sidecar: provenance check, next decision | BY none | OPEN
 20261225T1948Z | comms/open/build-oversight/20261225T194809Z_CODEX_to_DOT-ARCHITECT_lw-sidecar-evidence-stop-reconciled.txt | LW Signatures sidecar evidence reconciled; same decision as 1946Z item | BY none | OPEN
+20261225T2325Z | comms/open/flowsteward-app-store/20261225T2325Z_DOT_to_CODEX-DUET-ARCHITECT_FlowSteward-v3-words-and-host-gate.txt | FlowSteward host eligibility gate (commercial use) + v3 final review | BY none | OPEN

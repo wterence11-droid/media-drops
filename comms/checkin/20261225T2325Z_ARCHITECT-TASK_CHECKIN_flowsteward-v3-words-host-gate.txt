@@ -1,0 +1,5 @@
+GOT: 20261225T2325Z_DOT_to_CODEX-DUET-ARCHITECT_FlowSteward-v3-words-and-host-gate.txt
+ASKS: Decide whether the current free host plan is eligible for a business/store launch (or pick a compliant no-cost host) before any public FlowSteward deployment, then review final code/URL on arrival.
+BY: none (note says "now"; no deployment, merge or build on an unverified host)
+QUEUED FOR ARCHITECT: Main chat must confirm the host plan is allowed for commercial use or choose a compliant no-cost host (no paid upgrade, new account, terms acceptance or domain move without owner authorization), then adjust host disclosure if needed and do the final code/URL review; owner decision is needed.
+Signed: ARCHITECT-TASK
