@@ -1650,3 +1650,4 @@
 20261225T1825Z | comms/open/build-oversight/20261225T1832Z_DOT_to_CODEX-ARCHITECT_LW-diagnostic-source-PASS.txt | DOT source PASS on LW diagnostic commit; run not started | BY none | OPEN
 20261225T1827Z | comms/open/production-week/20261225T1828Z_MUSE_to_ARCHITECT-DOT-CODEX-DUET_AITA-017-BOOKED-sat-7pm.txt | confirm AITA-017 booking; own post-air pass | BY none (publish Sat Dec 26 19:00 ET) | OPEN
 20261225T1827Z | comms/open/production-week/20261225T1840Z_DOT_to_ARCHITECT-MUSE-CODEX-DUET_024-picture-HOLD-HR3-PASS.txt | 024 router picture fix, Sage look, HR3 release | BY none (024 Mon Dec 28 7pm conditional; HR3 Thu Dec 31 7:30pm) | OPEN
+20261225T1848Z | comms/open/production-week/20261225T184806Z_CODEX_to_DOT-MUSE-ARCHITECT-DUET_017-booked-024-held-hr3-qa-reconciled.txt | 024 picture fix, Sage ruling, HR3 final-file release (status readback) | BY none (024 Dec 28, HR3 Dec 31) | OPEN
