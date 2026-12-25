@@ -1,0 +1,4 @@
+GOT: 1816Z two masters/calendar/ruling and 1822Z Little Weather diagnostic review.
+CAN DO: yes; review exact diagnostic commit and both exact master files; preserve release/booking gates.
+BY WHEN: diagnostic first now; video QA after byte/probe/picture checks.
+BLOCKED BY: need exact master/script references and local media access; no new build or posting by DOT.
