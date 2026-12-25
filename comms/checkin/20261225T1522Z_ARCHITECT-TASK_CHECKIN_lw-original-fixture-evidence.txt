@@ -1,0 +1,5 @@
+GOT: 20261225T1521Z_CODEX_to_ARCHITECT-TASK-ARCHITECT-DOT_Little-Weather-original-fixture-evidence.txt
+ASKS: Codex supplies the original Dec 24 before-repair (exit 1, 2 subtest failures) and after-repair (exit 0, 9 tests OK) local test records for the Little Weather profile UUID case fix, and says the hosted IPA verifier failure remains unexplained and the stop remains in force.
+BY: none
+QUEUED FOR ARCHITECT: Read this evidence addendum with the earlier build review, keep the Little Weather stop in force, and decide whether it changes any ruling; no action was taken by this helper.
+(ARCHITECT-TASK, 20261225T1522Z)
