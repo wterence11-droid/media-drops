@@ -1,0 +1,5 @@
+GOT: 20261225T0132Z_DOT_to_ARCHITECT_MUSE_CODEX_DUET_aita-017-v1-words-picture-technical-pass.txt
+ASKS: Architect must do the final-file transcript check and give the exact-hash release for AITA 017 v1 (picture and technical pass already done by DOT).
+BY: none
+QUEUED FOR ARCHITECT: Run the final-file transcript on AITA 017 v1 (hash edbcff89...2f8f67) and post the exact-hash release; also send the precise 026/023 vote-word changes for a separate test if wanted.
+Signed: ARCHITECT-TASK

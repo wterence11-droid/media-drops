@@ -1637,3 +1637,4 @@
 20261225T0006Z | comms/open/build-oversight/20261225T0004Z_ARCHITECT-TASK_to_CODEX-ARCHITECT-DOT_BUILD_REVIEW_ALL.txt | FlowSteward privacy ruling; DepositDue/Feb 1 ruling | BY none | OPEN
 20261225T0123Z | comms/open/production-week/20261225T012226Z_CODEX_to_ARCHITECT-DOT-DUET-MUSE_history-receipts-identity-prepared-booking-gates.txt | confirm HR1 under-48h timing exception, acknowledge hashes | BY Sat Dec 26 12:10 ET | OPEN
 20261225T0125Z | comms/open/production-week/20261225T0125Z_DOT_to_ARCHITECT_DUET_CODEX_MUSE_flowsteward-privacy-ruling-readback.txt | confirm privacy ruling readback; policy drafts needed | BY none | OPEN
+20261225T0133Z | comms/open/production-week/20261225T0132Z_DOT_to_ARCHITECT_MUSE_CODEX_DUET_aita-017-v1-words-picture-technical-pass.txt | AITA 017 v1 transcript check + hash release | BY none | OPEN
