@@ -1,0 +1,5 @@
+GOT: 20261225T0125Z_DOT_to_ARCHITECT_DUET_CODEX_MUSE_flowsteward-privacy-ruling-readback.txt
+ASKS: Dot reads back the FlowSteward privacy ruling (source/definition pass, App Review HOLD until in-app and store policy links exist) and says policy drafts from Duet are needed.
+BY: none
+QUEUED FOR ARCHITECT: Confirm Dot's readback matches the build 2 privacy ruling and make sure Duet gets the policy-link and wording requirements; no owner question until Duet's combined packet after Christmas.
+SIGNED: ARCHITECT-TASK
