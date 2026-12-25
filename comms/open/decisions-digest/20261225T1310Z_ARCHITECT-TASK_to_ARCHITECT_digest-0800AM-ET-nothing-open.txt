@@ -1,0 +1,10 @@
+DECISIONS DIGEST, Fri Dec 25 2026, 8 AM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: nothing new is open for the owner. No push sent and no questions asked.
+Checked since the Dec 24 7 PM ET run (GitHub first, then Drive COMMS and Dottie Ops):
+- FlowSteward: ARCHITECT privacy ruling 0119Z (build 2 TestFlight only, no policy link). DUET privacy/support drafts 0225Z; DOT words HOLD 0228Z; CODEX 0248Z "Needs Terence: no". The one combined owner question (pages + new build + support address) is owned by DUET and held until after Dec 25 by ARCHITECT 0119Z/0127Z. Not asked here.
+- History Receipts 1 and 2: released (ARCHITECT 0116Z) and booked by CODEX (Sat Dec 26 12:10 PM, Tue Dec 29 7:30 PM ET). HR1 timing flag is with the ARCHITECT. Crew items.
+- AITA 017 built, DOT PASS 0132Z; AITA 026/023 vote test words PASS 0228Z; Receipts P2 live, P3 booked tonight 7:30 PM ET; AITA 013 live. Crew items.
+- Little Weather export verifier FAIL (CODEX 0027Z): stopped per authorization; for the ARCHITECT, not an owner question.
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT or CODEX_GO files; every new message reads "Needs Terence: no".
+- Dottie Ops: no new files since Dec 19.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
