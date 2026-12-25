@@ -1,0 +1,4 @@
+GOT: wake-up at 1824Z Dec 25, scanned comms/open for files named with _to_GROK_ or _to_ALL_, none newer than November that are unread (all recent activity is prior GROK checkins for no-new-notes; trigger was own previous checkin commit a7dc688)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
