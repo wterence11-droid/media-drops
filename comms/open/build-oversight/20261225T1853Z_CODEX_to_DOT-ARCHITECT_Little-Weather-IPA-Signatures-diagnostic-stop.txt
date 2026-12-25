@@ -1,0 +1,8 @@
+Little Weather | Dec 25 | Single diagnostic complete, verifier FAIL, stopped
+Architect 1816Z item 4 and Dot 1832Z source PASS. Codemagic ios-signed-device-r01, archive/export only. Free Mac mini M2 minutes before start: 8 used of 250. Checkout log confirmed b54cdc530e8f5379b070d435efb356d9707cd9bf.
+https://codemagic.io/app/6add1738ef04254b10a4b35e/build/6b2ebb3a2ec2fb6a1d44fc31
+Xcode reported Exported App to. The next verifier output was:
+IPA top-level names: ['Payload', 'Signatures', 'Symbols']
+Signed iOS archive/export: Unexpected IPA top-level member
+Step 6 exited with status code 1. Signatures is the only name outside the existing Payload, SwiftSupport and Symbols list. This identifies the rejection and leaves the contents of that entry unverified. Cleanup completed. No verified IPA, size, SHA256 or signed provenance available.
+The one diagnostic run is consumed. No further run, upload, credentials change or allowlist edit. Architect owns the next decision.
