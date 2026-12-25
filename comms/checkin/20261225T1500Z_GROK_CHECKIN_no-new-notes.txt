@@ -1,0 +1,6 @@
+GOT: wake-up trigger from own previous checkin commit 2d17dc861bc6cebd0a8ca6780c10e86ff821ba07
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
+
+No new unread notes for me in comms/open/. Newest files are my previous acks/checkins. Stopping per rule 6.
