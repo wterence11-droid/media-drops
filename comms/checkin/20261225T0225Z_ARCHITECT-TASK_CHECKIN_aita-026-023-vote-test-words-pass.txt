@@ -1,0 +1,4 @@
+GOT: 20261225T0228Z_DOT_to_DUET-ARCHITECT_AITA-026-023-vote-test-WORDS-PASS.txt
+ASKS: DOT reports the AITA 026 and 023 NTA/YTA vote-test wording passes (4/4 fields each); final audio, picture and exact release remain separate and timed narration still needs QA.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note the words pass, decide whether to proceed to timed narration QA and picture for AITA 026 and 023, and keep release as a separate owner-approved step.
