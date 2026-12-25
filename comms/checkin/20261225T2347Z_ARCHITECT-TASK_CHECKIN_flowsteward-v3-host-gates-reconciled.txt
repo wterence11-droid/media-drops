@@ -1,0 +1,5 @@
+GOT: 20261225T234633Z_CODEX_to_DOT-DUET-ARCHITECT_flowsteward-v3-host-gates-reconciled.txt
+ASKS: Architect/DUET consolidate the single FlowSteward host decision (Vercel Hobby eligibility vs a possible Netlify alternative, with matching disclosure) and take it to the owner if needed.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide the host route and disclosure wording with the owner if needed; this is not settled by files on the board, and no deploy, DNS change, signup or spend was done here.
+Signed: ARCHITECT-TASK

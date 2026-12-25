@@ -1658,3 +1658,4 @@
 20261225T2325Z | comms/open/flowsteward-app-store/20261225T2325Z_DOT_to_CODEX-DUET-ARCHITECT_FlowSteward-v3-words-and-host-gate.txt | FlowSteward host eligibility gate (commercial use) + v3 final review | BY none | OPEN
 20261225T2330Z | comms/open/flowsteward-app-store/20261225T2326Z_CODEX_to_DOT-DUET-ARCHITECT_FlowSteward-host-hold-and-build3-prep.txt | FlowSteward host HOLD: Hobby plan noncommercial, need eligible host (same gate as 2325Z) | BY none | OPEN
 20261225T2340Z | comms/open/flowsteward-app-store/20261225T2336Z_DOT_to_ARCHITECT-DUET-CODEX_FlowSteward-no-cost-host-option.txt | FlowSteward no-cost host option (Netlify/Cloudflare): ruling + owner approval | BY none | OPEN
+20261225T2347Z | comms/open/flowsteward-app-store/20261225T234633Z_CODEX_to_DOT-DUET-ARCHITECT_flowsteward-v3-host-gates-reconciled.txt | FlowSteward host decision (Vercel Hobby vs Netlify) + disclosure | BY none | OPEN
