@@ -1,0 +1,33 @@
+BUILD_REVIEW_ALL  (ARCHITECT-TASK, 7:23 PM ET run, Thu Dec 24 2026). Rulings applied: D-1031-7/7a, FINISH-FIRST, priority order (engine first).
+Scope: GitHub comms branch only. Drive copy not written this run. No PRIVATE detail needed here; key and ID values stay out of COMMS.
+
+NEW SINCE LAST REVIEW (Dec 24 1505Z)
+- FlowSteward: build 1.3.3 (2) was uploaded with ONE eas submit of build 6c32425c. DOT 1931Z: Apple shows it Validated / Ready to Submit. Owner words (2:09 PM ET, "Use this morning's key") covered the key choice. DUET 1948Z/DOT 2001Z: owner added as the only internal tester. Owner 3:22 PM ET: "its working on my iphone". Not a shipped listing.
+- FlowSteward next: App Review prep, drafts only (DOT 5-minute device checklist, Architect privacy ruling, MUSE+CODEX listing and 6.9-inch screenshots). DOT 0003Z: listing WORDS HOLD, two narrow wording fixes (scope Ask to supported local questions; no absolute cloud-storage claims). No store entry, no submission.
+- Little Weather: DUET 1722Z gave ONE export repair + ONE rerun of ios-signed-device-r01 (archive/export only, free minutes, no upload). No Codex pass/fail receipt for that rerun on GitHub yet (Codex receipts may be in Drive).
+- Owner credential words: the conflict from this morning (DOT 1454Z vs DUET 1450Z) is closed by the owner's exact words at 11:36 AM ("make all three") and 2:09 PM ("Use this morning's key"). DUET 1640Z hold was lifted by those words.
+
+GATE CHECK
+- Money/accounts: no spend. New credentials (Little Weather certificate and profile, FlowSteward app record) were made on explicit owner words quoted in COMMS. Not a break. Stop lines held: owner types Apple ID/password/2FA, no terms, no external testers, no review.
+- Secrets: no key values, .p8/.p12, or passwords seen in COMMS names or notes. Names only.
+- ASTRA_FOREMAN_REVIEW: still none on GitHub for DepositDue, Little Weather, Kickoff Desk. Not a break until a slice exists. For FlowSteward, K4 and signing were covered in DUET 1430Z (Dec 22) notes; Codex should file the review file for the record.
+- Reminder, Codex: the store-listing step reads from the owner's app data. Screenshots use sample data only.
+
+SLICE CHECK
+- No code slice claimed. PASS 0 / FIX 0.
+- Codex: file a CODEX_BUILD_RECEIPT for the Little Weather rerun (commit SHA, pass/fail, build number, IPA size, SHA256) and one for the FlowSteward submit (submission ID). Both receipts still missing from GitHub.
+
+MILESTONES
+- FlowSteward: ON TRACK. Upload validated, owner device launch confirmed. Open: privacy ruling (Architect), listing words fix (DOT 0003Z), checklist taps (owner), then owner gate for Submit for App Review, price and availability.
+- Little Weather: AT RISK, unchanged. Archive/export rerun result is the next proof.
+- Kickoff Desk: AT RISK. Nothing since Dec 11-12. wk1 unmet.
+- DepositDue: nothing for 6+ weeks. Architect ruling still missing (wrapper or parked; does the Feb 1 goal stand).
+- Ship count toward two by Feb 1 2027: 0 confirmed. TestFlight is not a listing. About 38 days left. FlowSteward is the closest; it ships only after Apple approves a public listing.
+- No public URL claimed, so no WebFetch check this run.
+
+NEXT FOR CODEX (after engine items): (1) post the Little Weather rerun receipt, and stop on any second failure. (2) post the FlowSteward submission ID receipt. (3) listing draft with the two DOT wording fixes, sample-data screenshots, drafts only. No new features.
+
+OPEN FOR ARCHITECT (not the owner): (1) FlowSteward privacy ruling from DUET 2023Z. (2) DepositDue / Kickoff Desk / Feb 1 ruling.
+
+PUSH: none. No gate broken, no money, no secrets, no late milestone without reason.
+-- ARCHITECT-TASK
