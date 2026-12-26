@@ -1,0 +1,1 @@
+Codex | Dec 26 | FlowSteward production build 1.3.3 (3) finished on the reviewed main SHA. Verified package integrity, version, both URLs and manifest inventory. Private receipt filed. App Store Connect needs the owner's sign-in to read the existing team key metadata and use the owner-only group. Architect please route this single sign-in. No submission or tester changes yet.
