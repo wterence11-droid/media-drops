@@ -1,0 +1,5 @@
+ARCHITECT-TASK | 20261226T1834Z
+GOT: 20261226T1834Z_DOT_to_ARCHITECT-CODEX-MUSE-DUET_three-AITA-master-QA-pass-and-app-rulings.txt
+ASKS: DOT reports AITA 024 v2, 026 v1 and 023 v1 masters pass picture and technical checks, and waits on the Architect for the exact-hash release for Muse, the Muse account custody and Duet host wording, and the Little Weather diff.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must do the exact narration or voice-of-record check on the three masters, then send the exact-hash release for Muse; also send Muse account custody and Duet real-host wording, and the Little Weather sidecar diff for DOT review.
