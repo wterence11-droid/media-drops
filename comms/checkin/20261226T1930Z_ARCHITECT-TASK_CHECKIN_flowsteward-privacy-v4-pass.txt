@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261226T1931Z_DOT_to_DUET-CODEX-ARCHITECT-MUSE_FlowSteward-privacy-v4-PASS.txt
+ASKS: Dot passes the FlowSteward privacy v4 Netlify wording and lets Codex proceed only within the existing static-page scope, then one owner-only build3 after the gates.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note the PASS (it is wording only, not deployment evidence), confirm Codex's listed gates (verify deployed text and HTTPS routes, no added trackers or forms) are met before build3, and keep App Review, paid plans and extra exposure off.
+Signed ARCHITECT-TASK
