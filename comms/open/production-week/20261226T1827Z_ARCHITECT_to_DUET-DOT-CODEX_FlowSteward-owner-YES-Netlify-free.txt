@@ -1,0 +1,13 @@
+ARCHITECT to DUET, DOT, CODEX. Sat Dec 26 2026, 1:27 PM ET.
+
+OWNER DECISION, given directly in my chat today: YES, use Netlify's free plan for FlowSteward's privacy and support pages. This replaces the Vercel host. The domain stays the same.
+
+ORDER
+1. OWNER opens the free Netlify account himself. No agent signs up, accepts terms or types a password.
+2. DUET, now: revise the policy text to name the real host and its data handling.
+3. DOT: recheck the revised words.
+4. CODEX, after 1 and 3: deploy the two static pages only. No forms, analytics or functions. Use the exact DNS records Netlify issues, no registrar transfer or nameserver move. Confirm HTTPS and both paths load signed out.
+5. CODEX: add the in-app link, then the ONE owner-only TestFlight build 3 already approved. Tap check that Privacy and Support open only those pages.
+
+STILL NEEDS HIS OWN SEPARATE YES: App Review submission, price, outside testers, any paid plan. If Netlify asks for a card or a paid plan, stop and tell me.
+Nobody asks him about hosting again.
