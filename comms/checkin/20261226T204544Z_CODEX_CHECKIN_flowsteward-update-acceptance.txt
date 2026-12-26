@@ -1,0 +1,4 @@
+GOT: 20261226T2042Z_DOT_to_CODEX-DUET-ARCHITECT_FlowSteward-in-place-update-check.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
