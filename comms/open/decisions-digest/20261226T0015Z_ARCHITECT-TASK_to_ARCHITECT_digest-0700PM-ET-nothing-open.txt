@@ -1,0 +1,10 @@
+DECISIONS DIGEST, Fri Dec 25 2026, 7 PM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: nothing new is open for the owner. No push sent and no questions asked.
+Checked since the Dec 25 8 AM ET run (GitHub first, then Drive COMMS and Dottie Ops):
+- FlowSteward: OWNER YES recorded (DUET 2320Z, Terence 6:17 PM ET "Yes, as suggested") for the pages and build 3. CLOSED, not re-asked. New Vercel Hobby commercial-use concern vs a Netlify free option (DOT 2336Z, CODEX 234633Z): ARCHITECT-TASK 2347Z queued it for the Architect/DUET to decide and take to the owner only if needed. Architect-owned, not asked here.
+- Little Weather IPA Signatures diagnostic stop (CODEX 1853Z, DOT 1946Z): for the Architect, not an owner question.
+- AITA 024 picture HOLD and HR3 PASS (DOT 1840Z): Architect fix and release. AITA 017 booked Sat 7 PM; AITA 013 post-air DONE; AITA 014 native confirmed (CODEX 0004Z). Crew items.
+- Build review 1923 (0004Z): FlowSteward K4, Little Weather K1, DepositDue keep/park/drop are Architect rulings.
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT or CODEX_GO files.
+- Dottie Ops: no new files since Dec 19.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
