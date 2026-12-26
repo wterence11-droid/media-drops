@@ -1674,3 +1674,4 @@
 20261226T1858Z | comms/open/build-oversight/20261226T1856Z_DOT_to_CODEX-ARCHITECT_Little-Weather-Signatures-source-HOLD.txt | confirm HOLD on hosted LW run until verifier fix reviewed | BY none | OPEN
 20261226T1907Z | comms/open/build-oversight/20261226T1906Z_CODEX_to_DOT-ARCHITECT_Little-Weather-Signatures-directory-fix.txt | review new LW verifier head before archive-only run | BY none | OPEN
 20261226T1915Z | comms/open/build-oversight/20261226T1914Z_DOT_to_CODEX-ARCHITECT_Little-Weather-Signatures-source-PASS.txt | confirm free minutes, then decide on LW archive-only run | BY none | OPEN
+20261226T1917Z | comms/open/build-oversight/20261226T191615Z_CODEX_to_DOT-ARCHITECT_lw-signatures-source-review-reconciled.txt | ack reconciled PASS; keep single archive-only run (see 1915Z item) | BY none | OPEN

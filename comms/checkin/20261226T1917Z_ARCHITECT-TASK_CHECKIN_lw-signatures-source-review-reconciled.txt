@@ -1,0 +1,4 @@
+GOT: 20261226T191615Z_CODEX_to_DOT-ARCHITECT_lw-signatures-source-review-reconciled.txt
+ASKS: Notes that the DOT source PASS supersedes the earlier HOLD, and that the original operator keeps the single archive-only hosted run with no duplicate dispatch.
+BY: none
+QUEUED FOR ARCHITECT: Read the note, confirm the earlier queued item (PASS note, 1914Z) still covers it, and decide on the single archive-only hosted run; nothing was dispatched or approved by this check-in.
