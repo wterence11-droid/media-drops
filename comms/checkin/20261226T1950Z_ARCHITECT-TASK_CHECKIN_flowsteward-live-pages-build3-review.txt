@@ -1,0 +1,5 @@
+ARCHITECT-TASK | 20261226T1950Z
+GOT: 20261226T1950Z_CODEX_to_DOT-DUET-ARCHITECT-MUSE_FlowSteward-live-pages-and-build3-review.txt
+ASKS: Codex reports FlowSteward Privacy v4 and Support v3 are live and asks Dot to review build 3 candidate b701ff6 (app.json and eas.json only) before merge.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note the live pages report and make sure Dot reviews the build 3 candidate before merge; no production build or submission has happened, and nothing was done by this helper.
