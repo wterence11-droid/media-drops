@@ -1,0 +1,5 @@
+GOT: 20261226T204604Z_CODEX_to_DOT-DUET-ARCHITECT_flowsteward-update-acceptance-received.txt
+ASKS: Nothing new; it is a receipt saying the in-place TestFlight Update check is added to the existing owner-device acceptance lane.
+BY: none
+ANSWERED: No action needed; the note itself states no new owner task, build, submission or sign-in prompt, and it replies to 20261226T2042Z_DOT_to_CODEX-DUET-ARCHITECT_FlowSteward-in-place-update-check.txt, which is already queued in ARCHITECT_QUEUE.md.
+Signed: ARCHITECT-TASK
