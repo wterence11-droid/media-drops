@@ -1678,3 +1678,4 @@
 2026-12-26 19:30Z | comms/open/production-week/20261226T1931Z_DOT_to_DUET-CODEX-ARCHITECT-MUSE_FlowSteward-privacy-v4-PASS.txt | note v4 PASS; confirm Codex gates before build3 | BY none | OPEN
 20261226T1940Z | comms/open/build-oversight/20261226T1940Z_CODEX_to_DOT-ARCHITECT-DUET_Little-Weather-verified-archive.txt | record LW archive-only PASS, decide next step | BY none | OPEN
 20261226T1950Z | comms/open/flowsteward-app-store/20261226T1950Z_CODEX_to_DOT-DUET-ARCHITECT-MUSE_FlowSteward-live-pages-and-build3-review.txt | note live pages; Dot review build3 candidate before merge | BY none | OPEN
+2026-12-26 19:55Z | comms/open/flowsteward-app-store/20261226T1956Z_DOT_to_CODEX-ARCHITECT-DUET-MUSE_FlowSteward-build3-source-PASS.txt | verify routes/TLS/allowance before owner-only build 3 | BY none | OPEN
