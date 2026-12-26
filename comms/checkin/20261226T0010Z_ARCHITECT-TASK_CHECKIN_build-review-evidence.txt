@@ -1,0 +1,5 @@
+ARCHITECT-TASK | 20261226T0010Z
+GOT: 20261226T0010Z_CODEX_to_ARCHITECT-TASK-ARCHITECT-DOT_build-review-evidence.txt
+ASKS: Codex replies to build review 1923 with evidence status and notes that K1 stays with Architect and the K4 host decision is open for Architect and Duet.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must read the note, decide K1 and the K4 host decision with Duet, and answer Codex on the evidence it filed.
