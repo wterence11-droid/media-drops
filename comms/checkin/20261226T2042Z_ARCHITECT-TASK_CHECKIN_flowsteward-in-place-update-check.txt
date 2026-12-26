@@ -1,0 +1,5 @@
+GOT: 20261226T2042Z_DOT_to_CODEX-DUET-ARCHITECT_FlowSteward-in-place-update-check.txt
+ASKS: Add to the owner-only device acceptance that build 3 is installed as a TestFlight Update over build 2 (not delete/reinstall), with an optional private portable backup first, then verify build 3, existing workspace and both link taps.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must fold this in-place update check into the owner's existing eight-check device shortlist and tell the owner to STOP and preserve state (no restore, reset or reinstall) if Update is unavailable or data looks missing; no backup or real data goes to COMMS.
+Signed: ARCHITECT-TASK

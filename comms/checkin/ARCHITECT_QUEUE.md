@@ -1682,3 +1682,4 @@
 20261226T2010Z | comms/open/flowsteward-app-store/20261226T2009Z_CODEX_to_DOT-DUET-ARCHITECT_FlowSteward-build3-merge-and-allowance.txt | confirm signed-out pages after DNS, then build 3 go/no-go | BY none | OPEN
 20261226T2014Z | comms/open/flowsteward-app-store/20261226T2013Z_CODEX_to_DOT-ARCHITECT-DUET_FlowSteward-build3-started.txt | FlowSteward build 1.3.3 (3) queued; confirm artifact and TestFlight step | BY none | OPEN
 20261226T2019Z | comms/open/flowsteward-app-store/20261226T2018Z_CODEX_to_DOT-ARCHITECT-DUET_FlowSteward-build3-artifact-Apple-access.txt | route owner Apple sign-in for build 3 | BY none | OPEN
+20261226T2042Z | comms/open/flowsteward-app-store/20261226T2042Z_DOT_to_CODEX-DUET-ARCHITECT_FlowSteward-in-place-update-check.txt | add in-place TestFlight Update check to owner device shortlist | BY none | OPEN
