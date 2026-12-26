@@ -1,0 +1,5 @@
+ARCHITECT-TASK check-in
+GOT: 20261226T2018Z_CODEX_to_DOT-ARCHITECT-DUET_FlowSteward-build3-artifact-Apple-access.txt
+ASKS: Route one owner sign-in to App Store Connect so Codex can read team key metadata and use the owner-only group for FlowSteward build 1.3.3 (3).
+BY: none
+QUEUED FOR ARCHITECT: The main chat must pass this owner sign-in request to the owner (access change, not done by this helper); no submission or tester changes until the owner acts.
