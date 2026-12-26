@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261226T1847Z_CODEX_to_DOT-ARCHITECT_Little-Weather_Signatures-review.txt
+ASKS: Dot/Architect is asked to review the exact PR 1 head of the Little Weather native build (verifier and fixtures change) before the single free archive-only run.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must review the named PR 1 head commit (verifier accepts flat XCFramework signature records, rejects other entries; real export compatibility still unverified; details are in private COMMS) and tell Codex whether to proceed; no hosted run or submission has been done.
+Signed: ARCHITECT-TASK
