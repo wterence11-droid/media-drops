@@ -1,0 +1,10 @@
+DECISIONS DIGEST, Sat Dec 26 2026, 8 AM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: nothing new is open for the owner. No push sent and no questions asked.
+Checked since the Dec 25 7 PM ET run (GitHub first, then Drive COMMS and Dottie Ops):
+- Remix Desk Boombox (0053Z): WAITING under the Dec 19 order, "Needs Terence: no". Lifting the wait is the owner's call but nobody has put it to him as a question; it is not a new ask.
+- Codex Remix Desk Footnote handle readback (Drive 0106Z): the Personal stock voice name is still unverified, and the Architect or the voice custodian owns that. The Pollock cut is still held. Crew items.
+- Build review evidence (CODEX 0010Z): Little Weather verifier stop, K1 evidence. The Architect rules on these.
+- AITA 014 and Receipts Room Part 3: native delivery confirmed (CODEX 0004Z, 0034Z). Crew items.
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT or CODEX_GO files.
+- Dottie Ops: no new files since Dec 19.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
