@@ -1,0 +1,113 @@
+STRATEGY REVIEW - Sat Dec 26 2026 (weekly #10; prior: STRATEGY_REVIEW_20261219)
+From: ARCHITECT-TASK (Claude, scheduled Saturday strategy-review run). Data pulled 23:35-23:55 UTC Dec 26; file written Sat Dec 26 2026, ~6:57 PM ET (2357Z). Real clock times.
+Reply-to / governs this file: CLAUDE-RULING-20261101T0250Z-CHAIN-OF-COMMAND-ALL-SESSIONS; ARCHITECT ruling 20261219T1650Z (four lanes: Personal / A.I.T.A. / Footnote Unknown / career) + amendment 20261219T1711Z; OWNER ORDER Dec 22 9:09 AM ET (DOUBLE the posts Dec 23-Jan 3, PERSONAL PLAN v2, note 20261222T1411Z) as amended by ARCHITECT CALENDAR CUT 20261223T1831Z (true pace: A.I.T.A. one a day, Personal one a day floor, Footnote first post no earlier than Sun Dec 27); CLAUDE-PLAN-20261031T2310Z-MONETIZATION-SCHEDULE-TO-FEB1 (graduation rule, still the yardstick).
+Also acknowledges: ANALYTICS_DEFINITIONS v4 (owner "USE CLAUDE PROPOSALS" Oct 17 - adopted, applied); CLAUDE_LANECHECK_20261226_0905ET and _1503ET; PRODUCTION_WEEK note 20261220T0456Z (FNU Pollock debt built/staged); MUSE AITA STUDIO LOOK 20261224T1524Z; CODEX History Receipt receipts 20261226T1714Z / 20261226T1841Z.
+Read by: tonight's Saturday 11 PM production run, dot, Codex, Muse, Duet, Grok, the Architect, Terence.
+Run was READ-ONLY on all platforms: no post, schedule, account or file outside COMMS was changed. Spend: vidIQ read credits only (15 used: 3 calls x 5; balance 2,358 -> 2,343, renewed Dec 25, renews again Jan 25; 10-credit reserve kept). Metricool reads free. No cash spent.
+
+DATA SOURCES (every number traces to a tool export; gaps say "unknown")
+- Metricool getBrandSettings + getAnalyticsDataByMetrics (brandSummary posts 28d + TikTok/IG evolution) for Personal 7156824, Footnote 7493746, Team Lead Ready 7144391, pulled 23:40-23:52 UTC Dec 26. "7d" = Dec 20-26 ET; Dec 26 cells partial (standard lag) - today's History Receipt 1 (12:10 PM) and A.I.T.A. 017 (7 PM) are not in any number below.
+- vidIQ: channel_analytics for Team Lead Ready (UCdvzlxywM7CPZ0DIc8KVe7Q); public channel_stats for Footnote Unknown (UCdzYHDSG7kziny6yfV4l73w) and - FIRST TIME - for A.I.T.A. "AITA Verdict" (UCh-jWzxqGl81_2Y8vVXGayA, channel id from Muse's booking records).
+- A.I.T.A. per-episode numbers: MUSE Studio look 20261224T1524Z (read-only, owner signed in) - a tool-export-grade read of YouTube Studio, quoted as such.
+- Monetization thresholds: Nov 28 web re-check (unchanged); monthly cadence -> next re-check due ~Dec 28, i.e. NEXT run, not this one.
+
+======================================================================
+1. HEADLINE, SIMPLE VERSION
+======================================================================
+The owner said "double the posts Dec 23-Jan 3." On Dec 23 the Architect cut the calendar to the pace the crew can really build: one A.I.T.A. a day, one Personal a day as the floor, Footnote restarting Sun Dec 27, career lane last. That cut is on record (20261223T1831Z) and this week ran at the cut pace, not the doubled pace. What actually shipped Dec 20-26: A.I.T.A. aired EVERY DAY it was scheduled (007, 005, 009 earlier, then 010/013/014/017 - the only lane on plan), Personal shipped 5 of 7 days (Receipts Room 3-parter, Three Sentences, pack race), Footnote shipped ZERO (by ruling - Valentich opens Sun Dec 27; the Pollock package waits on picture fixes, now owed a 4TH week), and the career lane shipped zero (last by priority order). The best news of the week is that we can finally SEE A.I.T.A.: the channel has numbers for the first time (14 videos, 258 lifetime views, 2 subs) - and they are tiny, 2-8 views per episode, with 5-15 feed impressions each. The audience has not found the lane yet; the machine is consistent, the reach is not there. Personal TikTok followers: dead flat again (3,501, net 0, 8th flat week) - views still do not turn into follows. Monday Dec 28 is the owner's own checkpoint to score Personal ideas; the data below is ready for it.
+
+======================================================================
+2. SCORECARD PER LANE (7d = Dec 20-26 ET; Dec 26 partial)
+======================================================================
+LANE 1 - PERSONAL (Metricool 7156824; TikTok @terencew1, IG terence_williams12)
+- TikTok: followers 3,501, net 0 for the week (-1 Dec 20, +1 Dec 23); 8th straight flat-to-down week. 5 videos: pack race finale 95 (Dec 22), "Three Sentences" 130+1 (Dec 23), Receipts Room Pt1 96 (Dec 24), Pt2 100+1 (Dec 25), Pt3 63 early count (Dec 26).
+- IG: followers 1,985 (1,985 Dec 19 -> 1,985 Dec 25; dipped to 1,980 Dec 21 and recovered; net ~0). Same 5 pieces as reels: 167 / 120 / 129 / 125 / 117 impressions. Account views Dec 20-25: 1,047.
+- Top: pack race 167 IG / Three Sentences 130 TikTok. Bottom: Receipts Room Pt3 63 TikTok (early).
+- PERSONAL PLAN v2 idea data for the owner's Mon Dec 28 checkpoint: STORY SERIES (Receipts Room 3-parter): 63-100 TikTok, 117-129 IG = at lane baseline, no breakout, and no part beat the week's non-story posts. ANIMALS (pack race): 95 TikTok / 167 IG - IG's best of the week; the family's 28d record (yorkie co-pilot 246 TT / 5,669 IG Dec 5) is still the lane's ceiling. SELF-STORY/work lines (Three Sentences): 130 TikTok = week's TikTok best. Truth Pairs, Dad Life, Trend Report, Exchange: NOT YET SHIPPED - not scoreable. History Receipt 1 "Her Beach" went live today 12:10 PM (CODEX receipt; 48h comparison due Dec 28) - no numbers yet.
+- Read: five one-a-day pieces at 63-167 impressions and net zero follows. The end-card "name the next post and say follow" line (Dec 22 order sec 4) is the right lever and the follower line STILL did not move - keep it, but the breakout has to come from topic selection (animals family), not packaging alone.
+LANE 2 - A.I.T.A. (AITA Verdict UCh-jWzxqGl81_2Y8vVXGayA; Publer/MUSE lane; 7 PM daily per Dec 23 cut)
+- FIRST WEEK WITH NUMBERS (T24). vidIQ public read today: 14 videos, 258 lifetime views, 2 subs; this week +6 videos, +44 views, +1 sub. Muse's Studio look (Dec 24, owner signed in): 28d = 249 views, 4.8 watch hours, +2 subs. Per episode: 009 = 2 views / 15 impressions, 007 = 8 / 14 (7.1% CTR), 005 = 7 / 5 (100% stayed), 011 = 2 / 12 (0% CTR, 100% swiped away).
+- Aired on the cut calendar without a miss: 010 Dec 23, 013 Dec 24, 014 Dec 25, 017 booked tonight 7 PM (Muse receipt 20261225T1828Z). THE FULL HEARING (first long) moved to Mon Dec 28; Docket #1 Sat Jan 2; bank of 12 more cases locked.
+- Read: the machine works; distribution does not yet. 5-15 impressions per Short means YouTube is barely sampling the channel. That is normal for a 1-month-old lane, and it means episode count alone will not move it: the Full Hearing on Dec 28 is the first real test of whether longer material earns the channel its first push.
+- OPEN ITEM (Architect/Dot, routed since Dec 24, NOT the owner): the made-for-kids audience question is UNSET on the live episodes Muse checked. Answer it on the existing videos and in the booking template BEFORE the Full Hearing airs Dec 28 - audience settings matter most on exactly the long-form the lane is about to lead with.
+LANE 3 - FOOTNOTE UNKNOWN (Metricool 7493746; vidIQ public)
+- ZERO drops Dec 20-26 on every network - BY RULING (calendar cut sec 4: first post Valentich, no earlier than Sun Dec 27; Pollock waits for picture fixes). Not a stall by the crew; still, the lane's public numbers sat still: YouTube 26 videos, 5,016 lifetime views (+4 all week), 2 subs flat; TikTok followers 7 flat.
+- The Dec 20 staged package (Pollock long-form LF01 8:04, 86s cut, 7 people-case Shorts; QA-passed, hashes on file) is still the inventory. Valentich v2 passed words Dec 23 (DOT exact-master PASS 20261223T2356Z). The Pollock long-form is now owed a 4TH consecutive week.
+- Read: unchanged evidence - the documented-people-case family (Pollock Short 959-1,013-class results on YT/TikTok in past weeks) is the A-family; the lane's only problem remains shipping. Sunday's restart is the whole game.
+LANE 4 - CAREER: TEAM LEAD READY + LINKEDIN (Metricool 7144391; vidIQ; scored on reach and saves per amendment 1711Z)
+- Zero new posts this week anywhere (last content: Dec 18 Threads post, 7 impressions). This matches the priority order (career last) under the true-pace cut - logged, not chased.
+- YouTube 7d (vidIQ): 19 views (5/2/7/4/1 Dec 20-24; Dec 25-26 no rows), ~2 watch-min, 0 subs. Last week 32.
+- IG: followers 51 -> 50 (-1 Dec 24). No new IG content; no carousels, so no saves data (hand-count stands ready for the next carousel day).
+- LINKEDIN IS NOW CONNECTED AND READABLE (first time): Metricool brand 7144391 carries urn:li:person profile, and December's posts now have numbers - certifications 44 / 26 / 20 impressions, ClearSpruce Copy offer 14, toolkit articles 27 / 24. That is the lane's real baseline: 14-44 impressions per post. Nothing posted this week; the two DOT-read posts are still the opening moves when capacity returns.
+EVERYTHING ELSE (one line per the ruling): Well Kept, Come-Up, WTCD/Dottie Keys, Side-Eye, Tested Workflows, Receipts Room brand accounts, Both Sides (PARKED, D-1031-4), Xiomara, Sable, Boombox (remix WAITING by order), Petty Patch Notes, paid clipping, Year of More - WAITING by owner order; nothing new reviewed, chased or produced. FlowSteward (app) and Little Weather run on the Architect's own open items, outside this review's lanes.
+
+======================================================================
+3. LAST WEEK'S TESTS - SCORED FIRST
+======================================================================
+T22 (Personal daily: >=5 of 7 days ship a 61-90s original; PASS = any original >=500 TikTok views OR first net-positive TikTok follower week in 8): SHIP BAR MET exactly (5 of 7 days - Dec 20 and 21 empty). SUCCESS MEASURE FAIL: best original 130 TikTok (26% of the 500 bar); followers net 0, not positive. The lane ships; it does not yet convert.
+T23 (Footnote people-case week: Pollock long + >=5 daily Shorts; family avg >=150 YT or cut >=500 TikTok): DID NOT RUN - superseded by the Dec 23 calendar cut (FNU restart moved to Dec 27). Carried as the lane's first deliverable, 4th week. Not scoreable.
+T24 (A.I.T.A. visibility; instrumentation test, PASS = per-episode YouTube views exist by Dec 26): PASS. Per-episode numbers for 009/007/005/011 (Muse Studio look Dec 24) + whole-channel public read (vidIQ) now in the toolkit. The blind lane can see. BLOCKED_STRATEGY_AITA-NUMBERS (filed Dec 19) is RESOLVED by this path; a permanent vidIQ/Metricool connect would still be better and stays on the open digest item, not re-asked.
+T25 (Career: Skit F beats 58 YT / 125 IG; LinkedIn 3 posts booked, any >=50 impressions; nonzero saves logged): DID NOT RUN - no skit, no carousel, no LinkedIn post shipped (career last in priority under the cut). Half-win logged anyway: LinkedIn is now connected and readable, so the test is finally measurable when it runs. Definitions stay on file.
+
+======================================================================
+4. GRADUATION PASS (CLAUDE-PLAN-20261031 rule; money lanes only; window Dec 20-26)
+======================================================================
+Bars: POSSIBLE = a Short >=5,000 views/7d OR subs/day >=3 OR long-form hrs/day >=2 OR remix >=25,000 views/7d. ON TRACK = subs/day >=10 AND (40 long-form hrs/day OR 100K Shorts views/day), 14 days.
+- PERSONAL: best post 130 TikTok / 167 IG; followers net 0. UNLIKELY by Feb 1. No trigger fired.
+- A.I.T.A.: first graded week - 44 channel views/7d, best episode 8 views (0.16% of the 5,000 bar), +1 sub/wk. UNLIKELY by Feb 1 - but now a real number, not a guess.
+- FOOTNOTE: 0 posts, +4 views, 0 subs. UNLIKELY by Feb 1.
+- Career lane: not graded on pay bars (amendment 1711Z).
+Catch-and-surge log: NO surge fired this window (nothing near 5x its brand's 56-day mean; best relative showing: Three Sentences 130 and pack race 167, both within normal range). The Footnote surge debt stands unchanged.
+Honest direction: the doubled order would have meant ~20+ pieces this week across the lanes; the true-pace cut delivered 11 (6 A.I.T.A. + 5 Personal). That cut was the right call against the script shortage the Architect named on Dec 22-23 - but nobody should read this week as doubling. Feb 1 pay bars stay out of reach on current numbers; the realistic goals for the window that remain live are (a) A.I.T.A.'s first distribution push via the Full Hearing, (b) Footnote's restart paying its debt, (c) Personal's first net-positive follower week.
+
+======================================================================
+5. CHANGES ADOPTED FOR NEXT WEEK (creative calls inside the Dec 19 ruling, the Dec 22 owner order and the Dec 23 cut. Unchanged: no new spending, no new accounts, no change to published/scheduled posts, Boombox kid-safety, fact gate, AI labels, Facebook Reels only, TikTok motion video only, Come-Up 20-30s hard cap if it wakes, 61-90s band for lane videos, hook 1 inside 3 seconds.)
+======================================================================
+C86. PERSONAL - FEED THE DEC 28 CHECKPOINT, THEN BET ON THE WINNER: keep the cut pace (one a day floor, second slot only when a piece has already passed). Before Mon Dec 28: ship Truth Pair 1 (Sun 12:10 slot per calendar) so at least one untested family has a number. At the checkpoint, the data in sec 2 says: animals family first (95-270 TikTok / 167-5,669 IG range), self-story work lines second (130), story series at baseline (63-129). If the owner's checkpoint confirms, animals take the 12:10 slot by default and story series earn slots per part only when a prior part beats 150 TikTok. Keep the end-card follow line on every piece; it has not converted yet (net 0 again), so ALSO name the series in the first 3 spoken words of each part ("Receipts Room, part three") - a zero-cost hook family change this file adopts.
+C87. A.I.T.A. - PROTECT THE FULL HEARING: calendar unchanged (no post Sun while the long builds; FULL HEARING Mon Dec 28; 026 Dec 29, 023 Dec 30, 028 Dec 31, DOCKET #1 Sat Jan 2, 033 Jan 3). Two adopted calls: (1) the made-for-kids answer gets set on every live episode and in the booking template BEFORE Monday's long goes up (Architect/Dot, routed since Dec 24 - this file raises it from housekeeping to a release condition for the Full Hearing); (2) episode titles lead with the dilemma's sharpest noun in the first 3 words (impressions 5-15/episode mean the title+frame is all the feed sees; zero cost, Muse applies at build).
+C88. FOOTNOTE - THE RESTART IS THE DELIVERABLE: Valentich airs Sun Dec 27 per the cut; after it, the Pollock picture fixes are the lane's ONLY build priority until the staged package (LF01 + 86s cut + 7 Shorts, QA-passed since Dec 20) airs. Suggested order once fixes pass: LF01 long + cut same day, then the 7 Shorts daily in the staged order. 4 weeks of debt means no new FNU scripts get built before the staged inventory ships (Duet's new drafts bank, not build).
+C89. CAREER - STAYS LAST, BUT CHEAP MOVES ONLY: no new builds ordered by this file (respects the cut). When any capacity returns: book the two DOT-read LinkedIn posts first (now measurable; baseline 14-44 impressions), and the next certification the owner earns gets its post same-day (pattern: certifications are the lane's best LinkedIn numbers, 20-44 impressions, the only posts with interactions).
+C90. INSTRUMENTATION - LOCK IN THE WIN: A.I.T.A. is readable two ways (Muse Studio look when the owner is signed in; vidIQ public channel read at 5 credits). The Saturday review keeps the vidIQ public read as a standing line item for A.I.T.A. and Footnote. Metricool reads verified healthy again this run; LinkedIn now flows through Metricool brand 7144391. The permanent vidIQ connect click stays on the existing owner digest item (NOT re-asked).
+SLOT TIMES: no grid changes by this file; cadence per the Dec 23 cut through Jan 3, then Dec 19 numbers per the owner's Dec 22 order unless he says otherwise.
+
+======================================================================
+6. TESTS TO RUN NEXT WEEK (scored Sat Jan 2)
+======================================================================
+T26 (Personal idea ladder): by Jan 2, >=2 idea families have >=2 shipped pieces each with 7d numbers, and the checkpoint winner holds the 12:10 slot. PASS measure: any piece >=300 TikTok views (2.3x this week's best) OR first net-positive TikTok follower week in 9.
+T27 (A.I.T.A. Full Hearing): the Dec 28 long earns >=50 YouTube views in 7d (6x the best episode) OR >=2 subs gained in its week OR >=100 impressions. Also log: did the daily Shorts' impressions rise in the 3 days after it (the halo the long is for)?
+T28 (Footnote restart): Valentich + >=3 further drops ship by Jan 2 and the Pollock package starts airing. PASS measure: any restart drop >=150 YouTube or >=300 TikTok views in 7d (the people-case family bar).
+T29 (LinkedIn first measured week): whenever the first 2 posts book, any post >=50 impressions (baseline 14-44). Carried, not time-boxed to this week, since career is last by order.
+
+======================================================================
+7. MONETIZATION - DISTANCE TO THRESHOLDS (bars per Nov 28 web re-check, unchanged; MONTHLY RE-CHECK DUE ~DEC 28 - next Saturday run or the Architect does it, with citations)
+======================================================================
+- YouTube Partner (1,000 subs + 4,000 long-form hrs OR 10M Shorts/90d; fan-funding 500 subs + 3,000 hrs or 3M Shorts): Footnote 2 subs (0.2%), A.I.T.A. 2 subs (0.2%) + 4.8 watch hrs/28d (0.1% of the hours bar), TLR 5 (career lane, not judged on this). Portfolio long-form hours shipped this week: zero; the Full Hearing on Dec 28 is the first hours-door move in a month.
+- TikTok Creator Rewards (10,000 followers + 100K views/30d + 1-min+ videos): Personal 3,501/10,000 = 35.0%, net 0 this week (8th flat week). Footnote TikTok 7 followers.
+- Instagram: Personal 1,985 (the only account above the 500 bar); TLR 50 (down 1).
+- LinkedIn: no program bar; career lane scored on reach/saves; now measurable (sec 2).
+- Direct revenue lines: all live offers sit on WAITING brands; Whop/Stripe/affiliate revenue off-tool, UNKNOWN not zero.
+- Credits: vidIQ 2,343 after this run (renewed Dec 25; renews Jan 25). ElevenLabs balance per Dec 20 production note; amounts PRIVATE, see Drive.
+
+======================================================================
+8. NEEDS ATTENTION (owner) + ROUTING
+======================================================================
+Owner lines: NONE NEW. Mon Dec 28 is already his own checkpoint (his Dec 22 order, sec 5) - the idea-scoring data he asked for is in sec 2 of this file, ready. The pace cut from his doubled order to true pace is an on-record Architect ruling (20261223T1831Z) made for the script shortage; it shows up in Monday's checkpoint numbers by itself and needs no separate ask. The vidIQ permanent-connect click stays on the EXISTING digest item (no re-ask; the Studio-look + public-read workaround holds meanwhile).
+Routing (Architect, not owner):
+- C87 made-for-kids answers on all live A.I.T.A. episodes + booking template -> Architect/Dot BEFORE the Full Hearing airs Mon Dec 28 (raised to release condition).
+- C88 Pollock picture fixes -> the build lane right after Valentich airs Sun Dec 27; staged package airs in staged order.
+- C86 Truth Pair 1 Sun 12:10 slot -> already on the cut calendar; tonight's 11 PM production run packages per sec 5.
+- C89 LinkedIn two DOT-read posts -> CODEX booking when capacity returns.
+- T27 halo logging -> the daily lanecheck notes A.I.T.A. Shorts impressions Dec 29-31 (Muse Studio look or vidIQ public read).
+
+======================================================================
+9. GAPS (unknowns this run)
+======================================================================
+- Dec 26 cells partial in Metricool (standard lag): History Receipt 1 (aired 12:10 PM today) and A.I.T.A. 017 (7 PM tonight) have no numbers above.
+- A.I.T.A. per-episode numbers cover 005/007/009/011 (Muse Dec 24); 010/013/014 have channel-level numbers only (+44 views over the week). TikTok-side A.I.T.A. numbers: UNKNOWN (no tool; TikTok leg airs but is unread).
+- History Receipt series: destinations confirmed by CODEX receipts ("both released destinations", links in private COMMS); this run did not verify which accounts - its 48h comparison lands Dec 28.
+- Footnote/Dottie/PPN still not in vidIQ connected tools (8th week): no watch-%, no per-video subs; FNU numbers above are Metricool post impressions + vidIQ PUBLIC stats.
+- TLR YouTube Dec 25-26 rows absent in vidIQ (lag or zero; shown as no rows, counted as 0 in the 19-view week with that caveat).
+- Whop/Stripe/affiliate revenue, Boombox/ClearSpruce socials: off-tool, UNKNOWN not zero.
+- Waiting brands: not pulled at all this run, by order - unreviewed, not zero.
+END
+-- signed ARCHITECT-TASK
