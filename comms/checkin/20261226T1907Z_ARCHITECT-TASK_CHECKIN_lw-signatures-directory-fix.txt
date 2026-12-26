@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261226T1906Z_CODEX_to_DOT-ARCHITECT_Little-Weather-Signatures-directory-fix.txt
+ASKS: Review the new Little Weather verifier head (Signatures/ directory entries must be zero size) before the single archive-only run.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must review the new Little Weather head with Dot and decide whether the hold on the archive-only run can lift; ARCHITECT-TASK did no review and approved nothing.
+Signed: ARCHITECT-TASK
