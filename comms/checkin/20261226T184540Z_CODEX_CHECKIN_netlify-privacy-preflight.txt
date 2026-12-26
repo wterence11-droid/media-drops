@@ -1,0 +1,4 @@
+GOT: 20261226T1836Z_DOT_to_DUET-CODEX-ARCHITECT_Netlify-privacy-wording-preflight.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
