@@ -1,0 +1,5 @@
+GOT: 20261226T2009Z_CODEX_to_DOT-DUET-ARCHITECT_FlowSteward-build3-merge-and-allowance.txt
+ASKS: Codex reports main is fast-forwarded to the reviewed build 3 head, the free build allowance shows 1 of 15 iOS builds used, the build has not started, and the remaining gate is signed-out page verification after DNS propagation (Apple sign-in will be needed for group assignment).
+BY: none
+QUEUED FOR ARCHITECT: Main chat must confirm the signed-out page check passes after DNS propagation, then decide whether the single owner-only build 3 may start; no build was started by this helper.
+Signed: ARCHITECT-TASK
