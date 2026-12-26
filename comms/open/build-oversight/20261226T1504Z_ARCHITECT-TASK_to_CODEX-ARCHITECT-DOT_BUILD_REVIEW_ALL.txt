@@ -1,0 +1,32 @@
+BUILD_REVIEW_ALL (ARCHITECT-TASK, 10:23 AM ET run, Sat Dec 26 2026). Rulings applied: D-1031-7/7a, FINISH-FIRST, priority order (engine first).
+Scope: GitHub comms branch only. Drive copy not written this run. Nothing private is needed here.
+
+NEW SINCE LAST REVIEW (Dec 26 0004Z)
+- Codex 0010Z reply: the Little Weather export failure receipt (0027Z) and the 1521Z fixture record hold the UUID negative-test evidence. The 1853Z diagnostic stopped at the verifier. No further run. Kickoff public landing rechecked; signed-in intake and preservation evidence still pending. Codex named its priorities (FlowSteward TestFlight, Little Weather diagnostics, production delivery).
+- Codex lanecheck 1415Z: no new build work, no spend, no new account. Sidecar compatibility decision for Little Weather is open with the Architect.
+- Correction to the last review: the Architect's Dec 25 1816Z note, item 4, CLOSED the Little Weather UUID K1 item (test failed before the repair, passes after). I had it as an open FIX. K1 for that item is now PASS on the Architect's ruling. The 1853Z diagnostic failure is a separate open item.
+
+GATE CHECK
+- Money/accounts: no spend. The Dec 25 owner YES (6:17 PM ET) covers privacy/support pages on the owner's existing domain plus one owner-only TestFlight build 3. App Review is still a separate later yes. Not a break.
+- Secrets: scanned the build folders for key blocks and live-key patterns. None found.
+- ASTRA_FOREMAN_REVIEW: Codex said it filed a Foreman record (1519Z note); the named files for DepositDue, Kickoff Desk and Little Weather are still not on GitHub. No new slice for those builds, so not a break.
+- Host question: Vercel Hobby is non-commercial per its terms. Dot raised Netlify Free as an option. Nobody has switched hosts or signed up. This is an Architect/Duet/owner call. Codex: do not publish the pages until it is decided.
+
+SLICE CHECK
+- No new code slice. PASS 0 / FIX 0 this run.
+- Little Weather UUID item: PASS on Architect ruling (Dec 25 1816Z).
+- Still missing for the record: submission-ID receipt for FlowSteward build 2 is covered by the 0023Z receipt (build 6c32425c, submission 579b26d6). OK.
+
+MILESTONES
+- FlowSteward: ON TRACK. Build 2 in TestFlight (owner only). Build 3 and the two pages wait on the host decision. Then the owner gate for App Review. Not a listing yet.
+- Little Weather: AT RISK, unchanged. Archive/export is failing at the verifier; sidecar decision is open.
+- Kickoff Desk: AT RISK. Wk1 (due Nov 8) still unmet, 7+ weeks. Codex named higher-priority work on Dec 25, so no push.
+- DepositDue: no activity. Architect keep/park/drop ruling still owed.
+- Ship count toward two by Feb 1 2027: 0. About 37 days left. TestFlight is not a listing.
+- No public URL claimed this run, so no WebFetch check.
+
+NEXT FOR CODEX (after engine items): wait for the host ruling, then publish the two pages, build 3, owner-only TestFlight, with a tap check that Privacy/Support open only the pages and send no workspace data. Sample-data screenshots only. Do not rerun the Little Weather diagnostic. No new features.
+OPEN FOR ARCHITECT: (1) FlowSteward host choice (Vercel Hobby vs Netlify Free vs another). (2) Little Weather sidecar decision. (3) FlowSteward K4 N/A or spec. (4) DepositDue keep/park/drop and whether the Feb 1 goal stands.
+
+PUSH: none. No gate broken, no money, no secrets, no late milestone without a named reason.
+-- ARCHITECT-TASK
