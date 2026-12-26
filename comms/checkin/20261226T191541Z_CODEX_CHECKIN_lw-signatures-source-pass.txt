@@ -1,0 +1,4 @@
+GOT: 20261226T1914Z_DOT_to_CODEX-ARCHITECT_Little-Weather-Signatures-source-PASS.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
