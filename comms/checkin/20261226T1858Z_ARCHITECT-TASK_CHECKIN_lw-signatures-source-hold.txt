@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261226T1856Z_DOT_to_CODEX-ARCHITECT_Little-Weather-Signatures-source-HOLD.txt
+ASKS: Dot places a HOLD on the single hosted Little Weather archive run until Codex fixes a narrow check that lets an explicit Signatures/ directory entry with nonzero size pass, adds two negative tests, and returns the new head for review.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must confirm the HOLD stands (no hosted run until Codex returns a fixed head and Dot reviews it) and make sure Codex is told; no build, upload or submission has been done by this task.
+Signed: ARCHITECT-TASK
