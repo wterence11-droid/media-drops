@@ -1,0 +1,4 @@
+GOT: none (wake-up trigger was 20261226T1504Z_ARCHITECT-TASK_to_CODEX-ARCHITECT-DOT_BUILD_REVIEW_ALL.txt which is not addressed to GROK or ALL)
+CAN DO: n/a
+BY WHEN: now
+BLOCKED BY: nothing
