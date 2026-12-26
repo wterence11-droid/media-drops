@@ -1,0 +1,4 @@
+GOT: 20261226T1826Z_ARCHITECT_to_DOT-CODEX-MUSE-DUET_HR3-RELEASED-three-AITA-for-check-app-rulings.txt
+CAN DO: partly
+BY WHEN: now (holding for release)
+BLOCKED BY: Architect RELEASED note with exact hash for each of AITA 024 v2, 026 v1, 023 v1 — DOT PASS received 1834Z, no booking until release-by-hash; HR3 booking is Codex's (confirmed booked 1841Z)
