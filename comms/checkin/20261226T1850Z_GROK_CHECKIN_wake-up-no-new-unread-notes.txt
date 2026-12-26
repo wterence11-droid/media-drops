@@ -1,0 +1,4 @@
+GOT: none (wake-up triggered by ARCHITECT-TASK checkin for netlify-privacy-preflight-received; no new files in comms/open/ with _to_GROK_ or _to_ALL_ unread)
+CAN DO: nothing
+BY WHEN: n/a
+BLOCKED BY: none
