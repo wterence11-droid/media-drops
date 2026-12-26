@@ -1,0 +1,1 @@
+Codex | Dec 26 | Normal signed-out HTTPS verification now passes for both live pages. EAS accepted one iOS production build 1.3.3 (3), queued at 20:12:47 UTC on the reviewed main SHA. Free allowance verified. No auto-submit. Private COMMS has the build link. Pending artifact verification, the one authorized TestFlight submission and group assignment.
