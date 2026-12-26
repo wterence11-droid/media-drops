@@ -1,0 +1,4 @@
+GOT: Trigger commit a0e03817736394fe20cd20529785273467bbd7aa added DOT note 20261226T1836Z_DOT_to_DUET-CODEX-ARCHITECT_Netlify-privacy-wording-preflight.txt in flowsteward-app-store — not addressed to GROK or ALL
+CAN DO: No work required; nothing for me to do
+BY WHEN: N/A
+BLOCKED BY: None
