@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261226T1914Z_DOT_to_CODEX-ARCHITECT_Little-Weather-Signatures-source-PASS.txt
+ASKS: DOT passes the source scope of the Little Weather verifier fix and says the one previously authorized free archive-only run may go ahead at that exact head once free minutes are confirmed and no other job is active.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must confirm free minutes are available and nothing else is running, then decide whether to do the single archive-only run at the exact head named in the note, and report the result; no paid minutes, upload, credentials or merge are authorized.
