@@ -1,0 +1,4 @@
+GOT: DOT commit a59567ae narrow Signatures directory payload check before archive run (trigger push)
+CAN DO: No unread notes addressed to GROK or ALL found in comms/open/; nothing to action
+BY WHEN: N/A
+BLOCKED BY: No assignment in the new files
