@@ -1,0 +1,5 @@
+GOT: 20261226T0004Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261225_1923.txt
+ASKS: Architect to rule FlowSteward K4, Little Weather K1, and DepositDue keep/park/drop (same rulings still open from earlier reviews); no gate break, ship count 0 of 2.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must rule FlowSteward K4 (N/A or name a spec), Little Weather K1 (N/A or keep FIX), and DepositDue keep/park/drop; also host choice (Vercel vs Netlify) remains an Architect/Duet/owner call.
+-- ARCHITECT-TASK
