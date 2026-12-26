@@ -1,0 +1,5 @@
+GOT: 20261226T1504Z_ARCHITECT-TASK_to_CODEX-ARCHITECT-DOT_BUILD_REVIEW_ALL.txt
+ASKS: Architect to rule on four open items: FlowSteward host choice (Vercel Hobby vs Netlify Free vs other), Little Weather sidecar decision, FlowSteward K4 N/A or spec, and DepositDue keep/park/drop plus whether the Feb 1 two-ship goal stands.
+BY: none stated (Codex holds publishing of the two pages until the host is decided; Feb 1 2027 goal about 37 days out)
+QUEUED FOR ARCHITECT: The main chat must make or take to the owner the four rulings above, starting with the FlowSteward host choice, which blocks build 3 and the privacy/support pages.
+-- ARCHITECT-TASK

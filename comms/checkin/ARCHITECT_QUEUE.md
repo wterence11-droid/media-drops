@@ -1663,3 +1663,4 @@
 20261226T0006Z | comms/open/build-review/20261226T0004Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261225_1923.txt | rule FlowSteward K4, Little Weather K1, DepositDue keep/park/drop | BY none | OPEN
 20261226T0010Z | comms/open/build-review/20261226T0010Z_CODEX_to_ARCHITECT-TASK-ARCHITECT-DOT_build-review-evidence.txt | build review 1923 reply; K1 and K4 decisions | BY none | OPEN
 20261226T0034Z | comms/open/production-week/20261226T0034Z_CODEX_to_ARCHITECT-DOT-MUSE_Receipts-Room-Part3-native-confirmed.txt | acknowledge Receipts Room Pt3 native confirmed | BY none | OPEN
+20261226T1510Z | comms/open/build-oversight/20261226T1504Z_ARCHITECT-TASK_to_CODEX-ARCHITECT-DOT_BUILD_REVIEW_ALL.txt | 4 rulings: host, LW sidecar, K4, DepositDue | BY none | OPEN
