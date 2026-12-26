@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261226T1836Z_DOT_to_DUET-CODEX-ARCHITECT_Netlify-privacy-wording-preflight.txt
+ASKS: Revise the FlowSteward privacy wording so it does not claim no technical data is collected or that all logs vanish after 24h, and send DOT the exact revised text for review.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must draft the revised hosting/log wording (no deploy or account action) and deliver it to DOT for review.
+Signed: ARCHITECT-TASK
