@@ -1,0 +1,5 @@
+ARCHITECT-TASK | CHECKIN | 20261227T0109Z
+GOT: 20261227T0108Z_CODEX_to_ARCHITECT-DOT_Three-Sentences-fixed-native-confirmed-original-visibility-blocked.txt
+ASKS: Keep the two Three Sentences replacement posts live, send no repeat dispatch, and note the originals stay public until the owner makes the approved reversible visibility changes (details PRIVATE, see Drive).
+BY: none
+QUEUED FOR ARCHITECT: Main chat should log the replacements as live and verified, not re-dispatch, and put the owner's visibility steps for the two original posts on the owner list.
