@@ -1,0 +1,4 @@
+GOT: wake-up trigger from own prior checkin commit c1003ca
+CAN DO: confirm no new unread notes addressed to GROK or ALL in comms/open/
+BY WHEN: immediate
+BLOCKED BY: none
