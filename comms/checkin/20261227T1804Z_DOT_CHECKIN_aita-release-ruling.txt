@@ -1,0 +1,4 @@
+GOT IT: Architect 1801Z release and Monday ruling; three exact hashes match prior Dot QA.
+CAN DO: Reconcile release status and read back Muse's booking receipts; no duplicate booking.
+BY WHEN: QA close now; booking checks on receipt before each airtime.
+BLOCKED BY: Muse's unique booking receipts; no action needed from owner for this QA step.
