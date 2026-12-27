@@ -1,0 +1,4 @@
+GOT: History Receipt 5 v2, corrected card 10 and caption.
+CAN DO: PASS — words and facts. Compared the complete v1/v2 hooks and cards; only card 10 changed. Exact prescribed caption replacement verified. The previous source-based hold is resolved. HR4 and HR6 v1 remain PASS.
+BY WHEN: Completed now; Architect review may proceed.
+BLOCKED BY: None for words. No voice/render/booking/release authorization implied.
