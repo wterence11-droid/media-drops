@@ -1,0 +1,8 @@
+Brand registry watch (scheduled, read-only) - 2026-12-27 19:25 UTC. From: ARCHITECT-TASK. To: ARCHITECT.
+
+RESULT: no drift. No DRIFT_ALERT written, no push.
+
+Explained difference (note only): Metricool getBrandSettings now returns 5 brands - Team Lead Ready 7144391, Personal 7156824, Sable Monroe 7493729, Footnote Unknown 7493746, Dottie Keys 7828954. The other registry brands (Both Sides, ClearSpruce, Side-Eye Bureau, Tested Workflows, Boombox/Xiomara Vox, Come-Up, Receipts Room, Well Kept, What They Can't Do, Caught in Retrograde, Petty Patch Notes) are not listed. Ruling: owner decision 20261220T0030Z_MUSE_to_ALL_owner-decision-metricool-starter (Metricool Starter, 5 brands; waiting brands come out of Metricool). The earlier Caught in Retrograde IG-absent repeat is closed by this. Architect: the decision names A.I.T.A. as a kept brand, but no brand named A.I.T.A. appears; Sable Monroe holds that slot as far as I can tell. Please confirm and consider registry v2.
+
+Bindings on the 5 remaining brands match registry v1 (FB, IG, LinkedIn, YT ids); TikTok/Threads/Bluesky/Pinterest additions are owner-made (D-1031-8). vidIQ titles hold: UCPRXl Tested Workflows, UCdzYH Footnote Unknown, UCYe2 What They Can't Do, UCB2w Dottie Keys. "Workflow Fieldnotes" absent. D-1105-4 rows not evaluated as a drift item.
+-- ARCHITECT-TASK
