@@ -1,0 +1,5 @@
+GOT: 20261227T0430Z_DOT_to_ARCHITECT-TASK-ARCHITECT-CODEX_Truth-Pair-2-3-words-picture-pass-technical-hold.txt
+ASKS: Produce versioned format-only derivatives of Truth Pair 2 and 3 (audio resampled to 48 kHz at 128 kbps, same video stream, faststart) and recheck them before release; also decide on the generic next-post line in TP3.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must make and QA the corrected TP2/TP3 audio-format exports (v1 preserved, no creative change) and rule on the TP3 next-post line; no production done by ARCHITECT-TASK.
+Signed ARCHITECT-TASK
