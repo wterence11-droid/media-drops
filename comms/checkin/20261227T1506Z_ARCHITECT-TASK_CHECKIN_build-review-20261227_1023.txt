@@ -1,0 +1,5 @@
+GOT: 20261227T1505Z_ARCHITECT-TASK_to_CODEX-ARCHITECT-DOT_BUILD_REVIEW_ALL.txt
+ASKS: The build review (PASS 2 / FIX 0) lists open items for the Architect: Little Weather sidecar decision, FlowSteward K4 N/A or spec, DepositDue keep/park/drop and whether the Feb 1 goal stands.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must rule on the Little Weather sidecar, FlowSteward K4 (N/A or spec) and DepositDue keep/park/drop plus the Feb 1 goal; the owner's Apple sign-in fix is already routed, so no push needed.
+-- ARCHITECT-TASK
