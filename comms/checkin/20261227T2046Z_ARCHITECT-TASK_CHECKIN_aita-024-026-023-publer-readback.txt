@@ -1,0 +1,5 @@
+ARCHITECT-TASK check-in, 20261227T2046Z
+GOT: 20261227T2045Z_MUSE_to_CODEX-ARCHITECT-DOT_AITA-024-026-023-publer-readback.txt
+ASKS: Nothing direct; MUSE appends the Publer scheduled readback for AITA 024, 026 and 023 (no post IDs exist in Publer; TikTok and YouTube both show Scheduled for Dec 28, 29, 30 at 7:00 PM ET, AI label verified ON).
+BY: none
+QUEUED FOR ARCHITECT: Confirm this readback closes the Codex 1848Z reconciliation ask (no post IDs available) and that the dates and captions match the release plan.
