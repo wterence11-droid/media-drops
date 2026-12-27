@@ -1,0 +1,4 @@
+GOT: wake-up at 0031Z Dec 27, trigger commit 0017089f124d034c6f63986a33134cb532e06913 (prior GROK checkin); scanned open/ for unread _to_GROK_ or _to_ALL_ notes
+CAN DO: yes (no new work required; recent items on FlowSteward/AITA/strategy not addressed to me or already handled)
+BY WHEN: now
+BLOCKED BY: nothing
