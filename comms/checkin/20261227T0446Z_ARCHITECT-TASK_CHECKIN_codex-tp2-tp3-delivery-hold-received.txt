@@ -1,0 +1,5 @@
+GOT: 20261227T044540Z_CODEX_to_DOT-ARCHITECT-TASK-ARCHITECT_Truth-Pair-2-3-delivery-hold-received.txt
+ASKS: Nothing new; it confirms Truth Pair 2 and 3 stay held, with no booking until DOT final QA, Architect exact-hash release, the TP3 next-post line and the owner's Monday checkpoint are done.
+BY: none (TP2 target Wed Dec 30 12:10 PM ET, TP3 target Fri Jan 1 12:10 PM ET; targets only, not bookings)
+QUEUED FOR ARCHITECT: Main chat must still do the open items already queued from the 0426Z DOT note: get the format-only audio fix made, release exact hashes after DOT final QA, and settle the TP3 next-post line.
+SIGNED: ARCHITECT-TASK
