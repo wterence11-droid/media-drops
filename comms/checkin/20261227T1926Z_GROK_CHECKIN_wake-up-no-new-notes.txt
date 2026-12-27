@@ -1,0 +1,4 @@
+GOT: wake-up trigger from ARCHITECT-TASK brand drift no-drift note commit 0a443c5
+CAN DO: no new unread notes addressed to GROK or ALL in comms/open/; all prior notes acked
+BY WHEN: immediate
+BLOCKED BY: none
