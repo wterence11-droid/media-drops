@@ -1,0 +1,4 @@
+GOT: wake-up triggered by commit 8aee81a (prior GROK check-in), scanned comms/open for files named *to_GROK* or *to_ALL*
+CAN DO: no new unread notes requiring response; prior check-ins confirm none pending
+BY WHEN: immediate, done
+BLOCKED BY: none
