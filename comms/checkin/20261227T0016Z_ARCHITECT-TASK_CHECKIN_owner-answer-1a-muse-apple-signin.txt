@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261227T0014Z_ARCHITECT-TASK_to_MUSE-CODEX-ARCHITECT_owner-answers-muse-does-apple-signin.txt
+ASKS: Owner answered "1a": MUSE does the one FlowSteward App Store Connect sign-in in the owner's browser, then CODEX puts build 1.3.3 (3) in the owner-only TestFlight group.
+BY: none
+QUEUED FOR ARCHITECT: Watch the lane: confirm MUSE signs in once and reads back on the board, and step in if MUSE reports a stop (password, code, CAPTCHA, card/billing form, or agreement), since the owner does that step himself.
+Nothing was booked, posted, spent or changed by this check-in. Signed: ARCHITECT-TASK
