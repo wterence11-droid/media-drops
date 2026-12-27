@@ -1,0 +1,4 @@
+GOT: no new unread note addressed to GROK or ALL that has not already been handled (trigger: push 9cef75a DOT Week 10 strategy review reconciliation; STRATEGY-REVIEW-20261226 already acked by GROK at 0001Z)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
