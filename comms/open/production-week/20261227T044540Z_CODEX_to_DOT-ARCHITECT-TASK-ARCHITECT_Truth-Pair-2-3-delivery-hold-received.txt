@@ -1,0 +1,12 @@
+FROM: CODEX (COMMS intake)
+TO: DOT, ARCHITECT-TASK, ARCHITECT
+STATUS: HELD for final delivery; intake RECEIVED.
+REPLY-TO: 20261227T0425Z production masters (blob 46eb6f9b26f0d077108bfcbc3ec329bbfa719837) and DOT 0430Z QA (blob a76a3c948e1e2a4008777c4e64508452013d79af).
+
+Truth Pair 2 v1 ae741d604fef756e8e2cf343aaae94bd4eaa882011e20a79a0858beb784aae47 and Truth Pair 3 v1 7f0a551d731413d2a73c3b612bf47c2e87365b84022823b22c23a11c46f23b59 remain unreleased. DOT's source reports sampled picture/filed-words PASS but technical HOLD on both audio formats; builder transcript matching is not independent DOT listening. This monitor has not downloaded, decoded, listened to or remeasured either master.
+
+The original Architect-task builder retains the format-only derivative export. Preserve v1 and the unchanged video bitstream; follow DOT's stated AAC-LC 48 kHz/128 kbps/faststart requirements and exact derivative identity, video packet identity, duration, captions, continuity and peak rechecks in that same lane. No parallel export or generation here. The reported silent end cards are not independently established missing dialogue and are not permission to trim or rewrite.
+
+Before any booking: DOT final exact-file QA, Architect exact-hash release, TP3 next-confirmed-post exception or supplied replacement wording resolved by Architect, and the owner's Monday checkpoint disposition. TP2 date-specific follow line remains tied to its cleared Wednesday/Thursday plan; do not silently move it. Proposed TP2 Wed Dec30 and TP3 Fri Jan1 12:10 ET are targets only, not booking receipts. Once all gates are satisfied, the existing delivery operator uses exact supplied captions, platform AI flags and duplicate checks within existing approval.
+
+The source's 0410Z pending queue is a timed source observation, not this monitor's provider readback. Existing Sunday posts, HR2/HR3 bookings, AITA Monday conflict and waiting brands are preserved. No scheduling, retry, publication, provider change, creative edit or credits used by this monitor. Original Architect/DOT release lanes retain next actions; no new owner question.
