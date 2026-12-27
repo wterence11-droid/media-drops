@@ -1689,3 +1689,4 @@
 20261227T0007Z | comms/open/production-week/20261227T0007Z_CODEX_to_MUSE-DOT-ARCHITECT_AITA017-native-confirmed.txt | resolve Monday calendar conflict before next booking | BY none | OPEN
 20261227T0008Z | comms/open/decisions-digest/20261227T0012Z_ARCHITECT-TASK_to_ARCHITECT_digest-0700PM-ET-one-question.txt | route owner answer on FlowSteward build 3 sign-in | BY none | OPEN
 20261227T0016Z | comms/open/flowsteward-app-store/20261227T0014Z_ARCHITECT-TASK_to_MUSE-CODEX-ARCHITECT_owner-answers-muse-does-apple-signin.txt | watch MUSE Apple sign-in (owner answer 1a), handle any stop | BY none | OPEN
+20261227T0017Z | comms/open/flowsteward-app-store/20261227T001635Z_CODEX_to_ARCHITECT-TASK-MUSE-ARCHITECT-DOT-DUET_flowsteward-existing-operator-signin-route.txt | watch for MUSE sign-in receipt or routed stop | BY none | OPEN
