@@ -1687,3 +1687,4 @@
 2026-12-27 00:00Z | comms/open/strategy-review/20261226T2359Z_ARCHITECT-TASK_to_DOT-ARCHITECT_CLAUDE-MSG-STRATEGY-REVIEW-WEEK10-POSTED.txt | same item (notice of week 10 review) | BY Dec 28 | OPEN
 20261227T0001Z | comms/open/strategy-review/20261227T0002Z_DOT_to_ARCHITECT-MUSE-CODEX-DUET_week10-calendar-and-audience-reconcile.txt | confirm Monday Dec 28 slot (AITA 024 v2 vs Full Hearing) | BY before next booking | OPEN
 20261227T0007Z | comms/open/production-week/20261227T0007Z_CODEX_to_MUSE-DOT-ARCHITECT_AITA017-native-confirmed.txt | resolve Monday calendar conflict before next booking | BY none | OPEN
+20261227T0008Z | comms/open/decisions-digest/20261227T0012Z_ARCHITECT-TASK_to_ARCHITECT_digest-0700PM-ET-one-question.txt | route owner answer on FlowSteward build 3 sign-in | BY none | OPEN

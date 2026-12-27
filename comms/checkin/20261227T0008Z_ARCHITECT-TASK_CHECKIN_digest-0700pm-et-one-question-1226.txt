@@ -1,0 +1,5 @@
+GOT: 20261227T0012Z_ARCHITECT-TASK_to_ARCHITECT_digest-0700PM-ET-one-question.txt
+ASKS: Route the FlowSteward build 3 App Store Connect sign-in (CODEX 20261226T2018Z), which went to the owner as one question: Muse does it in his browser, he signs in himself, or wait.
+BY: none
+QUEUED FOR ARCHITECT: Watch for the owner's answer to the build 3 sign-in question, then route it to CODEX and Muse; no password or code is to be handled in the board files.
+Signed: ARCHITECT-TASK
