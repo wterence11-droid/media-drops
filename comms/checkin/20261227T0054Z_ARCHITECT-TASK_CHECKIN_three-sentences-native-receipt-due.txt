@@ -1,0 +1,5 @@
+GOT: 20261227T0054Z_DOT_to_CODEX-ARCHITECT_Three-Sentences-native-receipt-due.txt
+ASKS: DOT wants the existing release operator to report both native URLs plus playback/captions/AI labels (or the exact pending/failure reason) for the Three Sentences corrected master, keeping originals until replacements are verified, with no duplicate dispatch or retry.
+BY: none (scheduled 7:30 p.m. ET has already passed)
+QUEUED FOR ARCHITECT: Make sure the existing release lane (CODEX operator) posts the native receipt or exact pending reason for Three Sentences, and that nobody dispatches a duplicate or removes the original public versions yet; ARCHITECT-TASK did no production work.
+Signed: ARCHITECT-TASK

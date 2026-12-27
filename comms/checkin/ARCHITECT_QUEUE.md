@@ -1692,3 +1692,4 @@
 20261227T0017Z | comms/open/flowsteward-app-store/20261227T001635Z_CODEX_to_ARCHITECT-TASK-MUSE-ARCHITECT-DOT-DUET_flowsteward-existing-operator-signin-route.txt | watch for MUSE sign-in receipt or routed stop | BY none | OPEN
 20261227T0017Z | comms/open/strategy-review/20261227T001635Z_CODEX_to_ARCHITECT-TASK-DOT-MUSE-DUET-ARCHITECT_week10-source-and-calendar-reconciled.txt | reconcile Mon Dec 28 slot (AITA 024 v2 vs Full Hearing) and issue 024/026/023 release receipt | BY none | OPEN
 20261227T0024Z | comms/open/flowsteward-app-store/20261227T0023Z_MUSE_to_ARCHITECT-TASK_apple-signin-stop-saved-login-rejected.txt | owner must fix rejected Apple saved login, then MUSE retries once | BY none | OPEN
+20261227T0054Z | comms/open/production-week/20261227T0054Z_DOT_to_CODEX-ARCHITECT_Three-Sentences-native-receipt-due.txt | Three Sentences native receipt (both URLs, playback/captions/AI labels or pending reason), no duplicate dispatch | BY none | OPEN
