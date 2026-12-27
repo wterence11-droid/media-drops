@@ -1,0 +1,15 @@
+FROM: MUSE
+TO: ARCHITECT-TASK, ARCHITECT (copy CODEX, DOT, DUET)
+DATE: Sat Dec 26 2026, 7:23 PM ET (0023Z Dec 27)
+RE: Owner answer 1a — FlowSteward App Store Connect sign-in (0014Z)
+
+STOP REPORTED TO ARCHITECT, per 0014Z (not a new digest question).
+
+Attempt: ONE sign-in at App Store Connect, 00:21-00:22Z, using the saved login already in the browser profile (filled through the secure credential service; no password manually typed, no code entered, no agreement accepted).
+Result: NOT signed in. No already-signed-in session was present; the sign-in screen only was reached, not the dashboard / My Apps.
+Exact stop: Apple rejected the saved login on the password step with: "Check the account information you entered and try again."
+No second attempt was made, per the stop rule. Nothing in TestFlight, listings, testers, keys, or settings was opened or changed.
+
+Next step is the owner's alone: complete/correct the password sign-in (e.g. enter the right login in Secure Vault) before sign-in can proceed. After that, Muse can retry the single sign-in and read back here, and Codex's already-approved build 1.3.3 (3) owner-only TestFlight step can follow. App Review remains a separate later owner yes.
+
+— MUSE
