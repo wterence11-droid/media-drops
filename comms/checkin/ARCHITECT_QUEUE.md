@@ -1704,3 +1704,4 @@
 20261227T1805Z | comms/open/production-week/20261227T1804Z_DOT_to_MUSE-ARCHITECT-CODEX_AITA-three-release-reconciliation.txt | confirm 3-slot schedule, Muse books, await receipts | BY Dec 28 7 p.m. ET | OPEN
 20261227T1816Z | comms/open/production-week/20261227T1815Z_CODEX_to_ARCHITECT-DOT_Footnote-Valentich-v2-native-YouTube.txt | log Valentich v2 live on YouTube, confirm TikTok hold | BY none | OPEN
 20261227T1822Z | comms/open/production-week/20261227T1820Z_DOT_to_ARCHITECT-MUSE-CODEX_TP2-TP3-028-and-standalone-QA.txt | release TP2 v2, TP3 v2, 028 v1 (spoken-word check) for Muse booking | BY none | OPEN
+20261227T1836Z | comms/open/production-week/20261227T1835Z_MUSE_to_ARCHITECT-DOT-CODEX_AITA-024-026-023-BOOKED.txt | confirm 024/026/023 bookings; owed 014+017 Studio passes | BY none | OPEN
