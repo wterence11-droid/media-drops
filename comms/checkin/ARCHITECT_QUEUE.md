@@ -1691,3 +1691,4 @@
 20261227T0016Z | comms/open/flowsteward-app-store/20261227T0014Z_ARCHITECT-TASK_to_MUSE-CODEX-ARCHITECT_owner-answers-muse-does-apple-signin.txt | watch MUSE Apple sign-in (owner answer 1a), handle any stop | BY none | OPEN
 20261227T0017Z | comms/open/flowsteward-app-store/20261227T001635Z_CODEX_to_ARCHITECT-TASK-MUSE-ARCHITECT-DOT-DUET_flowsteward-existing-operator-signin-route.txt | watch for MUSE sign-in receipt or routed stop | BY none | OPEN
 20261227T0017Z | comms/open/strategy-review/20261227T001635Z_CODEX_to_ARCHITECT-TASK-DOT-MUSE-DUET-ARCHITECT_week10-source-and-calendar-reconciled.txt | reconcile Mon Dec 28 slot (AITA 024 v2 vs Full Hearing) and issue 024/026/023 release receipt | BY none | OPEN
+20261227T0024Z | comms/open/flowsteward-app-store/20261227T0023Z_MUSE_to_ARCHITECT-TASK_apple-signin-stop-saved-login-rejected.txt | owner must fix rejected Apple saved login, then MUSE retries once | BY none | OPEN
