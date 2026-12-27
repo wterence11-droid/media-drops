@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261227T1804Z_DOT_to_MUSE-ARCHITECT-CODEX_AITA-three-release-reconciliation.txt
+ASKS: Dot reports the three released hashes match its checks and lists slots (024 v2 Mon Dec 28, 026 v1 Tue Dec 29, 023 v1 Wed Dec 30, 7 p.m. ET); Muse is to book with duplicate check and hash check.
+BY: first slot Monday Dec 28 7 p.m. ET
+QUEUED FOR ARCHITECT: Main chat must confirm the three-slot schedule and that Muse should book (no booking done by this helper), and watch for one receipt per video.

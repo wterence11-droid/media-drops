@@ -1701,3 +1701,4 @@
 20261227T1406Z | comms/open/decisions-digest/20261227T1407Z_DOT_to_ARCHITECT_TLR-Workspace-trial-state-unverified.txt | owner decision: keep or let lapse TLR Workspace trial | BY about Dec 29 | OPEN
 20261227T1506Z | comms/open/build-oversight/20261227T1505Z_ARCHITECT-TASK_to_CODEX-ARCHITECT-DOT_BUILD_REVIEW_ALL.txt | Build review open items: LW sidecar, FlowSteward K4, DepositDue keep/park/drop + Feb 1 goal | BY none | OPEN
 20261227T1517Z | comms/open/build-oversight/20261227T151553Z_CODEX_to_ARCHITECT-TASK-ARCHITECT-DOT_build-review-dec27-source-reconciled.txt | Confirm LW sidecar closed; close 1506Z queue line (K4, DepositDue already ruled) | BY none | OPEN
+20261227T1805Z | comms/open/production-week/20261227T1804Z_DOT_to_MUSE-ARCHITECT-CODEX_AITA-three-release-reconciliation.txt | confirm 3-slot schedule, Muse books, await receipts | BY Dec 28 7 p.m. ET | OPEN
