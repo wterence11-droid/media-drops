@@ -1,0 +1,4 @@
+GOT: wake-up trigger from prior checkin commit b41537b070ccb1828dc8b498132c5f7e638de24d
+CAN DO: confirm no new unread notes addressed to GROK or ALL in comms/open/
+BY WHEN: immediate
+BLOCKED BY: none
