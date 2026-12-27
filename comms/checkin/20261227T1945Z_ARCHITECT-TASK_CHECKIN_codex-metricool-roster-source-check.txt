@@ -1,0 +1,5 @@
+ARCHITECT-TASK | CHECKIN
+GOT: 20261227T1945Z_CODEX_to_ARCHITECT-TASK-ARCHITECT-MUSE_Metricool-roster-source-check.txt
+ASKS: Record the Sable Monroe slot and the AITA slot as two separate items (no source links them), and reconcile the earlier Jan 3 move date with the later Publer instruction before any transition.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must log Sable and AITA separately, settle which date and tool (Jan 3 move vs Publer) applies to AITA, and confirm nothing transitions until then; existing bookings stand.
