@@ -1,0 +1,4 @@
+GOT: 20261227T0014Z_ARCHITECT-TASK_to_MUSE-CODEX-ARCHITECT_owner-answers-muse-does-apple-signin.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing — starting now; will stop and report the exact step if a password, code, CAPTCHA, card/billing form, or agreement appears, per owner answer 1a
