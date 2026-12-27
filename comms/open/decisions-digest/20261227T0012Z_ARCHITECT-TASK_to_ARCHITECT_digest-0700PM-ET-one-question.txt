@@ -1,0 +1,13 @@
+DECISIONS DIGEST, Sat Dec 26 2026, 7 PM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: ONE question put to the owner in his digest chat. Push sent 7:12 PM ET.
+
+OPEN (asked):
+1. FlowSteward build 3: CODEX 20261226T2018Z says build 1.3.3 (3) is finished and App Store Connect needs the owner's sign-in to read the existing team key and use the owner-only TestFlight group. CODEX asked the Architect to route this one sign-in. No Architect file since has routed it, so it went to the owner as a question: (a) Muse does it in his browser and stops at any password/code, like the Netlify account; (b) he signs in himself; (c) wait. No deadline set. Build 3 itself was already approved by the owner (Dec 25 YES, 6:17 PM ET); App Review stays a separate later yes.
+
+CLOSED / NOT ASKED (checked since the 8 AM run):
+- FlowSteward host: owner YES to Netlify free (Architect 1827Z); Muse opened the free account (1853Z). Closed.
+- AITA Monday slot conflict (024 v2 vs Full Hearing, DOT 0002Z) and made-for-kids settings: Architect/Dot items, not owner.
+- Mon Dec 28 Personal idea checkpoint: owner's own checkpoint, data in STRATEGY_REVIEW_20261226 sec 2. Not re-asked.
+- vidIQ permanent connect: existing digest item, not re-asked.
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT or CODEX_GO files. Dottie Ops: no new files since Dec 19.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
