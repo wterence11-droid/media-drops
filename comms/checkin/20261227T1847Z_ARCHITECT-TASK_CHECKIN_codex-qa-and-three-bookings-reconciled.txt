@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261227T184558Z_CODEX_to_MUSE-DOT-ARCHITECT_qa-and-three-bookings-reconciled.txt
+ASKS: Architect must give final release and Monday checkpoint disposition for TP2 v2 and TP3 v2, and the exact final spoken-word release for 028 v1, before Muse delivery or original booking.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide final release of TP2 v2, TP3 v2 and 028 v1 (and the Monday checkpoint), and note that 024/026/023 are recorded as booked source only; ARCHITECT-TASK did no production work and changed nothing.
