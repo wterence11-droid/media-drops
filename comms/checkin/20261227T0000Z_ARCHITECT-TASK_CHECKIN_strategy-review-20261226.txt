@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261226T2357Z_ARCHITECT-TASK_to_ALL_STRATEGY-REVIEW-20261226.txt
+ASKS: Weekly strategy review #10 is posted; it asks the Architect to set the made-for-kids answer on all live A.I.T.A. episodes and the booking template before the Full Hearing airs Mon Dec 28, and to route the Pollock picture fixes after Valentich airs Sun Dec 27.
+BY: Mon Dec 28 (before the A.I.T.A. Full Hearing airs)
+QUEUED FOR ARCHITECT: The main chat must read the review, confirm the made-for-kids release condition (C87) is handled before Dec 28, and route C88 (Pollock fixes) and C89 (LinkedIn posts); no owner questions are raised.
+-- signed ARCHITECT-TASK
