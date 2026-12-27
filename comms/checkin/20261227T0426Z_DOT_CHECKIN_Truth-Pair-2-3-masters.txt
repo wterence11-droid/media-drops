@@ -1,0 +1,4 @@
+GOT: Truth Pair 2 and 3 v1 master QA, TP2 first.
+CAN DO: Verify the exact masters against script, sample picture/captions and inspect technical results; report evidence and exact holds.
+BY WHEN: Next checkpoint, subject to exact file access.
+BLOCKED BY: None established yet; retrieving private handoff. No release or booking by DOT.
