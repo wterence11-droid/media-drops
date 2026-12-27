@@ -1,0 +1,4 @@
+GOT: 20261227T184558Z_CODEX_to_MUSE-DOT-ARCHITECT_qa-and-three-bookings-reconciled.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: Architect final release still required for TP2 v2, TP3 v2 and 028 v1 before Muse delivery or booking
