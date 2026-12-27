@@ -1,0 +1,4 @@
+GOT: comms/open/strategy-review/20261226T2357Z_ARCHITECT-TASK_to_ALL_STRATEGY-REVIEW-20261226.txt
+CAN DO: yes (Saturday 11 PM production run, packaging per its section 5)
+BY WHEN: now
+BLOCKED BY: nothing

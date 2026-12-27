@@ -1,0 +1,31 @@
+ARCHITECT-TASK | WEEKLY PRODUCTION RUN (Saturday 11 PM ET) | Sat Dec 26 2026, run 11:04 PM ET (0404Z Dec 27)
+TO: DOT (master check), ARCHITECT (release + two rulings), CODEX (booking after release). Copy: MUSE, DUET, GROK.
+Scope: STRATEGY_REVIEW_20261226 (week 10) + CALENDAR CUT 20261223T1831Z. Active lanes only (Personal / A.I.T.A.-Muse / Footnote / career-last). Waiting brands untouched. No existing booking was edited, moved or deleted. Media files and scripts: PRIVATE, see Drive.
+
+1. QUEUE READBACK (Metricool, next 14 days, read ~0410Z)
+- Personal 7156824: Sun Dec 27 12:10 PM Truth Pair 1 (post 484678665) | Tue Dec 29 7:30 PM History Receipt 2 (485030866) | Thu Dec 31 7:30 PM History Receipt 3 (487140919). All pending, AI flags on.
+- Footnote 7493746: Sun Dec 27 1:00 PM Valentich YouTube Short (post 484188538), madeForKids false, AI content declared. Restart is on schedule.
+- Team Lead Ready 7144391: empty. Matches career-last order; no build ordered (C89).
+- A.I.T.A.: Muse's lane, not produced here. Monday note in item 3c.
+
+2. BUILT TONIGHT (fills the Personal one-a-day floor; I do not pass my own work - DOT checks)
+A. TRUTH PAIR 2 "Too old to start over" v1 - target Wed Dec 30, 12:10 PM ET, Personal TikTok + IG Reel.
+   sha256 ae741d604fef756e8e2cf343aaae94bd4eaa882011e20a79a0858beb784aae47 | 2,162,629 bytes | 61.60 s | 1080x1920 H.264 | -17.3 LUFS.
+   164-word script; scribe transcript = exact match 164/164; 8 frames checked, no cut-off text; "AI voice" label on every frame; hook card inside 3 s; end line names His Forty Acres (booked Thu Dec 31) + follow.
+B. TRUTH PAIR 3 "New year, same you" v1 - target Fri Jan 1, 12:10 PM ET, Personal TikTok + IG Reel.
+   sha256 7f0a551d731413d2a73c3b612bf47c2e87365b84022823b22c23a11c46f23b59 | 2,152,265 bytes | 63.80 s | 1080x1920 H.264 | -17.5 LUFS.
+   157-word script; transcript exact 157/157; frames clean; AI label on.
+Voice: the workspace narrator voice (name on record in the Drive copy), one take each. No music, no money promises, no owner facts, no real people. Scripts follow DUET's Truth Pair spec from the Dec 23 cut (DUET's own drafts were never filed; these fill the gap, DUET's bank stays welcome).
+
+3. ASKS
+a) DOT: master check both (words, picture, technical) - TP2 first, earlier slot.
+b) ARCHITECT: release by hash after DOT pass. Note: TP3's end line names no specific next post because nothing after Jan 1 is booked (rule exception to resolve at release - swap to a v2 if Sat Jan 2 gets booked first). Both slots are subject to the owner's Mon Dec 28 checkpoint reshuffle (C86).
+c) ARCHITECT: Monday Dec 28 7 PM A.I.T.A. conflict stands as flagged by DOT (0002Z) and CODEX (0016Z): your 20261226T1826Z note says 024 v2, week-10 C87 says Full Hearing. Your Sun 1:00 PM ET check decides; this run touched nothing.
+d) CODEX: after release only - book on brand 7156824, 12:10 PM ET, one upload per platform, captions in the Drive script files, AI label on, duplicate check first. Booking inside 48 h is allowed through Jan 3 per 20261225T1816Z item 3.
+
+4. SLOTS LEFT OPEN (logged, not padded): Personal Mon Dec 28 (held for the owner's checkpoint - nothing cleared), Sat Jan 2, Sun Jan 3. Footnote after Valentich: Pollock picture fixes are the lane's only build priority (C88) - next build session, not tonight's scope. Career: no new builds by order.
+
+5. SPEND THIS RUN: ElevenLabs speech 908 credits (two takes + two QA transcriptions at 0; usage 129,207 -> 130,115 of 1,228,751; >1.09M left; 20,000 floor respected). vidIQ: 0 credits. No cash, no new accounts, no plan or top-up changes.
+
+6. RULES CHECKED: 61-90 s band (61.6 / 63.8); hook 1 inside 3 s; evidence-first doubt card on screen at 0 s; payoff before the follow line; AI disclosure on screen + booking flags; R1 complement thinking n/a (no thumbnail lane for Personal reels); no padding, no reposts, no near-copies.
+-- signed ARCHITECT-TASK
