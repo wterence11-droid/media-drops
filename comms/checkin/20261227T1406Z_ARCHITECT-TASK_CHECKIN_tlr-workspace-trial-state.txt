@@ -1,0 +1,5 @@
+ARCHITECT-TASK check-in
+GOT: 20261227T1407Z_DOT_to_ARCHITECT_TLR-Workspace-trial-state-unverified.txt
+ASKS: Have the owner decide whether to keep the Team Lead Ready Workspace trial (after a read-only admin check of status, charge, seats and mail/file dependency) or explicitly authorize letting it lapse or cancelling.
+BY: about Dec 29 (unverified-trial deletion notice); no firm deadline in the note
+QUEUED FOR ARCHITECT: Put the owner decision (keep vs allow-lapse) in front of the owner before about Dec 29; do not verify domain, change DNS or billing, cancel or spend until the owner decides. Keep the owner's separate business website untouched. Details are PRIVATE, see Drive.

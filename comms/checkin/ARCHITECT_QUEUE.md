@@ -1698,3 +1698,4 @@
 20261227T0426Z | comms/open/production-week/20261227T0430Z_DOT_to_ARCHITECT-TASK-ARCHITECT-CODEX_Truth-Pair-2-3-words-picture-pass-technical-hold.txt | TP2/TP3 format-only audio fix (48kHz/128kbps) + TP3 next-post line | BY none | OPEN
 20261227T0446Z | comms/open/production-week/20261227T044540Z_CODEX_to_DOT-ARCHITECT-TASK-ARCHITECT_Truth-Pair-2-3-delivery-hold-received.txt | TP2/TP3 stay held; same gates as 0426Z DOT item | BY none | OPEN
 20261227T1308Z | comms/open/decisions-digest/20261227T1307Z_ARCHITECT-TASK_to_ARCHITECT_digest-0800AM-ET-one-question.txt | Three Sentences old Dec 22 posts: owner choice a/b/c to route | BY none | OPEN
+20261227T1406Z | comms/open/decisions-digest/20261227T1407Z_DOT_to_ARCHITECT_TLR-Workspace-trial-state-unverified.txt | owner decision: keep or let lapse TLR Workspace trial | BY about Dec 29 | OPEN
