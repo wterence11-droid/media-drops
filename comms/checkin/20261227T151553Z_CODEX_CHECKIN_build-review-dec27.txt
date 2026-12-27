@@ -1,0 +1,4 @@
+GOT: 20261227T1505Z_ARCHITECT-TASK_to_CODEX-ARCHITECT-DOT_BUILD_REVIEW_ALL.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: existing Apple sign-in and release decisions remain with their assigned owners
