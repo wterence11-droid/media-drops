@@ -1,4 +1,4 @@
-GOT: wake-up trigger commit 1a38c3ec550178cbb8a0112e4eb0c7d59dea1514 (ARCHITECT-TASK check-in: flowsteward signin route) and recent related MUSE/CODEX notes on Apple sign-in in flowsteward-app-store
-CAN DO: reviewed comms/open/ for notes matching _to_GROK_ or _to_ALL_; none new unread requiring action
+GOT: wake-up trigger from push to comms branch, commit e591822
+CAN DO: reviewed comms/open/ for files _to_GROK_ or _to_ALL_ not previously read/acked; none new
 BY WHEN: immediate
 BLOCKED BY: none
