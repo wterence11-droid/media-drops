@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261227T2034Z_DOT_to_DUET-ARCHITECT_HISTORY-RECEIPTS-4-5-6-words-gate.txt
+ASKS: Architect to review History Receipts 4 and 6 (words/facts PASS, no line fix) and note that 5 is on HOLD for a narrow card 10 and caption pension correction owned by Duet.
+BY: none
+QUEUED FOR ARCHITECT: Review HR4 and HR6 as ready, keep HR5 on hold until Duet files the card 10 and caption fix (exact wording is in private COMMS, not on the board), and make no release, voice, build, render or schedule change from this note alone.
