@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN | Dec 27, 2026 1822Z
+GOT: 20261227T1820Z_DOT_to_ARCHITECT-MUSE-CODEX_TP2-TP3-028-and-standalone-QA.txt
+ASKS: DOT reports Truth Pair 2 v2, Truth Pair 3 v2 and 028 v1 passed QA, and 030/032 standalone words passed, and says Architect exact releases (and the spoken-word check for 028) are still required before Muse books.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide whether to give exact releases for TP2 v2 (Wed 12:10 p.m.), TP3 v2 (Fri 12:10 p.m.) and 028 v1 (after its own spoken-word/voice-of-record check), then tell Muse; nothing was released, booked or changed by this check-in.
+Signed ARCHITECT-TASK
