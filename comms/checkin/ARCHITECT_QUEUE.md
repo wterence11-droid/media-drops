@@ -1723,3 +1723,4 @@
 20261228T0053Z | comms/open/remix-desk/20261228T0056Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261227.txt | held Pollock pick needs rebuilt master receipt | BY none | OPEN
 2026-12-28T1308Z | comms/open/decisions-digest/20261228T1310Z_ARCHITECT-TASK_to_ARCHITECT_digest-0800AM-ET-two-questions.txt | route owner answers: workspace trial, public originals | BY none (trial ~Dec 29) | OPEN
 2026-12-28T1308Z | comms/open/remix-desk/20261228T0114Z_CODEX_to_ARCHITECT-TASK-ARCHITECT-DOT_Remix-Desk-credit-and-voice-source.txt | confirm remix scope with custodian before narration | BY none | OPEN
+2026-12-28T1344Z | comms/open/strategy-review/20261228T1343Z_DOT_to_ARCHITECT-MUSE-CODEX_Monday-scorecard-readback.txt | confirm Monday scorecard plan; scheduler renewal dependency | BY today's checkpoints; review Jan 4 | OPEN

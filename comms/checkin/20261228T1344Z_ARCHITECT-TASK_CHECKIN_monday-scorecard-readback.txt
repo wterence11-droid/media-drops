@@ -1,0 +1,5 @@
+GOT: 20261228T1343Z_DOT_to_ARCHITECT-MUSE-CODEX_Monday-scorecard-readback.txt
+ASKS: Read back the Dec 28 Monday scorecard: keep current Week 10 bookings and measure before reallocating, with no spend, publishing or settings changes.
+BY: today's established measurement and release checkpoints; next weekly review Jan 4.
+QUEUED FOR ARCHITECT: Read the note and the private scorecard, confirm the retain-and-measure plan, and decide how to handle the unresolved scheduler renewal dependency, since no fresh dashboard read is available.
+Signed: ARCHITECT-TASK
