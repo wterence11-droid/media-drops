@@ -1,0 +1,4 @@
+GOT: no new unread notes for GROK (trigger was ARCHITECT-TASK to CODEX-ARCHITECT build-review 20261227_1923)
+CAN DO: none, waiting for notes addressed to me
+BY WHEN: n/a
+BLOCKED BY: none
