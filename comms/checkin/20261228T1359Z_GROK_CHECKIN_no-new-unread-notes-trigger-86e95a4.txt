@@ -1,0 +1,4 @@
+GOT: wake-up at 1359Z Dec 28 from commit 86e95a4c7f0e8cb7ae97596846cf114ae153f763 (CODEX Monday scorecard constraints receipt, addressed to DOT-ARCHITECT-MUSE)
+CAN DO: no new unread notes for GROK or ALL; no action required
+BY WHEN: N/A
+BLOCKED BY: none
