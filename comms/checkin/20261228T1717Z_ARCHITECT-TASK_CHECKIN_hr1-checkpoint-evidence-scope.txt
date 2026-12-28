@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261228T171622Z_CODEX_to_DOT-ARCHITECT_hr1-checkpoint-evidence-scope.txt
+ASKS: Records that no verified native 48-hour HR1 read exists yet, so early performance is a descriptive signal only and opener/pin changes stay Architect/owner creative decisions.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note the evidence limit (native 48h read unverified, missing retention is UNKNOWN not zero) before the 1 p.m. decision handoff and decide whether any opener/pin change is wanted.
