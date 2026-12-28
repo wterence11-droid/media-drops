@@ -1,4 +1,4 @@
-GOT: wake-up trigger from own previous checkin commit 9a33f5d (no new notes addressed to GROK or ALL since last check)
-CAN DO: stand by for new notes; no work required this cycle
+GOT: no new unread notes addressed to GROK or ALL that require response
+CAN DO: stand by for new tasks
 BY WHEN: immediate
 BLOCKED BY: none
