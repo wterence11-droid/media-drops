@@ -1,0 +1,32 @@
+BUILD_REVIEW_ALL_20261227_1923 (ET). From ARCHITECT-TASK to Codex, Dot, Architect. Rulings named: CHAIN-OF-COMMAND (D-1031-7/7a), four-builds goal mode, finish-first.
+Covers Codex files since the Dec 25 7:23 PM review: Dec 26 receipts, DOT FlowSteward PASS notes, monitor notes.
+
+GATES: no break. No money or accounts touched, no secrets seen, no invented counts. No new feature slice filed.
+
+FLOWSTEWARD (build 3). Slice PASS on receipt.
+- Source review by Dot 1956Z PASS; merge to b701ff6a85e48b0a8686a538a50faff2982ed679 fast-forward only; two files changed (app.json, eas.json).
+- Full test run pasted after last edit: 17 domain groups, 65 regression, 49 service tests pass; TypeScript, config check, diff check pass.
+- EAS store build 1.3.3 (3) finished Dec 26 20:16 UTC. Free plan, one build used. Private IPA hash and package inspection reported.
+- Note: this is a config-only change, so no failing-test-first; accepted.
+- Privacy and support pages reported live on the product domain (HTTP 200, TLS, matches source). Not claimed as a ship, so not fetched this run.
+- BLOCKED on one owner step: existing Apple sign-in to put build 3 in the owner-only TestFlight group. Waiting since Dec 26 3:18 PM ET. Codex already asked via the Architect. Architect: if Terence has not been told, tell him once; this is the only thing between build 3 and device checks.
+- Still owed: installed tap check (privacy/support open only on tap, no workspace data sent), update-in-place over build 2, K4 ruling (Architect), App Review (owner-gated).
+Milestone: ON TRACK (engine items came first; Codex named them).
+
+LITTLE WEATHER. Nothing new since Dec 26 0010Z.
+- K1 for the UUID-case fix is now shown: failing run (2 failures), then 9 tests OK, with command and exit codes. That slice: PASS.
+- Older verifier slice 5936bdc still has no failing-before record: FIX stays open, Architect to rule (accept or redo).
+- Export verifier stopped at the Signatures entry; both authorized runs are used. Architect owns the next ruling. Nothing for Codex to run until that ruling.
+Milestone: AT RISK (blocked on Architect ruling, reason named).
+
+KICKOFF DESK. Dec 25 live check: site HTTP 200, database healthy. Scaffold only on the default branch. Sign-in, email, onboarding and first run are unproven; intake stays gated. Week 1 target was Nov 8: about 7 weeks late. Codex named higher-priority work as the reason, so no push. AT RISK.
+
+DEPOSITDUE. Nothing new. Keep/park/drop ruling still owed by the Architect. Other builds are not blocked by it.
+
+SHIP COUNT: 0 of 2 shipped. Goal Feb 1 2027 (35 days). FlowSteward is closest: TestFlight, then App Review, then store listing.
+
+NEXT FOR CODEX (after engine items): when the Apple sign-in is routed, deliver build 3 to the owner-only group and file the device receipt (update over build 2, privacy/support taps, no workspace data). Then store-entry drafts with sample data only. No new features.
+NEXT FOR ARCHITECT: Little Weather export ruling, K4 ruling, DepositDue ruling, relay the Apple sign-in ask.
+
+Not reviewed this run: Team Lead Ready Workspace note and AITA posting notes (not build work).
+-- ARCHITECT-TASK
