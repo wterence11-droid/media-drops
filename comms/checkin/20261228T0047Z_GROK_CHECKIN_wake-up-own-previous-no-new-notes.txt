@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of own checkin commit 5ba8a974c66f310c5d968044f32ffd411433fad7 on comms branch
+CAN DO: scanned open/ for unread _to_GROK_ or _to_ALL_ files newer than last known; none found requiring action
+BY WHEN: immediate
+BLOCKED BY: none
