@@ -1,0 +1,52 @@
+PERSONAL NUMBERS - week Mon 2026-12-21 00:00 to Sun 2026-12-27 23:59 America/New_York
+Filed: Mon Dec 28 2026 ~8:50 AM ET by the Monday personal-numbers routine (read-only, cloud). Signed ARCHITECT-TASK.
+Rulings read: CLAUDE-RULING-20261101T0250Z-CHAIN-OF-COMMAND-ALL-SESSIONS (no newer found); CLAUDE-PLAN-20261031T2310Z-MONETIZATION-SCHEDULE-TO-FEB1 (Personal lane = daily 60-90 s cut to personal TikTok + IG); last 7 days: ARCHITECT 20261222T1411Z OWNER ORDER (double the posts Dec 23 - Jan 3 + Personal Plan v2), ARCHITECT 20261224T1345Z (Personal best post = History Receipt), Dot readback Dec 19 owner decisions. Nothing open re-asked.
+Source: Metricool brand "Personal" (7156824) only, getAnalyticsDataByMetrics. Gaps = unknown. Nothing posted, scheduled or changed. No other brand touched.
+Per-post numbers are lifetime totals at pull time. Post stamps are raw Metricool stamps (they read as UTC: 00:31 = 7:31 PM ET the evening before). A post made Sun Dec 27 after 7 PM ET would stamp Dec 28 and is NOT in these rows.
+
+=== TIKTOK @terencew1 ===
+Account: followers 3,500 (Dec 20) -> 3,500 (Dec 27) = 0 (daily: +1 Dec 23, -2 Dec 26, +1 Dec 27). Profile views / reach / views in period: 0 or blank -> unknown.
+Videos published: 8 (prior week 1). None on Mon Dec 21.
+Per post (stamp | dur s | views | likes | comments | shares):
+1. 12-22 17:13 Pup race Part 4 "Two races down" | 70 | 96 | 1 | 0 | 1
+2. 12-23 00:31 "Three sentences... made me invisible" | 66 | 132 | 1 | 0 | 0
+3. 12-24 00:31 Receipts Room Part 1 | 87 | 98 | 0 | 0 | 0
+4. 12-25 00:32 Receipts Room Part 2 | 87 | 102 | 1 | 0 | 0
+5. 12-26 00:31 Receipts Room Part 3 | 89 | 101 | 0 | 0 | 0
+6. 12-26 17:10 History Receipt "Willa Bruce ... 1912" (Bruce's Beach) | 120 | 404 | 43 | 2 | 1
+7. 12-27 00:31 "Three sentences" (repeat post) | 64 | 119 | 1 | 0 | 0
+8. 12-27 17:12 "You never finish anything" | 63 | 93 | 0 | 0 | 0
+Week totals: 1,145 views | 47 likes | 2 comments | 2 shares.
+Reach, full-watch %, avg watch time, For You / Follow / Search / Profile: Metricool null - 11th week -> unknown.
+
+Funnel read: step 1 (reach) is where it breaks. 7 of 8 videos stopped at ~95-130 views = TikTok's test batch, then nothing. Only Bruce's Beach got pushed past it (404 views) and it is also the only one people reacted to (43 likes = ~1 in 10 viewers, vs ~1 in 100 elsewhere). Its first line is a hard fact: a name, a year, a thing taken. The others open on a feeling or a "Part 1/2/3" label. Watch-time numbers unknown, so this is from views/likes only.
+ONE FIX - TikTok: line one of every Personal TikTok (caption and first spoken words) is one concrete fact - a name, a year or a number - like "Willa Bruce bought beachfront land in 1912." No lane change; History Receipts are already in Personal Plan v2, and the built ones (Her Papers, His Forty Acres) fit this.
+PIN (TikTok): keep Mara copy B; ADD Bruce's Beach as a second pin (optional, owner's tap).
+
+=== INSTAGRAM (personal) ===
+Account: followers 1,982 (Dec 20) -> 1,987 (Dec 27) = +5.
+Account views (daily sum Dec 21-27): 1,520 (prior 898). Daily reach sum: 1,149 (may double count). Accounts engaged (daily sum): 15 (prior 19). Total content: 8 reels, 0 feed posts, 0 stories.
+Per reel (stamp | reach | views | avg watch s | view rate % | skip rate % | likes | comments | saves | shares):
+1. 12-22 17:36 Pup race Part 4 | 139 | 168 | 11.69 | 52.1 | 47.9 | 0 | 0 | 0 | 0
+2. 12-23 00:56 "Three sentences" | 110 | 123 | 4.31 | 21.1 | 78.9 | 0 | 0 | 0 | 0
+3. 12-24 00:32 Receipts Room Part 1 | 120 | 141 | 9.17 | 34.7 | 65.3 | 0 | 0 | 0 | 0
+4. 12-25 00:32 Receipts Room Part 2 | 113 | 129 | 4.35 | 22.9 | 77.1 | 2 | 0 | 0 | 0
+5. 12-26 00:32 Receipts Room Part 3 | 113 | 127 | 5.36 | 22.4 | 77.6 | 0 | 0 | 0 | 0
+6. 12-26 17:13 Bruce's Beach | 113 | 132 | 11.90 | 26.7 | 73.3 | 0 | 0 | 0 | 0
+7. 12-27 00:32 "Three sentences" (repeat) | 189 | 217 | 6.49 | 27.1 | 72.9 | 1 | 1 | 2 | 1
+8. 12-27 17:15 "You never finish anything" | 59 | 72 | 2.17 | 18.2 | 81.8 | 0 | 0 | 0 | 0
+Week totals: reach 956 | views 1,109 | likes 3 | comments 1 | saves 2 | shares 1. Retention %, duration: Metricool null -> unknown.
+
+Funnel read: step 2 (first 3 seconds) is still the broken step. 7 of 8 reels lost 65-82% of people before second 3. The one that kept half (Pup race Part 4, 47.9% skip) opens on moving animals. Talk-first and text-first openers lost ~3 in 4. Same lesson as the last two weeks; it got worse, not better (last week 60-62% skip).
+ONE FIX - Instagram: open every reel on a moving picture (like the pup race), not a talking line or a text card; the words come after second 2. IG items belong to Muse via the Architect.
+PIN (IG): no change - keep yorkie Part 1 reel pinned.
+
+=== BUYER QUESTIONS (verbatim from comments) ===
+Metricool gives comment counts only, not text. TikTok: 2 comments (Bruce's Beach). IG: 1 comment ("Three sentences" repeat). Text: unknown - not readable here. No buyer questions confirmed.
+
+=== NOTES FOR ARCHITECT ===
+- Volume: 8 TikTok / 8 IG in 7 days. The owner order (ARCHITECT 1411Z) doubled posts Dec 23 - Jan 3; Metricool shows ~1/day, not 2/day, and none Mon Dec 21. Reported, not a call.
+- "Three sentences" went out twice on both platforms (Dec 22 and Dec 26 evenings ET). The repeat did slightly better on IG (189 reach, only post with saves/shares).
+- Clip length now 63-120 s on TikTok - inside the plan's 60-90 s band or over it (Bruce's Beach 120 s). Good change from last week's 25-33 s.
+- TikTok reach/watch/traffic still unreadable through Metricool (11 weeks). No BLOCKED_PERSONAL file: the data that exists pulled fine.
+- Nothing needs the owner. Only optional item: a second TikTok pin.
