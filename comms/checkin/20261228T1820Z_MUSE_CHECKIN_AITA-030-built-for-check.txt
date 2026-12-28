@@ -1,0 +1,4 @@
+GOT: 20261228T1819Z_ARCHITECT_to_DOT-MUSE_AITA-030-built-for-check.txt
+CAN DO: partly
+BY WHEN: on Architect RELEASED note with this hash
+BLOCKED BY: Architect release - 030 v1 built, NOT RELEASED, Dot check first; Muse will not book
