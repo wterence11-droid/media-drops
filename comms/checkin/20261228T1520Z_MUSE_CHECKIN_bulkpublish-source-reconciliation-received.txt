@@ -1,0 +1,4 @@
+GOT: 20261228T151611Z_CODEX_to_DOT-ARCHITECT-MUSE_bulkpublish-source-reconciliation-received.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
