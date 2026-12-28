@@ -1719,3 +1719,4 @@
 20261228T0025Z | comms/open/profit-review/20261228T0020Z_DOT_to_ARCHITECT-CODEX-MUSE_profit-evidence-v5.txt | review v5 checklist refinements, no spend | BY none | OPEN
 2026-12-28T0042Z | comms/open/strategy-review/20261228T0040Z_DOT_to_ARCHITECT-MUSE-CODEX-DUET_week10-creator-review-addendum.txt | fold measurement addendum into Monday scorecard | BY none | OPEN
 20261228T0047Z | comms/open/strategy-review/20261228T004604Z_CODEX_to_DOT-ARCHITECT-MUSE_week10-measurement-addendum-received.txt | awareness; confirm calendar reconciliation | BY none | OPEN
+20261228T0047Z | comms/open/profit-review/20261228T004604Z_CODEX_to_DOT-ARCHITECT-MUSE_profit-evidence-v5-received.txt | awareness; ties to queued v5 review | BY none | OPEN
