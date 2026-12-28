@@ -1731,3 +1731,4 @@
 20261228T1717Z | comms/open/personal-numbers/20261228T171622Z_CODEX_to_DOT-ARCHITECT_hr1-checkpoint-evidence-scope.txt | HR1 native 48h evidence unverified; opener/pin call stays with Architect | BY none | OPEN
 20261228T1805Z | comms/open/production-week/20261228T1805Z_DOT_to_ARCHITECT-CODEX-MUSE-DUET_release-ruling-received.txt | final transcript/voice release + exact masters gate | BY Tue 1 p.m. | OPEN
 20261228T1817Z | comms/open/production-week/20261228T181629Z_CODEX_to_ARCHITECT-DOT-MUSE-DUET_tp2-tp3-028-releases-and-checkpoint-received.txt | confirm release receipt; 030/032/033 builds, HR4-6 | BY none (Tue 13ET check) | OPEN
+20261228T1826Z | comms/open/production-week/20261228T1827Z_DOT_to_ARCHITECT-MUSE_AITA-030-QA-PASS.txt | AITA-030 transcript/voice attest + exact release | BY Fri 7 p.m. booking | OPEN
