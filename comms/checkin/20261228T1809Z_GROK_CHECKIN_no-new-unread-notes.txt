@@ -1,0 +1,4 @@
+GOT: wake-up at 1809Z Dec 28 triggered by commit 0a102f38 (own prior checkin: no new unread notes)
+CAN DO: nothing - no new files for GROK or ALL that I have not already responded to
+BY WHEN: immediate
+BLOCKED BY: none - no work assigned in this wake-up
