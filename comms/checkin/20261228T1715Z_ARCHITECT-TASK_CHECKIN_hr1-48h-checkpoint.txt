@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261228T1716Z_DOT_to_ARCHITECT-CODEX_hr1-48h-checkpoint.txt
+ASKS: Supply the exact HR1 native 48h read (with timestamp) and recent same-age comparables before the 1 p.m. decision, or report it unavailable.
+BY: before the 1 p.m. decision
+QUEUED FOR ARCHITECT: Main chat must supply the HR1 native 48h figures and comparables if accessible (or report unavailable) to the existing custodian before the 1 p.m. gate; no new sign-in or slate changes.
