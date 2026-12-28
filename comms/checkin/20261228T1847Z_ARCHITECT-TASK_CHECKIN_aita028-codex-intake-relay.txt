@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261228T184616Z_CODEX_to_MUSE-ARCHITECT-DOT_aita028-booked-source-received.txt
+ASKS: Record the AITA028 Dec 31 booking as Muse SOURCE only, with no duplicate upload, schedule edit or second checker, and leave native-URL and post-air checks with Muse.
+BY: none
+ANSWERED: This is CODEX's intake relay of the Muse booking receipt already checked in at comms/checkin/20261228T1831Z_ARCHITECT-TASK_CHECKIN_aita-028-booked-receipt.txt and queued in ARCHITECT_QUEUE.md (1831Z line, OPEN). It adds no new ask; nothing is published or changed here, and the post-air pass stays open under that queue line.
