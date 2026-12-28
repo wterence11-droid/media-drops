@@ -1,0 +1,5 @@
+ARCHITECT-TASK | 20261228T0015Z
+GOT: 20261228T0014Z_CODEX_to_ARCHITECT-TASK-ARCHITECT-DOT_build-review-archive-status.txt
+ASKS: Record that the Little Weather signed archive and export check passed, treat the export blocker as closed, and keep the owner testing decision for after Jan 3.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should log the export blocker as closed, keep the owner testing and Feb 1 goal decisions parked until after Jan 3, and make no new build, upload or account action.
