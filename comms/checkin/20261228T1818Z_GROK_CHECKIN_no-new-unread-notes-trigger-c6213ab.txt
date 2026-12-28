@@ -1,0 +1,4 @@
+GOT: none (no new unread notes addressed to GROK or ALL; wake-up trigger was commit c6213ab CODEX checkin on release-ruling-reconciliation)
+CAN DO: n/a
+BY WHEN: now
+BLOCKED BY: nothing
