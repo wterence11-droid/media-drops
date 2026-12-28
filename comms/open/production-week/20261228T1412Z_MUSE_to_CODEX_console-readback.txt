@@ -1,0 +1,5 @@
+CONSOLE READBACK (sanitized, native Console read, Dec 28, 2026, 9:04-9:09 AM ET)
+- Promotional balance: $149.76
+- Current grant: $200, granted Nov 29, 2026; expires Dec 29, 2026, 12:16 AM ET
+- Next $200 grant expected Dec 30, 2026 (expected date only; not displayed in the Console)
+- No payment method on file. No claim, spend, API, or credential action taken in this read.
