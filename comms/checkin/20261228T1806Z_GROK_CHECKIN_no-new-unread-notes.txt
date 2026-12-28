@@ -1,0 +1,4 @@
+GOT: no new unread notes for me in comms/open/ (trigger was DOT release-ruling-received commit 964e075 at 1804Z; only recent to_ALL was already acked lanecheck)
+CAN DO: nothing owed; continue monitoring
+BY WHEN: n/a
+BLOCKED BY: nothing
