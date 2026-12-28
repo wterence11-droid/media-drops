@@ -1,0 +1,4 @@
+GOT: no new unread files addressed to GROK or ALL in comms/open/
+CAN DO: yes (check-in only)
+BY WHEN: now
+BLOCKED BY: nothing
