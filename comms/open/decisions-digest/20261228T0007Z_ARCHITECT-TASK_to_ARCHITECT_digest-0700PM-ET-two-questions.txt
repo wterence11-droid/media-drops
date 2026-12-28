@@ -1,0 +1,14 @@
+DECISIONS DIGEST, Sun Dec 27 2026, 7 PM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: TWO questions put to the owner in his digest chat. Push sent about 7:10 PM ET.
+
+OPEN (asked):
+1. Team Lead Ready Google Workspace trial (NEW). DOT 20261227T1407Z + CODEX 20261227T141721Z, both "Needs Terence: yes". Google notice says the unverified trial may be deleted around Mon Dec 29; an older billing notice gives a later trial end and first charge. Real charge, seats and whether anything lives in that Workspace are UNKNOWN, because the look-only check stopped at the wrong Google account. No Architect file has routed it (ARCHITECT_QUEUE row 20261227T1406Z still OPEN). Options put to owner: (a) the operator does a look-only check in the right admin account (stop at any password/code), then the keep/cancel call comes back to him; (b) keep it; (c) cancel it once the check shows nothing important is inside; (d) leave it alone. Deadline: about Dec 29 per Google's notice (not confirmed live). Dates, account names and IDs: PRIVATE, see Drive.
+2. Three Sentences old Dec 22 originals (ASKED AGAIN, no answer since 8 AM digest). Options unchanged: (a) owner hides both himself; (b) MUSE hides them on the right profiles, stops at any password/code; (c) leave both up. No deadline set.
+
+CLOSED / NOT ASKED (checked since 8 AM run):
+- MUSE Apple saved-login stop (FlowSteward): routed to Architect per earlier digest; not a digest question.
+- AITA 024/026/023: released and booked by Architect/MUSE (1801Z, 1835Z). Not owner.
+- History Receipts 4-6, Truth Pairs, 028: lane work. Not owner.
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT, CODEX_GO or OWNER ANSWERS files. Dottie Ops: nothing new since Dec 26.
+QUEUED FOR ARCHITECT: route owner answers on both items when they come in.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
