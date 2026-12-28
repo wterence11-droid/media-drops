@@ -1,0 +1,13 @@
+DECISIONS DIGEST, Mon Dec 28 2026, 8 AM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: TWO questions put to the owner in his digest chat (both carried from the 7 PM Dec 27 run, no answer found). Push sent about 8:10 AM ET.
+
+OPEN (asked):
+1. Team Lead Ready Google Workspace trial. DOT 20261227T1407Z + CODEX 20261227T141721Z, "Needs Terence: yes". Google notice says the unverified trial may be deleted around Mon Dec 29 (not confirmed live). DOT midnight close (Drive, 20261228T0500Z) says it is "routed to Architect"; no Architect ruling or OWNER ANSWERS file found. Options: (a) look-only admin check in the right account first, stop at any password/code, keep/cancel call comes back to owner; (b) keep it; (c) cancel once the check shows nothing important inside; (d) leave it alone. Details PRIVATE, see Drive.
+2. Three Sentences old Dec 22 originals still public (CODEX 20261227T011721Z). DOT midnight close confirms still public, no decision yet. Options: (a) owner hides both himself (reversible); (b) MUSE hides them on the right profiles, stops at any password/code; (c) leave both up. No deadline set.
+
+CLOSED / NOT ASKED (checked since 7 PM run):
+- Remix Desk personal order, profit-evidence v5, Week 10 addendum, build-review archive: lane work, no owner question.
+- AITA 014/017 audience/comment blocker: previously routed, not re-asked.
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT, CODEX_GO or OWNER ANSWERS files. Dottie Ops: nothing new since Dec 26.
+QUEUED FOR ARCHITECT: route owner answers on both items when they come in.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
