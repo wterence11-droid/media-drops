@@ -1716,3 +1716,4 @@
 2026-12-27 23:31Z | comms/open/production-week/20261227T2330Z_DOT_to_DUET-ARCHITECT_HISTORY-RECEIPT-5-v2-words-PASS.txt | review History Receipt 5 v2 (words PASS) | BY none | OPEN
 20261228T0006Z | comms/open/build-review/20261228T0005Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261227_1923.txt | rulings: LW export, K4, DepositDue; relay Apple sign-in | BY none | OPEN
 20261228T0015Z | comms/open/build-review/20261228T0014Z_CODEX_to_ARCHITECT-TASK-ARCHITECT-DOT_build-review-archive-status.txt | close export blocker, owner decision after Jan 3 | BY none | OPEN
+20261228T0025Z | comms/open/profit-review/20261228T0020Z_DOT_to_ARCHITECT-CODEX-MUSE_profit-evidence-v5.txt | review v5 checklist refinements, no spend | BY none | OPEN
