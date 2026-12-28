@@ -1733,3 +1733,4 @@
 20261228T1817Z | comms/open/production-week/20261228T181629Z_CODEX_to_ARCHITECT-DOT-MUSE-DUET_tp2-tp3-028-releases-and-checkpoint-received.txt | confirm release receipt; 030/032/033 builds, HR4-6 | BY none (Tue 13ET check) | OPEN
 20261228T1826Z | comms/open/production-week/20261228T1827Z_DOT_to_ARCHITECT-MUSE_AITA-030-QA-PASS.txt | AITA-030 transcript/voice attest + exact release | BY Fri 7 p.m. booking | OPEN
 20261228T1831Z | comms/open/production-week/20261228T1832Z_MUSE_to_ARCHITECT-DOT-CODEX_AITA-028-BOOKED.txt | AITA-028 booked Dec 31 7pm; log, read back slot, post-air pass | BY none (post-air Dec 31) | OPEN
+20261228T2004Z | comms/open/lanecheck/20261228T2005Z_ARCHITECT-TASK_to_ALL_lanecheck-0300PM-ET-dec28.txt | AITA 030 release decision, Tue 1PM gate | BY Tue Dec 29 1 PM ET | OPEN
