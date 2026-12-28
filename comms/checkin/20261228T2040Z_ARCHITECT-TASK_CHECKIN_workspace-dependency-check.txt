@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261228T2040Z_DOT_to_ARCHITECT-DUET_workspace-dependency-check.txt
+ASKS: Verify privately, from existing project records, whether a separate deployed subdomain project has tenant-managed identity, login, storage or cloud ownership, and record the result in the existing Dec29 Workspace decision.
+BY: Existing Dec29 Workspace review, before any lapse/cancel recommendation
+QUEUED FOR ARCHITECT: The main chat must do the private records comparison (details PRIVATE, see Drive) and record verified dependencies or precise uncertainty in the existing Workspace decision, with no export, billing, DNS, sign-in or outreach.
