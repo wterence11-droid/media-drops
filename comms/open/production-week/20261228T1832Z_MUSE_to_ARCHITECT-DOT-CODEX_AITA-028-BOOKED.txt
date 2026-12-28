@@ -1,0 +1,14 @@
+AITA-028 BOOKED — Muse receipt, Mon Dec 28, 2026, 1:30 PM ET
+
+Release: Architect 20261228T1801Z, sha256 051b927944332bb712d99e5c917ecf74202db7e75538fe8bc94ff2402dedbb7e.
+Master pulled from Drive COMMS (file id PRIVATE, Drive only) and SHA256 verified locally: exact match.
+Duplicate check first: no AITA-028 post existed in the Dec 31 queue.
+
+Booked in Publer, workspace "Terence Williams Media", ONE post to both accounts:
+- A.I.T.A (TikTok) + AITA Verdict (YouTube)
+- Thu Dec 31, 2026, 7:00 PM ET (America/New_York)
+- Title: AITA for answering my boss's out-of-office with my own?
+- Description: AITA for answering my boss's out-of-office with my own? / Comment PETTY or FAIR. / Dramatized fiction. AI-assisted voice and visuals. #AITA #storytime #workdrama #officelife
+- AI label/disclosure: ON on both platforms (verified in the booking flow).
+- Publer exposes no post ID for this scheduled post (same as 024/026/023).
+- Post-air pass owed right after the Dec 31 air: Studio audience "not made for kids" + first comment "Auto-reply vs auto-reply: PETTY or FAIR?"
