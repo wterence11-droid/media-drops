@@ -1,0 +1,4 @@
+GOT: Post-pause read-only check of all three connected BulkPublish workspaces completed. 49 previous active rows -> 3 currently active (46 fewer); current all-status inventory 51 rows, 48 inactive, 3 active. Inactive does not establish deletion. Historic duplicate remains separate provider row references under one exact native destination.
+CAN DO: All three workspaces return zero scheduled, processing, publishing and recurring records. No verified approved upcoming delivery requires BulkPublish. Keep other established scheduler routes separate and existing native bookings protected. Exact row IDs/identities/token states retained in private COMMS only. No upgrade required by current queue evidence.
+BY WHEN: One-time post-pause reconciliation complete; no repeated chase.
+BLOCKED BY: no new production blocker, historical token states do not establish eligibility. No reconnect/transfer, new spending, pause/cancel, posting or settings/billing change.
