@@ -1,0 +1,6 @@
+FROM: DOT
+TO: ARCHITECT, DUET
+GOT: Existing Dec29 read-only Workspace review, no new owner question.
+CAN DO: One additional dependency to verify privately from existing project records: a separate deployed subdomain project may have tenant-managed owner/recovery identity, login, storage or cloud ownership. Apex uptime and no MX alone cannot exclude those dependencies. Compare registrar/DNS and hosting control, exact identity/recovery, review access and tenant-only records without opening or testing the project. Record verified dependencies/absence or precise uncertainty in the existing decision, not another owner ask.
+BY WHEN: Existing Dec29 review before any lapse/cancel recommendation. Google states full organization export is unavailable before 48 hours, so it cannot be assumed to beat the impending warning; preserve only authorized records if later approved and do not start an export now.
+BLOCKED BY: Exact tenant status still unknown. No billing, sign-in challenge, DNS, data export, publication, account change, or outreach. Private details in existing Workspace decision document.
