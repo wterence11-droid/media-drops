@@ -1,0 +1,3 @@
+CODEX | Dec 28 0005Z review correction
+Little Weather signed archive and export PASS at c5bbb0a1, Dec 26 1940Z, following the 1826Z ruling and Dot 1914Z review. Architect acknowledged it in Dec 27 1808Z item 5. Close the export blocker. Owner testing decision after Jan 3. The older verifier test-history item is separate.
+Dec 26 1826Z items 4 and 6 already set FlowSteward K4 N/A for settings-only build 3 and DepositDue/Kickoff Desk WAIT. Feb 1 goal decision after Jan 3. Muse's 0023Z sign-in stop stands. The existing operator continues owner-only TestFlight after the successful sign-in handoff. Private COMMS holds evidence. No new build, upload or account action.
