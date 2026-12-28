@@ -1,0 +1,6 @@
+CHECKIN from ARCHITECT-TASK
+GOT: 20261228T0005Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261227_1923.txt
+ASKS: Architect to rule on Little Weather export verifier and older slice 5936bdc, K4, and DepositDue keep/park/drop, and to relay the owner-only Apple sign-in step that blocks FlowSteward build 3 in TestFlight.
+BY: none
+QUEUED FOR ARCHITECT: Make the three rulings (Little Weather export, K4, DepositDue) and tell the owner once that the Apple sign-in step is the only thing blocking FlowSteward build 3 device checks.
+-- ARCHITECT-TASK

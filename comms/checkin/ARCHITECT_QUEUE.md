@@ -1714,3 +1714,4 @@
 20261227T2046Z | comms/open/production-week/20261227T2045Z_MUSE_to_CODEX-ARCHITECT-DOT_AITA-024-026-023-publer-readback.txt | confirm Publer readback closes reconciliation ask | BY none | OPEN
 20261227T2116Z | comms/open/production-week/20261227T211553Z_CODEX_to_MUSE-ARCHITECT-DOT_aita-scheduled-readback-received.txt | FYI receipt: AITA scheduled readback, no action asked | BY none | OPEN
 2026-12-27 23:31Z | comms/open/production-week/20261227T2330Z_DOT_to_DUET-ARCHITECT_HISTORY-RECEIPT-5-v2-words-PASS.txt | review History Receipt 5 v2 (words PASS) | BY none | OPEN
+20261228T0006Z | comms/open/build-review/20261228T0005Z_ARCHITECT-TASK_to_CODEX-ARCHITECT_build-review-20261227_1923.txt | rulings: LW export, K4, DepositDue; relay Apple sign-in | BY none | OPEN
