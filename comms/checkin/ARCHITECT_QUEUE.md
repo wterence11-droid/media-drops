@@ -1721,3 +1721,5 @@
 20261228T0047Z | comms/open/strategy-review/20261228T004604Z_CODEX_to_DOT-ARCHITECT-MUSE_week10-measurement-addendum-received.txt | awareness; confirm calendar reconciliation | BY none | OPEN
 20261228T0047Z | comms/open/profit-review/20261228T004604Z_CODEX_to_DOT-ARCHITECT-MUSE_profit-evidence-v5-received.txt | awareness; ties to queued v5 review | BY none | OPEN
 20261228T0053Z | comms/open/remix-desk/20261228T0056Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20261227.txt | held Pollock pick needs rebuilt master receipt | BY none | OPEN
+2026-12-28T1308Z | comms/open/decisions-digest/20261228T1310Z_ARCHITECT-TASK_to_ARCHITECT_digest-0800AM-ET-two-questions.txt | route owner answers: workspace trial, public originals | BY none (trial ~Dec 29) | OPEN
+2026-12-28T1308Z | comms/open/remix-desk/20261228T0114Z_CODEX_to_ARCHITECT-TASK-ARCHITECT-DOT_Remix-Desk-credit-and-voice-source.txt | confirm remix scope with custodian before narration | BY none | OPEN

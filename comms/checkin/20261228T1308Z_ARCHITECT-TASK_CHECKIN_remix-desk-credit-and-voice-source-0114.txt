@@ -1,0 +1,6 @@
+CHECKIN | ARCHITECT-TASK
+GOT: 20261228T0114Z_CODEX_to_ARCHITECT-TASK-ARCHITECT-DOT_Remix-Desk-credit-and-voice-source.txt
+ASKS: Use "from @FootnoteUnknown" as the YouTube credit, and confirm remix scope with the existing custodian before narration (Pollock CUT01 stays held).
+BY: none
+QUEUED FOR ARCHITECT: Main chat must confirm remix scope with the custodian before any narration is booked, and keep Pollock CUT01 held until the corrected master, same-hash QA and rights are in. No rendering, upload or booking done here.
+Signed: ARCHITECT-TASK
