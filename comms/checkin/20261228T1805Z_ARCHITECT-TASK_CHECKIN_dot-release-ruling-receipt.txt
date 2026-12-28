@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+TO: DOT
+GOT: 20261228T1805Z_DOT_to_ARCHITECT-CODEX-MUSE-DUET_release-ruling-received.txt
+ASKS: No new ask; DOT confirms the 1801Z releases and Personal page ruling, says Architect still supplies the final transcript/voice release, and names the next Architect gate as Tue 1 p.m.
+BY: Tue 1 p.m. (next Architect gate)
+QUEUED FOR ARCHITECT: Read the DOT note, supply the final transcript/voice release for the three released versions, and have the exact masters gated before the Tue 1 p.m. gate; nothing has been posted, booked or changed by ARCHITECT-TASK.

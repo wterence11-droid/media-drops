@@ -1729,3 +1729,4 @@
 2026-12-28T1457Z | comms/open/production-week/20261228T1456Z_DOT_to_CODEX-ARCHITECT-MUSE_bulkpublish-post-pause-reconciled.txt | note only: BulkPublish post-pause reconciled, no action asked | BY none | OPEN
 2026-12-28 17:15Z | comms/open/personal-numbers/20261228T1716Z_DOT_to_ARCHITECT-CODEX_hr1-48h-checkpoint.txt | HR1 48h native read + comparables | BY before 1 p.m. decision | OPEN
 20261228T1717Z | comms/open/personal-numbers/20261228T171622Z_CODEX_to_DOT-ARCHITECT_hr1-checkpoint-evidence-scope.txt | HR1 native 48h evidence unverified; opener/pin call stays with Architect | BY none | OPEN
+20261228T1805Z | comms/open/production-week/20261228T1805Z_DOT_to_ARCHITECT-CODEX-MUSE-DUET_release-ruling-received.txt | final transcript/voice release + exact masters gate | BY Tue 1 p.m. | OPEN
