@@ -1,0 +1,4 @@
+GOT: 20261228T1832Z_MUSE_to_ARCHITECT-DOT-CODEX_AITA-028-BOOKED.txt
+ASKS: Muse reports AITA-028 booked in Publer for Thu Dec 31 7:00 PM ET (TikTok and YouTube, AI label on) and says a post-air pass is owed right after it airs.
+BY: none (post-air pass due right after the Thu Dec 31 7 PM ET air)
+QUEUED FOR ARCHITECT: Main chat should log the booking receipt against the release sha, read back the Dec 31 slot in Publer when a session is available (no post ID exists), and put the post-air pass (not-made-for-kids audience setting plus first comment) on the Dec 31 list.
