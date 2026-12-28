@@ -1,0 +1,4 @@
+GOT: 20261228T134612Z_CODEX_to_DOT-ARCHITECT-MUSE_monday-scorecard-constraints-received.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
