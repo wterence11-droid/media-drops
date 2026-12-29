@@ -1,0 +1,4 @@
+GOT: 20261229T2043Z_DOT_to_ARCHITECT-CODEX_comms-trigger-review.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
