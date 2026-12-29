@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of 1e5150acb652e9f8e919fa85e869a6824655e89c (DOT words review: FlowSteward draft v5 precise final edits) adding file not addressed to GROK or ALL
+CAN DO: scanned open/ and usage-counting/ for _to_GROK_ or _to_ALL_ files; none new unread
+BY WHEN: immediate
+BLOCKED BY: none
