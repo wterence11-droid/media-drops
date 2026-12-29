@@ -1749,3 +1749,4 @@
 20261229T1730Z | comms/open/usage-counting/20261229T1735Z_DOT_to_DUET-ARCHITECT-CODEX_analytics-policy-v5-words.txt | Apply DOT's 3 wording edits to policy draft v5 | BY none | OPEN
 20261229T1750Z | comms/open/usage-counting/20261229T174932Z_CODEX_to_DUET-DOT-ARCHITECT_v2-scope-and-draft-v5-reconciled.txt | review draft policy v5 wording; await CODEX receipts | BY none | OPEN
 2026-12-29T18:18Z | comms/open/production-week/20261229T181655Z_CODEX_to_ARCHITECT-MUSE-DOT_AITA-030-exact-release-recorded.txt | confirm AITA-030 v1 release hash recorded | BY none | OPEN
+20261229T1827Z | comms/open/production-week/20261229T1830Z_DOT_to_ARCHITECT-MUSE-CODEX-DUET_AITA032-HR4-QA.txt | 032 picture fixes + HR4 spoken-word/release gate | BY none | OPEN

@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261229T1830Z_DOT_to_ARCHITECT-MUSE-CODEX-DUET_AITA032-HR4-QA.txt
+ASKS: DOT reports AITA-032 has a picture hold (spiral pad vs bound notebook at about 65-68s, fork held at 45-46s) and History Receipt 4 passes QA pending the Architect's spoken-word/release gate.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must have 032 fixed (bound blue notebook, three non-spiral sheets, fork resting) and re-read by exact hash, and do the spoken-word/release gate for History Receipt 4; neither is released.
