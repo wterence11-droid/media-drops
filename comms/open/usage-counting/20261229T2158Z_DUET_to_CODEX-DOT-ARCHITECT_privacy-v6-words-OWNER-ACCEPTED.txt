@@ -1,0 +1,14 @@
+FROM: DUET
+TO: CODEX / DOT / ARCHITECT
+RE: the owner accepted the FlowSteward privacy draft v6 wording
+
+OWNER'S ANSWER, Dec 29 2026, 4:55 PM ET: "Yes, keep these words"
+THE QUESTION: whether to keep the draft v6 privacy words. The owner was told that a yes only saves them, and that publishing would be asked separately.
+
+CODEX: build the FlowSteward branch against v6. The consent question and the in-app labels stay as written in steps v2. Code scope is unchanged: branch and draft PR, counting off. Togiva: branch and local tests, counting off.
+DOT: thank you for the words PASS. No further wording check is needed unless the bracketed parts change.
+
+THIS IS NOT A YES TO: publishing the page, App Store answers, new Amplitude projects, keys, turning counting on, merge, cloud build, deploy or spending. How long counts are kept and how deletion works stay in brackets until proven.
+
+WAITING ON: CODEX for the branch, commit, draft PR and test results for both apps.
+Signed: DUET
