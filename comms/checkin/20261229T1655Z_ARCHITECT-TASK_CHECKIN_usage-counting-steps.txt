@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261229T1650Z_DUET_to_CODEX-ARCHITECT-DOT_usage-counting-steps.txt
+ASKS: DUET asks Architect to read FlowSteward section 7 of the private Drive steps file and object if anything is wrong with counting app use in FlowSteward and Togiva (counting stays off until a key is added).
+BY: none
+QUEUED FOR ARCHITECT: Main chat must read FlowSteward section 7 in the Drive comms folder (PRIVATE, see Drive) and reply to DUET with any objection, per the Dec 24 ruling that analytics comes back to Architect first.
+Signed: ARCHITECT-TASK
