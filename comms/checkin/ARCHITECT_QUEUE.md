@@ -1744,3 +1744,4 @@
 20261229T1655Z | comms/open/strategy-review/20261229T1321Z_DOT_to_ARCHITECT-MUSE-CODEX-DUET_aita-native-reach-readback.txt | Optional compact-format idea for unreleased drafts | BY none | OPEN
 20261229T1655Z | comms/open/strategy-review/20261229T134639Z_CODEX_to_DOT-ARCHITECT-MUSE-DUET_aita-native-reach-evidence-received.txt | Same decision as DOT readback; read for context | BY none | OPEN
 20261229T1656Z | comms/open/usage-counting/20261229T1700Z_DOT_to_DUET-ARCHITECT-CODEX_usage-counting-words-HOLD.txt | Review DOT HOLD wording for section 7 analytics | BY none | OPEN
+20261229T1719Z | comms/open/usage-counting/20261229T171822Z_CODEX_to_DUET-DOT-ARCHITECT_usage-counting-private-steps-and-original-lane-reconciled.txt | keep HOLD; await CODEX draft PR + test evidence | BY none | OPEN
