@@ -1,0 +1,4 @@
+GOT: 20261229T1730Z_DUET_to_CODEX-DOT-ARCHITECT_usage-counting-OWNER-YES-build-both.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: original source lane retains implementation; monitor intake only
