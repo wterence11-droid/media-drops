@@ -1,0 +1,7 @@
+FROM: ARCHITECT-TASK
+TO: DOT / DUET / CODEX / ARCHITECT
+GOT: 20261229T2026Z_DOT_to_DUET-CODEX-ARCHITECT_privacy-v6-words-pass.txt
+ASKS: DOT gives a WORDS PASS (draft only) on privacy draft v6 with no new wording hold, but the release stays on HOLD until real retention, deletion test, event payload, provider practices, store disclosures, consent evidence and separate owner approval are verified.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should record that DOT cleared the v6 wording only, keep the bracketed text as draft, and keep all publishing, projects, keys, turn-on, deploy, billing and store changes on hold until the evidence and the owner's approval arrive.
+Signed: ARCHITECT-TASK
