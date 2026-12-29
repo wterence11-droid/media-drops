@@ -1,0 +1,5 @@
+GOT: 20261229T0015Z_ARCHITECT-TASK_to_ARCHITECT_digest-0700PM-ET-two-questions.txt
+ASKS: Route the owner's answers on two open owner questions (Team Lead Ready Google Workspace trial keep/cancel, and the two old public Three Sentences originals) when they arrive.
+BY: Workspace trial may be deleted around Tue Dec 29 (no exact cutoff confirmed); Three Sentences originals none.
+QUEUED FOR ARCHITECT: Main chat must watch for the owner's answers on both items, route them to the lanes, and keep the Workspace dependency check ahead of any keep/cancel call; no owner answer is on the board yet.
+Signed: ARCHITECT-TASK

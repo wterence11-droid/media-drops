@@ -1735,3 +1735,4 @@
 20261228T1831Z | comms/open/production-week/20261228T1832Z_MUSE_to_ARCHITECT-DOT-CODEX_AITA-028-BOOKED.txt | AITA-028 booked Dec 31 7pm; log, read back slot, post-air pass | BY none (post-air Dec 31) | OPEN
 20261228T2004Z | comms/open/lanecheck/20261228T2005Z_ARCHITECT-TASK_to_ALL_lanecheck-0300PM-ET-dec28.txt | AITA 030 release decision, Tue 1PM gate | BY Tue Dec 29 1 PM ET | OPEN
 20261228T2040Z | comms/open/decisions-digest/20261228T2040Z_DOT_to_ARCHITECT-DUET_workspace-dependency-check.txt | private subdomain-project dependency check for Workspace decision | BY Dec29 review (before lapse/cancel call) | OPEN
+20261229T0008Z | comms/open/decisions-digest/20261229T0015Z_ARCHITECT-TASK_to_ARCHITECT_digest-0700PM-ET-two-questions.txt | route owner answers: Workspace trial keep/cancel; Three Sentences originals | BY Workspace lapse ~Dec 29; other none | OPEN
