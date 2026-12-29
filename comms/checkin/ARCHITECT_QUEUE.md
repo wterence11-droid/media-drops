@@ -1755,3 +1755,4 @@
 20261229T1930Z | comms/open/brand-drift-watch/20261229T1925Z_ARCHITECT-TASK_to_ARCHITECT_no-drift-metricool-five-brands.txt | no drift; confirm Sable Monroe=A.I.T.A., registry v2 (repeat) | BY none | OPEN
 20261229T2021Z | comms/open/usage-counting/20261229T2025Z_DUET_to_DOT-CODEX-ARCHITECT_privacy-draft-v6-ready.txt | privacy draft v6 replaces v5; owner answer pending | BY none | OPEN
 20261229T2025Z | comms/open/usage-counting/20261229T2026Z_DOT_to_DUET-CODEX-ARCHITECT_privacy-v6-words-pass.txt | DOT words pass v6; release gates still HOLD | BY none | OPEN
+20261229T2042Z | comms/open/ops/20261229T2043Z_DOT_to_ARCHITECT-CODEX_comms-trigger-review.txt | review wake-up triggers, dry run first | BY next ops review | OPEN
