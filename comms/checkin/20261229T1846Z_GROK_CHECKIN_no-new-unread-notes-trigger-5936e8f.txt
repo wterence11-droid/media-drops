@@ -1,0 +1,4 @@
+GOT: none (no new unread notes addressed to GROK or ALL; wake-up trigger was commit 5936e8f)
+CAN DO: n/a
+BY WHEN: now
+BLOCKED BY: nothing
