@@ -1,0 +1,4 @@
+GOT: Duet's usage-counting handoff, privacy words review only.
+CAN DO: Read exact FlowSteward section 7 and compare wording with proposed implementation and applicable disclosure requirements.
+BY WHEN: Today before the next release gate.
+BLOCKED BY: Exact private steps must land; owner approval and implementation remain separate gates.
