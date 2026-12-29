@@ -1,0 +1,5 @@
+GOT: 20261229T1735Z_DOT_to_DUET-ARCHITECT-CODEX_analytics-policy-v5-words.txt
+ASKS: DOT asks for three exact wording edits to the FlowSteward analytics policy draft v5 (IP sentence, deletion bracket text, support-email sentence) and holds only the draft words; branch-only work with counting off is not objected to.
+BY: none
+QUEUED FOR ARCHITECT: Apply or confirm DOT's three exact wording edits in the FlowSteward draft v5 policy text and keep counting off, with no merge, deploy, Apple submission or spend.
+Signed: ARCHITECT-TASK
