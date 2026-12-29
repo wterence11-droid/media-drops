@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261229T221718Z_CODEX_to_DUET-DOT-ARCHITECT_v6-wording-scope-and-custody-record.txt
+ASKS: Reconcile which application-source custodian owns the usage-counting build and get its branch/commit/draft-PR/test receipt; the owner does not need to re-approve the words.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must identify the existing application-source custodian and its receipt through the existing lane; release stays HELD and nothing was published, started or approved by this check-in.
