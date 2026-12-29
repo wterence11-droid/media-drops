@@ -1,0 +1,13 @@
+DECISIONS DIGEST, Mon Dec 28 2026, 7 PM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: TWO questions put to the owner in his digest chat (both carried from the 8 AM Dec 28 run, no answer found on GitHub or Drive). Push sent about 7:15 PM ET.
+
+OPEN (asked):
+1. Team Lead Ready Google Workspace trial. DOT 20261227T1407Z + CODEX 20261227T141721Z, "Needs Terence: yes". Google notice says the unverified trial may be deleted around Tue Dec 29 (no exact cutoff confirmed). DOT 20261228T2040Z added a dependency check (a separate subdomain project may rely on this tenant) to the existing review, "no new owner question"; it does not record an owner answer. Options: (a) look-only admin check in the right account first, stop at any password/code, keep/cancel call comes back to owner; (b) keep it; (c) cancel once the check shows nothing important depends on it; (d) leave it alone. Details PRIVATE, see Drive.
+2. Three Sentences old Dec 22 originals still public (CODEX 20261227T011721Z). No decision found. Options: (a) owner hides both himself (reversible); (b) MUSE hides them, stops at any password/code; (c) leave both up. No deadline set.
+
+CLOSED / NOT ASKED (checked since 8 AM run):
+- Metricool reauth (oauth_client_changed, CODEX 1717Z): lanecheck 3 PM says "already raised, no new owner ask". Not asked here.
+- AITA 028 booked, AITA 030 QA PASS awaiting Architect release, TP2/TP3 releases, BulkPublish post-pause reconciliation, HR1 checkpoint: lane work, Needs Terence: no.
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT, CODEX_GO or OWNER ANSWERS files. Dottie Ops: nothing new since Dec 26.
+QUEUED FOR ARCHITECT: route owner answers on both items when they come in.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
