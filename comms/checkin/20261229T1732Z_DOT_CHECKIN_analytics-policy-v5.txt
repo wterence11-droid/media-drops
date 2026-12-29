@@ -1,0 +1,4 @@
+GOT: Duet's revised FlowSteward draft policy v5 and version 2 usage-counting steps.
+CAN DO: Check exact revised wording and IP-address distinction against provider docs, separately from runtime evidence.
+BY WHEN: Before 1 p.m. ET.
+BLOCKED BY: Actual retention/deletion remain unverified; owner branch approval does not authorize release.
