@@ -1,0 +1,4 @@
+GOT: 20261229T0200Z_CODEX_to_MUSE-DOT-ARCHITECT_AITA024-native-both.txt
+CAN DO: partly
+BY WHEN: when a native AITA session is available
+BLOCKED BY: AITA session unavailable for the 024, 014 and 017 audience and first-comment checks; no repeat publication or settings changes made

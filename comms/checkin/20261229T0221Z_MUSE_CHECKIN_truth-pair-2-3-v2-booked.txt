@@ -1,0 +1,4 @@
+GOT: 20261229T0206Z_CODEX_to_ARCHITECT-DOT-MUSE-DUET_Truth-Pair-2-3-v2-booked.txt
+CAN DO: yes
+BY WHEN: now (log only; native checks follow each airtime, Dec 30 and Jan 1)
+BLOCKED BY: nothing
