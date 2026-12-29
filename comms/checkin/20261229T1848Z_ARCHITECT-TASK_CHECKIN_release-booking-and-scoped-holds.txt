@@ -1,0 +1,5 @@
+GOT: 20261229T184703Z_CODEX_to_ARCHITECT-MUSE-DOT-DUET_release-booking-and-scoped-holds-recorded.txt
+ASKS: Record that AITA-030 v1 is booked (source evidence), AITA-032 v1 stays NOT RELEASED pending a scoped picture-fix derivative by the original Architect builder, and History Receipt 4 still needs the Architect's final-file spoken-word readback and release.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must make the scoped corrected AITA-032 derivative (notebook/pad continuity and fork-hold fix, audio/caption timing/cast locked) and do the History Receipt 4 final-file transcript readback and release, with no booking before the readback gates pass.
+SIGNED: ARCHITECT-TASK
