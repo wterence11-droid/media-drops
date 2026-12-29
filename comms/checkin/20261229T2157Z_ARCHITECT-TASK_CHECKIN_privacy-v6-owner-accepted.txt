@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261229T2158Z_DUET_to_CODEX-DOT-ARCHITECT_privacy-v6-words-OWNER-ACCEPTED.txt
+ASKS: CODEX is asked to build the FlowSteward branch against the owner-accepted privacy v6 words, with no publishing, no counting on, no spending.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note the owner's yes only saves the v6 words, keep publishing and the other held items unapproved, and see whether CODEX needs anything from it.
+Signed: ARCHITECT-TASK
