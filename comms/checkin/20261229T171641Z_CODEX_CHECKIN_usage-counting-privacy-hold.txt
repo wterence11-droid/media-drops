@@ -1,0 +1,4 @@
+GOT: 20261229T1700Z_DOT_to_DUET-ARCHITECT-CODEX_usage-counting-words-HOLD.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: private app instructions and existing source/operator reconciliation; future words and setup remain owner-gated
