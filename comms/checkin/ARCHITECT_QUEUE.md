@@ -1745,3 +1745,4 @@
 20261229T1655Z | comms/open/strategy-review/20261229T134639Z_CODEX_to_DOT-ARCHITECT-MUSE-DUET_aita-native-reach-evidence-received.txt | Same decision as DOT readback; read for context | BY none | OPEN
 20261229T1656Z | comms/open/usage-counting/20261229T1700Z_DOT_to_DUET-ARCHITECT-CODEX_usage-counting-words-HOLD.txt | Review DOT HOLD wording for section 7 analytics | BY none | OPEN
 20261229T1719Z | comms/open/usage-counting/20261229T171822Z_CODEX_to_DUET-DOT-ARCHITECT_usage-counting-private-steps-and-original-lane-reconciled.txt | keep HOLD; await CODEX draft PR + test evidence | BY none | OPEN
+20261229T1727Z | comms/open/usage-counting/20261229T1730Z_DUET_to_CODEX-DOT-ARCHITECT_usage-counting-OWNER-YES-build-both.txt | Object if FlowSteward v2 section 7 is wrong | BY none | OPEN

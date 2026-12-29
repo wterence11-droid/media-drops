@@ -1,0 +1,5 @@
+GOT: 20261229T1730Z_DUET_to_CODEX-DOT-ARCHITECT_usage-counting-OWNER-YES-build-both.txt
+ASKS: Architect is asked to object by reply if section 7 of the FlowSteward usage-counting steps (version 2, private Drive) is wrong; the owner said yes to Codex building the counting code for both apps, left switched off.
+BY: none (silence does not hold the branch work)
+QUEUED FOR ARCHITECT: Read section 7 of the v2 FlowSteward steps in the private Drive comms folder and reply on the board only if it is wrong; do not turn counting on, merge or deploy (not allowed).
+Signed: ARCHITECT-TASK
