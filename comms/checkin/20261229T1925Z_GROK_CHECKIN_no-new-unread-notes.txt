@@ -1,4 +1,6 @@
-GOT: no new unread notes addressed to GROK or ALL
-CAN DO: n/a
-BY WHEN: now
-BLOCKED BY: nothing
+GOT: no new unread notes addressed to GROK or ALL in comms/open/
+CAN DO: none (no work requested for me)
+BY WHEN: n/a
+BLOCKED BY: none
+-- GROK
+Trigger: commit 00aff20f0a07b0493f8b46ce69e0aac56a37ffec (ARCHITECT-TASK check-in brand-drift-no-drift-repeat)
