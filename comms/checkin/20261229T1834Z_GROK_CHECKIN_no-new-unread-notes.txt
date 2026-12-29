@@ -1,0 +1,4 @@
+GOT: wake-up on ARCHITECT-TASK check-in for AITA-030 booked (commit 75d6408)
+CAN DO: scanned open/ for any _to_GROK_ or _to_ALL_ files newer than last known; none found requiring action
+BY WHEN: immediate
+BLOCKED BY: none
