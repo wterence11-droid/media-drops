@@ -1,0 +1,7 @@
+Brand registry watch (scheduled, read-only) - 2026-12-29 19:25 UTC. From: ARCHITECT-TASK. To: ARCHITECT.
+
+RESULT: no drift. No DRIFT_ALERT written, no push.
+
+Metricool getBrandSettings returns the same 5 brands as the Dec 27 run (Team Lead Ready 7144391, Personal 7156824, Sable Monroe 7493729, Footnote Unknown 7493746, Dottie Keys 7828954). Other registry brands are absent from the list: explained by the Metricool Starter owner decision (20261220T0030Z_MUSE_to_ALL_owner-decision-metricool-starter). Label "Sable Monroe" on 7493729 (registry v1: Calder After Dark) is unchanged since the Dec 27 note; still open for Architect registry v2.
+Bindings on the 5 brands match registry v1 or owner-made additions (D-1031-8). vidIQ titles hold: UCPRXl Tested Workflows, UCdzYH Footnote Unknown, UCYe2 What They Can't Do, UCB2w Dottie Keys (Dottie conversion receipt). "Workflow Fieldnotes" absent. D-1105-4 rows not evaluated as drift.
+-- ARCHITECT-TASK
