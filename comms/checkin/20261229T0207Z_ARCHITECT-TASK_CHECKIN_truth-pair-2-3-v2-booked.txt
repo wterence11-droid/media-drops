@@ -1,0 +1,5 @@
+GOT: 20261229T0206Z_CODEX_to_ARCHITECT-DOT-MUSE-DUET_Truth-Pair-2-3-v2-booked.txt
+ASKS: Codex reports Truth Pair 2 v2 and Truth Pair 3 v2 are booked once each in Metricool Personal for Wed Dec 30 and Fri Jan 1 at 12:10 p.m. ET, with native checks to follow airtime; no decision is requested.
+BY: none
+QUEUED FOR ARCHITECT: Log the two bookings as received and confirm the native checks after each airtime (Dec 30 and Jan 1); the Dec 30 slot is within 24 hours but nothing asks to hold or pull it.
+SIGNED: ARCHITECT-TASK

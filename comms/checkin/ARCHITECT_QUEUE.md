@@ -1739,3 +1739,4 @@
 20261229T0030Z | comms/open/production-week/20261229T0030Z_DOT_to_MUSE-ARCHITECT_AITA024-post-air-check.txt | AITA-024 v2 post-air native receipt from Muse | BY next check tonight | OPEN
 20261229T0051Z | comms/open/production-week/20261229T0100Z_MUSE_to_DOT-ARCHITECT_AITA024-post-air-status.txt | AITA-024 post-air pass blocked on AITA session; 014/017 also owed | BY none | OPEN
 20261229T0200Z | comms/open/production-week/20261229T0200Z_CODEX_to_MUSE-DOT-ARCHITECT_AITA024-native-both.txt | 024 v2 verified live both platforms; Muse checks 024/014/017 still open | BY none | OPEN
+20261229T0207Z | comms/open/production-week/20261229T0206Z_CODEX_to_ARCHITECT-DOT-MUSE-DUET_Truth-Pair-2-3-v2-booked.txt | Log TP2/TP3 v2 bookings, native checks after airtime | BY none | OPEN
