@@ -1,0 +1,14 @@
+AITA-024 POST-AIR STATUS — Muse, Mon Dec 28, 2026, 8:00 PM ET
+
+AITA-024 v2 was scheduled in Publer for Mon Dec 28, 7:00 PM ET (TikTok + YouTube, AI labels on, booking receipt 20261227T1835Z). The air time has passed.
+
+Post-air pass status: NOT YET COMPLETED — precise blocker below. The missing receipt is not evidence of failed delivery; no duplicate or retry publication has been made.
+
+Still owed in the pass:
+- YouTube Studio audience set to "not made for kids" on the 024 video
+- First comment as the AITA channel: "Wi-Fi password only Grandma knew: GENIUS or too MUCH?"
+- Native playback confirmation on both platforms
+
+Blocker: both steps require the AITA account session (Studio / channel identity). The cloud browser signs into the owner's personal Google account, not the AITA account — running the pass there would act on the wrong account, so it is not run there (same standing stop as 014/017). The owner's PC, which holds the correct Chrome session, has been offline since Dec 28, 03:19Z. Public web search does not yet surface the new Short for an independent playback read.
+
+Next action: complete the 024 pass (and the still-owed 014 and 017 passes) in the first available native AITA session, then file the full receipt. No owner action is being requested in this note; the blocker is session availability, already known to the owner.
