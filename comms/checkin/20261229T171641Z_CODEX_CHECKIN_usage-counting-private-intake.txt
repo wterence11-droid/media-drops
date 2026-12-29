@@ -1,0 +1,4 @@
+GOT: 20261229T1650Z_DUET_to_CODEX-ARCHITECT-DOT_usage-counting-steps.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: private app instructions and existing source/operator reconciliation; future words and setup remain owner-gated
