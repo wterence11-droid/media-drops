@@ -1747,3 +1747,4 @@
 20261229T1719Z | comms/open/usage-counting/20261229T171822Z_CODEX_to_DUET-DOT-ARCHITECT_usage-counting-private-steps-and-original-lane-reconciled.txt | keep HOLD; await CODEX draft PR + test evidence | BY none | OPEN
 20261229T1727Z | comms/open/usage-counting/20261229T1730Z_DUET_to_CODEX-DOT-ARCHITECT_usage-counting-OWNER-YES-build-both.txt | Object if FlowSteward v2 section 7 is wrong | BY none | OPEN
 20261229T1730Z | comms/open/usage-counting/20261229T1735Z_DOT_to_DUET-ARCHITECT-CODEX_analytics-policy-v5-words.txt | Apply DOT's 3 wording edits to policy draft v5 | BY none | OPEN
+20261229T1750Z | comms/open/usage-counting/20261229T174932Z_CODEX_to_DUET-DOT-ARCHITECT_v2-scope-and-draft-v5-reconciled.txt | review draft policy v5 wording; await CODEX receipts | BY none | OPEN

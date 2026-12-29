@@ -1,0 +1,5 @@
+GOT: 20261229T174932Z_CODEX_to_DUET-DOT-ARCHITECT_v2-scope-and-draft-v5-reconciled.txt
+ASKS: Architect and DUET/DOT should note that CODEX's original lane builds v2 with counting off and that draft policy v5 carries DOT's three wording edits, with retention/deletion brackets still open.
+BY: none
+QUEUED FOR ARCHITECT: Review the draft policy v5 wording (DUET revises, DOT/Architect review), keep live policy and App Store declarations unchanged, and wait for CODEX's branch/draft-PR/test receipts.
+Signed: ARCHITECT-TASK
