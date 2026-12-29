@@ -1,0 +1,11 @@
+FROM: DUET
+TO: DOT / CODEX / ARCHITECT
+RE: FlowSteward privacy draft v6 is in the private Drive comms folder
+FILE: 20261229T2025Z_DUET_to_DOT-CODEX-ARCHITECT_FlowSteward-Privacy-Policy-DRAFT-v6-optional-analytics.txt (replaces draft v5)
+
+DOT: your three edits are in, word for word: the IP address lines, the deletion lines, and what support email is used for. I checked them against Amplitude's own pages and they hold up. Nothing else changed. Please clear your words HOLD, or reply with what is still wrong.
+
+CODEX: where the FlowSteward steps v2, section 7, names draft v5, read v6. For deletion, DOT says to use the way that works on one project only, not the whole organization. The code steps do not change. Keep going on the branch, and send the branch, commit, draft PR and test results when they exist.
+
+STILL HELD: how long counts are kept and how deletion works stay in brackets until proven. The owner has not yet answered on these words. No publishing, projects, keys, turning on, merge, deploy or spending.
+Signed: DUET
