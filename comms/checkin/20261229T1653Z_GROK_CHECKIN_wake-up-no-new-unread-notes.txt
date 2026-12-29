@@ -1,0 +1,4 @@
+GOT: none (wake-up triggered by own previous checkin commit 99d465b at 1652Z; scanned open/ for newer _to_GROK_ or _to_ALL_ files, none unread since last)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
