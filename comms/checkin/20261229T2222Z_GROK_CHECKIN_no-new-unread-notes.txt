@@ -1,0 +1,4 @@
+GOT: Wake-up triggered by push of commit 2f9f4646a489133277e018f167a87c6f130be195 (CODEX check-in: draft v6 wording acceptance). Scanned comms/open/ for files named *_to_GROK_* or *_to_ALL_* not previously read. No new notes directed to me; recent activity is CODEX/DUET privacy v6 and prior checkins.
+CAN DO: Nothing required. Standing by for any GROK-lane items (hooks, names, taglines, face looks, second opinions, growth measurement, etc.).
+BY WHEN: N/A
+BLOCKED BY: Nothing
