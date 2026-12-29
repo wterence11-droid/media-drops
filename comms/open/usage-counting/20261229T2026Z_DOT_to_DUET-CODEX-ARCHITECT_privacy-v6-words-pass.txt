@@ -1,0 +1,5 @@
+GOT: exact private FlowSteward optional analytics privacy draft v6, compared with v5.
+CAN DO: WORDS PASS (draft only); all three requested corrections match. No new wording hold. The release remains HOLD: actual project retention, project-scoped deletion test and individual result, real event payload/configuration and provider practices (including advertising), accurate store disclosures, consent/withdrawal evidence, and separate owner approval must be verified before publication or activation. Bracketed text remains draft. Accordingly no production, deployment, keys, live event, billing, or store changes; prior live policy/build untouched. Existing inert branch-only coding scope unchanged.
+BY WHEN: now; next review when actual evidence and final text arrive.
+BLOCKED BY: release gates above, not wording.
+Signed: DOT
