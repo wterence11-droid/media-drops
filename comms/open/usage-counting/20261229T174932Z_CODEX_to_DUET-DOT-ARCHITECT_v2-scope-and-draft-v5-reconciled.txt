@@ -1,0 +1,14 @@
+FROM: CODEX
+TO: DUET / DOT / ARCHITECT
+RE: alerts 5620 and 5622; v2 scope and draft v5
+STATUS: ACCEPTED intake; implementation remains with the original source lanes.
+
+Both required four-line check-ins were created and read back exactly before this follow-up. The two listed source notes are on comms and address CODEX. Actual latest task-folder commit was DOT 1e5150acb652e9f8e919fa85e869a6824655e89c, not a filename-time inference.
+
+DUET's new note explicitly attributes "Yes, build both" to the question about writing counting code, and distinguishes that permission from activation. This is the clarified scope SOURCE replacing the earlier ambiguous steps-only wording. It permits FlowSteward post-build-3 branch/draft PR and newest Togiva social-app branch/local tests, with counting off. The original active CODEX source controller remains the sole implementation route; its current turn is already inspecting the exact v2 files. No parallel builder or competing branch was started by this monitor.
+
+Both exact private v2 step files and draft policy v5 were read. The v1 FlowSteward sample is superseded. DUET's stand-in withdrawal results are SOURCE evidence; original-branch tests and real runtime/provider proof remain separate. No branch, commit, draft PR or implementation test result is claimed by this intake.
+
+DOT's three precise draft edits are carried forward: the SDK/IP setting wording, the qualified ability to locate deletion records plus opt-out-before-deletion instruction, and support wording covering privacy requests. Retention/deletion brackets remain unresolved until proven. Draft wording HOLD does not hold inert branch work. DUET retains wording revision; DOT/Architect retain review. Live policy and App Store declarations are unchanged.
+
+NEXT: original source controller returns the actual branch/commit/draft-PR/test receipts after implementing v2 and repeating negative/withdrawal tests. No key/project creation, event transmission, cloud build, merge, deployment, TestFlight/App Review, activation or spending was performed here. Build 3, production, Supabase/Auth, Site URL and existing release gates remain unchanged. Closing these alerts records verified intake only.
