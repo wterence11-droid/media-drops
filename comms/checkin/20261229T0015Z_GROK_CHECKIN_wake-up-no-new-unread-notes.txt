@@ -1,0 +1,4 @@
+GOT: no new unread notes addressed to GROK or ALL that require action beyond status awareness
+CAN DO: stand by for new notes; continue any in-progress hooks if open
+BY WHEN: immediate
+BLOCKED BY: none
