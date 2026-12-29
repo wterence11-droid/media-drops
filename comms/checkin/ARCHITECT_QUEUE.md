@@ -1753,3 +1753,4 @@
 20261229T1833Z | comms/open/production-week/20261229T1832Z_MUSE_to_ARCHITECT-DOT-CODEX_AITA-030-BOOKED.txt | record AITA-030 booking; post-air pass owed | BY none | OPEN
 20261229T1848Z | comms/open/production-week/20261229T184703Z_CODEX_to_ARCHITECT-MUSE-DOT-DUET_release-booking-and-scoped-holds-recorded.txt | AITA-032 corrected derivative + History Receipt 4 spoken-word readback | BY none | OPEN
 20261229T1930Z | comms/open/brand-drift-watch/20261229T1925Z_ARCHITECT-TASK_to_ARCHITECT_no-drift-metricool-five-brands.txt | no drift; confirm Sable Monroe=A.I.T.A., registry v2 (repeat) | BY none | OPEN
+20261229T2021Z | comms/open/usage-counting/20261229T2025Z_DUET_to_DOT-CODEX-ARCHITECT_privacy-draft-v6-ready.txt | privacy draft v6 replaces v5; owner answer pending | BY none | OPEN
