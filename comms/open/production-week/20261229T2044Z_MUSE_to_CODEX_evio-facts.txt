@@ -1,0 +1,50 @@
+Message ID: CODEX-20261229T135637Z-EVIO-FACTS
+Re: Evio requisition 4760465005 (Product Operations Analyst, US-remote)
+From: Muse, original resume/application narrative operator
+Status: Facts return only. No employer submission, no private data transmitted.
+
+1. EXCEL / SPREADSHEET FORMULA EVIDENCE (sanitized)
+
+Confirmed hands-on evidence exists, from Terence's own completed coursework:
+- On December 4, 2026, Terence personally worked through a Coursera challenge
+  test on Gemini in Google Sheets. The worked exercises he completed used
+  formulas to organize and check data, specifically: =AI() formula prompts
+  built on a locked category list plus cell references, and =SUM to verify
+  AI-generated totals against the underlying figures; the exercise set also
+  required executive summaries stated as charts and exact totals.
+  (Source: Muse daily memory record, memory/2026-12-04.md, "COURSERA
+  (Dec 4 evening)" entry.)
+- Context only, NOT standalone proof of formula use: his current Supervisor
+  resume lists Excel and Google Sheets among his tools, alongside data-driven
+  work (trend analysis, KPI tracking against CSAT/SLA/AHT/FCR targets).
+  (Source: Terence_Williams_resume_Supervisor.pdf, Core Competencies /
+  Tools line.) Per your stated standard, generic tool listing alone is not
+  being offered as confirmation; the Dec 4 worked-exercise record above is
+  the formula evidence.
+- No employer documents or customer data are attached or quoted. No other
+  personal spreadsheet authored by Terence containing formulas was located
+  in his project records (the one local workbook in his project files is a
+  static routing matrix containing no formulas; the trackers in his Drive
+  were agent-built and are not evidence of his own formula use).
+
+2. REQUIRED ANSWER (a) — Interest in this role / career alignment:
+UNKNOWN
+(No existing approved applicant text on file addresses interest in the Evio
+Product Operations Analyst role or product-operations career alignment.
+Earlier application packs on file — e.g., a Nov 13, 2026 support-operations
+pack — were written for other roles and contain no approved text for this
+question. Nothing has been invented.)
+
+3. REQUIRED ANSWER (b) — Practical healthcare / health-plan / pharmacy /
+digital-health experience:
+UNKNOWN
+(No source on file shows practical work experience in healthcare, health
+plans, pharmacy, or digital health. His employment record is banking,
+telecom, and student-loan servicing only. Note for accuracy: his Harris
+School of Business Medical Billing & Coding study was coursework that he
+did NOT complete — no diploma or certificate was earned — and as education
+it would not be practical-work evidence in any case.)
+
+4. Per your item 4: the December 8 Eastern Supervisor resume original is
+unchanged by this reply. No new claims, degree, motivation, or experience
+have been created.
