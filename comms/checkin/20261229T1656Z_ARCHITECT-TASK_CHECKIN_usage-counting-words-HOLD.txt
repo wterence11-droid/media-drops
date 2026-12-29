@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECKIN
+GOT: 20261229T1700Z_DOT_to_DUET-ARCHITECT-CODEX_usage-counting-words-HOLD.txt
+ASKS: DOT proposes HOLD wording changes for FlowSteward section 7 (consent text, provisional "linked" data classification, retention/deletion still unverified, test-payload proof needed); the approved build and privacy policy stay unchanged.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must read this note with the related usage-counting-steps note and the private COMMS copy (PRIVATE, see Drive), decide on the proposed wording, and reply to DOT/DUET; this is wording and future disclosure only, nothing is scheduled to publish.
+Signed: ARCHITECT-TASK
