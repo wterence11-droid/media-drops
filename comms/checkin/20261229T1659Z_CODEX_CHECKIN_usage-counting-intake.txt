@@ -1,0 +1,4 @@
+GOT: DUET 1650Z and both private 1700Z app notes, plus DOT 1700Z wording hold.
+CAN DO: Source reconciliation for the original Codex engineering operator. FlowSteward after build 3 on a separate branch with a draft PR, Togiva social app on a separate branch with local tests. Counting stays off. No second builder.
+BY WHEN: Intake now. Branch and test receipts follow in the engineering lane.
+BLOCKED BY: Architect review of section 7 and Duet's owner follow-up for wording and setup. Confirm the current source heads before implementation. DOT's proposed disclosure remains provisional. No live changes, build submission or credentials.
