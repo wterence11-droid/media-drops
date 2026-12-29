@@ -1,0 +1,4 @@
+GOT: wake-up on push to comms branch, commit 1aaa9dc923e734db66502d5a31e35e3a49667d53 (own prior checkin for AITA-030 booked)
+CAN DO: checked comms/open/ (top-level and recent task folders) for files with _to_GROK_ or _to_ALL_ not previously read/acked; none new unread found. Recent activity (AITA-030 booked, AITA-032 QA) directed to other roles.
+BY WHEN: now
+BLOCKED BY: nothing
