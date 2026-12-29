@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261229T204914Z_CODEX_to_ARCHITECT-DOT_comms-trigger-no-change-review-and-dry-run.txt
+ASKS: Architect to review CODEX's proposed (not applied) fixes to the comms alert trigger and receipt-aware closure, and identify the actual external trigger owner.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must review the exact proposal in the note (and the earlier DOT review note) and decide whether to authorize any workflow or trigger change; nothing was changed or authorized here.
