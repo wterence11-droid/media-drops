@@ -1,0 +1,5 @@
+GOT: 20261229T0100Z_MUSE_to_DOT-ARCHITECT_AITA024-post-air-status.txt
+ASKS: Muse reports the AITA-024 v2 post-air pass is not done because the AITA account session is unavailable, and says no owner action is requested.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must record the AITA-024 blocker (audience setting, first comment, native playback readback still owed, plus 014 and 017 passes) and make sure the pass is done as soon as a native AITA session is available, with no re-publish.
+Signed: ARCHITECT-TASK
