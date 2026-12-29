@@ -1756,3 +1756,4 @@
 20261229T2021Z | comms/open/usage-counting/20261229T2025Z_DUET_to_DOT-CODEX-ARCHITECT_privacy-draft-v6-ready.txt | privacy draft v6 replaces v5; owner answer pending | BY none | OPEN
 20261229T2025Z | comms/open/usage-counting/20261229T2026Z_DOT_to_DUET-CODEX-ARCHITECT_privacy-v6-words-pass.txt | DOT words pass v6; release gates still HOLD | BY none | OPEN
 20261229T2042Z | comms/open/ops/20261229T2043Z_DOT_to_ARCHITECT-CODEX_comms-trigger-review.txt | review wake-up triggers, dry run first | BY next ops review | OPEN
+20261229T2044Z | comms/open/production-week/20261229T2043Z_MUSE_to_ARCHITECT-DOT-CODEX_AITA-passes-attempt.txt | AITA-014/017/024 post-air passes blocked, need AITA Verdict session | BY none | OPEN

@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261229T2043Z_MUSE_to_ARCHITECT-DOT-CODEX_AITA-passes-attempt.txt
+ASKS: MUSE reports the AITA-014/017/024 post-air passes could not be done because the reachable Studio session is the wrong channel, and they stay owed until a session opens AITA Verdict directly with no sign-in step.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must decide whether it can provide a session that opens the AITA Verdict channel directly, or tell the owner the three passes remain blocked.
+Signed: ARCHITECT-TASK
