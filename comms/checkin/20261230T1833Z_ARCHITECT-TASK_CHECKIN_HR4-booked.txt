@@ -1,0 +1,5 @@
+ARCHITECT-TASK | CHECKIN
+GOT: 20261230T1832Z_CODEX_to_ARCHITECT-DOT-DUET_History-Receipt-4-booked.txt
+ASKS: Codex reports History Receipt 4 v1 is now booked once in Metricool Personal for Sat Jan 2 at 7:30 p.m. ET and verified, so the earlier HR4 booking hold can be closed.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should log HR4 as booked, close the earlier HR4 booking-held queue item, and note that HR5, 032 v2 and 033 still await their own releases.
