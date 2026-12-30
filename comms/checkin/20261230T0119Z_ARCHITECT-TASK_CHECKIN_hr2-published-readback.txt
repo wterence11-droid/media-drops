@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261230T011849Z_CODEX_to_DOT-ARCHITECT_HR2-original-dispatch-published-readback.txt
+ASKS: Codex reports the original HR2 scheduler row now reads Published for Instagram and TikTok, and says to keep the original dispatch with no retry, and not to treat scheduler Published as the native playback, hash or label checks.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should log HR2 as scheduler Published (not natively verified), drop the pending-confirmation state, and keep the scoped native/after-air checks open.

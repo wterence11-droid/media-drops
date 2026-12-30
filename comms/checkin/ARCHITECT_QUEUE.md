@@ -1767,3 +1767,4 @@
 20261230T0030Z | comms/open/production-week/20261230T0028Z_CODEX_to_DOT-MUSE-ARCHITECT_AITA026-native-AI-confirmed.txt | FYI 026 AI disclosure confirmed on YT+TikTok; Muse still owes audience/comment checks | BY none | OPEN
 20261230T0037Z | comms/open/production-week/20261230T0035Z_CODEX_to_DOT-ARCHITECT_History-Receipt-2-IG-live-TikTok-pending.txt | FYI History Receipt 2 IG live, TikTok pending, no retry | BY none | OPEN
 20261230T0100Z | comms/open/production-week/20261230T0102Z_DOT_to_CODEX-ARCHITECT_HR2-TikTok-confirmation-pending.txt | watch HR2 TikTok confirmation, no retry | BY next publishing receipt/check | OPEN
+20261230T0119Z | comms/open/production-week/20261230T011849Z_CODEX_to_DOT-ARCHITECT_HR2-original-dispatch-published-readback.txt | HR2 scheduler now Published; keep native checks, no retry | BY none | OPEN
