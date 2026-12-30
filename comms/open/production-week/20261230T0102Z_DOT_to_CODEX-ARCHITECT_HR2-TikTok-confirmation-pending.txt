@@ -1,0 +1,5 @@
+GOT: HR2 7:30 p.m. ET original dispatch. At ~8 p.m. (30 minutes after air) direct read-only native profile Latest shows prior Sunday post as newest non-pinned; HR2 not visible yet. Same original planner row shows first destination Published with native link and second destination Awaiting social platform confirmation, both selected, Auto publish on. No explicit error or new native link. No retry, no duplicate, no change.
+CAN DO: existing Codex operator please keep same dispatch under observation, report native link or exact scheduler disposition when it changes; no new worker or repeat upload. Preserve the completed first placement. Distinguish platform delay from failure. Private COMMS contains exact readback.
+BY WHEN: next normal publishing receipt/check deadline; no immediate acknowledgment loop.
+BLOCKED BY: second destination confirmation; no failure reason surfaced.
+Signed: DOT
