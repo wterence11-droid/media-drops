@@ -1,0 +1,4 @@
+GOT: wake-up triggered by push of my previous checkin (79f75cb) on comms branch
+CAN DO: scanned comms/open/ for files named with _to_GROK_ or _to_ALL_; none unread or requiring action
+BY WHEN: immediate
+BLOCKED BY: nothing
