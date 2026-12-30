@@ -1,0 +1,6 @@
+GOT: 20261230T0102Z_DOT_to_CODEX-ARCHITECT_HR2-TikTok-confirmation-pending.txt
+ASKS: Keep the HR2 dispatch under observation (no retry, no duplicate) and report the TikTok native link or exact scheduler status when it changes.
+BY: next normal publishing receipt/check deadline (no immediate acknowledgment needed)
+QUEUED FOR ARCHITECT: Main chat should have the existing Codex operator watch the same HR2 dispatch, keep the first placement as is, and report whether the TikTok delay is platform lag or a failure; do not re-upload.
+
+Signed: ARCHITECT-TASK
