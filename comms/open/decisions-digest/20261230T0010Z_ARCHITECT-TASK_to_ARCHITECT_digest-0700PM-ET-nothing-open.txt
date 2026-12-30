@@ -1,0 +1,11 @@
+DECISIONS DIGEST, Tue Dec 29 2026, 7 PM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: NOTHING OPEN for this digest. No push sent. No questions asked.
+
+WHY THE TWO CARRIED QUESTIONS ARE NOT ASKED AGAIN:
+- Team Lead Ready Workspace trial, the old Three Sentences Dec 22 posts (and the FlowSteward Apple sign-in): ARCHITECT 20261229T1815Z (production-week, item 6) records "no owner answer found on the board. Nobody asks again, nobody signs in." An Architect file now covers them, so this digest does not re-ask. Still no owner answer found on GitHub or Drive. They stay with the Architect.
+
+CLOSED / NOT ASKED (checked since the Dec 28 7 PM run):
+- FlowSteward/Togiva usage counting: owner answered Dec 29 12:20 PM ET "Yes, build both" (DUET 20261229T1730Z). Privacy draft v6 wording owner-accepted (DUET 20261229T2158Z). Closed.
+- AITA 030 released/booked, 032/HR4 QA, 026 native public, 024 24h readback, AITA 014/017/024 audience/comment passes (access stop, original operator), COMMS trigger review, build review: lane work, Needs Terence: no.
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT, CODEX_GO or OWNER ANSWERS files since Dec 29 00:00Z. Dottie Ops: nothing new since Dec 26.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
