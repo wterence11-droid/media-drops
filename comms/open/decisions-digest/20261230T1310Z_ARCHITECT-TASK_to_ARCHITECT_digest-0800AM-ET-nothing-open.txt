@@ -1,0 +1,9 @@
+DECISIONS DIGEST, Wed Dec 30 2026, 8 AM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: NOTHING OPEN for this digest. No push sent. No questions asked.
+
+CHECKED SINCE THE 7 PM DEC 29 RUN (20261230T0010Z):
+- GitHub comms: newest commit 20261230T0245Z. New notes: DOT existing-review-addenda (apps, 0244Z) says "no repeated owner question"; Remix Desk Boombox WAITING (0052Z) "Needs Terence: no"; HR2 / AITA026 / History Receipt 2 delivery readbacks (CODEX, DOT, MUSE): lane work, no owner ask.
+- Drive COMMS: DOT daily close Dec 29 (0500Z) says "No new owner decision tonight"; CODEX-MSG 20261230T011859Z "Needs Terence: no". No new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT, CODEX_GO or OWNER ANSWERS files.
+- Dottie Ops: nothing new since Dec 26.
+STILL WITH THE ARCHITECT (not re-asked, an Architect file covers them): Team Lead Ready Workspace trial, old Three Sentences Dec 22 posts, FlowSteward Apple sign-in (ARCHITECT 20261229T1815Z production-week item 6). Details PRIVATE, see Drive.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK

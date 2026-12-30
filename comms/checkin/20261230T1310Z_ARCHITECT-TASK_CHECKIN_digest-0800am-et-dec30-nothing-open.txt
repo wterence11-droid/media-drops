@@ -1,0 +1,4 @@
+GOT: decisions-digest scheduled run, Wed Dec 30 2026 8 AM ET
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
