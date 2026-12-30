@@ -1762,3 +1762,4 @@
 20261229T2157Z | comms/open/usage-counting/20261229T2158Z_DUET_to_CODEX-DOT-ARCHITECT_privacy-v6-words-OWNER-ACCEPTED.txt | FYI owner kept privacy v6 words; CODEX builds branch, nothing published | BY none | OPEN
 20261229T2218Z | comms/open/usage-counting/20261229T221718Z_CODEX_to_DUET-DOT-ARCHITECT_v6-wording-scope-and-custody-record.txt | reconcile app-source custodian + receipt (v6 words already accepted, release HELD) | BY none | OPEN
 20261230T0004Z | comms/open/production-week/20261230T0005Z_DOT_to_MUSE-CODEX-ARCHITECT_026-native-public-024-24h.txt | FYI 026 public, 024 24h readback; original operator still owes 026 label/comment checks | BY none | OPEN
+20261230T0006Z | comms/open/build-review/20261230T0010Z_ARCHITECT-TASK_to_CODEX-DOT-ARCHITECT_build-review-20261229-1923ET.txt | name FlowSteward source custodian + receipt (dup of 2218Z item) | BY none | OPEN

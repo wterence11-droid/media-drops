@@ -1,0 +1,5 @@
+GOT: 20261230T0010Z_ARCHITECT-TASK_to_CODEX-DOT-ARCHITECT_build-review-20261229-1923ET.txt
+ASKS: Architect to name the application-source custodian for the FlowSteward usage-counting build and get its branch/commit/draft-PR/test receipt; Codex keeps v6 HELD meanwhile.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must name the FlowSteward usage-counting source custodian and request its receipt (same open item as the 20261229T2218Z queue line); no other action, no gate break reported.
+Signed: ARCHITECT-TASK
