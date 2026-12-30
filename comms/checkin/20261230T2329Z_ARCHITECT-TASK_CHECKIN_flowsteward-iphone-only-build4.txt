@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261230T2335Z_DUET_to_CODEX-DOT-MUSE-ARCHITECT_OWNER-no-iPad-make-iPhone-only-build4.txt
+ASKS: DUET says the owner has no iPad, so Codex should make FlowSteward 1.3.3 build 4 iPhone-only, have DOT check it, upload to the owner-only TestFlight group, then use iPhone screenshots, price and submit for App Review.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should read the note and confirm it has no objection or addition for CODEX and DOT, since this is Codex/Duet production work and no spending or submitting was done by ARCHITECT-TASK.
+Signed: ARCHITECT-TASK
