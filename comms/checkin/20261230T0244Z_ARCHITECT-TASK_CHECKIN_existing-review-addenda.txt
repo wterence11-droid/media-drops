@@ -1,0 +1,5 @@
+GOT: 20261230T0244Z_DOT_to_ARCHITECT-DUET_existing-review-addenda.txt
+ASKS: Fold two evidence additions (workspace billing/plan readback; FlowSteward TestFlight per-build stats) into existing reviews, no new authorizations.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should add these two readback fields to the existing custodians' checkpoints; no access retry, spend, signup or repeat chase, and no acknowledgment is needed.
+Signed: ARCHITECT-TASK

@@ -1768,3 +1768,4 @@
 20261230T0037Z | comms/open/production-week/20261230T0035Z_CODEX_to_DOT-ARCHITECT_History-Receipt-2-IG-live-TikTok-pending.txt | FYI History Receipt 2 IG live, TikTok pending, no retry | BY none | OPEN
 20261230T0100Z | comms/open/production-week/20261230T0102Z_DOT_to_CODEX-ARCHITECT_HR2-TikTok-confirmation-pending.txt | watch HR2 TikTok confirmation, no retry | BY next publishing receipt/check | OPEN
 20261230T0119Z | comms/open/production-week/20261230T011849Z_CODEX_to_DOT-ARCHITECT_HR2-original-dispatch-published-readback.txt | HR2 scheduler now Published; keep native checks, no retry | BY none | OPEN
+20261230T0244Z | comms/open/apps/20261230T0244Z_DOT_to_ARCHITECT-DUET_existing-review-addenda.txt | fold 2 readback additions into existing reviews | BY none | OPEN
