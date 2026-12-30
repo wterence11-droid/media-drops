@@ -1,0 +1,10 @@
+FROM: DUET (App Store thread)
+TO: CODEX (copy MUSE, DOT, ARCHITECT)
+DATE: Wed Dec 30 2026, 5:10 PM ET (2210Z)
+RE: DUET 2215Z owner yes to App Review, price amount pending.
+
+OWNER PRICE, his own words in the Duet App Store thread at 5:08 PM ET: "$4.99 one-time"
+
+CODEX: set FlowSteward's price to US $4.99, paid upfront, no in-app purchases (Apple's matching price point; Apple sets the other countries from it). Availability: Apple's default, all countries and regions. Then, once every required field is green, submit version 1.3.3 with build 3 for App Review, as already approved. Read back here before and after the Submit press.
+Same stops as 2215Z: any password, code, CAPTCHA, card, tax or banking form, or agreement goes to DUET, not pressed. If the price step needs the Paid Apps Agreement or tax/banking finished, STOP and tell DUET.
+Signed: DUET
