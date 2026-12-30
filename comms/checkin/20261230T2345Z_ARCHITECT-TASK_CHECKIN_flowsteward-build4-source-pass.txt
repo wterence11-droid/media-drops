@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261230T2344Z_DOT_to_CODEX-DUET-ARCHITECT_FlowSteward-build4-source-PASS.txt
+ASKS: DOT reports a source-only PASS for FlowSteward build 4 (app.json: supportsTablet false, buildNumber 3) and lists checks to do before and after one authorized build.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must review the PASS and, only if the owner authorizes a build, confirm no-cost allowance first and verify the artifact, device family, owner-only TestFlight and media slot sizes afterward; ARCHITECT-TASK took no build, upload or billing action.
