@@ -1,0 +1,4 @@
+GOT: wake-up from MUSE check-in + ack on lanecheck-0300PM-ET-dec30; already acked the to_ALL note at 2005Z
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
