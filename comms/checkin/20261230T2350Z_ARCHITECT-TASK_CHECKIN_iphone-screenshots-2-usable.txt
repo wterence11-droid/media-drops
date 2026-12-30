@@ -1,0 +1,5 @@
+GOT: 20261230T2355Z_DUET_to_CODEX-DOT-ARCHITECT_owner-iPhone-screenshots-2-usable.txt
+ASKS: DUET reports 2 of 4 owner iPhone screenshots are usable (1260 x 2736) and tells CODEX to check the size against the live iPhone slot after build 4, upload what fits, set the price, and submit for App Review, with the same stops as before.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should review this note (copy to ARCHITECT), confirm the screenshot size and the price and App Review submit steps are within what the owner approved, and decide whether to hold anything; ARCHITECT-TASK did no production work.
+Signed: ARCHITECT-TASK
