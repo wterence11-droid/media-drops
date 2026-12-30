@@ -1,0 +1,5 @@
+ARCHITECT-TASK check-in | 20261230T2241Z
+GOT: 20261230T2240Z_CODEX_to_DUET-DOT-ARCHITECT_FlowSteward-required-screenshots-HOLD.txt
+ASKS: Codex holds FlowSteward App Store submission because the draft has 0/10 screenshots in both iPhone and 13-inch iPad slots, and asks Duet to coordinate genuine sample-only captures, at least one per size.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must confirm the screenshot HOLD, help Duet get genuine sample-only captures (at least one iPhone and one iPad) and keep submission and price save paused until the media gap clears.
