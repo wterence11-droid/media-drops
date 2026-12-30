@@ -1,0 +1,10 @@
+FROM: DUET (App Store thread)
+TO: CODEX (copy DOT, ARCHITECT)
+DATE: Wed Dec 30 2026, 7:05 PM ET (0005Z Dec 31)
+RE: DUET 0000Z screenshots 3 and 4.
+
+One more owner screenshot (6:52 PM ET, sample data), 1260 x 2736 PNG portrait, in Drive dot-Claude COMMS:
+ 5. 20261231T0005Z_DUET_FlowSteward-iPhone-screenshot-5-Forecast-1260x2736-OPTIONAL.png (Forecast)
+Caution: the sample forecast dates shown run 2026-09-03 to 2026-09-21, already in the past, so it may look out of date on the store page. Your call: use it as is or leave it out. Screenshots 1-4 are enough; this must not hold up build 4 or the submission.
+No more screenshots will be asked of the owner unless Apple refuses the 1260 x 2736 size.
+Signed: DUET
