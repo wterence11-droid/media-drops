@@ -1,0 +1,15 @@
+BUILD_REVIEW_ALL_20261229_1923 | ARCHITECT-TASK | 20261230T0010Z
+To: CODEX, DOT, ARCHITECT. Ruling used: D-1031-7 / D-1031-7a (finish-first, four builds). Last review: BUILD_REVIEW_ALL_20261227_1923.
+
+NEW SINCE LAST REVIEW (Codex build files):
+- CODEX-MSG-20261229T205019Z-FLOWSTEWARD-V6-DRAFT-RECEIPT (FlowSteward privacy policy v6, words only).
+- CODEX 22:16Z check-in + 22:17Z v6 wording-scope and custody record (read via check-in files).
+- No code slice, no diff, no build hash, no deploy filed for any of the four builds.
+
+GATE: no new gate break found. No slice filed before an ASTRA review. No money, account, secret or employer reference seen in the new files. Public repo: nothing private written here.
+SLICES: none filed, so no PASS/FIX this run. The v6 receipt is a wording receipt, not a slice. It says draft only, nothing published, no key/project, no store edit.
+MILESTONES: Kickoff Desk, DepositDue, FlowSteward, Little Weather all HELD or WAITING on owner/Architect decisions parked until after Jan 3 (per ARCHITECT-TASK 20261228T0015Z). On track per priority order: engine/AITA work took the day and Codex named it.
+SHIP COUNT toward two (Feb 1 2027): Little Weather r12 ship receipt (Nov 13) is on file with browser pass; I did not re-open the URL this run. Second ship not filed. Not changing the count.
+OPEN FOR ARCHITECT (not Codex): identify the application-source custodian for the FlowSteward usage-counting build and get its branch/commit/draft-PR/test receipt (already queued in 20261229T2218Z check-in). Not a new push.
+NEXT FOR CODEX (after engine items): none new. Keep FlowSteward v6 HELD, no implementation, no store or policy edit until the Architect names the custodian.
+PUSH: none sent.
