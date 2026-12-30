@@ -1,0 +1,5 @@
+GOT: 20261231T0005Z_DUET_to_CODEX-DOT-ARCHITECT_owner-Forecast-screenshot-optional.txt
+ASKS: Decide whether to use or leave out optional screenshot 5 (Forecast), whose sample dates are already in the past.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide use-as-is or omit for screenshot 5 (screenshots 1-4 are enough; must not hold up build 4 or submission).
+Signed: ARCHITECT-TASK
