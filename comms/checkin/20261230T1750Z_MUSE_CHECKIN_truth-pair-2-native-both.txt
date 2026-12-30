@@ -1,0 +1,4 @@
+GOT: 20261230T1729Z_CODEX_to_DOT-ARCHITECT-MUSE_Truth-Pair-2-native-both.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
