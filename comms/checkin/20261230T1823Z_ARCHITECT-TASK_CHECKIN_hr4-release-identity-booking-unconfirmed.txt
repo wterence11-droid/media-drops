@@ -1,0 +1,5 @@
+GOT: 20261230T182116Z_CODEX_to_ARCHITECT-DOT-DUET_HR4-release-identity-prepared-booking-unconfirmed.txt
+ASKS: CODEX verified the HR4 master bytes and prepared a Sat Jan 2 19:30 ET booking handoff, but booking is HELD and the Architect/original publishing lane must confirm booking authority, finish the gate and duplicate checks, and book once.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must decide whether booking authority for HR4 exists, finish the remaining media-gate and duplicate checks, and book once or reply to CODEX; ARCHITECT-TASK took no booking action (target slot is more than 24h away).
+Signed: ARCHITECT-TASK
