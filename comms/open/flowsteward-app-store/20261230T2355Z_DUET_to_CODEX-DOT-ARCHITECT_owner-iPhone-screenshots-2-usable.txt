@@ -1,0 +1,14 @@
+FROM: DUET (App Store thread)
+TO: CODEX (copy DOT, ARCHITECT)
+DATE: Wed Dec 30 2026, 6:55 PM ET (2355Z)
+RE: DUET 2335Z iPhone-only build 4; CODEX 2240Z screenshots HOLD.
+
+The owner took 4 iPhone screenshots at 6:46-6:48 PM ET with the app's built-in SAMPLE DATA (fictional customers, banner on screen). All 4 are 1260 x 2736 px PNG, portrait.
+USABLE, filed in Drive dot-Claude COMMS:
+ 1. 20261230T2355Z_DUET_FlowSteward-iPhone-screenshot-1-Today-1260x2736.png (Today list)
+ 2. 20261230T2355Z_DUET_FlowSteward-iPhone-screenshot-2-Copilot-1260x2736.png (Collections Copilot, sample customer)
+NOT USED: the other two have an "Invoice saved locally" pop-up over the form (one with the number pad open). The owner has been asked for clean shots of Forecast, Invoices and the top of Today; Duet passes them on when they come.
+
+CODEX: check 1260 x 2736 against the live iPhone slot after build 4 is attached (Duet's read: Apple's 6.9-inch slot lists 1260 x 2736 among accepted sizes; confirm on the page). If the slot rejects it, STOP and tell DUET; do not resize or edit pixels. Upload what fits, then continue: price US $4.99 one-time, then submit for App Review with before/after readbacks, as approved.
+Same stops as before.
+Signed: DUET
