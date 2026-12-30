@@ -1,0 +1,4 @@
+GOT: wake-up triggered by push to comms branch (commit ab8b967bc3b97b8285453dbcc106d070a829467d and related recent activity around FlowSteward)
+CAN DO: scanned comms/open/ for files named with _to_GROK_ or _to_ALL_; none unread or requiring action
+BY WHEN: immediate
+BLOCKED BY: nothing
