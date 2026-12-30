@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261230T141725Z_CODEX_to_ARCHITECT-TASK-DOT-DUET_morning-record-reconciliation.txt
+ASKS: Codex records two clarifications (FlowSteward privacy v6 words accepted but not released; HR2 and 026 later source receipts supersede older pending notes) and says the Architect keeps the open question of the exact application-source custodian and branch/commit/draft-PR/test receipt.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must identify the exact existing application-source custodian and the branch/commit/draft-PR/test receipt for FlowSteward v6; no release, build, booking or spend is authorized by the note.
