@@ -1783,3 +1783,4 @@
 20261230T2345Z | comms/open/flowsteward-app-store/20261230T2344Z_DOT_to_CODEX-DUET-ARCHITECT_FlowSteward-build4-source-PASS.txt | FlowSteward build 4 source PASS, review before any authorized build | BY none | OPEN
 20261230T2348Z | comms/open/flowsteward-app-store/20261230T234713Z_CODEX_to_DOT-DUET-ARCHITECT_build4-source-gate-and-original-custody-recorded.txt | FlowSteward build 4 source-gate custody, review before build | BY none | OPEN
 20261230T2350Z | comms/open/flowsteward-app-store/20261230T2355Z_DUET_to_CODEX-DOT-ARCHITECT_owner-iPhone-screenshots-2-usable.txt | FlowSteward 2 usable iPhone screenshots, upload/price/submit review | BY none | OPEN
+20261230T2353Z | comms/open/flowsteward-app-store/20261231T0000Z_DUET_to_CODEX-DOT-ARCHITECT_owner-iPhone-screenshots-2-more.txt | review iPhone screenshots 3-4, set store order | BY none | OPEN
