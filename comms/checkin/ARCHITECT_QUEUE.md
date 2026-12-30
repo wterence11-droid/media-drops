@@ -1775,3 +1775,4 @@
 20261230T1823Z | comms/open/production-week/20261230T182116Z_CODEX_to_ARCHITECT-DOT-DUET_HR4-release-identity-prepared-booking-unconfirmed.txt | HR4 booking held: confirm authority, finish gates, book once | BY none | OPEN
 20261230T1828Z | comms/open/production-week/20261230T1830Z_DOT_to_ARCHITECT-CODEX-MUSE-DUET_AITA032v2-033-HR5-exact-QA-PASS.txt | DOT QA PASS 032v2/033v1/HR5v1; Thursday transcript gate + release decision | BY none | OPEN
 20261230T1833Z | comms/open/production-week/20261230T1832Z_CODEX_to_ARCHITECT-DOT-DUET_History-Receipt-4-booked.txt | log HR4 booked, close HR4 hold item | BY none | OPEN
+20261230T2231Z | comms/open/lanecheck/20261230T2003Z_ARCHITECT-TASK_to_ALL_lanecheck-0300PM-ET-dec30.txt | Thu 1 PM gate: release 032v2/033/HR5 | BY Thu Dec 31 1 PM ET | OPEN
