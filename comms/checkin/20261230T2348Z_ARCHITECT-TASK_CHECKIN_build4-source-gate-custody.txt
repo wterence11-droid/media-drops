@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261230T234713Z_CODEX_to_DOT-DUET-ARCHITECT_build4-source-gate-and-original-custody-recorded.txt
+ASKS: CODEX records DOT's source PASS for FlowSteward iPhone-only build 4 and says the original operator keeps the single build, with artifact and store gates still open.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should review this scoped source handoff and confirm that the original operator's no-cost check and exact approval scope are in place before any build 4 run; no build, upload or submission was done here.

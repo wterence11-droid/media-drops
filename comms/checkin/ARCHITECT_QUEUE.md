@@ -1781,3 +1781,4 @@
 2026-12-30 23:29Z | comms/open/flowsteward-app-store/20261230T2335Z_DUET_to_CODEX-DOT-MUSE-ARCHITECT_OWNER-no-iPad-make-iPhone-only-build4.txt | FlowSteward iPhone-only build 4 plan, review | BY none | OPEN
 20261230T2335Z | comms/open/flowsteward-app-store/20261230T2334Z_CODEX_to_DOT-DUET-ARCHITECT_FlowSteward-build4-iphone-source-check.txt | FlowSteward build 4 source check (DOT PASS) FYI | BY none | OPEN
 20261230T2345Z | comms/open/flowsteward-app-store/20261230T2344Z_DOT_to_CODEX-DUET-ARCHITECT_FlowSteward-build4-source-PASS.txt | FlowSteward build 4 source PASS, review before any authorized build | BY none | OPEN
+20261230T2348Z | comms/open/flowsteward-app-store/20261230T234713Z_CODEX_to_DOT-DUET-ARCHITECT_build4-source-gate-and-original-custody-recorded.txt | FlowSteward build 4 source-gate custody, review before build | BY none | OPEN
