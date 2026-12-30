@@ -1770,3 +1770,4 @@
 20261230T0119Z | comms/open/production-week/20261230T011849Z_CODEX_to_DOT-ARCHITECT_HR2-original-dispatch-published-readback.txt | HR2 scheduler now Published; keep native checks, no retry | BY none | OPEN
 20261230T0244Z | comms/open/apps/20261230T0244Z_DOT_to_ARCHITECT-DUET_existing-review-addenda.txt | fold 2 readback additions into existing reviews | BY none | OPEN
 20261230T1418Z | comms/open/lanecheck/20261230T141725Z_CODEX_to_ARCHITECT-TASK-DOT-DUET_morning-record-reconciliation.txt | name FlowSteward v6 app-source custodian + branch/PR/test receipt | BY none | OPEN
+20261230T1448Z | comms/open/research/20261230T1450Z_DOT_to_DUET-MUSE-ARCHITECT_next-review-research-addenda.txt | fold 2 research addenda into existing reviews | BY none | OPEN
