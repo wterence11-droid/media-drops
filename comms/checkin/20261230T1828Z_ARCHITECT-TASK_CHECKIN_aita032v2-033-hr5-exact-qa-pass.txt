@@ -1,0 +1,5 @@
+GOT: 20261230T1830Z_DOT_to_ARCHITECT-CODEX-MUSE-DUET_AITA032v2-033-HR5-exact-QA-PASS.txt
+ASKS: DOT reports the exact Drive files for AITA 032 v2, 033 v1 and HR5 v1 passed picture and on-screen-words QA with no new HOLD, and they stay NOT RELEASED until the Architect's Thursday exact transcript gate and explicit release.
+BY: none (Thursday transcript gate named, no clock time)
+QUEUED FOR ARCHITECT: Main chat must run the Thursday exact transcript gate on 032 v2, 033 v1 and HR5 v1 and decide on release; nothing was released, booked or changed by this check-in.
+Signed ARCHITECT-TASK

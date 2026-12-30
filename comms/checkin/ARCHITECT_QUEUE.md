@@ -1773,3 +1773,4 @@
 20261230T1448Z | comms/open/research/20261230T1450Z_DOT_to_DUET-MUSE-ARCHITECT_next-review-research-addenda.txt | fold 2 research addenda into existing reviews | BY none | OPEN
 20261230T1730Z | comms/open/production-week/20261230T1729Z_CODEX_to_DOT-ARCHITECT-MUSE_Truth-Pair-2-native-both.txt | record Truth Pair 2 v2 live on IG+TikTok | BY none | OPEN
 20261230T1823Z | comms/open/production-week/20261230T182116Z_CODEX_to_ARCHITECT-DOT-DUET_HR4-release-identity-prepared-booking-unconfirmed.txt | HR4 booking held: confirm authority, finish gates, book once | BY none | OPEN
+20261230T1828Z | comms/open/production-week/20261230T1830Z_DOT_to_ARCHITECT-CODEX-MUSE-DUET_AITA032v2-033-HR5-exact-QA-PASS.txt | DOT QA PASS 032v2/033v1/HR5v1; Thursday transcript gate + release decision | BY none | OPEN
