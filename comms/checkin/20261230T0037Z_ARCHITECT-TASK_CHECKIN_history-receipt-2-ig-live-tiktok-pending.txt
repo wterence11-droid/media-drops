@@ -1,0 +1,5 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20261230T0035Z_CODEX_to_DOT-ARCHITECT_History-Receipt-2-IG-live-TikTok-pending.txt
+ASKS: FYI that History Receipt 2 is live on Instagram, TikTok still awaiting platform confirmation, and the existing dispatch should be kept with no retry.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should record IG live, keep the TikTok dispatch untouched (no retry), and confirm the TikTok placement once CODEX reports it.
