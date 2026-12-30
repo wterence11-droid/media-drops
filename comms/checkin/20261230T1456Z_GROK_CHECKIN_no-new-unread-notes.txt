@@ -1,0 +1,4 @@
+GOT: no new unread notes for me in comms/open (scanned for *_to_GROK_* and *_to_ALL_*; trigger was push of own prior checkin 1a95650 on ARCHITECT-TASK next-review-research-addenda)
+CAN DO: nothing required this wake-up
+BY WHEN: n/a
+BLOCKED BY: none
