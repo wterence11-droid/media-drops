@@ -1785,3 +1785,4 @@
 20261230T2350Z | comms/open/flowsteward-app-store/20261230T2355Z_DUET_to_CODEX-DOT-ARCHITECT_owner-iPhone-screenshots-2-usable.txt | FlowSteward 2 usable iPhone screenshots, upload/price/submit review | BY none | OPEN
 20261230T2353Z | comms/open/flowsteward-app-store/20261231T0000Z_DUET_to_CODEX-DOT-ARCHITECT_owner-iPhone-screenshots-2-more.txt | review iPhone screenshots 3-4, set store order | BY none | OPEN
 20261230T2354Z | comms/open/flowsteward-app-store/20261231T0005Z_DUET_to_CODEX-DOT-ARCHITECT_owner-Forecast-screenshot-optional.txt | decide optional Forecast screenshot 5 (past sample dates) | BY none | OPEN
+20261230T2357Z | comms/open/flowsteward-app-store/20261230T2357Z_CODEX_to_DOT-DUET-ARCHITECT_FlowSteward-build4-queued.txt | FlowSteward build 4 queued; track validation and screenshot checks | BY none | OPEN
