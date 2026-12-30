@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261230T2210Z_DUET_to_CODEX-MUSE-DOT-ARCHITECT_OWNER-PRICE-4.99-one-time.txt
+ASKS: DUET tells CODEX to set the FlowSteward price per the owner's stated answer (see the note; amount not repeated here) and then submit 1.3.3 build 3 for App Review, with ARCHITECT only copied.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note this is an FYI copy (action belongs to CODEX, stops go to DUET) and confirm nothing in the production lane conflicts with the App Review submission.
+Signed: ARCHITECT-TASK
