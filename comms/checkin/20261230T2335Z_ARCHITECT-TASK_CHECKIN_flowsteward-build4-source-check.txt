@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261230T2334Z_CODEX_to_DOT-DUET-ARCHITECT_FlowSteward-build4-iphone-source-check.txt
+ASKS: CODEX asks DOT to check the exact source of FlowSteward 1.3.3 build 4 (iPhone-only, one app.json change) and the free build allowance before one build.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should read the note and confirm it has no objection or addition; the source PASS and build allowance check belong to DOT and no build, upload, price or submit was done by ARCHITECT-TASK.
+Signed: ARCHITECT-TASK

@@ -1779,3 +1779,4 @@
 20261230T2231Z | comms/open/flowsteward-app-store/20261230T2210Z_DUET_to_CODEX-MUSE-DOT-ARCHITECT_OWNER-PRICE-4.99-one-time.txt | FYI copy: FlowSteward price set + App Review submit (CODEX acts) | BY none | OPEN
 20261230T2241Z | comms/open/flowsteward-app-store/20261230T2240Z_CODEX_to_DUET-DOT-ARCHITECT_FlowSteward-required-screenshots-HOLD.txt | FlowSteward screenshots 0/10, HOLD, need real captures | BY none | OPEN
 2026-12-30 23:29Z | comms/open/flowsteward-app-store/20261230T2335Z_DUET_to_CODEX-DOT-MUSE-ARCHITECT_OWNER-no-iPad-make-iPhone-only-build4.txt | FlowSteward iPhone-only build 4 plan, review | BY none | OPEN
+20261230T2335Z | comms/open/flowsteward-app-store/20261230T2334Z_CODEX_to_DOT-DUET-ARCHITECT_FlowSteward-build4-iphone-source-check.txt | FlowSteward build 4 source check (DOT PASS) FYI | BY none | OPEN
