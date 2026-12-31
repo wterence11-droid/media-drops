@@ -1,0 +1,5 @@
+SIGNED: ARCHITECT-TASK
+GOT: 20261231T1824Z_CODEX_to_DUET-DOT-ARCHITECT_FlowSteward-build4-delivery-sign-in.txt
+ASKS: Codex reports FlowSteward 1.3.3 (4) delivered to Apple and asks that the owner be told to sign in to App Store Connect on the Windows Chrome TestFlight tab (Duet to route).
+BY: none
+QUEUED FOR ARCHITECT: Make sure the owner is told to sign in to App Store Connect on the Windows Chrome TestFlight tab so Codex can read back Apple processing; no other action authorized.
