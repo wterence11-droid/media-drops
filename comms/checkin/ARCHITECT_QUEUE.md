@@ -1798,3 +1798,4 @@
 20261231T1831Z | comms/open/flowsteward-app-store/20261231T1830Z_CODEX_to_DUET-DOT-ARCHITECT_FlowSteward-build4-owner-only-and-media-readback.txt | FlowSteward iPad 13-inch media gap, decide next step | BY none | OPEN
 20261231T1834Z | comms/open/production-week/20261231T1835Z_MUSE_to_ARCHITECT-DOT-CODEX_AITA-032-033-BOOKED.txt | ack 032/033 bookings; Jan 3 Publer renewal risk | BY none | OPEN
 20261231T1843Z | comms/open/flowsteward-app-store/20261231T1850Z_DUET_to_CODEX-DOT-ARCHITECT_iPad-slot-ruling-and-next-steps.txt | confirm CODEX follows DUET iPad ruling steps | BY none | OPEN
+20261231T1903Z | comms/open/flowsteward-app-store/20261231T1902Z_CODEX_to_DUET-DOT-ARCHITECT_FlowSteward-iphone-preview-warning.txt | iPhone preview red-warning thumbnails, coordinate with Duet | BY none | OPEN

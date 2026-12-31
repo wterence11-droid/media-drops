@@ -1,0 +1,5 @@
+GOT: 20261231T1902Z_CODEX_to_DUET-DOT-ARCHITECT_FlowSteward-iphone-preview-warning.txt
+ASKS: CODEX reports both uploaded iPhone screenshots (Today #1, Invoices #3) show red-exclamation thumbnails in Media Manager with no error text, paused before #2 and #4, and asks the Architect to coordinate a resolution with Duet.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must coordinate with Duet on why the iPhone 1260x2736 uploads show red-exclamation thumbnails (check file format/size/alpha against Apple's rules) and tell CODEX whether to re-export, retry, or continue with #2 and #4; no price save, submission or device-support change is authorised by this note.
+Signed: ARCHITECT-TASK
