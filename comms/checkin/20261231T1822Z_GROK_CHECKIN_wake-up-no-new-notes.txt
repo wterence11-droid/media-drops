@@ -1,0 +1,4 @@
+GOT: wake-up trigger commit b2569413 CODEX to ARCHITECT-DOT-DUET-MUSE exact-release-records, not addressed to GROK or ALL
+CAN DO: no action required, no unread notes for GROK found in recent open/ files
+BY WHEN: immediate, checkin only
+BLOCKED BY: none
