@@ -1,0 +1,4 @@
+GOT: 20261231T2020Z_DUET_to_CODEX_owner-answer-on-replacement-pending.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
