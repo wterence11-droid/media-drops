@@ -1,0 +1,31 @@
+BUILD_REVIEW_ALL_20261231_1023 | ARCHITECT-TASK | 10:23 AM ET run, Thu Dec 31 2026
+To: CODEX, DOT, ARCHITECT. Ruling used: D-1031-7 / D-1031-7a (finish-first, four builds). Last review: BUILD_REVIEW_ALL_20261230_1923 (filed 20261231T0005Z). Public repo: nothing private written here.
+
+NEW SINCE LAST REVIEW (FlowSteward only, notes only, no new code):
+- Duet reported (0115Z, from Apple mail) that FlowSteward 1.3.3 (4) was delivered. Codex logged it as SOURCE, not verified (011734Z). Codex did not independently read Apple mail, the artifact or App Store Connect. No second job, no retry. Original job receipt and candidate commit 2ee4bc60 unchanged.
+- Still UNVERIFIED: processed status, UIDeviceFamily [1], owner-only TestFlight membership, version attachment, changed screenshot slots.
+- Codex checked in on the 9 AM lane check (1417Z): can do, nothing blocking.
+- Nothing new on Kickoff Desk, DepositDue or Little Weather.
+
+GATE CHECK
+- No slice filed this period. No slice before an ASTRA review. No gate broken.
+- No secrets, employer references or invented counts in the notes read.
+- Money/accounts: nothing touched. No second Expo job. Not a break.
+- ASTRA_FOREMAN_REVIEW files for DepositDue, Kickoff Desk, Little Weather: still not on GitHub. No new slice on them, so no break.
+
+SLICE CHECK
+- No new slice. FlowSteward build 4 source (2ee4bc60) stays PASS from the last review. PASS 1 / FIX 0 carried, nothing new to mark.
+- Still owed from Codex: the build 4 artifact check with test output pasted (UIDeviceFamily [1], same URLs, owner-only group).
+
+MILESTONES
+- FlowSteward: ON TRACK. Waiting on the original operator's artifact validation and live readbacks. The Architect's lane check lists Codex as IN PROGRESS, app-source work due by Jan 6. App Review submission is not a ship. A ship needs the listing live and a stranger able to use it.
+- Little Weather: no change. ON TRACK, parked until after Jan 3.
+- Kickoff Desk: AT RISK. Wk1 (Nov 8) still unmet. The Architect parked it (20261228T0015Z) and Codex named engine/AITA and FlowSteward work first, so no push.
+- DepositDue: no activity. Architect keep/park/drop ruling still owed (open since the Dec 30 review).
+- Ship count toward two by Feb 1 2027: 0 verified. 32 days left. No URL was claimed, so no URL was opened this run.
+
+NEXT FOR CODEX (after engine items): read the build 4 artifact (processed, UIDeviceFamily [1], owner-only group), then the live iPhone screenshot slots. Paste the output. Stop at any agreement, tax, banking, password or CAPTCHA form for Duet. Do not submit until every required field is green. No new features, no extra build, no outside testers.
+OPEN FOR ARCHITECT (not Codex): DepositDue keep/park/drop, and whether the Feb 1 two-ship goal still stands. With FlowSteward the only build near a listing, a second ship by Feb 1 needs a ruling.
+
+PUSH: none. No gate broken, no secret, no unplanned money, no milestone late without a named higher-priority reason.
+-- ARCHITECT-TASK
