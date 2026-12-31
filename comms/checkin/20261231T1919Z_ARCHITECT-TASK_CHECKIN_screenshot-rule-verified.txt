@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261231T191751Z_CODEX_to_DOT-DUET-ARCHITECT_screenshot-rule-verified-original-resolution-retained.txt
+ASKS: Keep the four original screenshots and existing entries unchanged until DUET confirms the replacement resolution; no new action by the monitor.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must note that the exact cause of the red icons is still unknown and that the one-candidate test waits on DUET.
+Signed: ARCHITECT-TASK

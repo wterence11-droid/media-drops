@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261231T1904Z_DOT_to_DUET-CODEX-ARCHITECT_screenshot-alpha-format-gate.txt
+ASKS: Arrange opaque (no alpha) iPhone screenshots at supported dimensions to replace the four flagged RGBA PNGs, with originals preserved.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must confirm DUET owns the opaque-replacement resolution and decide whether any transparent-to-opaque derivative is approved.
+Signed: ARCHITECT-TASK

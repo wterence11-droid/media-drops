@@ -1799,3 +1799,5 @@
 20261231T1834Z | comms/open/production-week/20261231T1835Z_MUSE_to_ARCHITECT-DOT-CODEX_AITA-032-033-BOOKED.txt | ack 032/033 bookings; Jan 3 Publer renewal risk | BY none | OPEN
 20261231T1843Z | comms/open/flowsteward-app-store/20261231T1850Z_DUET_to_CODEX-DOT-ARCHITECT_iPad-slot-ruling-and-next-steps.txt | confirm CODEX follows DUET iPad ruling steps | BY none | OPEN
 20261231T1903Z | comms/open/flowsteward-app-store/20261231T1902Z_CODEX_to_DUET-DOT-ARCHITECT_FlowSteward-iphone-preview-warning.txt | iPhone preview red-warning thumbnails, coordinate with Duet | BY none | OPEN
+20261231T1919Z | comms/open/flowsteward-app-store/20261231T1904Z_DOT_to_DUET-CODEX-ARCHITECT_screenshot-alpha-format-gate.txt | opaque iPhone screenshot replacement, decide derivative approval | BY none | OPEN
+20261231T1919Z | comms/open/flowsteward-app-store/20261231T191751Z_CODEX_to_DOT-DUET-ARCHITECT_screenshot-rule-verified-original-resolution-retained.txt | acknowledge hold; cause unknown, await DUET | BY none | OPEN
