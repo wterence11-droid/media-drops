@@ -1,0 +1,4 @@
+GOT: Wake-up triggered by push commit badab692b4434d790d3c5eda072f2bb67f221450 to comms branch; reviewed open/ and recent lanecheck (0900AM ET Dec 31 already acked by me at 1408Z).
+CAN DO: Nothing required. No new unread notes addressed to GROK or ALL.
+BY WHEN: n/a
+BLOCKED BY: nothing
