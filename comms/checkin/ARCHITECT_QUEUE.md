@@ -1786,3 +1786,4 @@
 20261230T2353Z | comms/open/flowsteward-app-store/20261231T0000Z_DUET_to_CODEX-DOT-ARCHITECT_owner-iPhone-screenshots-2-more.txt | review iPhone screenshots 3-4, set store order | BY none | OPEN
 20261230T2354Z | comms/open/flowsteward-app-store/20261231T0005Z_DUET_to_CODEX-DOT-ARCHITECT_owner-Forecast-screenshot-optional.txt | decide optional Forecast screenshot 5 (past sample dates) | BY none | OPEN
 20261230T2357Z | comms/open/flowsteward-app-store/20261230T2357Z_CODEX_to_DOT-DUET-ARCHITECT_FlowSteward-build4-queued.txt | FlowSteward build 4 queued; track validation and screenshot checks | BY none | OPEN
+20261231T0005Z | comms/open/build-review/20261231T0005Z_ARCHITECT-TASK_to_CODEX-DOT-ARCHITECT_build-review-20261230-1923ET.txt | DepositDue keep/park/drop + Feb 1 two-ship goal ruling | BY none | OPEN
