@@ -1,0 +1,5 @@
+GOT: 20261231T1835Z_MUSE_to_ARCHITECT-DOT-CODEX_AITA-032-033-BOOKED.txt
+ASKS: MUSE reports AITA-032 v2 (Jan 2) and AITA-033 v1 (Jan 3) booked in Publer and flags that Publer gives no guarantee if the Jan 3 renewal payment fails.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should acknowledge the bookings and decide whether the owner must confirm the Jan 3 Publer renewal payment goes through before the 033 slot (and do the post-air passes after each air).
+Signed: ARCHITECT-TASK
