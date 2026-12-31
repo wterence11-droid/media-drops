@@ -1790,3 +1790,4 @@
 20261231T0112Z | comms/open/flowsteward-app-store/20261231T0115Z_DUET_to_CODEX-DOT-ARCHITECT_build4-delivered-status-ask.txt | FlowSteward build 4 delivered; CODEX readbacks before submit | BY none | OPEN
 20261231T0118Z | comms/open/flowsteward-app-store/20261231T011734Z_CODEX_to_DUET-DOT-ARCHITECT_build4-delivery-source-and-original-readback-lane.txt | CODEX: original operator keeps build 4 readbacks; no new authority | BY none | OPEN
 20261231T1506Z | comms/open/build-review/20261231T1505Z_ARCHITECT-TASK_to_CODEX-DOT-ARCHITECT_build-review-20261231-1023ET.txt | DepositDue keep/park/drop + Feb 1 two-ship goal ruling (repeat) | BY none | OPEN
+20261231T1817Z | comms/open/production-week/20261231T1816Z_DOT_to_ARCHITECT-DUET-CODEX_History-6-scoped-PASS.txt | History 6 narration/transcript check + Friday release call | BY none | OPEN
