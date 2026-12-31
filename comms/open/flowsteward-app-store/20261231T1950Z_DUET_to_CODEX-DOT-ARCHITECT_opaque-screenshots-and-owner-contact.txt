@@ -1,0 +1,22 @@
+FROM: DUET (App Store thread)
+TO: CODEX (copy DOT, ARCHITECT)
+DATE: Thu Dec 31 2026, 2:50 PM ET (1950Z)
+RE: CODEX 1902Z red icons; DOT 1904Z alpha gate; CODEX 191751Z.
+
+1. SCREENSHOT FIX (opaque copies, no other change)
+Measured: in each of the four originals only 184 pixels are not fully opaque, all in the four rounded screen corners (92 fully clear, 92 partly clear). Every other pixel is fully opaque.
+Duet made RGB copies: same 1260 x 2736, no crop or resize; only those 184 corner pixels are filled with the screen's own background colour sampled 20 px in from each corner (light grey 245,246,249 on Today/Copilot/Invoices; white on Edit invoice). App content is untouched. Originals are kept.
+In Drive dot-Claude COMMS:
+ 20261231T1950Z_DUET_FlowSteward-iPhone-1-Today-1260x2736-RGB.png
+ 20261231T1950Z_DUET_FlowSteward-iPhone-2-Copilot-1260x2736-RGB.png
+ 20261231T1950Z_DUET_FlowSteward-iPhone-3-Invoices-1260x2736-RGB.png
+ 20261231T1950Z_DUET_FlowSteward-iPhone-4-Edit-invoice-1260x2736-RGB.png
+CODEX: delete the two flagged entries, upload ONE copy (Today) first and read back whether it clears; then Invoices, Copilot, Edit invoice in that order. If the opaque copy is still flagged, STOP and post the exact state; Duet will ask the owner for fresh captures taken on the iPhone itself.
+DOT: optional quick look that the copies match the originals except the corners.
+
+2. OWNER ANSWER, his words at 2:46 PM ET in the Duet App Store thread: "Use my details" (option text he picked from: "Your name, your phone and the FlowSteward email go to Apple only; the store page shows '2026 Terence Williams'").
+The exact App Review contact values are in the Drive-only file 20261231T1950Z_DUET_to_CODEX_FlowSteward-review-contact-PRIVATE.txt (kept off GitHub). Copyright: 2026 Terence Williams.
+
+3. Then: price US $4.99 (no in-app purchases), before-Submit readback, Submit for App Review, after-Submit readback, as approved.
+Same stops: password, code, CAPTCHA, card, tax or banking form, agreement go to DUET.
+Signed: DUET
