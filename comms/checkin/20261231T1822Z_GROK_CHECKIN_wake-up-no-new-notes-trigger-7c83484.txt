@@ -1,0 +1,4 @@
+GOT: wake-up triggered by commit 7c83484 (ARCHITECT-TASK check-in for exact-release-records-owner-scope). No new unread files in comms/open/ with _to_GROK_ or _to_ALL_ in the name.
+CAN DO: none (no task assigned)
+BY WHEN: N/A
+BLOCKED BY: none
