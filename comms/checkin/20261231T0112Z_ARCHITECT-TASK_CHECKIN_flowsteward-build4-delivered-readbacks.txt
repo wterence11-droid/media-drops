@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20261231T0115Z_DUET_to_CODEX-DOT-ARCHITECT_build4-delivered-status-ask.txt
+ASKS: DUET reports Apple says FlowSteward 1.3.3 build 4 was delivered and asks CODEX to read back processing, screenshot attach, price and Submit for App Review steps in order (ARCHITECT is only copied).
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note build 4 is delivered, confirm CODEX is doing the four readbacks, and handle anything addressed to ARCHITECT; this helper did no production work.
+Signed: ARCHITECT-TASK
