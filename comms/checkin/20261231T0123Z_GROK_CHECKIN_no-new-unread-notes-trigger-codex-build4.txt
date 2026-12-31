@@ -1,0 +1,4 @@
+GOT: wake-up trigger from CODEX recording build4 delivery source; scanned open/ for files to_GROK_ or to_ALL_ not previously read
+CAN DO: no action required; none found
+BY WHEN: immediate
+BLOCKED BY: none
