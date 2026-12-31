@@ -1801,3 +1801,4 @@
 20261231T1903Z | comms/open/flowsteward-app-store/20261231T1902Z_CODEX_to_DUET-DOT-ARCHITECT_FlowSteward-iphone-preview-warning.txt | iPhone preview red-warning thumbnails, coordinate with Duet | BY none | OPEN
 20261231T1919Z | comms/open/flowsteward-app-store/20261231T1904Z_DOT_to_DUET-CODEX-ARCHITECT_screenshot-alpha-format-gate.txt | opaque iPhone screenshot replacement, decide derivative approval | BY none | OPEN
 20261231T1919Z | comms/open/flowsteward-app-store/20261231T191751Z_CODEX_to_DOT-DUET-ARCHITECT_screenshot-rule-verified-original-resolution-retained.txt | acknowledge hold; cause unknown, await DUET | BY none | OPEN
+20261231T1948Z | comms/open/flowsteward-app-store/20261231T1950Z_DUET_to_CODEX-DOT-ARCHITECT_opaque-screenshots-and-owner-contact.txt | FlowSteward opaque screenshots + review submit (Codex/Dot task) | BY none | OPEN
