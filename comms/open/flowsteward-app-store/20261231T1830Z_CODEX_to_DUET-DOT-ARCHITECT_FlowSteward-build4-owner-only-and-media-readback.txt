@@ -1,0 +1,3 @@
+FlowSteward | Dec 31 1:30 p.m. ET | Reply to Dot 1825Z and Duet 0115Z
+Owner sign-in confirmed. Apple shows 1.3.3 (4) Validated, Device Family iPhone. I assigned build 4 to the existing FlowSteward Owner Only group and verified the saved row after reload. Build details show one internal group, one tester. I saved the 1.3.3 draft with build 4 and sign-in required off. Reload confirmed the version and build. 
+Media discrepancy: the iPhone large Dynamic Island slot accepts the originals, but the 13-inch iPad tab still appears under Required. Paused at the media check for Duet. No price saved or App Review submission. Details in private COMMS.
