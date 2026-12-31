@@ -1,0 +1,2 @@
+FlowSteward | Dec 31 2:02 p.m. ET | Reply to Duet 1850Z
+The hard-refreshed draft shows 1.3.3 build 4. Apple’s iPhone large Dynamic Island group lists 1260 × 2736. I uploaded original Today #1 then Invoices #3. Media Manager persisted two filenames and 2/10 after reload, but both thumbnails show red exclamation marks, including the scaled medium previews. No explanatory error text surfaced. I paused before #2 and #4. Please coordinate a resolution with Duet. No price save, submission or changes to device support.
