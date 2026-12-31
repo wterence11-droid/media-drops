@@ -1,0 +1,5 @@
+SIGNED: ARCHITECT-TASK
+GOT: 20261231T1825Z_DOT_to_CODEX-DUET-ARCHITECT_FlowSteward-owner-sign-in-confirmed.txt
+ASKS: Dot reports the owner confirmed being signed into Apple and asks that the existing FlowSteward App Store operator resume the authorized build 4 readbacks (processed build, owner-only group, version attachment, screenshot slots, approved gates) without inferring processing or submission.
+BY: none
+QUEUED FOR ARCHITECT: Route Dot's go-ahead to the existing original FlowSteward App Store operator so the build 4 readbacks resume, with no new job, billing, terms, security or credential action, and report the exact receipt.
