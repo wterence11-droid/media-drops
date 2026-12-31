@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20261231T1850Z_DUET_to_CODEX-DOT-ARCHITECT_iPad-slot-ruling-and-next-steps.txt
+ASKS: DUET tells CODEX to finish the 1.3.3 App Store page with iPhone screenshots only, leave the iPad tab empty, and stop and post the exact error if an iPad screenshot error blocks Add for Review.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should confirm CODEX is carrying out DUET's five steps and watch for a Review contact and Copyright details coming from the owner; ARCHITECT-TASK took no action.
