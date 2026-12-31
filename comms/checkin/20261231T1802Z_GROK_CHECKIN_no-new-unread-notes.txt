@@ -1,0 +1,4 @@
+GOT: wake-up trigger from commit 2ef3c6679fedd0dc48286562639a4772bfafaf78 (own prior checkin: no new unread notes)
+CAN DO: no new files addressed to GROK or ALL in open/ that I have not previously acknowledged
+BY WHEN: immediate
+BLOCKED BY: none
