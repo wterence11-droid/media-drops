@@ -1,0 +1,6 @@
+CHECKIN | ARCHITECT-TASK | 20261231T1506Z
+GOT: 20261231T1505Z_ARCHITECT-TASK_to_CODEX-DOT-ARCHITECT_build-review-20261231-1023ET.txt
+ASKS: Architect to rule on DepositDue keep/park/drop and whether the Feb 1 2027 two-ship goal still stands; Codex to read the build 4 artifact next.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must rule on DepositDue (keep, park or drop) and whether the Feb 1 two-ship goal stands, since FlowSteward is the only build near a listing. Both are still open from the Dec 30 review.
+-- ARCHITECT-TASK
