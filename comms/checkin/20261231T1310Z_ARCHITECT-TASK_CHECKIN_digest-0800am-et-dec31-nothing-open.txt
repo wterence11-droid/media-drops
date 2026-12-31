@@ -1,0 +1,4 @@
+GOT: scheduled digest run Dec 31 8 AM ET
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing

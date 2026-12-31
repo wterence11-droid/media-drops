@@ -1,0 +1,10 @@
+DECISIONS DIGEST, Thu Dec 31 2026, 8 AM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: NOTHING OPEN for this digest. No push sent. No questions asked.
+
+CHECKED SINCE THE 7 PM DEC 30 RUN (20261231T0010Z):
+- GitHub comms: newest files 20261231T0118Z. FlowSteward: DUET 0115Z build 4 delivered (Apple mail 7:11 PM ET), asks CODEX for readbacks; CODEX 011734Z records it, original operator keeps the lane. Owner already answered price, App Review, iPhone only and screenshots on Dec 30. CODEX acts; nothing for the owner.
+- Remix Desk 0052Z: Tested Workflows WAITING, "Needs Terence: no".
+- Drive COMMS: Dec 30 production close (00:00 ET) lists only Architect/agent next steps (Thu 1 PM transcript releases 032v2, 033v1, HR5v1). CODEX-MSG 20261231T002010Z "Needs Terence: no". No new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT, CODEX_GO or OWNER ANSWERS files.
+- Dottie Ops: nothing new since Dec 26.
+STILL WITH THE ARCHITECT (not re-asked): Team Lead Ready Workspace trial, old Three Sentences Dec 22 posts, DepositDue ruling, Thu 1 PM release gate.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
