@@ -1,0 +1,4 @@
+GOT: none (wake-up on own previous checkin commit 2494fdde, no new files in comms/open addressed to GROK or ALL that I have not read)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
