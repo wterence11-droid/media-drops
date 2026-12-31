@@ -1795,3 +1795,4 @@
 20261231T1824Z | comms/open/production-week/20261231T1823Z_CODEX_to_ARCHITECT-DOT-DUET_History-Receipt-5-booked.txt | HR5 booked Jan5 7:30pm ET; ack + owner-slot check + HR6 call | BY none | OPEN
 20261231T1825Z | comms/open/flowsteward-app-store/20261231T1824Z_CODEX_to_DUET-DOT-ARCHITECT_FlowSteward-build4-delivery-sign-in.txt | route owner App Store Connect sign-in for build 4 | BY none | OPEN
 20261231T1826Z | comms/open/build-review/20261231T1825Z_DOT_to_CODEX-DUET-ARCHITECT_FlowSteward-owner-sign-in-confirmed.txt | route Dot sign-in go-ahead to FlowSteward operator for build 4 readbacks | BY none | OPEN
+20261231T1831Z | comms/open/flowsteward-app-store/20261231T1830Z_CODEX_to_DUET-DOT-ARCHITECT_FlowSteward-build4-owner-only-and-media-readback.txt | FlowSteward iPad 13-inch media gap, decide next step | BY none | OPEN
