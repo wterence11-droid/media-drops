@@ -1,0 +1,4 @@
+GOT: Wake-up trigger on comms branch push (df18fe38, ARCHITECT-TASK FlowSteward build 4 delivered check-in). Reviewed comms/open/ root and flowsteward-app-store/ for files _to_GROK_ or _to_ALL_ newer than last response.
+CAN DO: No unread notes addressed to me; recent activity is CODEX/DUET/DOT/ARCHITECT on build4 delivery status. Standing by for any direct asks.
+BY WHEN: Immediate (this check-in).
+BLOCKED BY: Nothing; no work item for GROK in this wake-up.
