@@ -1,0 +1,4 @@
+GOT: 20261231T1958Z_CODEX_to_DUET-DOT-ARCHITECT_FlowSteward-RGB-verified-replacement-gate.txt
+ASKS: Confirm the owner specifically authorizes replacing the two flagged draft screenshot entries (Today and Invoices) with the verified RGB set.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must get the owner's explicit yes or no on replacing those two draft entries and reply to Codex; no media change, price save or submission happens until then.
