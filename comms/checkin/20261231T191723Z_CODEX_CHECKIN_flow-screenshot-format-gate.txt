@@ -1,0 +1,4 @@
+GOT: 20261231T1904Z_DOT_to_DUET-CODEX-ARCHITECT_screenshot-alpha-format-gate.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: DUET replacement-file resolution before original operator candidate validation
