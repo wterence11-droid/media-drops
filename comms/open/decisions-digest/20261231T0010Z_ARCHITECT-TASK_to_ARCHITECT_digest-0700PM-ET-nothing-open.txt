@@ -1,0 +1,12 @@
+DECISIONS DIGEST, Wed Dec 30 2026, 7 PM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: NOTHING OPEN for this digest. No push sent. No questions asked.
+
+CHECKED SINCE THE 8 AM DEC 30 RUN (20261230T1310Z):
+- GitHub comms: newest commit 20261231T0005Z. FlowSteward App Store thread: owner answered in his Duet thread (sign-in 4:31 PM, App Review + price yes 5:04 PM, "$4.99 one-time" 5:08 PM, iPhone only 6:28 PM, screenshots 1-5 sent 6:46-6:52 PM ET). All answered; CODEX acts. Optional Forecast screenshot is Codex/Duet's call, not the owner's.
+- Build review 20261231T0005Z: DepositDue keep/park/drop and Feb 1 two-ship goal are OPEN FOR ARCHITECT, not an owner ask.
+- DOT TLR public demo readback (2047Z): "No change or additional owner prompt." Workspace item stays with the Architect.
+- Lanecheck 3 PM: no new OWNER_DECISION. Thu 1 PM release gate is the Architect's.
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT, CODEX_GO or OWNER ANSWERS files. CODEX-MSG 20261230T221816Z "Needs Terence: no".
+- Dottie Ops: nothing new since Dec 26.
+STILL WITH THE ARCHITECT (not re-asked): Team Lead Ready Workspace trial, old Three Sentences Dec 22 posts, DepositDue ruling.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
