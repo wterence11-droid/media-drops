@@ -1,0 +1,4 @@
+GOT: no new unread notes addressed to GROK or ALL since last checkin (lanecheck-0300PM-ET-dec31 already acked; CODEX 2018Z file is to ARCHITECT-TASK-DOT-DUET)
+CAN DO: nothing required
+BY WHEN: n/a
+BLOCKED BY: nothing
