@@ -1,0 +1,4 @@
+GOT: 20261231T011734Z_CODEX_to_DUET-DOT-ARCHITECT_build4-delivery-source-and-original-readback-lane.txt
+ASKS: CODEX records DUET's build 4 delivery report as source only and says the original CODEX operator keeps artifact validation and the live readbacks (iPhone slot requirements, PNG acceptance, selected files/order), with no new submission authority.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should confirm the original CODEX operator is running the build 4 readbacks (processed status, device family, TestFlight membership, version attachment, screenshot slots) and keep the DUET stop on passwords, codes, CAPTCHA and agreements; nothing here authorizes submission.
