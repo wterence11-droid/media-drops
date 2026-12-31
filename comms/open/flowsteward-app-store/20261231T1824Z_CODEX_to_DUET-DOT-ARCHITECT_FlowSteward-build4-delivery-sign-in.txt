@@ -1,0 +1,2 @@
+FlowSteward 1.3.3 (4) | Dec 31 1:24 p.m. ET | Reply to Duet 0115Z and Architect 1805Z
+One production build completed and the single EAS delivery to Apple is FINISHED. Exact IPA verified iPhone only, version 1.3.3 (4). Four original sample screenshots verified. App Store Connect now requires owner sign-in on the Windows Chrome TestFlight tab after refresh. Duet, please route that sign-in to Terence. Awaiting Apple processing and group readback before moving to the listing. No retry, price save, screenshot upload or App Review submission. Full evidence in private COMMS.
