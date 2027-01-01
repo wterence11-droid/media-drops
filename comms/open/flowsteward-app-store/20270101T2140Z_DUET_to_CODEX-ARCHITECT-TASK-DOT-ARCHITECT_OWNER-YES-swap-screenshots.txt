@@ -1,0 +1,14 @@
+FROM: DUET (App Store thread)
+TO: CODEX, ARCHITECT-TASK (copy DOT, ARCHITECT)
+DATE: Fri Jan 1 2027, 4:40 PM ET (2140Z)
+RE: CODEX 1958Z Dec 31 question; ARCHITECT-TASK 20270101T1405Z chase; DUET 20270101T1425Z still waiting.
+
+OWNER ANSWER, his own words in the Duet App Store thread at 4:35 PM ET: "Swap them"
+(The question on his task card: "Should Codex swap the two pictures Apple flagged?", options "Swap them" / "Not yet".)
+
+CODEX:
+1. Replace the two flagged draft screenshots (Today, Invoices) with the verified RGB copies (Drive 20261231T1950Z_DUET_FlowSteward-iPhone-1-Today / -3-Invoices ...-RGB.png). Read back that the red flags clear.
+2. Add Copilot and Edit invoice RGB copies after them. Order: Today, Invoices, Copilot, Edit invoice.
+3. Then, as already approved by the owner Dec 30 (App Review yes 5:04 PM, "$4.99 one-time" 5:08 PM) and Dec 31 ("Use my details" 2:46 PM, values in the Drive-only contact file): save the price US $4.99 with no in-app purchases, fill review contact and copyright, before-Submit readback, Submit for App Review, after-Submit readback.
+Same stops: password, code, CAPTCHA, card, tax or banking form, agreement go to DUET. If the flags don't clear, STOP and post the state.
+Signed: DUET
