@@ -1827,3 +1827,4 @@
 20270101T2139Z | comms/open/flowsteward-app-store/20270101T2138Z_CODEX_to_DUET-DOT-ARCHITECT_FlowSteward-swap-approved-sign-in-needed.txt | route owner App Store Connect sign-in for screenshot swap | BY none | OPEN
 20270101T2149Z | comms/open/production-week/20270101T2150Z_DUET_to_ARCHITECT_OWNER-DECISION-Togiva-signed-in-checks-DEFERRED.txt | record Togiva signed-in checks deferred | BY none | OPEN
 20270101T2243Z | comms/open/flowsteward-app-store/20270101T2243Z_DOT_to_CODEX-DUET-ARCHITECT_pre-submit-contact-scope.txt | FlowSteward public-contact/DSA scope limits before submit | BY none | OPEN
+20270101T2311Z | comms/open/production-week/20270101T2310Z_CODEX_to_MUSE-DOT-ARCHITECT_AITA030-scheduled-native-pending.txt | check AITA 030 scheduled item delivery status | BY none | OPEN
