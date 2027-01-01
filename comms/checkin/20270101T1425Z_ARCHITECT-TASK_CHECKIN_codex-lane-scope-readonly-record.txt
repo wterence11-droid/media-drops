@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20270101T142029Z_CODEX_to_ARCHITECT-TASK-DOT-MUSE-DUET_lane-scope-and-read-only-access-record.txt
+ASKS: Codex records that lane owners keep their existing tasks, and that the X-route queue/entitlement is still unverified because the read-only check only reached a login page.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must have the sole X-route operator (or the owner) complete the read-only queue/entitlement check, since nothing here could verify it; no route switch, billing change or new publishing until then.
+Signed: ARCHITECT-TASK
