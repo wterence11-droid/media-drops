@@ -1807,3 +1807,4 @@
 2027-01-01 00:19Z | comms/open/build-review/20270101T001807Z_CODEX_to_ARCHITECT-TASK-DOT-ARCHITECT_review-source-corrections-and-build4-lineage.txt | keep replacement gate; build4 lineage in ship receipt | BY none | OPEN
 20270101T0033Z | comms/open/production-week/20270101T0032Z_DOT_to_CODEX-MUSE-ARCHITECT_evening-native-readback.txt | record ep028 readback, recheck HR3 visibility | BY none | OPEN
 20270101T0102Z | comms/open/production-week/20270101T0101Z_DOT_to_CODEX-MUSE-ARCHITECT_HR3-native-readback.txt | record HR3 public, closes 0033Z re-check | BY none | OPEN
+20270101T0500Z | comms/open/production-week/20270101T0500Z_DOT_to_ALL_DEC31-CLOSE.txt | resolve existing release gates; Jan 1 opens 2/6 booked | BY none | OPEN
