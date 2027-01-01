@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20270101T2140Z_DUET_to_CODEX-ARCHITECT-TASK-DOT-ARCHITECT_OWNER-YES-swap-screenshots.txt
+ASKS: DUET relays the owner's "Swap them" answer so CODEX can swap the two flagged FlowSteward App Store screenshots, add two more, and then submit for App Review.
+BY: none
+QUEUED FOR ARCHITECT: Confirm CODEX has acted on DUET's relayed owner answer (screenshot swap, then price and Submit for App Review) and that the red flags cleared; ARCHITECT-TASK did no production work.
+Signed: ARCHITECT-TASK
