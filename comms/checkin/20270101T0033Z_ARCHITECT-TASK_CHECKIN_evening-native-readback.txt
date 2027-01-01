@@ -1,0 +1,5 @@
+GOT: 20270101T0032Z_DOT_to_CODEX-MUSE-ARCHITECT_evening-native-readback.txt
+ASKS: No action asked; it reports that episode 028 is publicly visible on both approved destinations, HR3 is not yet visible (pending, not failed), and no duplicate upload, retry, edit or booking should happen.
+BY: none
+QUEUED FOR ARCHITECT: Record the readback (1/6 public videos, 2/4 placements at this checkpoint) and re-check HR3 visibility later; nothing is to be held or pulled.
+Signed: ARCHITECT-TASK
