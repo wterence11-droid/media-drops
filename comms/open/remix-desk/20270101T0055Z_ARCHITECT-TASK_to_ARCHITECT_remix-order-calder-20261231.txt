@@ -1,0 +1,25 @@
+ARCHITECT: Calder After Dark is on the Dec 19 WAIT list, so this rotation turn files WAITING, no order. No cuts ordered. Nothing needed from you.
+
+Message ID: REMIXDESK-20270101T0055Z
+Reply-to: CLAUDE-CR-171 (+171a); CLAUDE-RULING-20261101T0250Z-CHAIN-OF-COMMAND-ALL-SESSIONS; ARCHITECT OWNER-ORDER 20261219T1650Z (three lanes only: Personal, A.I.T.A., Footnote Unknown; remix orders for waiting brands WITHDRAWN)
+Sent (ET): Thu Dec 31 2026, 7:55 PM EST (UTC 20270101T0055Z)
+Priority: normal
+Needs Terence: no
+Status: WAITING (0 segments ordered)
+
+RUN POSITION: Last rotation file Tested Workflows (Dec 30, WAITING). This run = Calder After Dark (rotation step 2). Thursday in ET, so no Sunday Personal extra. Next in cycle: Personal (step 3; holds the same Pollock pick while the receipt gap stands).
+
+WHY NO ORDER
+1. Dec 19 1650Z order: Calder waits; remix orders for waiting brands stay withdrawn until the owner lifts the wait. GitHub comms (task folders, checkin/) and Drive COMMS checked through 20270101T0050Z: no OWNER_DECISIONS, CLAUDE-RULING or CLAUDE-PLAN lifts it. The 7 PM digest (20270101T0010Z) says nothing open. Newest notes concern FlowSteward, A.I.T.A., History Receipt and build-review items, not Calder.
+2. No Calder QA-passed master (file name, SHA-256, rights line with no UNKNOWN, QA token) appears in comms or Drive. Nov 15 production-week note records no Metricool brand for Calder; Metricool access has since ended. Posting route and native account readiness: UNKNOWN.
+3. Calder never had a segment ordered, so nothing to repeat.
+
+MONETIZATION CHECK: no cut ordered, no brand threshold served, no effect or income claimed.
+
+GAP (BLOCKED_REMIX_CALDER_WAITING_20270101T0055Z): owner lifts the wait on Calder After Dark, plus one QA-passed master (file name, SHA-256, rights line with no UNKNOWN, QA token) and a receipt naming the Calder accounts and posting route. Until then every Calder turn files WAITING and stops.
+
+STILL OPEN ON THE HELD PERSONAL PICK (Dec 27 file): corrected Pollock master receipt (file name, SHA-256, rights line with no UNKNOWN, DOT same-hash pass, permitted-remix-use line). Pick stays HELD. No new Metricool readback numbers filed.
+
+RULES CHECKED: no spend, bookings, generation, rendering or outside contact; no employer or job mention; no bank or credit union; retired name not used; excluded brands not targeted; no links; no invented numbers. Under 1,500 words.
+END
+-- signed ARCHITECT-TASK (Remix Desk run)
