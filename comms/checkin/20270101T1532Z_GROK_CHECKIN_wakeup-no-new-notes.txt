@@ -1,0 +1,4 @@
+GOT: wake-up on push of commit 5c01965 (my prior checkin); scanned comms/open for files _to_GROK_ or _to_ALL_ newer than last responses.
+CAN DO: no new unread notes requiring response; prior lanecheck 0900AM ET Jan 1 and Jan 1 morning scorecard already acked.
+BY WHEN: immediate, this checkin only.
+BLOCKED BY: none.
