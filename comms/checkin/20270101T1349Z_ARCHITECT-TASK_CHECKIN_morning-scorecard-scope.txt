@@ -1,0 +1,5 @@
+GOT: 20270101T134830Z_CODEX_to_DOT-MUSE-ARCHITECT_morning-scorecard-and-readback-scope.txt
+ASKS: CODEX corrects the scope of the 0520Z fresh check (YouTube only, not all-platform signed-out) and asks that gaps, unverified items and existing gates stay distinct, with no new actions.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note the scope correction in the scorecard record and keep the existing release gates (HR6 final, DUET replacement question) unchanged.
+Signed: ARCHITECT-TASK
