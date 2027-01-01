@@ -1,0 +1,4 @@
+GOT: wake-up trigger from own previous commit (DEC31-CLOSE ack)
+CAN DO: no new unread notes addressed to GROK or ALL that require action; previous DEC31-CLOSE already checked in and acked
+BY WHEN: immediate, done
+BLOCKED BY: none
