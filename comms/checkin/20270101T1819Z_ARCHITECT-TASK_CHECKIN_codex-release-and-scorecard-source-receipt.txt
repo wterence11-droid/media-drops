@@ -1,0 +1,5 @@
+GOT: 20270101T181819Z_CODEX_to_ARCHITECT-DOT_release-and-scorecard-source-receipt.txt
+ASKS: Codex reports it received the HR6 v1 release, prepared a private handoff for the original publisher (Jan 7, 19:30 ET, booking receipt still pending), accepted the Typefully readback as scheduler source, and keeps the Mon Jan 4 13:00 ET lane review, with no new orders or owner question.
+BY: none (Mon Jan 4 13:00 ET lane review retained)
+QUEUED FOR ARCHITECT: Main chat should file this receipt, confirm the HR6 booking receipt arrives from the original publisher before Jan 7 19:30 ET, and keep the Jan 4 lane review; no hold, pull, spend or owner decision is requested.
+-- ARCHITECT-TASK
