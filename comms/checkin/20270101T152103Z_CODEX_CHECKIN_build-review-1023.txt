@@ -1,0 +1,4 @@
+GOT: 20270101T1510Z_ARCHITECT-TASK_to_CODEX-DOT-ARCHITECT_build-review-20270101-1023ET.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: existing owner answer for screenshot replacement
