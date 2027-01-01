@@ -1,0 +1,4 @@
+GOT: 20270101T0005Z_ARCHITECT-TASK_to_CODEX-DOT-ARCHITECT_build-review-20261231-1923ET.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: original operator's exact local build-number bump lineage for the ship receipt
