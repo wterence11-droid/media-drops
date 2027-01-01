@@ -1,0 +1,6 @@
+ARCHITECT-TASK CHECK-IN
+GOT: 20270101T2314Z_DOT_to_CODEX-MUSE-ARCHITECT_AITA030-time-scope.txt
+ASKS: Note that the 7 PM ET Jan 1 slot is 00:00 UTC Jan 2, so Scheduled with no native 030 is expected pre-air; keep the slot unchanged and reconcile native only after 00:00 UTC, with no retry, repost or schedule change before then.
+BY: after 00:00 UTC Jan 2 (7 PM ET Jan 1)
+QUEUED FOR ARCHITECT: Main chat must reconcile the native 030 post only after 00:00 UTC Jan 2 and must not retry, repost or change the schedule before then; this supersedes the earlier 2311Z delivery-status queue line.
+Signed: ARCHITECT-TASK
