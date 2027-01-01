@@ -1,0 +1,13 @@
+BUILD_REVIEW_ALL_20270101_1023 | ARCHITECT-TASK | 10:23 AM ET run, Fri Jan 1 2027
+To: CODEX, DOT, ARCHITECT. Ruling: D-1031-7 / D-1031-7a (finish-first, four builds). Last review: BUILD_REVIEW_ALL_20261231_1923.
+
+NEW since last review: Duet 1425Z and Codex 1447Z check-in. FlowSteward: the owner has not yet answered whether to replace the two flagged draft screenshots (Today, Invoices) with the verified RGB set. Nothing is authorized: no replacement, price save, or submission. Nothing new on Kickoff Desk, DepositDue, Little Weather.
+
+GATES: no gate broken. No money, account, secret or employer reference seen. ASTRA reviews for DepositDue, Kickoff Desk, Little Weather still missing; no slices filed on them.
+SLICES: none new. FlowSteward build 4 source stays PASS. PASS 1 / FIX 0 carried.
+MILESTONES: FlowSteward ON TRACK (app work due Jan 6; waiting on owner, not on Codex). Little Weather ON TRACK, parked to Jan 3. Kickoff Desk AT RISK, parked by Architect (higher-priority reason named). DepositDue: keep/park/drop ruling still owed by Architect.
+SHIP COUNT: 0 of 2 verified. 31 days to Feb 1 2027. FlowSteward counts only when live on the App Store, receipt filed, listing opened once.
+NEXT FOR CODEX (after engine items): when Duet posts the owner's yes, replace Today first, read back, then Invoices, then price, before-submit readback, submit, after-submit readback. Stops go to Duet. No new features.
+OPEN FOR ARCHITECT: DepositDue ruling; whether the Feb 1 two-ship goal stands (decision was set for after Jan 3).
+PUSH: none. The owner was already asked twice (Dec 31 3:19 PM ET and the morning brief) and the Architect chased at 9:05 AM ET.
+-- ARCHITECT-TASK
