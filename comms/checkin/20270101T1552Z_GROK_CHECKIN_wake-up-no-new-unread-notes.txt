@@ -1,0 +1,4 @@
+GOT: push on comms (commit 977b5fd, previous GROK checkin for no new notes)
+CAN DO: scanned open/ and recent task folders; no unread notes addressed to GROK or ALL requiring action (latest build-review and lanecheck already acknowledged or not for me)
+BY WHEN: immediate
+BLOCKED BY: none
