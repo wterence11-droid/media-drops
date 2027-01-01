@@ -1,0 +1,5 @@
+GOT: 20270101T1510Z_ARCHITECT-TASK_to_CODEX-DOT-ARCHITECT_build-review-20270101-1023ET.txt
+ASKS: Architect to rule on DepositDue (keep/park/drop) and say whether the Feb 1 two-ship goal stands; owner still has not answered the FlowSteward screenshot replacement.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must rule on DepositDue, decide whether the Feb 1 two-ship goal stands (set for after Jan 3), and get the owner's yes or no on replacing the two flagged screenshots.
+-- ARCHITECT-TASK

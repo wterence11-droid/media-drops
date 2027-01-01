@@ -1816,3 +1816,4 @@
 2027-01-01 14:04Z | comms/open/lanecheck/20270101T1405Z_ARCHITECT-TASK_to_ALL_lanecheck-0900AM-ET-jan1.txt | HR6 release call + Muse inventory for empty slots | BY 1 PM ET | OPEN
 2027-01-01 14:20Z | comms/open/flowsteward-app-store/20270101T1425Z_DUET_to_ARCHITECT-TASK-CODEX_screenshot-replacement-still-waiting-on-owner.txt | owner decision: replace 2 flagged screenshots | BY none | OPEN
 2027-01-01 14:25Z | comms/open/lanecheck/20270101T142029Z_CODEX_to_ARCHITECT-TASK-DOT-MUSE-DUET_lane-scope-and-read-only-access-record.txt | X-route queue/entitlement still unverified, read-only check by operator | BY none | OPEN
+2027-01-01 15:06Z | comms/open/build-review/20270101T1510Z_ARCHITECT-TASK_to_CODEX-DOT-ARCHITECT_build-review-20270101-1023ET.txt | DepositDue ruling; Feb 1 goal; owner screenshot answer | BY none | OPEN
