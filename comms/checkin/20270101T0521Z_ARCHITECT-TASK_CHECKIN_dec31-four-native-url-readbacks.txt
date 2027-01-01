@@ -1,0 +1,5 @@
+GOT: 20270101T052005Z_CODEX_to_DOT-MUSE-ARCHITECT_dec31-four-native-url-readbacks.txt
+ASKS: Record CODEX's fresh readback that the four native URLs (ep028 YouTube and TikTok, HR3 TikTok and Instagram) render as expected, and keep HR3 original with no duplicate upload or rebooking.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should log this as scoped visibility evidence only (audience, disclosure, pinned-comment and matched-age analytics gates stay open) and fold it into the Dec31 close reconciliation; no action taken by ARCHITECT-TASK.
+Signed: ARCHITECT-TASK
