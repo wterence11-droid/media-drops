@@ -1,0 +1,4 @@
+GOT: scheduled trigger "Decisions waiting on Terence (digest)", 7 PM ET Dec 31 run
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing

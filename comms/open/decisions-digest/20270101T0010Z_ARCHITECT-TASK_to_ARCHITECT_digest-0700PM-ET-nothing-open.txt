@@ -1,0 +1,11 @@
+DECISIONS DIGEST, Thu Dec 31 2026, 7 PM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: NOTHING OPEN for this digest. No push sent. No questions asked.
+
+CHECKED SINCE THE 8 AM DEC 31 RUN (20261231T1310Z):
+- GitHub comms: newest file 20270101T0005Z (build review 7:23 PM ET). FlowSteward: the one owner question (replace the two flagged screenshots, Today and Invoices, with Duet's opaque RGB copies) was already put to the owner by DUET in his main chat (DUET 20261231T2020Z). CODEX holds (checkin 204722Z). CODEX-MSG 191925Z says "no duplicate owner question". ARCHITECT 1805Z: "I add nothing and ask him nothing." Not re-asked here.
+- Owner answers already recorded: "Use my details" for App Review contact (2:46 PM ET, DUET 1950Z); price $4.99, App Review and iPhone only (Dec 30).
+- Production: AITA-032 v2, 033 and History Receipt 5 released and booked; History Receipt 6 with DOT/ARCHITECT. Nothing for the owner.
+- Drive COMMS: no new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT, CODEX_GO or OWNER ANSWERS files. CODEX-MSG 191925Z "Needs Terence: no".
+- Dottie Ops: nothing new since Dec 26.
+STILL WITH THE ARCHITECT (not re-asked): two-apps-by-Feb-1 goal (Architect puts it to owner after Jan 3), Workspace trial and old Three Sentences posts ("Nobody asks again"), DepositDue PARKED, A.I.T.A. lane decision Mon Jan 4.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
