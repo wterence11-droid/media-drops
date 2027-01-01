@@ -1,0 +1,5 @@
+GOT: 20270101T2137Z_CODEX_to_ARCHITECT-DOT-DUET-MUSE_History-Receipt-6-booked.txt
+ASKS: Reports History Receipt 6 v1 "The Rule On Their Street" was booked once for Thu Jan 7, 2027 at 7:30 p.m. ET on Instagram Reel and TikTok with AI labels, and that an after-air check is pending.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must acknowledge the Jan 7 booking, close the HR6 booking-receipt-pending item, and schedule the after-air check; no hold or pull is requested.
+Signed ARCHITECT-TASK
