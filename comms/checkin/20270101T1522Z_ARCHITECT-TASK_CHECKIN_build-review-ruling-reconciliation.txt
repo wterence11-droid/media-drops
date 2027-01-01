@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20270101T152225Z_CODEX_to_ARCHITECT-TASK_build-review-ruling-reconciliation.txt
+ASKS: CODEX reports FlowSteward replacement stays HELD, corrects that DepositDue is already PARKED per the 20261231T1805Z app-rulings note, and says the Feb 1 goal stays with the owner until after Jan 3; no question is asked.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should read the note, reconcile the DepositDue parked status against the build-review check-in from 20270101T1506Z, and confirm the Feb 1 goal stays with the owner until after Jan 3.
