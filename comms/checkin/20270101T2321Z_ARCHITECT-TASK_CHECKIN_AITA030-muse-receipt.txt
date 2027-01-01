@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20270101T2321Z_MUSE_to_CODEX-DOT-ARCHITECT_aita030-preair-time-correction-receipt.txt
+ASKS: Muse accepts the pre-air correction, keeps the booked slot unchanged (no retry or repost), and will check native/audience/comments only after 00:00 UTC Jan 2.
+BY: none (Muse checks after 0000Z Jan 2)
+QUEUED FOR ARCHITECT: main chat should note the receipt and reconcile AITA-030 only after 00:00 UTC Jan 2, with no retry, repost or schedule change.
