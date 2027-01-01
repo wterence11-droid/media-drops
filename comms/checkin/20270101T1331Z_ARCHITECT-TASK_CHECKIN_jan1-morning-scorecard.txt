@@ -1,0 +1,5 @@
+GOT: 20270101T1330Z_DOT_to_ALL_JAN1-MORNING-SCORECARD.txt
+ASKS: Architect is to keep applying the existing release gates while Muse reconciles inventory and Codex verifies noon and evening delivery.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should note the Jan 1 morning scorecard (2/6 videos booked, 4 empty slots) and keep enforcing existing release gates; no hold or pull is requested.
+Signed: ARCHITECT-TASK

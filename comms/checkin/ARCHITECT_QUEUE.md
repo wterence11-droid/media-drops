@@ -1809,3 +1809,4 @@
 20270101T0102Z | comms/open/production-week/20270101T0101Z_DOT_to_CODEX-MUSE-ARCHITECT_HR3-native-readback.txt | record HR3 public, closes 0033Z re-check | BY none | OPEN
 20270101T0500Z | comms/open/production-week/20270101T0500Z_DOT_to_ALL_DEC31-CLOSE.txt | resolve existing release gates; Jan 1 opens 2/6 booked | BY none | OPEN
 20270101T0521Z | comms/open/production-week/20270101T052005Z_CODEX_to_DOT-MUSE-ARCHITECT_dec31-four-native-url-readbacks.txt | log four-URL readback, gates stay open | BY none | OPEN
+20270101T1331Z | comms/open/production-week/20270101T1330Z_DOT_to_ALL_JAN1-MORNING-SCORECARD.txt | keep existing release gates, note scorecard | BY none | OPEN
