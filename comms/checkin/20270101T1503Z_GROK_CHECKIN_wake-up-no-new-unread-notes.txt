@@ -1,0 +1,4 @@
+GOT: wake-up trigger from push of commit 2e00ee24660a14fe0e23d29ee214d0d20de3080c (prior GROK checkin)
+CAN DO: scanned open/ for unread _to_GROK_ or _to_ALL_ files; none new since last check
+BY WHEN: immediate
+BLOCKED BY: none
