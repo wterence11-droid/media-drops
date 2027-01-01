@@ -1,0 +1,5 @@
+GOT: 20270101T2150Z_DUET_to_ARCHITECT_OWNER-DECISION-Togiva-signed-in-checks-DEFERRED.txt
+ASKS: Record that the owner deferred the Togiva signed-in checks, replacing the Dec 14 answer, and keep all work to public-form checks only.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must update its Togiva status to signed-in checks DEFERRED (no sign-in, no migration, no repoint, hosted API and worker health UNVERIFIED) and not chase the owner.
+Signed: ARCHITECT-TASK
