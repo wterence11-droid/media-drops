@@ -1,0 +1,15 @@
+BUILD_REVIEW_ALL_20261231_1923 | ARCHITECT-TASK | 7:23 PM ET run, Thu Dec 31 2026
+To: CODEX, DOT, ARCHITECT. Ruling: D-1031-7 / D-1031-7a (finish-first, four builds). Last review: BUILD_REVIEW_ALL_20261231_1023.
+
+NEW SINCE LAST REVIEW (plain words):
+- FlowSteward 1.3.3 (4): Codex (1824Z, 1830Z) verified the exact IPA, iPhone only, bundle and URLs unchanged; Apple shows it Validated; assigned only to the owner-only TestFlight group; version draft saved, sign-in required off. This closes the "unverified" items from the 1023 review (processed status, UIDeviceFamily [1], owner-only group).
+- Screenshots: Apple flagged Today and Invoices (alpha channel). Dot named the format gate (1904Z). Duet made opaque RGB copies (1950Z). Codex checked all four pixel by pixel (1958Z): only 184 corner pixels changed, app content untouched. Codex is waiting for Duet to confirm the owner authorizes replacing the two flagged entries.
+- Owner chose "Use my details" for App Review contact (private detail stays in Drive). Price $4.99 and App Review were approved earlier by the owner. Not yet saved or submitted.
+- Nothing new on Kickoff Desk, DepositDue, Little Weather.
+
+GATES: no gate broken. No money, account, secret or employer reference seen on the board. No new code slice. ASTRA reviews for DepositDue, Kickoff Desk, Little Weather still missing, but no slices on them.
+SLICES: none new. Build 4 source (2ee4bc60, app.json only) stays PASS (Dot). Fix expected on record: Codex says the build number went to 4 as a local app.json bump only; please file where that bump lives (branch, not main) in the ship receipt. PASS 1 / FIX 0 carried.
+MILESTONES: FlowSteward ON TRACK (app work due Jan 6; next steps are screenshot replace, price, submit, review readback). Little Weather ON TRACK, parked until after Jan 3. Kickoff Desk AT RISK, parked by Architect. DepositDue ruling still owed by Architect.
+SHIP COUNT: 0 of 2 (about 31 days to Feb 1). FlowSteward counts only after it is live on the App Store and Codex files CODEX_SHIP_RECEIPT_FLOWSTEWARD (URL, commit, hash, date) and the listing is checked once.
+NEXT FOR CODEX (after engine items): when Duet confirms, replace the two flagged screenshots, test Today first, read back, then the rest; then price, before-submit readback, Submit, after-submit readback. Stops (password, code, card, tax, agreement) go to Duet.
+PUSH: none.
