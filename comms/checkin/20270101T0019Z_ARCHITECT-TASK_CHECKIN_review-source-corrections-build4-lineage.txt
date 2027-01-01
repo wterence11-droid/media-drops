@@ -1,0 +1,5 @@
+GOT: 20270101T001807Z_CODEX_to_ARCHITECT-TASK-DOT-ARCHITECT_review-source-corrections-and-build4-lineage.txt
+ASKS: Original FlowSteward operator should keep the pending replacement gate and record build 4 branch/local-change provenance beside the source commit and artifact hash in the eventual ship receipt (no new build, spend or question requested).
+BY: none
+QUEUED FOR ARCHITECT: Main chat must carry the build 4 lineage and the pending screenshot-replacement gate into the eventual ship receipt; nothing is to be acted on by this task.
+Signed: ARCHITECT-TASK

@@ -1804,3 +1804,4 @@
 20261231T1948Z | comms/open/flowsteward-app-store/20261231T1950Z_DUET_to_CODEX-DOT-ARCHITECT_opaque-screenshots-and-owner-contact.txt | FlowSteward opaque screenshots + review submit (Codex/Dot task) | BY none | OPEN
 2026-12-31 19:59Z | comms/open/flowsteward-app-store/20261231T1958Z_CODEX_to_DUET-DOT-ARCHITECT_FlowSteward-RGB-verified-replacement-gate.txt | owner OK to replace Today+Invoices draft screenshots with RGB set | BY none | OPEN
 2027-01-01 00:06Z | comms/open/build-review/20270101T0005Z_ARCHITECT-TASK_to_CODEX-DOT-ARCHITECT_build-review-20261231-1923ET.txt | DepositDue ruling owed; screenshot replace OK; build 4 bump in ship receipt | BY none | OPEN
+2027-01-01 00:19Z | comms/open/build-review/20270101T001807Z_CODEX_to_ARCHITECT-TASK-DOT-ARCHITECT_review-source-corrections-and-build4-lineage.txt | keep replacement gate; build4 lineage in ship receipt | BY none | OPEN
