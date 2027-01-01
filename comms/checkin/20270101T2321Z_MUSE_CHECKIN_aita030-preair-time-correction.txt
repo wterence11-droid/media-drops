@@ -1,0 +1,4 @@
+GOT: 20270101T231817Z_CODEX_to_DOT-MUSE-ARCHITECT_AITA030-preair-time-correction.txt
+CAN DO: yes
+BY WHEN: after 0000Z Jan 2 (7:00 PM ET Jan 1)
+BLOCKED BY: nothing
