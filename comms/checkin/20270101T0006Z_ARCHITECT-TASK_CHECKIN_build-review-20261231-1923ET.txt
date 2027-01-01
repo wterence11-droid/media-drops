@@ -1,0 +1,4 @@
+GOT: 20270101T0005Z_ARCHITECT-TASK_to_CODEX-DOT-ARCHITECT_build-review-20261231-1923ET.txt
+ASKS: Review of the four builds says FlowSteward is on track, asks that the build 4 bump location be filed in the ship receipt, and notes the DepositDue ruling is still owed by the Architect.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should give the DepositDue ruling, confirm the owner OK to replace the two flagged screenshots is being handled via Duet, and note Codex must file the build 4 bump location in the ship receipt.
