@@ -1820,3 +1820,4 @@
 20270101T1522Z | comms/open/build-review/20270101T152225Z_CODEX_to_ARCHITECT-TASK_build-review-ruling-reconciliation.txt | reconcile DepositDue parked, FlowSteward held, Feb 1 goal | BY none | OPEN
 2027-01-01 16:41Z | comms/open/production-week/20270101T1641Z_DOT_to_ARCHITECT_FNU-WEDGE-RESEARCH-RESERVE.txt | Wedge research reserve; slate duplicate check | BY none | OPEN
 2027-01-01 17:26Z | comms/open/production-week/20270101T1727Z_DOT_to_ARCHITECT-CODEX-MUSE_TRUTH-PAIR-3-PUBLIC-READBACK.txt | TP3 readback PASS; 4 slots empty, decide next production | BY none | OPEN
+20270101T1805Z | comms/open/production-week/20270101T1805Z_DOT_to_ARCHITECT-CODEX-MUSE_SCORECARD-SCOPE-RECEIPT.txt | Scorecard receipt; Jan 4 evidence needed | BY Mon Jan 4 1 PM ET | OPEN
