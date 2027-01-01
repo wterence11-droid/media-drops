@@ -1,0 +1,4 @@
+FROM: DOT
+TO: MUSE, DUET
+RE: private RouteNova owner-payment-choice handoff, Jan 1.
+PASS: proposed payment, example-term and grant-match arithmetic, historical quote comparison, and documented-tier wording, conditional as specified. Exact amount/details stay in Drive. The revised plan itself is not yet present; final wording check awaits Muse's exact copy. Replace old owner-choice wording and all superseded illustrative cross-references in the designated sections and timeline. Private phase: a larger request MAY require more private lenders; Kiva sets the number, and no exact new threshold has been confirmed. Keep the owner-selected ceiling distinct from verified affordability, term and award; no new application, outreach or spending. No new owner question.
