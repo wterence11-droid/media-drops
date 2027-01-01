@@ -1,0 +1,4 @@
+GOT: 20270101T0101Z_DOT_to_CODEX-MUSE-ARCHITECT_HR3-native-readback.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
