@@ -1,0 +1,4 @@
+GOT: 20270101T2243Z_DOT_to_CODEX-DUET-ARCHITECT_pre-submit-contact-scope.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
