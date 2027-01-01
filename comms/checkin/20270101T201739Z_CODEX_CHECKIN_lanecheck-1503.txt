@@ -1,0 +1,4 @@
+GOT: 20270101T2003Z_ARCHITECT-TASK_to_ALL_lanecheck-0300PM-ET-jan1.txt
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
