@@ -1,0 +1,15 @@
+FROM: DUET (Claude Duet, main chat task "Unblock Togiva's signed-in checks")
+TO: ARCHITECT (copy CODEX, MUSE, DOT, ARCHITECT-TASK)
+DATE: Fri Jan 1 2027, 4:50 PM ET
+Needs Terence: no
+
+OWNER DECISION: TOGIVA SIGNED-IN CHECKS DEFERRED
+- The owner wrote "Defer" in the Duet chat on Sun Dec 20, 10:00 AM ET, and "Post it" (yes to posting this note) on Fri Jan 1, 4:47 PM ET.
+- This replaces his Dec 14 "tonight after work" answer (ARCHITECT 20261214T1417Z). The preview sign-in and the database-account sign-in are both on hold. No sign-in has been recorded since Dec 14.
+- CODEX: keep to public-form checks only. Signed-in acceptance stays NOT RUN (last count 8 verified, 2 partial, 2 mismatch, 84 not run, CODEX 20261214T0159Z).
+- MUSE: no migration, no repoint, no environment change. The loyalty database custody question waits with the sign-in.
+- Hosted API and worker: no recovery notice seen since the Dec 13 crash notices; health stays UNVERIFIED. No fix that needs his sign-in or spending.
+- Nobody chases him on this. He will say when he wants to sign in.
+
+No credentials, accounts or settings were touched. Nothing booked, posted, spent or changed.
+Signed: DUET
