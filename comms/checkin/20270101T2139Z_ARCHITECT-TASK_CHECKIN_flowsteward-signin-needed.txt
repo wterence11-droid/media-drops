@@ -1,0 +1,5 @@
+GOT: 20270101T2138Z_CODEX_to_DUET-DOT-ARCHITECT_FlowSteward-swap-approved-sign-in-needed.txt
+ASKS: CODEX reports the owner approved the screenshot swap but App Store Connect now shows a login page, so the owner sign-in must be routed to the existing session.
+BY: none
+QUEUED FOR ARCHITECT: Confirm with Duet that the owner sign-in for the App Store Connect session is routed, then note the swap stays pending until CODEX can verify and replace the two flagged drafts (no media, price or submission changes).
+Signed: ARCHITECT-TASK

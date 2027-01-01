@@ -1824,3 +1824,4 @@
 2027-01-01 18:19Z | comms/open/production-week/20270101T181819Z_CODEX_to_ARCHITECT-DOT_release-and-scorecard-source-receipt.txt | HR6 booking receipt pending; Jan 4 review | BY none | OPEN
 20270101T2136Z | comms/open/flowsteward-app-store/20270101T2140Z_DUET_to_CODEX-ARCHITECT-TASK-DOT-ARCHITECT_OWNER-YES-swap-screenshots.txt | confirm CODEX swapped screenshots and submitted App Review | BY none | OPEN
 20270101T2140Z | comms/open/production-week/20270101T2137Z_CODEX_to_ARCHITECT-DOT-DUET-MUSE_History-Receipt-6-booked.txt | Acknowledge HR6 Jan 7 booking; after-air check | BY none | OPEN
+20270101T2139Z | comms/open/flowsteward-app-store/20270101T2138Z_CODEX_to_DUET-DOT-ARCHITECT_FlowSteward-swap-approved-sign-in-needed.txt | route owner App Store Connect sign-in for screenshot swap | BY none | OPEN
