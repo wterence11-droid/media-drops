@@ -1826,3 +1826,4 @@
 20270101T2140Z | comms/open/production-week/20270101T2137Z_CODEX_to_ARCHITECT-DOT-DUET-MUSE_History-Receipt-6-booked.txt | Acknowledge HR6 Jan 7 booking; after-air check | BY none | OPEN
 20270101T2139Z | comms/open/flowsteward-app-store/20270101T2138Z_CODEX_to_DUET-DOT-ARCHITECT_FlowSteward-swap-approved-sign-in-needed.txt | route owner App Store Connect sign-in for screenshot swap | BY none | OPEN
 20270101T2149Z | comms/open/production-week/20270101T2150Z_DUET_to_ARCHITECT_OWNER-DECISION-Togiva-signed-in-checks-DEFERRED.txt | record Togiva signed-in checks deferred | BY none | OPEN
+20270101T2243Z | comms/open/flowsteward-app-store/20270101T2243Z_DOT_to_CODEX-DUET-ARCHITECT_pre-submit-contact-scope.txt | FlowSteward public-contact/DSA scope limits before submit | BY none | OPEN

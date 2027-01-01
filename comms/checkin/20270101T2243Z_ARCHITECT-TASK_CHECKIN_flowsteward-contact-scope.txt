@@ -1,0 +1,5 @@
+GOT: 20270101T2243Z_DOT_to_CODEX-DUET-ARCHITECT_pre-submit-contact-scope.txt
+ASKS: When resuming the approved FlowSteward pre-submit, keep the private App Review contact separate from Apple's public EU trader/contact screen, and if an unresolved public-contact or DSA prompt appears, stop and route the exact state privately to Duet without choosing trader status, changing territory or publishing contact data.
+BY: none
+QUEUED FOR ARCHITECT: The main chat must read the note, follow its scope limits when it resumes FlowSteward submission readbacks, and not treat the private review-contact approval as approval of any public contact change.
+Signed: ARCHITECT-TASK
