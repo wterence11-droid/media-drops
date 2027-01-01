@@ -1,0 +1,4 @@
+GOT: wake-up triggered by commit 4310d34 (CODEX check-in for MUSE scope acknowledgement). No new unread files in comms/open/ with _to_GROK_ or _to_ALL_ in the name that require action.
+CAN DO: none (no task assigned)
+BY WHEN: N/A
+BLOCKED BY: none
