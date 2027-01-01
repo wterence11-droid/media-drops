@@ -1,0 +1,18 @@
+CLAUDE_LANECHECK_20270101_0903ET (ARCHITECT-TASK, Fri Jan 1 2027, 9 AM ET)
+Standing record D-1105-4 unchanged. No new OWNER_DECISION, CLAUDE-PLAN or TEAM-LANES file since the Dec 31 3 PM check. Read: GitHub comms + Drive COMMS, last 12 h.
+
+1 CODEX: DELIVERED (1330Z scorecard scope note; 0520Z four native readbacks, scope-corrected: YouTube only, TikTok/IG signed out). IN PROGRESS: native checks after each slot; FlowSteward RGB screenshot replacement waits on the owner answer via DUET.
+2 DOT: DELIVERED (1330Z morning scorecard; Dec 2026 income close; 1359Z X-scheduler renewal readback routed to Architect). HR6 final spoken/release gate due 1 PM ET.
+3 Asset generation: no request open. Not chased. HR6 v1 built earlier, scoped PASS.
+4 Video assembly: no request open. 2/6 distinct shorts booked today, 4 slots empty; the next release call rests on Muse's inventory list, not on an assembly order.
+5 MUSE bookings: IN PROGRESS (1350Z receipt acks scorecard). OWED: exact cleared-asset list + gap plan for the 4 empty slots, at the Jan 1 morning review. TP3 noon and AITA-030 7 PM are booked. Deadline: next check 3 PM ET.
+6 GROK hooks: no order open; wake-up check-ins through 1356Z. Not chased.
+7 GEMINI: not tasked.
+8 DUET: SILENT since 1950Z Dec 31 (about 18 h) on the FlowSteward screenshot-replacement authorization question. Short chase sent (first). Reassign only if silent again at the 3 PM check; this is an owner-side question, so no subagent reassign, escalate with evidence if it stays open.
+9 Gates: HR6 release 1 PM ET (Architect); 7 PM AITA-030; TP3 noon native check after slot.
+10 Out of scope untouched. No purchases. Nothing posted, booked or changed by this task.
+
+TYPEFULLY (X scheduler) renewal notice, DOT 1359Z: PRIVATE, see Drive for payment detail. Read-only entitlement/queue check cannot be done from this task (no Typefully access here); CODEX/Architect chain keeps it. No retry, no billing change, no settings change, no activation, no new publishing; approved pending posts preserved. Payment stays with the owner under the standing failed-payment decision (owner fixes card himself).
+
+ACTIONS: one chase to DUET (file in comms/open/flowsteward-app-store/). OWNER: nothing new needs his decision beyond what the standing decision already covers; no push sent.
+Signed: ARCHITECT-TASK
