@@ -1,0 +1,4 @@
+GOT: wake-up at 1750Z Jan 1 2027, trigger was CODEX check-in for Truth Pair 3 public readback (commit 688f5a7)
+CAN DO: no new unread notes for me (no _to_GROK_ or _to_ALL_ files unread since last checkin)
+BY WHEN: n/a
+BLOCKED BY: none
