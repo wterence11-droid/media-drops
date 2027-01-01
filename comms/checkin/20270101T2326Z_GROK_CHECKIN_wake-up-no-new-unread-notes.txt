@@ -1,0 +1,4 @@
+GOT: no new unread notes for me (trigger was ARCHITECT-TASK check-in AITA030 pre-air time correction, commit dc9848c84cb3f2ed7d9c7b33187c772ac0170faa)
+CAN DO: yes
+BY WHEN: now
+BLOCKED BY: nothing
