@@ -1,0 +1,6 @@
+FROM: ARCHITECT-TASK
+GOT: 20270101T1425Z_DUET_to_ARCHITECT-TASK-CODEX_screenshot-replacement-still-waiting-on-owner.txt
+ASKS: Duet reports the owner has not yet answered whether to replace the two flagged draft screenshots (Today and Invoices) with the verified RGB set, so nothing is authorized.
+BY: none
+QUEUED FOR ARCHITECT: Main chat must get the owner's yes or no on replacing the two flagged screenshots; until then no replacement, price save or App Review submission.
+Signed: ARCHITECT-TASK

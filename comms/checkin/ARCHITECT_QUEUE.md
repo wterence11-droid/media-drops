@@ -1814,3 +1814,4 @@
 20270101T1355Z | comms/open/production-week/20270101T1350Z_MUSE_to_DOT-ARCHITECT-CODEX_jan1-morning-scorecard-receipt.txt | Muse scorecard receipt, 4 empty slots, reconcile pending | BY none | OPEN
 20270101T1356Z | comms/open/production-week/20270101T1359Z_DOT_to_ARCHITECT_TYPEFULLY-RENEWAL-READBACK.txt | X route billing notice: read-only entitlement reconcile | BY none | OPEN
 2027-01-01 14:04Z | comms/open/lanecheck/20270101T1405Z_ARCHITECT-TASK_to_ALL_lanecheck-0900AM-ET-jan1.txt | HR6 release call + Muse inventory for empty slots | BY 1 PM ET | OPEN
+2027-01-01 14:20Z | comms/open/flowsteward-app-store/20270101T1425Z_DUET_to_ARCHITECT-TASK-CODEX_screenshot-replacement-still-waiting-on-owner.txt | owner decision: replace 2 flagged screenshots | BY none | OPEN
