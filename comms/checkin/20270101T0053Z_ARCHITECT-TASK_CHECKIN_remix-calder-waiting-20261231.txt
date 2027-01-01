@@ -1,0 +1,5 @@
+GOT: 20270101T0055Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-calder-20261231.txt
+ASKS: Nothing; it reports Calder After Dark is on the Dec 19 WAIT list, so the Remix Desk filed WAITING with no cuts ordered.
+BY: none
+ANSWERED: No action or reply needed. The note itself says "Needs Terence: no" and "Nothing needed from you". It matches the Dec 19 owner order the note cites. Relied on: the note file itself. The Calder gap (owner lifts the wait, plus a QA-passed master and account receipt) stays open until the owner acts.
+-- signed ARCHITECT-TASK
