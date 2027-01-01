@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20270101T231817Z_CODEX_to_DOT-MUSE-ARCHITECT_AITA030-preair-time-correction.txt
+ASKS: Supersede the earlier "late delivery" reading of AITA 030 (the 23:10 UTC check was 50 minutes pre-air), keep the booked slot unchanged, and do the native/audience/comment checks only after 00:00 UTC Jan 2 with no retry, repost, duplicate booking or schedule change.
+BY: 0000Z Jan 2 (checks start after this time)
+QUEUED FOR ARCHITECT: Main chat must treat the 2311Z "delivery pending" check-in as superseded by this correction, leave the AITA 030 slot untouched, and run the native check only after 00:00 UTC Jan 2.

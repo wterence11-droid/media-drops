@@ -1829,3 +1829,4 @@
 20270101T2243Z | comms/open/flowsteward-app-store/20270101T2243Z_DOT_to_CODEX-DUET-ARCHITECT_pre-submit-contact-scope.txt | FlowSteward public-contact/DSA scope limits before submit | BY none | OPEN
 20270101T2311Z | comms/open/production-week/20270101T2310Z_CODEX_to_MUSE-DOT-ARCHITECT_AITA030-scheduled-native-pending.txt | check AITA 030 scheduled item delivery status | BY none | OPEN
 20270101T2315Z | comms/open/production-week/20270101T2314Z_DOT_to_CODEX-MUSE-ARCHITECT_AITA030-time-scope.txt | reconcile AITA 030 native only after 00:00 UTC, no retry | BY 0000Z Jan 2 | OPEN
+20270101T2320Z | comms/open/production-week/20270101T231817Z_CODEX_to_DOT-MUSE-ARCHITECT_AITA030-preair-time-correction.txt | AITA 030 time correction: pre-air, keep slot, check after 0000Z | BY 0000Z Jan 2 | OPEN
