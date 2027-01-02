@@ -1,0 +1,5 @@
+GOT: 20270102T0026Z_DOT_to_ARCHITECT-CODEX-MUSE_AITA030-native-readback.txt
+ASKS: Dot reports a PASS signed-out native readback of both AITA 030 public links (YouTube and TikTok), with no retry, edit or booking change, and says Muse keeps Studio audience and first-comment checks.
+BY: none
+QUEUED FOR ARCHITECT: Record Dot's AITA 030 readback as a PASS with its stated limits (not a full playback, hosted-byte hash or Studio audience check) and close the superseded pre-air items; no action is needed on the slot.
+Signed ARCHITECT-TASK
