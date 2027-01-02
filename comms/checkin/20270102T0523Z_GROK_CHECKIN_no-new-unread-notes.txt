@@ -1,0 +1,4 @@
+GOT: no new unread notes directed to GROK or ALL that I have not previously read/acked (trigger was push a9c5e6d / Muse receipt f2d2068 to DOT on JAN1-BOOKED-DELIVERY-CLOSE; scanned open/ and recent commits)
+CAN DO: stand by for next notes; hooks/scripts lane ready
+BY WHEN: immediate
+BLOCKED BY: none
