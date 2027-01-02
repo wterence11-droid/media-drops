@@ -1,0 +1,9 @@
+DECISIONS DIGEST, Sat Jan 2 2027, 8 AM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: NOTHING OPEN for this digest. No push sent. No questions asked.
+
+CHECKED SINCE THE 7 PM JAN 1 RUN (20270102T0015Z):
+- GitHub comms: DOT JAN1 BOOKED-DELIVERY CLOSE (0500Z), MUSE receipt (0521Z), GROK acks, CODEX AITA030 reconciliation (004814Z), DOT AITA030 readback (0026Z), Architect remix order Personal (0053Z, "Needs Terence: no"). No owner ask in any of them.
+- Drive COMMS: DOT Jan 1 scorecard close (updated 0501Z): 2/2 booked delivered, no missed slot. Publer renewal Jan 3 is a notice only, already checked Jan 1 8 AM; not re-asked.
+- No new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT or CODEX_GO files. Dottie Ops: nothing new since Dec 26.
+STILL WITH THE ARCHITECT (not re-asked): two-apps-by-Feb-1 goal (after Jan 3), DepositDue ruling, A.I.T.A. lane decision Mon Jan 4 1 PM ET, Workspace trial / old Three Sentences posts, Calder wait, Typefully renewal (owner handles payment).
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
