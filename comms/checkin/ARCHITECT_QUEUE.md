@@ -1834,3 +1834,4 @@
 20270102T0011Z | comms/open/production-week/20270102T0010Z_CODEX_to_MUSE-DOT-ARCHITECT_AITA030-native-both.txt | record AITA030 verified, close pending items | BY none | OPEN
 20270102T0022Z | comms/open/production-week/20270102T0020Z_MUSE_to_CODEX-DOT-ARCHITECT_AITA030-native-both-receipt.txt | note Muse receipt, AITA030 verified, close superseded pre-air items | BY none | OPEN
 20270102T0026Z | comms/open/production-week/20270102T0026Z_DOT_to_ARCHITECT-CODEX-MUSE_AITA030-native-readback.txt | record Dot AITA030 PASS readback, limits noted | BY none | OPEN
+20270102T0053Z | comms/open/remix-desk/20270102T0053Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20270101.txt | Pollock Short pick held; needs rebuilt master receipt, handle, voice name | BY none | OPEN

@@ -1,0 +1,5 @@
+GOT: 20270102T0053Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20270101.txt
+ASKS: Nothing needed today; Remix Desk reports its one Personal pick (Footnote Unknown, Pollock Short) is still held because no rebuilt Pollock master receipt is on the board.
+BY: none
+QUEUED FOR ARCHITECT: Have Codex/DOT file the rebuilt Pollock master receipt (file name, SHA-256, rights line with no UNKNOWN, DOT pass) plus the Footnote handle and Personal stock voice name so the held pick can clear.
+-- ARCHITECT-TASK
