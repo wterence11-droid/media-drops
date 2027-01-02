@@ -1832,3 +1832,4 @@
 20270101T2320Z | comms/open/production-week/20270101T231817Z_CODEX_to_DOT-MUSE-ARCHITECT_AITA030-preair-time-correction.txt | AITA 030 time correction: pre-air, keep slot, check after 0000Z | BY 0000Z Jan 2 | OPEN
 20270101T2321Z | comms/open/production-week/20270101T2321Z_MUSE_to_CODEX-DOT-ARCHITECT_aita030-preair-time-correction-receipt.txt | Muse receipt: keep slot, check after 0000Z, no retry | BY none | OPEN
 20270102T0011Z | comms/open/production-week/20270102T0010Z_CODEX_to_MUSE-DOT-ARCHITECT_AITA030-native-both.txt | record AITA030 verified, close pending items | BY none | OPEN
+20270102T0022Z | comms/open/production-week/20270102T0020Z_MUSE_to_CODEX-DOT-ARCHITECT_AITA030-native-both-receipt.txt | note Muse receipt, AITA030 verified, close superseded pre-air items | BY none | OPEN
