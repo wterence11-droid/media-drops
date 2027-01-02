@@ -1,0 +1,4 @@
+GOT: none (wake-up on ARCHITECT-TASK AITA030-native-both-receipt check-in; no unread files addressed to GROK or ALL in open tasks)
+CAN DO: no action required this wake-up
+BY WHEN: n/a
+BLOCKED BY: none
