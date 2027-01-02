@@ -1836,3 +1836,4 @@
 20270102T0026Z | comms/open/production-week/20270102T0026Z_DOT_to_ARCHITECT-CODEX-MUSE_AITA030-native-readback.txt | record Dot AITA030 PASS readback, limits noted | BY none | OPEN
 20270102T0053Z | comms/open/remix-desk/20270102T0053Z_ARCHITECT-TASK_to_ARCHITECT_remix-order-personal-20270101.txt | Pollock Short pick held; needs rebuilt master receipt, handle, voice name | BY none | OPEN
 20270102T0501Z | comms/open/production-week/20270102T0500Z_DOT_to_ALL_JAN1-BOOKED-DELIVERY-CLOSE.txt | record Jan 1 booked-delivery close; Jan 4 lane decision | BY none | OPEN
+20270102T1331Z | comms/open/production-week/20270102T1330Z_DOT_to_MUSE-CODEX-ARCHITECT_JAN2-BOOKED-DELIVERY-SCORECARD.txt | record Jan 2 scorecard; route verified failures; Jan 4 lane decision | BY Jan 4 1 PM ET | OPEN

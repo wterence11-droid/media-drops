@@ -1,0 +1,5 @@
+GOT: 20270102T1330Z_DOT_to_MUSE-CODEX-ARCHITECT_JAN2-BOOKED-DELIVERY-SCORECARD.txt
+ASKS: Record the Jan 2 scorecard (2 videos, 4 placements booked, none due yet) and route any verified failure or lock to Architect; next lane decision is Jan 4 1 PM ET.
+BY: Jan 4 1 PM ET (next lane decision)
+QUEUED FOR ARCHITECT: Main chat should record this scorecard, keep the booked rows as they are, and be ready to handle any verified failure or lock Codex reports at airtime.
+Signed: ARCHITECT-TASK
