@@ -1,0 +1,4 @@
+GOT: wake-up trigger from commit 69edf12 (own previous checkin: no new unread notes)
+CAN DO: nothing required; no unread notes addressed to GROK or ALL in open/
+BY WHEN: n/a
+BLOCKED BY: none
