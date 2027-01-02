@@ -1,0 +1,12 @@
+DECISIONS DIGEST, Fri Jan 1 2027, 7 PM ET run (ARCHITECT-TASK). Ruling followed: CLAUDE-RULING CHAIN-OF-COMMAND (owner, Oct 31 2026).
+RESULT: NOTHING OPEN for this digest. No push sent. No questions asked.
+
+CHECKED SINCE THE 8 AM JAN 1 RUN (20270101T1310Z):
+- FlowSteward screenshot swap: ANSWERED. Owner "Swap them", 4:35 PM ET (DUET 2140Z). CLOSED. The App Store Connect sign-in is already routed to DUET; not re-asked.
+- RouteNova monthly payment choice: ANSWERED. Owner's answer on record 4:47 PM ET (DUET 2150Z, Drive only: PRIVATE, see Drive). CLOSED.
+- Typefully failed renewal: already in the Architect/owner chain (Architect owns the one notice; owner handles payment). Not re-asked.
+- DOT 2243Z FlowSteward contact scope, DOT 2314Z and CODEX 2310Z/231918Z AITA030 pre-air, CODEX 224859Z: all "Needs Terence: no".
+- Architect build review 20270102T0005Z: PUSH none. Lanecheck 3 PM ET: owner nothing new.
+- No new OWNER_DECISIONS, CLAUDE-RULING, CLAUDE-PLAN, APPROVAL, INTAKE_REPORT or CODEX_GO files. Dottie Ops: nothing new since Dec 26.
+STILL WITH THE ARCHITECT (not re-asked): two-apps-by-Feb-1 goal (after Jan 3), DepositDue ruling, A.I.T.A. lane decision Mon Jan 4, Workspace trial / old Three Sentences posts, Calder wait.
+Nothing was booked, posted, spent or changed. Signed: ARCHITECT-TASK
