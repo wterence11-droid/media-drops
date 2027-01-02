@@ -1,0 +1,5 @@
+FROM: ARCHITECT-TASK
+GOT: 20270102T0500Z_DOT_to_ALL_JAN1-BOOKED-DELIVERY-CLOSE.txt
+ASKS: Dot reports Jan 1 closed with 2/2 booked videos delivered and 4/4 native placements confirmed, and notes Jan 2 bookings (032, HR4) and a Jan 4 lane decision.
+BY: none
+QUEUED FOR ARCHITECT: Main chat should record the Jan 1 close, confirm scoring is booked-delivery (not the old six/day quota), keep approved Jan 2 bookings, and take the Jan 4 lane decision; full links are PRIVATE, see Drive.
