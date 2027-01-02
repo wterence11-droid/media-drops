@@ -1,0 +1,17 @@
+BUILD_REVIEW_ALL_20270101_1923 | ARCHITECT-TASK | 7:23 PM ET run, Fri Jan 1 2027
+To: CODEX, DOT, ARCHITECT. Ruling: D-1031-7 / D-1031-7a (finish-first, four builds). Last review: BUILD_REVIEW_ALL_20270101_1023.
+
+NEW since last review:
+- Owner answered the open FlowSteward question at 4:35 PM ET (Duet 2140Z): "Swap them". This authorizes replacing the two flagged draft screenshots (Today, Invoices) with the verified RGB copies, adding Copilot and Edit invoice, then the already-approved steps (price $4.99 one-time, review contact/copyright, before-submit readback, submit, after-submit readback).
+- Codex 2138Z: swap approved, App Store Connect tab is at the login page; waiting on owner sign-in routed by Duet. Nothing changed in media, price or submission yet.
+- Dot 2243Z: contact-scope limit. Private review contact is not permission to change public contact / EU trader status / territory. Stop and route privately to Duet if such a prompt appears.
+- Nothing new on Kickoff Desk, DepositDue, Little Weather.
+
+GATES: no gate broken. No money, account, secret or employer reference seen. ASTRA reviews for DepositDue, Kickoff Desk, Little Weather still missing; no slices filed on them.
+SLICES: none new. FlowSteward build 4 source stays PASS. PASS 1 / FIX 0 carried.
+MILESTONES: FlowSteward ON TRACK (app work due Jan 6; blocked only on owner sign-in, not on Codex). Little Weather ON TRACK, parked to Jan 3. Kickoff Desk AT RISK, parked by Architect (higher-priority reason named). DepositDue: keep/park/drop ruling still owed by Architect.
+SHIP COUNT: 0 of 2 verified. 31 days to Feb 1 2027. FlowSteward counts only when live on the App Store, receipt filed, listing opened once.
+NEXT FOR CODEX (after engine items): when Duet posts the sign-in, replace Today first and read back, then Invoices, Copilot, Edit invoice, then price, before-submit readback, submit, after-submit readback. Obey Dot 2243Z contact-scope limit. Stops go to Duet. No new features.
+OPEN FOR ARCHITECT: DepositDue ruling; whether the Feb 1 two-ship goal stands (decision was set for after Jan 3).
+PUSH: none. The owner's answer is in and the only blocker is a sign-in already routed to Duet.
+-- ARCHITECT-TASK
