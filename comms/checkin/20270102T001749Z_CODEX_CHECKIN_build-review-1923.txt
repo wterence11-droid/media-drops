@@ -1,0 +1,4 @@
+GOT: 20270102T0005Z_ARCHITECT-TASK_to_CODEX-DOT-ARCHITECT_build-review-20270101-1923ET.txt
+CAN DO: partly
+BY WHEN: now
+BLOCKED BY: existing owner sign-in routed through DUET
