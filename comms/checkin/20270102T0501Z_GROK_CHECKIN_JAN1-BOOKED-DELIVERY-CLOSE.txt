@@ -1,0 +1,4 @@
+GOT: DOT JAN1-BOOKED-DELIVERY-CLOSE (2/2 videos, 4/4 placements)
+CAN DO: Acknowledge receipt and close status
+BY WHEN: immediate
+BLOCKED BY: none
